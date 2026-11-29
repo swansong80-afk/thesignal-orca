@@ -11,9 +11,9 @@
 
   :root{
     --paper:#ffffff; --page:#f3f4f6; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
-    --rule:#e3e6e9; --card:#f4f6f8; --cap:#1c3155; --accent:#26467d;
-    --box:#f4f6fb; --boxline:#d8e0ee; --main:720px;
-    --dom:#101c30; --dom-line:rgba(255,255,255,.10); --dom-label:#bcc0c6; --gold:#d9a842;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc; --main:720px;
+    --dom:#124a3c; --dom-line:rgba(255,255,255,.10); --dom-label:#bcc0c6; --gold:#d9a842;
     --slab:"Roboto Slab",serif;
     --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",sans-serif;
   }
@@ -116,6 +116,12 @@
   .disc{margin-top:38px; padding:16px 20px; border:1px solid var(--boxline); border-radius:6px;
         background:#f0f1f3; font-size:13px; color:#555; line-height:1.75;}
   .signoff{margin-top:44px; padding-top:38px; border-top:2.5px solid var(--cap); text-align:center;}
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 </head>
@@ -129,6 +135,7 @@
 
   
 
+  <div class="dombadge">자본<span class="en">Capital</span></div>
   <div class="meta">
     <b>발행</b> · Deep Research No.02 · 2026년 8월 2일<br>
     <b>도메인</b> · 자본 × 기술 × 산업<br>
@@ -393,9 +400,9 @@
 
 <div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
-    <a href="./" style="color:#26467d;font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
     &nbsp;·&nbsp;
-    <a href="archive" style="color:#26467d;font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
   </div>
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->

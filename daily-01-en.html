@@ -7,8 +7,8 @@
 <style>
   :root{
     --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
-    --rule:#e3e6e9; --card:#f4f6f8; --cap:#1c3155; --accent:#26467d;
-    --box:#f4f6fb; --boxline:#d8e0ee;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#7c231a; --accent:#B23A2E;
+    --box:#fdf4f3; --boxline:#efd5d2;
     --main:1180px;
     --l3:#c0392b; --l3bg:#fdf0ef;
   }
@@ -50,7 +50,7 @@
   .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
   .box .l b{color:var(--ink);}
 
-  .weak{margin-top:40px; padding:18px 22px; background:#fafbfe; border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
   .weak b{color:var(--cap);}
 
   .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
@@ -102,6 +102,12 @@
     table.dt thead th{font-size:.74rem;}
     table.dt td, table.dt thead th{padding:7px 8px;}
   }
+
+  /* 5영역 테마 — 지정학 #B23A2E */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,6 +135,7 @@
     <span class="langsw"><a href="/daily-01">KO</a><span>|</span><a class="on" href="/daily-01-en">EN</a></span>
   </div>
 
+  <div class="dombadge">Geopolitics</div>
   <div class="meta">
     <b>Published</b> · Daily No.01 · 27 November 2026<br>
     <b>Domain</b> · Geopolitics × Technology × Capital<br>
@@ -321,11 +328,11 @@
 
 <div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
-    <a href="./" style="color:#26467d;font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
     &nbsp;·&nbsp;
-    <a href="archive" style="color:#26467d;font-weight:600;text-decoration:none;">All past issues</a>
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past issues</a>
     &nbsp;·&nbsp;
-    <a href="/daily-01" style="color:#26467d;font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+    <a href="/daily-01" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
   </div>
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->

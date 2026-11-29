@@ -10,9 +10,9 @@
 <style>
   :root{
     --paper:#ffffff; --page:#f3f4f6; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
-    --rule:#e3e6e9; --card:#f4f6f8; --cap:#1c3155; --accent:#26467d;
-    --box:#f4f6fb; --boxline:#d8e0ee; --main:720px;
-    --dom:#2b1517; --dom-line:rgba(255,255,255,.10); --dom-label:#bcc0c6; --gold:#d9a842;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#7c231a; --accent:#B23A2E;
+    --box:#fdf4f3; --boxline:#efd5d2; --main:720px;
+    --dom:#7c231a; --dom-line:rgba(255,255,255,.10); --dom-label:#bcc0c6; --gold:#d9a842;
     --slab:"Roboto Slab",serif;
     --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",sans-serif;
   }
@@ -96,6 +96,12 @@
     .sigrow{flex-direction:column; gap:2px; align-items:flex-start;}
     .sigrow .v{text-align:left;}
   }
+
+  /* 5영역 테마 — 지정학 #B23A2E */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 </head>
@@ -105,6 +111,7 @@
 
   <div class="masthead">The Signal : Deep Research</div>
   <hr class="mhrule">
+  <div class="dombadge">지정학<span class="en">Geopolitics</span></div>
   <div class="meta">
     <b>발행</b> · Deep Research No.01 · 2026년 7월 20일<br>
     <b>도메인</b> · 지정학 × 산업 × 자본<br>
@@ -255,9 +262,9 @@
 
 <div style="max-width:740px;margin:0 auto;padding:8px 24px 64px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
-    <a href="./" style="color:#26467d;font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
     &nbsp;·&nbsp;
-    <a href="archive" style="color:#26467d;font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
   </div>
 </div>
 

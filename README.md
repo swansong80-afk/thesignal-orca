@@ -18,6 +18,12 @@
 - **Canonical**: 모든 URL은 `https://thesignal-orca.pages.dev` 기준입니다.
 - **검증 규칙 유지**: 기사 본문은 「The Signal 검증 시스템」 규칙(사실/귀속/해석 분리, 1차 출처 원장,
   약한 고리 표기, 면책)을 그대로 따릅니다. 기존 글의 문구는 임의로 고치지 않습니다.
+  검증 규칙 전문(`verify.html`)과 한 장 요약(`verify-system.html`)은 2026-11-29 제작 에이전트·독립 검증 에이전트·편집자(ORCA)의 분업 구조로 개정되었습니다.
+- **5영역 테마**: 모든 글은 주 영역 하나를 갖고, 그 색으로 박스·강조를 칠합니다(홈 `index.html` 정의).
+  지정학 `#B23A2E` · 자본 `#1C6E5A` · 산업 `#5A6675` · 기술 `#2A5CA8` · AI `#6B4E9E`.
+  각 기사의 `:root`에서 `--accent`(영역색) · `--cap`(진한 헤더) · `--box`(연한 박스) · `--boxline`(테두리)을 해당 영역 값으로 두고,
+  `.meta` 위에 `.dombadge`(`지정학 · Geopolitics`, 영문판은 영문만)를 둡니다.
+  기존 글의 현재 배정은 `signals.json`의 `domain`/`domain_en` 필드와 같습니다.
 
 ## 구조
 
@@ -57,7 +63,10 @@ favicon-32.png / apple-touch-icon.png
 
 1. 직전 호(`weekly-0N.html`)를 복사해 본문·메타·출처만 교체합니다. Daily는 `deliverables/build/signals/make-daily.py`로
    본문 파일(`daily-0N.body.html`, `daily-0N-en.body.html`)에서 한국어판·영문판을 함께 생성합니다.
+   이때 `PAGES` 항목의 `domain`(`geo`·`cap`·`ind`·`tech`·`ai`)을 지정하면 `:root` 색과 배지가 함께 적용됩니다.
 2. `index.html`의 해당 시리즈 카드(`최근 호`)와 `archive.html` 목록 최상단을 새 호로 바꿉니다.
 3. `sitemap.xml`·`llms.txt`의 해당 시리즈 목록에 새 호를 추가합니다(영문판 URL 포함).
 4. `signals.json`에 새 항목을 넣습니다 — 요약·핵심 수치·출처를 기사 본문에서 확인한 값으로만 적고,
    최신순 정렬과 `updated_at`·`counts`를 함께 갱신합니다(생성기: `deliverables/build/signals/make-signals.py`).
+   `domain`·`domain_en`(주 영역)도 함께 적습니다 — 생성기의 `PRIMARY_DOMAIN`에 id를 추가합니다.
+   주의: 생성기 `ITEMS`에 아직 들어 있지 않은 호(예: `weekly-08`)는 재생성 시 빠지므로, 생성 전에 `ITEMS`를 최신으로 맞춥니다.

@@ -4,7 +4,7 @@
   "author": "글 쓰는 범고래 (ORCA)",
   "canonical_site": "https://thesignal-orca.pages.dev",
   "feed_url": "https://thesignal-orca.pages.dev/signals.json",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "language": "ko",
   "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
   "archive_url": "https://thesignal-orca.pages.dev/archive",
@@ -25,6 +25,7 @@
   "field_notes": {
     "items": "현행 검증 시스템(1차 출처 원장)을 통과한 발행 글. published_at 내림차순.",
     "series": "daily | deep-research | weekly | weekly-map",
+    "domain": "글의 주 영역 하나. 지정학 | 자본 | 산업 | 기술 | AI — 홈페이지 5영역 색상 체계(지정학 #B23A2E · 자본 #1C6E5A · 산업 #5A6675 · 기술 #2A5CA8 · AI #6B4E9E)와 같다. domain_en은 영문판 표기.",
     "key_metrics": "기사 본문에서 확인한 수치. value는 게재된 표기 그대로의 문자열.",
     "primary_sources": "기사가 실제로 링크한 출처. tier: primary(1차) | secondary(2차) | single-source(단일출처). 항목당 최대 12건으로 자르고 전체 건수는 source_count에 둔다.",
     "legacy_index": "검증 시스템 도입 이전 글 14편. primary_sources는 비어 있고 published_at은 월 단위(date_precision=month).",
@@ -36,6 +37,8 @@
     {
       "id": "weekly-08",
       "series": "weekly",
+      "domain": "산업",
+      "domain_en": "Industry",
       "number": 8,
       "title": "허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다",
       "subtitle": "FCC는 궤도 데이터센터가 작동하는지를 판정하지 않았다. 그 질문을 자기 권한 밖이라고 선언했을 뿐이다. 남은 것은 14년의 활주로, 유예된 폐기 궤도, 1GW당 1,700억 달러의 견적, 그리고 아직 아무도 만들어 보지 않은 방열판이다",
@@ -265,6 +268,8 @@
     {
       "id": "daily-01",
       "series": "daily",
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "number": 1,
       "title": "일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다",
       "subtitle": "91 FR 76148은 동남아의 7곳을 엔티티리스트에 올렸다. 그 7곳은 한 회사와 그 회사의 가장 큰 고객이었다 — 11월 19일의 원격 연산 규제와 겹치자, 동남아 데이터센터의 사업모델 자체가 허가 대상이 됐다",
@@ -411,6 +416,8 @@
     {
       "id": "deep-05",
       "series": "deep-research",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 5,
       "title": "돌아온 사람, 쓰이지 않은 서류",
       "subtitle": "2026년 11월 23일 미국 시장은 무엇에 환호했고, 무엇을 12월로 미뤘나 — 젠슨 황 복귀 8-K와 미제출 10-Q의 온도차, 주식은 +4.73% 올랐지만 신용은 +0.25%에 그친 하루.",
@@ -502,6 +509,8 @@
     {
       "id": "deep-04",
       "series": "deep-research",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 4,
       "title": "조정은 확인되었고, 바닥은 확인되지 않았다",
       "subtitle": "지수가 −3.70% 빠진 것이 아니라, 시장을 지탱하던 마지막 두 개의 완충 장치가 같은 날 사라졌다. 이 글은 그 하루를 일곱 개의 촉매로 분해하고, 남은 레벨과 세 개의 시나리오, 그리고 ‘무엇을 하지 않을 것인가’를 정리한다.",
@@ -578,6 +587,8 @@
     {
       "id": "map-02",
       "series": "weekly-map",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 2,
       "title": "선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다",
       "subtitle": "7월의 449 대 71은 그대로다. 달라진 것은 그 6배를 메우는 돈의 주인이다 — 8.259% 채권, 2066년 만기, 3조 달러 부외 약정",
@@ -739,6 +750,8 @@
     {
       "id": "weekly-07",
       "series": "weekly",
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "number": 7,
       "title": "만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구",
       "subtitle": "시장은 '단종'으로 읽고 중국 AI칩을 두 자릿수 폭락시켰다 — 그런데 규정이 바꾼 것은 금지가 아니라 증명이다. 설계자의 주소, 트랜지스터 수, 패키징 회사, 선적 경로가 이제 허가의 조건이고, 남은 문은 33개 이름이다",
@@ -862,6 +875,8 @@
     {
       "id": "weekly-06",
       "series": "weekly",
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "number": 6,
       "title": "칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경",
       "subtitle": "시장은 하루 9,600억 달러 증발로 읽었다 — 그 아래에서 미국은 '물건'을 막던 규제를 '접속'을 허가하는 규제로 바꾸고, 바이든의 전면규제를 폐기하고, 신뢰국 명단을 새로 짜고 있다",
@@ -971,6 +986,8 @@
     {
       "id": "deep-03-part2",
       "series": "deep-research",
+      "domain": "AI",
+      "domain_en": "AI",
       "number": 3,
       "title": "팔란티어와 젠슨 황이 서 있는 안보의 재정의",
       "subtitle": "폐쇄형 진영은 과거의 패배를 극복할 것인가, 또 다시 패배할 것인가?",
@@ -1039,6 +1056,8 @@
     {
       "id": "deep-03",
       "series": "deep-research",
+      "domain": "AI",
+      "domain_en": "AI",
       "number": 3,
       "title": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 시작되었다",
       "subtitle": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다",
@@ -1117,6 +1136,8 @@
     {
       "id": "deep-02",
       "series": "deep-research",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 2,
       "title": "\"LOL, 아직 접속되네\"",
       "subtitle": "애플이 오픈AI를 영업비밀 절도로 고소했다. 41쪽 소장에는 웃자고 보낸 메시지, 몰래 들고 나온 부품, 퇴사 절차를 빠져나가는 요령이 빼곡하다. 그런데 이 소송은 이기려고 낸 것이 아닐 수 있다.",
@@ -1215,6 +1236,8 @@
     {
       "id": "weekly-05",
       "series": "weekly",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 5,
       "title": "버핏이 옳았다, 그런데 그가 본 것은 아니다",
       "subtitle": "시장은 capex 논쟁을 아마존 실적으로 덮었다 — 그 아래서 메모리는 이미 되돌릴 수 없이 재배치되고 있다",
@@ -1304,6 +1327,8 @@
     {
       "id": "weekly-04",
       "series": "weekly",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 4,
       "title": "워시가 말을 멈추자, 표를 던진 건 세 총재였다",
       "subtitle": "9-3 표결 — 무게중심은 매파 쪽으로 쏠렸지만, 시장은 아직 확신을 주지 않았다",
@@ -1337,6 +1362,8 @@
     {
       "id": "weekly-04-appendix",
       "series": "weekly",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 4,
       "title": "워시의 말, 전문 — 그리고 그 사이사이",
       "subtitle": "7월 29일 기자회견 모두발언 전문을 문단 순서 그대로, 생략 없이 원문·번역으로 나란히 놓았다.",
@@ -1356,6 +1383,8 @@
     {
       "id": "weekly-03",
       "series": "weekly",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 3,
       "title": "확신이 담보로 바뀌는 순간",
       "subtitle": "아셴브레너의 439% 헤지펀드가 시타델에 넘어간 하루 — 레버리지는 테제를 묻지 않는다",
@@ -1435,6 +1464,8 @@
     {
       "id": "map-01",
       "series": "weekly-map",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 1,
       "title": "빚을 낸 게 아니라, 도착할 비용을 선불한 것이다",
       "subtitle": "하이퍼스케일러 감가상각 벽 — 지은 것과 비용으로 인식한 것 사이의 갭이 손익계산서로 오는 시점",
@@ -1477,6 +1508,8 @@
     {
       "id": "weekly-02",
       "series": "weekly",
+      "domain": "자본",
+      "domain_en": "Capital",
       "number": 2,
       "title": "적자가 아니라, 빚으로 갈아탄 것이다",
       "subtitle": "시장은 무엇을 걱정하는가 — 알파벳 첫 현금 적자가 드러낸 조달 구조의 전환",
@@ -1571,6 +1604,8 @@
     {
       "id": "deep-01",
       "series": "deep-research",
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "number": 1,
       "title": "관할권이라는 초크포인트",
       "subtitle": "2026년, 희토류 통제는 물질에서 '누구의 법이 국경 밖까지 미치는가'로 옮겨갔다 — 그리고 그 무기는, 미국이 먼저 벼린 것이었다.",
@@ -1659,6 +1694,8 @@
     {
       "id": "weekly-01",
       "series": "weekly",
+      "domain": "AI",
+      "domain_en": "AI",
       "number": 1,
       "title": "아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다",
       "subtitle": "중국 Kimi K3는 성능으로 이긴 게 아니다 — \"열겠다\"는 약속 하나로 폐쇄 AI의 해자를 흔들었다",

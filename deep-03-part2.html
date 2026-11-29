@@ -10,9 +10,9 @@
 <style>
   :root{
     --paper:#ffffff; --page:#f3f4f6; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
-    --rule:#e3e6e9; --card:#f4f6f8; --cap:#1c3155; --accent:#26467d;
-    --box:#f4f6fb; --boxline:#d8e0ee; --main:720px;
-    --dom:#201a30; --dom-line:rgba(255,255,255,.10); --dom-label:#bcc0c6; --gold:#d9a842;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#45306b; --accent:#6B4E9E;
+    --box:#f7f4fc; --boxline:#ded4f0; --main:720px;
+    --dom:#45306b; --dom-line:rgba(255,255,255,.10); --dom-label:#bcc0c6; --gold:#d9a842;
     --slab:"Roboto Slab",serif;
     --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",sans-serif;
   }
@@ -79,6 +79,12 @@
     .sigrow{flex-direction:column; gap:2px; align-items:flex-start;}
     .sigrow .v{text-align:left;}
   }
+
+  /* 5영역 테마 — AI #6B4E9E */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 </head>
@@ -88,6 +94,7 @@
 
   <div class="masthead">The Signal · Deep Research</div>
   <hr class="mhrule">
+  <div class="dombadge">AI<span class="en">AI</span></div>
   <div class="meta">
     <b>발행</b> · Deep Research No.03 · 2편 · 2026년 8월 8일<br>
     <b>1편에서 이어짐</b> · "도구는 누가 쥐는가 — 오픈소스 40년 전쟁의 세 번째 라운드"<br>
@@ -265,11 +272,11 @@
 
 <div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
-    <a href="deep-03" style="color:#26467d;font-weight:600;text-decoration:none;">&larr; 1편(Deep Research No.03)으로</a>
+    <a href="deep-03" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; 1편(Deep Research No.03)으로</a>
     &nbsp;·&nbsp;
-    <a href="./" style="color:#26467d;font-weight:600;text-decoration:none;">The Signal 홈</a>
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">The Signal 홈</a>
     &nbsp;·&nbsp;
-    <a href="archive" style="color:#26467d;font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
   </div>
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->

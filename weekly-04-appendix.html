@@ -7,7 +7,7 @@
 <style>
   :root{
     --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a; --rule:#e3e6e9;
-    --cap:#101c30; --accent:#26467d; --box:#f4f6fb; --boxline:#d8e0ee;
+    --cap:#124a3c; --accent:#1C6E5A; --box:#f2f9f6; --boxline:#cde5dc;
     --orig:#fbfbfa; --origline:#d8d4c8;
   }
   *{box-sizing:border-box;}
@@ -32,6 +32,12 @@
   .disc{margin-top:28px; padding:14px 18px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.8rem; color:#555;}
   .pending{margin:0 0 26px; padding:10px 16px; background:#fff8e1; border:1px solid #e8d68a; border-radius:5px; font-size:.82rem; color:#5a4a1a;}
   .correction{margin:0 0 26px; padding:10px 16px; background:#fdf1f1; border:1px solid #e8b6b6; border-radius:5px; font-size:.82rem; color:#6a2c2c;}
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
 </style>
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 </head>
@@ -40,7 +46,7 @@
 <article>
 
   <div class="masthead">THE SIGNAL</div>
-  <div class="tag">부록</div>
+  <div class="tag">부록 · 자본</div>
 
   <div class="meta">
     <b>본편</b> · The Signal Weekly No.04 「워시가 말을 멈추자, 표를 던진 건 세 총재였다」의 원문 보강판<br>
@@ -140,11 +146,11 @@
 
 <div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
-    <a href="weekly-04" style="color:#26467d;font-weight:600;text-decoration:none;">&larr; 본편(Weekly No.04)으로</a>
+    <a href="weekly-04" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; 본편(Weekly No.04)으로</a>
     &nbsp;·&nbsp;
-    <a href="./" style="color:#26467d;font-weight:600;text-decoration:none;">The Signal 홈</a>
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">The Signal 홈</a>
     &nbsp;·&nbsp;
-    <a href="archive" style="color:#26467d;font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
   </div>
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->

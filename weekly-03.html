@@ -7,8 +7,8 @@
 <style>
   :root{
     --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
-    --rule:#e3e6e9; --card:#f4f6f8; --cap:#1c3155; --accent:#26467d;
-    --box:#f4f6fb; --boxline:#d8e0ee;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
     --main:720px;
   }
   *{box-sizing:border-box;}
@@ -45,7 +45,7 @@
   .rumorbox .h{font-weight:800; margin-bottom:10px; color:#8a6d1f;}
   .rumorbox p{margin:0 0 12px; font-size:.98rem;} .rumorbox p:last-child{margin-bottom:0;}
 
-  .weak{margin-top:40px; padding:18px 22px; background:#fafbfe; border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
   .weak b{color:var(--cap);}
 
   .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
@@ -66,6 +66,12 @@
     article{padding:38px 24px;}
     h1{font-size:1.6rem;}
   }
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,6 +84,7 @@
 
   <div class="masthead">The Signal · Weekly</div>
 
+  <div class="dombadge">자본<span class="en">Capital</span></div>
   <div class="meta">
     <b>발행</b> · Weekly No.03 · 2026년 7월 31일<br>
     <b>도메인</b> · 자본 × AI<br>
@@ -185,9 +192,9 @@
 
 <div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
-    <a href="./" style="color:#26467d;font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
     &nbsp;·&nbsp;
-    <a href="archive" style="color:#26467d;font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
   </div>
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->

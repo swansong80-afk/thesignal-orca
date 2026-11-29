@@ -7,8 +7,8 @@
 <style>
   :root{
     --paper:#ffffff; --page:#f3f4f6; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
-    --rule:#e3e6e9; --card:#f4f6f8; --cap:#0B2545; --accent:#26467d; --line:#1B4965;
-    --box:#f4f6fb; --boxline:#d8e0ee; --red:#B3261E; --green:#15693B; --gold:#8a6a12;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A; --line:#1B4965;
+    --box:#f2f9f6; --boxline:#cde5dc; --red:#B3261E; --green:#15693B; --gold:#8a6a12;
     --main:760px;
     --slab:"Roboto Slab",serif;
     --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",sans-serif;
@@ -168,6 +168,12 @@
     blockquote{font-size:.98rem; padding:16px 18px;}
     .toc{padding:16px 18px 12px;} .toc li{font-size:13.8px;}
   }
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -187,6 +193,7 @@
 
   <div class="masthead">The Signal : Deep Research<span class="tag">SPECIAL REPORT</span></div>
 
+  <div class="dombadge">자본<span class="en">Capital</span></div>
   <div class="meta">
     <b>발행</b> · Deep Research No.04 · 2026년 11월 21일<br>
     <b>기준 시점</b> · 2026년 11월 21일 08:30 KST (미국 11월 20일 정규장 종가 기준)<br>
@@ -1091,11 +1098,11 @@ OPEX — Theta Vantage 「SPX: −$108.2bn short gamma into the monthly」 2026.
 
 <div style="max-width:640px;margin:34px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <div style="text-align:center;font-size:13px;color:#7a828a;">
-    <a href="./" style="color:#26467d;font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
     &nbsp;·&nbsp;
-    <a href="archive" style="color:#26467d;font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
     &nbsp;·&nbsp;
-    <a href="./#subscribe" style="color:#26467d;font-weight:600;text-decoration:none;">구독</a>
+    <a href="./#subscribe" style="color:var(--accent);font-weight:600;text-decoration:none;">구독</a>
   </div>
 </div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
