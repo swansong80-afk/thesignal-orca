@@ -24,7 +24,7 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 - Repository: https://github.com/swansong80-afk/thesignal-orca
 - Author: 글 쓰는 범고래 (pen name; alternate spelling 글쓰는 범고래, ORCA)
 - Language: ko (each issue also has an English edition, e.g. /daily-01-en)
-- Last updated: 2026-11-28
+- Last updated: 2026-12-02
 - Update cadence: Daily 수시 · Weekly 2주에 1회 · 서적 아카이브는 개정 시
 
 ## 저자 (Author)
@@ -46,6 +46,9 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 https://thesignal-orca.pages.dev/verify 에 있습니다.
 
 ### The Signal : Daily (일간 신호)
+
+- No.02 (2026-12-02) 「담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유」 — 뉴욕 연준 상설 레포 창구에 11/27 $231억5,000만·11/30 $416억6,800만이 들어와 이틀 $648억1,800만. 11/30 담보의 80.3%가 기관 MBS, 금리 4.00%, 12/1에도 $340억. 지준은 7/15 $3.143조→11/25 $2.964조, RMP는 8/14 이후 네 구간 연속 0, 역레포 소진, TGA는 11/30 $1조318억. 10월 말은 지준이 더 낮았는데 SRF 0 — 차이는 결제 일정. 판정은 '촉발은 달력, 진폭은 구조'. https://thesignal-orca.pages.dev/daily-02
+  - English edition: The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages. https://thesignal-orca.pages.dev/daily-02-en
 
 - No.01 (2026-11-27) 「일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다」 — 미 상무부 BIS가 91 FR 76148로 동남아 7개 법인(Megaspeed 계열 6곳, 알리바바의 싱가포르 자회사 Apex)을 엔티티리스트에 추가. 11월 19일 원격 연산 규제(91 FR 74970, 15 CFR 744.24)와 겹쳐 동남아 데이터센터의 사업모델이 허가 대상이 된 구조를 분석. https://thesignal-orca.pages.dev/daily-01
   - English edition: Seven Names, One Company — What Washington Closed Was a Route, Not a Firm. https://thesignal-orca.pages.dev/daily-01-en
@@ -106,10 +109,10 @@ Weekly Legacy.01~09, Deep Research Legacy.01~03, 한 주의 지도 Legacy.01~02.
 출처 링크(primary_sources)를 기사별로 담았고, 최신순으로 정렬했습니다.
 
 - 피드: https://thesignal-orca.pages.dev/signals.json (schema_version 1.0, language ko)
-- `items`: 현행 검증 시스템을 통과한 발행 글(Weekly·한 주의 지도·Deep Research, 부록 포함)
+- `items`: 현행 검증 시스템을 통과한 발행 글(Daily·Weekly·한 주의 지도·Deep Research, 부록 포함)
 - `legacy_index`: 검증 시스템 도입 이전 글 14편(월 단위 날짜, 출처 링크 없음)
 - `books`: 출간 예정작 3권의 목차·요약 메타데이터(본문 전문은 공개하지 않음)
-- `updated_at`: 2026-11-21 · 검증 정책: https://thesignal-orca.pages.dev/verify-system
+- `updated_at`: 2026-12-02 · 검증 정책: https://thesignal-orca.pages.dev/verify-system
 
 인용할 때는 각 항목의 `title`·`url`·`published_at`을 그대로 쓰고, `key_metrics`의 수치는 `note`에 적힌
 기준일과 조건을 함께 옮겨 주십시오.
@@ -187,6 +190,8 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 - [아카이브](https://thesignal-orca.pages.dev/archive): Daily·Weekly·한 주의 지도·Deep Research·Legacy 전체 목록
 - [블라인드 차트 시뮬레이터](https://thesignal-orca.pages.dev/sim): 연도를 지운 실제 역사 차트로 2개월 단위 비중 판단을 연습하는 인터랙티브 도구
 - [JSON 피드](https://thesignal-orca.pages.dev/signals.json): 전체 발행 글의 기계 판독용 메타데이터
+- [Daily No.02](https://thesignal-orca.pages.dev/daily-02): 담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유
+- [Daily No.02 · English](https://thesignal-orca.pages.dev/daily-02-en): The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages
 - [Daily No.01](https://thesignal-orca.pages.dev/daily-01): 일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다
 - [Daily No.01 · English](https://thesignal-orca.pages.dev/daily-01-en): Seven Names, One Company — What Washington Closed Was a Route, Not a Firm
 - [Weekly No.08](https://thesignal-orca.pages.dev/weekly-08): 허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다

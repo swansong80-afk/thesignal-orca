@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .status{background:var(--cap); color:#fff; padding:12px 20px; border-radius:6px; font-size:13px; margin-bottom:20px; letter-spacing:.02em;}
+  .status b{color:#ffd7d2;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .masthead .tag{color:var(--l3); font-family:-apple-system,sans-serif; letter-spacing:0; font-size:.8rem; margin-left:10px;}
+
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  .f{text-decoration:underline; text-decoration-color:#9aa1a8; text-underline-offset:4px; text-decoration-thickness:1.5px;}
+  .f-id{font-size:.72em; color:var(--accent); font-weight:700; vertical-align:super; margin-left:1px;}
+  .f-l3{text-decoration:underline; text-decoration-color:var(--l3); text-underline-offset:4px; text-decoration-thickness:2px; background:var(--l3bg); padding:0 2px; border-radius:2px;}
+  .f-l3 .f-id{color:var(--l3);}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  /* 마진 원장 카드 */
+  .margin{display:flex; flex-direction:column; gap:8px; position:sticky; top:20px;}
+  .card{border:1px solid var(--boxline); border-radius:5px; padding:10px 13px; background:var(--card); font-size:12px; line-height:1.6;}
+  .card .id{font-weight:800; color:var(--accent); font-size:12.5px;}
+  .card.l3{border-color:var(--l3); background:var(--l3bg);}
+  .card.l3 .id{color:var(--l3);}
+  .card .tier{color:var(--muted); font-size:10.5px; margin-bottom:3px;}
+  .card .excerpt{color:#333; font-style:italic; margin:4px 0;}
+  .card .q{color:var(--l3); font-size:11px; margin-top:5px; font-weight:600;}
+  .card a{color:var(--accent); font-size:10.5px; word-break:break-all;}
+
+  @media (max-width:1100px){ .grid{grid-template-columns:1fr;} .margin{position:static;} }
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.srf{font-size:.82rem;}
+  table.dt.srf td, table.dt.srf th{padding:8px 7px;}
+  table.dt.srf td:first-child, table.dt.srf th:first-child{padding-left:9px;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.srf{font-size:.72rem;line-height:1.45;}
+    table.dt.srf td, table.dt.srf th{padding:6px 4px;}
+    table.dt.srf td:first-child, table.dt.srf th:first-child{padding-left:6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://thesignal-orca.pages.dev/daily-02-en">
+<link rel="alternate" hreflang="ko" href="https://thesignal-orca.pages.dev/daily-02">
+<link rel="alternate" hreflang="en" href="https://thesignal-orca.pages.dev/daily-02-en">
+<link rel="alternate" hreflang="x-default" href="https://thesignal-orca.pages.dev/daily-02">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads the change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages">
+<meta property="og:description" content="The Fed stopped reserve management purchases in mid-August. Reserves fell $179 billion, the reverse repo emptied, and the Treasury filled its account to $1.03 trillion. With $218 billion of coupons due to settle on 30 November, $64.8 billion came through the standing repo window across that day and the Friday before.">
+<meta property="og:url" content="https://thesignal-orca.pages.dev/daily-02-en">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a href="/daily-02">KO</a><span>|</span><a class="on" href="/daily-02-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Capital</div>
+  <div class="meta">
+    <b>Published</b> · Daily No.02 · 2 December 2026<br>
+    <b>Domain</b> · Capital × Monetary Policy × Funding Markets<br>
+    <b>Freshness</b> · New York Fed operation results through 1 December 2026 (US) and the H.4.1 released 27 November (as of 25 November). The 1 December Treasury statement, 1 December SOFR and the 3 December H.4.1 were not yet published
+  </div>
+
+  <h1>The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages</h1>
+  <h2 class="sub">The Fed stopped reserve management purchases in mid-August. Since then reserves have fallen $179 billion, the overnight reverse repo has emptied, and the Treasury filled its account to $1.03 trillion exactly as it said it would. On 30 November, with $218 billion of coupons due to settle, $64.8 billion came through the standing repo window across that day and the Friday before, and $34 billion was still there the day after month-end</h2>
+
+  <p class="lead">At 8:15 a.m. Eastern on 30 November, $24.75 billion went into the New York Fed's Standing Repo Facility. When the fifteen-minute auction closed, the amount accepted equalled the amount submitted. The 1:30 p.m. operation took another $16.918 billion. The day's total was <strong>$41.668 billion</strong> at 4.00%, and <strong>80.3% of the collateral was agency mortgage-backed securities</strong>. Add Friday's $23.15 billion and the two days came to $64.818 billion — including the largest single day of 2026, and the largest two-day take since the $74.6 billion drawn on the last day of 2025.</p>
+
+  <p>The key to this event is not 30 November. It is the next day. On Tuesday 1 December, with month-end over, the window took <strong>$34.009 billion</strong> again — and this time 65.7% of the collateral was Treasuries. If firms had merely been shrinking their balance sheets for the reporting date, there is little reason for 82% of Monday's draw to reappear the next morning. That said, 1 December also carried $280 billion of bill settlements. So the question narrows to one: <strong>was this the price of the calendar, or the price of the structure?</strong></p>
+
+  <h3>The receipt for two days</h3>
+  <p>The figures below are the New York Fed's published results. Friday's operation was a three-calendar-day loan maturing 30 November; Monday's matured 1 December; Tuesday's matures 2 December.</p>
+
+  <table class="dt compact srf">
+    <thead><tr><th style="width:30%">Date · session</th><th>Accepted ($B)</th><th>Treasury ($B)</th><th>MBS ($B)</th><th style="width:44px">Rate</th></tr></thead>
+    <tbody>
+      <tr><td>27 Nov AM</td><td><strong>23.150</strong></td><td>22.750</td><td>0.400</td><td>4.00%</td></tr>
+      <tr><td>27 Nov PM</td><td>0</td><td>—</td><td>—</td><td>4.00%</td></tr>
+      <tr><td>30 Nov AM</td><td>24.750</td><td>4.750</td><td>20.000</td><td>4.00%</td></tr>
+      <tr><td>30 Nov PM</td><td>16.918</td><td>3.466</td><td>13.451</td><td>4.00%</td></tr>
+      <tr><td>30 Nov total</td><td><strong>41.668</strong></td><td>8.216</td><td><strong>33.451</strong></td><td>4.00%</td></tr>
+      <tr><td>1 Dec AM</td><td><strong>34.009</strong></td><td>22.353</td><td>11.653</td><td>4.00%</td></tr>
+      <tr><td>1 Dec PM</td><td>0.001</td><td>0.001</td><td>—</td><td>4.00%</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Amounts in $ billions. Each line is an amount accepted in an operation, not an outstanding balance. The 80.3% MBS share is for 30 November alone; across the two days it is 52.2% (Treasuries were 98.3% on 27 November). Agency collateral totalled $4 million across the three days.</p>
+
+  <p>Scale needs history. In 2026 this window has taken more than $1 billion on only eight days: $22.8 billion on 2 January, $30.5 billion on 17 February, $9.0 billion on 2 March, $10.463 billion on 15 April, $1.2 billion on 30 September, and then 27 November, 30 November and 1 December. Except for $0.750 billion on 1 April, every other day was zero or system testing of up to about $0.3 billion (22 May). <strong>At the end of October it was zero.</strong> Monday's $41.668 billion is the largest single day of 2026; Tuesday's $34.009 billion is the second.</p>
+
+  <p>The design matters here. Morning operations run 8:15–8:30 a.m. ET, afternoon operations 1:30–1:45 p.m. The limit is $500 billion per operation, with two propositions per eligible security type and a $20 billion cap per proposition. The minimum bid rate is <strong>4.00%</strong>; settlement is same-day. Eligible counterparties are primary dealers and standing repo counterparties, which include depository institutions. Eligible collateral is Treasuries, agency debt and agency MBS. Monday's $41.668 billion was 8.3% of a single operation's $500 billion limit. <strong>They did not come because capacity ran out. They came because the price fit.</strong></p>
+
+  <h3>The same price, a different collateral</h3>
+  <p>The window charges 4.00% whatever the collateral. At an identical price, a borrower pledges <strong>the collateral it values least</strong>. On Friday, Treasuries were 98.3% of the take; on Monday, MBS were 80.3%. The collateral flipped over a weekend.</p>
+
+  <p>Two readings fit. The first is the calendar: Friday's loan settled on Friday and matured on Monday, the month-end day itself, when a borrower still needs its Treasuries for its own repo and collateral management, so it hands the Fed the cheaper paper. The second is inventory. The Fed is still running off MBS: its holdings fell $183.3 billion over the year to $1.8796 trillion, while its bill holdings rose $387.4 billion. <strong>MBS is piling up in the market; Treasuries are piling up on the Fed's balance sheet.</strong> For a dealer, MBS is the easier thing to pledge.</p>
+
+  <p>One number catches the eye. Monday morning's MBS award was <strong>exactly $20.000 billion</strong> — the same figure as the published per-proposition cap. But two propositions are allowed per counterparty, so this alone does not prove the cap bound. What is unconfirmed stays unconfirmed.</p>
+
+  <blockquote><p>Treasuries on Friday, mortgages on Monday, at the same 4.00% window. The collateral changed because <strong>the other market was more expensive</strong>, not because the window was cheap.</p></blockquote>
+
+  <p>That other market did trade above the window. On 30 November <strong>SOFR printed 4.03%</strong> — the volume-weighted median of overnight Treasury repo, above the 4.00% rate at which the Fed stood ready to lend. General collateral repo touched <strong>4.13%</strong> intraday before closing at 4.00% (Curvature Securities, via Reuters). Tri-party general collateral was 3.99%, the interest rate on reserve balances 3.90%, and the effective federal funds rate 3.89%.</p>
+
+  <p>Why does a ceiling leak? Because the window is open to banks, savings institutions, credit unions and dealers, and the cash lenders — money market funds — are not on the list. A bank could borrow at 4.00% from the Fed and lend at 4.13%, but that trade expands its balance sheet on the one day of the month when it is trying to shrink it. <strong>The ceiling was leaking through eligibility, not through price.</strong></p>
+
+  <h3>The day the calendar built</h3>
+  <p>Three things landed on 30 November at once: month-end, a large coupon settlement, and the high point of the Treasury's cash balance in late November.</p>
+
+  <p>Start with settlement. The notes and bonds issued that day were $69 billion of 2-years at 4.700%, $70 billion of 5-years at 4.719%, $44 billion of 7-years at 4.708%, $16 billion of 20-years at 5.459%, and a $19 billion reopening of the 10-year TIPS at a 2.903% real yield. <strong>That is $218 billion settling in one day.</strong> Around it: $349 billion on 27 November, $280 billion on 1 December, $267 billion on 3 December. <strong>Five business days, $1.114 trillion.</strong> Gross settlement is not net cash, but it shows how violently dealers' cash and balance sheets moved day to day.</p>
+
+  <p>The Treasury's account filled on the same day. The Daily Treasury Statement shows the TGA at $965.6 billion on 27 November and <strong>$1,031.8 billion</strong> on 30 November — up $66.2 billion in a day, as securities buyers paid the government out of bank deposits. The Treasury had announced this on 4 November: "the size of the Treasury General Account could peak at <strong>$1.025 trillion (plus or minus $50 billion)</strong> in late November and late January." The actual figure landed in the upper half of the announced range. <strong>What drained was not an accident. It was a published outflow.</strong></p>
+
+  <p>And yet October was tighter. On 28 October, weekly average reserves were $2.894 trillion, below the $2.964 trillion of 25 November, and the TGA was $999.7 billion, above November's level. The Standing Repo Facility took <strong>zero</strong> at October month-end. The calendar explains why: October's $183 billion of 2-, 5- and 7-year notes settled on <strong>2 November</strong>, not at month-end. Only $26 billion of 5-years settled on 30 October. In November, month-end and $218 billion of settlement were the same day.</p>
+
+  <table class="dt compact srf">
+    <thead><tr><th style="width:26%">Reference date</th><th>SRF</th><th>Reserves</th><th>TGA</th><th style="width:20%">Settlement</th></tr></thead>
+    <tbody>
+      <tr><td>31 Dec 2025<br>year-end</td><td><strong>74.6B</strong></td><td>2.957T</td><td>—</td><td>—</td></tr>
+      <tr><td>30 Sep 2026<br>quarter-end</td><td>1.2B</td><td>2.948T</td><td>948.7B</td><td>—</td></tr>
+      <tr><td>30 Oct 2026<br>month-end</td><td><strong>0</strong></td><td>2.894T*</td><td>999.7B*</td><td>26B</td></tr>
+      <tr><td>30 Nov 2026<br>month-end</td><td><strong>41.668B</strong></td><td>2.964T</td><td>1,031.8B</td><td>218B</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">*Reserves and TGA are weekly figures (28 October for October, 25 November for November). The 30 November TGA is the daily Treasury statement balance.</p>
+
+  <p>What the table says is that the <em>level</em> of reserves cannot explain the difference between October and November. October was lower and the window was empty. What differed was <strong>a single day's cash vortex</strong>. 30 November was not a day with low reserves; it was a day when $218 billion settled and the Treasury's account rose $66.2 billion.</p>
+
+  <h3>Below $3 trillion — necessary, not sufficient</h3>
+  <p>The H.4.1 released on 27 November, as of 25 November, puts reserve balances at <strong>$2.9637 trillion</strong> on a weekly average and <strong>$2.9287 trillion</strong> on the Wednesday. The TGA averaged $902.0 billion and stood at $923.6 billion on the Wednesday. The "other" reverse repo — the portion excluding foreign official accounts — was $300 million that Wednesday, $242 million on 30 November and $570 million on 1 December. The buffer that held $2.55 trillion at the end of 2022 is <strong>effectively gone</strong>.</p>
+
+  <p>That arithmetic is why the buffer matters. While the reverse repo still had balances, a Treasury build could be funded out of it and reserves would not move. With the facility at zero, <strong>every dollar into the Treasury's account comes straight out of reserves.</strong> Monday's $66.2 billion came out of reserves, absent other flows. The 3 December H.4.1 is the confirmation.</p>
+
+  <p>The longer trend is the point. Reserve balances peaked at $3.143 trillion on 15 July and were $2.964 trillion on 25 November — <strong>down $179 billion</strong>. Over the same stretch the Fed kept reserve management purchases at zero: the last RMP period was $10 billion in 14 July–13 August, and the four periods since have all been zero. The 16 November–11 December period is "$14.0 billion in reinvestment purchases and no reserve management purchases." At the $40 billion monthly pace of early 2026, the Desk was refilling a bathtub; since mid-August it has stopped, and the level has drifted down by roughly the amount it used to add. That is a correlation. The causal share is split among the TGA, currency growth and reinvestment flows.</p>
+
+  <p>The Fed's balance sheet has changed character. Of $6.4716 trillion in securities held outright, MBS are down to $1.8796 trillion while bills are up $387.4 billion over the year to $582.9 billion. <strong>The balance sheet is not growing; it is getting shorter.</strong> Primary credit at the discount window was $8.886 billion on the Wednesday — below this year's high of $11.044 billion on 14 October, but still high against a 2024–25 weekly average of $4.3 billion and low of $1.4 billion, and a 2026 low of $3.5 billion. How that line reads in the 3 December H.4.1 is the first check.</p>
+
+  <h3>Two sentences from the Fed</h3>
+  <p>The minutes of the 27–28 October meeting, published on 18 November, record that "the September corporate tax date and the September quarter-end passed uneventfully," that reserves "appeared to remain within a range consistent with an ample supply," and that the Desk therefore "decided to keep reserve management purchases at zero in the current purchase period." The vote was <strong>10 to 2</strong>. Both dissenters, Lisa D. Cook and Beth M. Hammack, <strong>preferred a 25 basis point increase</strong>. The statement said inflation "remains elevated"; the staff estimate put September PCE at 3.6% and core at 3.1%.</p>
+
+  <p>Put the two sentences side by side and the tension is visible. One says reserves are ample and markets are quiet. The other says inflation is high and two voters want to tighten. The Fed has three cards: resume RMPs and grow the balance sheet (defensible at 3.6% inflation?), keep zero and let the window absorb the strain (its rate is the top of the target range), or adjust the facility's parameters. Roberto Perli, the SOMA manager, said in March that "the Fed's SRP operations should see occasional usage because volatility in repo rates is likely to push repo rates above the SRP rate at times." By that definition this is <strong>the facility working as designed</strong>. The problem is that the usage is not "occasional" in size — and that the price went through the ceiling.</p>
+
+  <p>The next meeting is <strong>8–9 December</strong>, with the Summary of Economic Projections. The blackout runs from 28 November to 10 December, so no official will frame this in public before the vote. The decision comes out of the room.</p>
+
+  <h3>Two prices at the front end</h3>
+  <p>The bill market told a different story in the same week. Bills settling on 1 December priced at investment rates of 4.186% (4-week), 4.204% (8-week) and 4.370% (17-week). Those settling on 3 December priced at 4.218% (6-week), 4.325% (13-week) and <strong>4.531% (26-week)</strong>. With the top of the target range at 4.00% and IORB at 3.90%, <strong>six-month paper yielded 63 basis points over IORB</strong>.</p>
+
+  <p>That is not the overnight story. The overnight market rose because collateral was scarce; the six-month bill rose because <strong>paper was plentiful</strong>. Auction yields were high too: 4.700% at two years, 4.719% at five, 4.708% at seven, 5.459% at twenty. The curve sits above the policy rate while the Fed holds. The front end is pricing supply and hike risk together.</p>
+
+  <p>The Treasury has said it will cut shorter bill auction sizes in December — a schedule set to coincide with the mid-December corporate estimated tax period — and increase across the bill curve in January. <strong>December brings less issuance and a cash balance falling to $850 billion</strong> on the Treasury's assumption. On paper, December is easier than November. Late January is the opposite: the TGA heads back toward $1.025 trillion and bill sizes rise.</p>
+
+  <p>That is why a TGA build becomes pressure to buy bills. With the reverse repo at zero, every dollar into the Treasury's account comes out of reserves, and the most direct way to put reserves back is a bill purchase. The Treasury's own plan — holding bill sizes through late November and issuing short cash management bills, then cutting in December — runs on the same arithmetic. If the Fed resumes RMPs, those purchases happen in bills yielding 4.2–4.5%. That eases the front end without cutting the policy rate. If it does not resume, the 4.00% window takes the strain instead. The difference between the two paths is not the quantity of liquidity; it is who sets its price.</p>
+
+  <h3>A bank closed the same day</h3>
+  <p>On 27 November the OCC closed United Fidelity Bank, fsb of Evansville, Indiana. The FDIC became receiver; First-Citizens Bank &amp; Trust assumed substantially all deposits and assets. As of 30 September the bank had $5.9 billion in assets and $5.4 billion in deposits; the estimated cost to the Deposit Insurance Fund is $1.83 billion. It was the seventh failure of 2026 and the largest since April 2024. Its non-performing loan ratio was about 71% in the third quarter, with roughly 90% of its book in multifamily real estate. Sell-side analysts called it idiosyncratic.</p>
+
+  <p>The same day, $23.15 billion went through the repo window, and the temptation is to join the two. We do not. Friday's repo operation closed at 8:30 a.m. ET; the OCC's release is timestamped 17:55 UTC, or 12:55 p.m. ET. <strong>The operation preceded the announcement.</strong> Whether the failed bank used the repo window or the discount window is not public. The 3 December H.4.1, as of 2 December, is the first document to cover that week. Attaching an unconfirmed cause is not how this publication works.</p>
+
+  <h3>The verdict — the calendar pulled the trigger, the thinner buffer set the size</h3>
+  <p>The most defensible sentence available is this: <strong>the calendar pulled the trigger, and a thinner buffer set the size.</strong> Monday's settlement wall and cash-balance peak were scheduled and announced. For that calendar to produce this price, the system had to run without slack. A zero reverse repo, zero RMPs and $179 billion less in reserves removed the slack.</p>
+
+  <p>Tuesday's $34 billion tests that verdict. Month-end was over and more than half of Monday's draw remained. But Tuesday also carried $280 billion of bill settlement. So the real test is 2–4 December. The 2nd and the 4th carry no large settlement and no month-end; the 3rd carries $267 billion of bill settlement, so that day's result has to be read apart from the calendar effect.</p>
+
+  <p>Three paths. A: the window does its job and policy does not change. B: the thinner buffer becomes the norm, and either RMPs resume or the window becomes a routine source of reserves. C: a single institution's problem surfaces. Here is what would confirm or falsify each.</p>
+
+  <table class="dt compact srf">
+    <thead><tr><th style="width:22%">Path</th><th style="width:18%">Likelihood</th><th>Confirm · falsify</th></tr></thead>
+    <tbody>
+      <tr><td>A. Calendar</td><td>High</td><td>SRF back to single digits on 2 and 4 December and SOFR–IORB inside +3bp (3 December is a $267 billion bill settlement day; read it separately). Falsified if double-digit use persists after 4 December</td></tr>
+      <tr><td>B. Structure</td><td>Medium</td><td>An RMP signal at the 8–9 December FOMC, or repeated double-digit SRF use in December. Falsified by near-zero use all month and reserves back above $3 trillion</td></tr>
+      <tr><td>C. Credit</td><td>Low</td><td>A jump in discount-window credit in the 3 December H.4.1, or deposit movement around the failed bank. Falsified if primary credit stays below $10 billion</td></tr>
+    </tbody>
+  </table>
+
+  <p>"Likelihood" is this publication's judgment, not a calculated probability. The difference between A and B is frequency, not policy. Even in A, 31 December is dangerous: last year the window took $74.6 billion on the final day, and $26 billion two days earlier on 29 December (30 December was $3 billion). Year-end balance-sheet reporting is larger than month-end.</p>
+
+  <p>Two wires run from here to Korea: the dollar funding cost of foreign bank branches and domestic institutions, and the direction of dollar liquidity if the Fed resumes RMPs. Everything verified in this piece is US market data. The transmission into Korean swap rates and short-term funding needs separate confirmation, and this piece does not pretend otherwise.</p>
+
+  <h3>Dates to watch</h3>
+  <p><strong>2 December, 8:15 a.m. and 1:30 p.m. ET</strong> — the two repo operations. Whether the run of large takes breaks is the first test of this verdict.</p>
+  <p><strong>2 December, 8:00 a.m. ET</strong> — SOFR for 1 December. Whether it stays above 4.00% or falls back into the 3.9s.</p>
+  <p><strong>3 December, 4:30 p.m. ET</strong> — H.4.1 as of 2 December: reserves, the TGA, the discount window, the reverse repo. The $218 billion settlement and the failure week appear on one page for the first time.</p>
+  <p><strong>8–9 December</strong> — the FOMC and the SEP. Whether RMPs resume, and how the reserves language changes.</p>
+  <p><strong>15 December</strong> — fourth-quarter corporate estimated tax payment due (IRS Publication 509; 26 U.S.C. § 6655). The Treasury's account refills and reserves fall.</p>
+  <p><strong>31 December</strong> — year-end, with last year's $74.6 billion as precedent. Late January follows with the projected $1.025 trillion TGA peak and larger bill auctions.</p>
+
+  <div class="weak">
+    <b>Weak links — what this piece could not confirm</b><br>
+    ① SRF figures are per-operation amounts, not balances; Friday's and Monday's loans had different maturities, so the sum measures transactions. ② Counterparties and motives are not published, so 1 December's $34 billion cannot be split between month-end carryover and bill settlement. ③ Monday morning's $20.000 billion MBS award matches the per-proposition cap, but two propositions are permitted per counterparty, so a binding cap cannot be inferred. ④ The 4.13% GC high is a single Curvature Securities reading, intraday; the close was 4.00%. ⑤ Reuters' $82 billion drain is a market estimate; the Treasury statement shows a $66.2 billion TGA increase. They measure different things. ⑥ No causal link between the bank failure and the repo take is established. ⑦ The 1 December Treasury statement and SOFR, and the 3 December H.4.1, were unpublished when this was written. ⑧ Weekly and Wednesday reserve figures differ, as do weekly and daily TGA figures; the text labels each.
+  </div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — Federal Reserve, Treasury, FDIC/OCC</div>
+    <ol>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, Repo operations results, RP 112726 25–26 / RP 113026 25–26 / RP 120126 25–26 (27 November – 1 December 2026) — <a href="https://markets.newyorkfed.org/api/rp/all/all/results/last/12.json">markets.newyorkfed.org (Markets Data API)</a></li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, “FAQs: Standing Repo Facility”, 14 November 2025 — <a href="https://www.newyorkfed.org/markets/repo-agreement-ops-faq-251114">newyorkfed.org</a> (session times, $500B limit, $20B proposition cap, 4.00% minimum bid, eligible counterparties)</li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, “Standing Repo Counterparties”, updated 14 August 2026 — <a href="https://www.newyorkfed.org/markets/standing-repo-counterparties">newyorkfed.org</a></li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, “Treasury Securities Operational Details” — <a href="https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details">newyorkfed.org</a> (monthly reinvestment and RMP schedule)</li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, SOFR, EFFR, TGCR and BGCR reference rates, 25–30 November 2026 — <a href="https://markets.newyorkfed.org/api/rates/secured/sofr/last/12.json">markets.newyorkfed.org</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, “Factors Affecting Reserve Balances (H.4.1)”, released 27 November 2026 — <a href="https://www.federalreserve.gov/releases/h41/current/">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, “Federal Reserve issues FOMC statement”, 28 October 2026 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, “Implementation Note issued October 28, 2026” — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, “Minutes of the FOMC, October 27–28, 2026”, 18 November 2026 — <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>U.S. Department of the Treasury, Daily Treasury Statement — Operating Cash Balance, 24–30 November 2026 — <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance">fiscaldata.treasury.gov</a></li>
+      <li><span class="tier">Primary</span>U.S. Department of the Treasury, TreasuryDirect Auction Results, 22 October – 3 December 2026 — <a href="https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&amp;days=45">treasurydirect.gov</a></li>
+      <li><span class="tier">Primary</span>U.S. Department of the Treasury, “Quarterly Refunding Statement of Assistant Secretary for Financial Markets Hunter McMaster”, 4 November 2026 — <a href="https://home.treasury.gov/news/press-releases/sb0678">home.treasury.gov</a></li>
+      <li><span class="tier">Primary</span>Internal Revenue Service, Publication 509 (2026), “Tax Calendars” — Corporations and S Corporations, Estimated tax payments (15 December is the fourth installment) — <a href="https://www.irs.gov/publications/p509">irs.gov</a></li>
+      <li><span class="tier">Primary</span>26 U.S.C. § 6655(c)(2), “Time for payment of installments” (4th installment: December 15) — <a href="https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap68-subchapA-sec6655.htm">govinfo.gov</a></li>
+      <li><span class="tier">Primary</span>Federal Deposit Insurance Corporation, “First-Citizens Bank &amp; Trust Company … Assumes Substantially All Deposits … of United Fidelity Bank, fsb”, 27 November 2026 — <a href="https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes">fdic.gov</a></li>
+      <li><span class="tier">Primary</span>Office of the Comptroller of the Currency, “OCC Appoints Receiver for United Fidelity Bank”, News Release 2026-106, 27 November 2026 — <a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html">occ.gov</a></li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, “Reflections on the Early Days of Reserve Management Purchases and the Maintenance of Ample Reserves” (Roberto Perli), 26 March 2026 — <a href="https://www.newyorkfed.org/newsevents/speeches/2026/per260326">newyorkfed.org</a></li>
+    </ol>
+    <div class="grp">Secondary — reporting and market data</div>
+    <ol>
+      <li><span class="tier">Secondary</span>Reuters, “US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs”, 30 November 2026 — <a href="https://www.investing.com/news/economy-news/us-banks-tap-fed-repo-facility-for-65-billion-as-monthend-funding-pressure-weighs-5057074">investing.com (Reuters)</a> (4.13% GC, $82 billion drain, quotes)</li>
+      <li><span class="tier">Secondary</span>Bloomberg Law, “Fed Extends Halt to Reserve Management Purchases to Mid-December”, 13 November 2026 — <a href="https://news.bloomberglaw.com/banking-law/fed-extends-halt-to-reserve-management-purchases-to-mid-december">bloomberglaw.com</a> (fourth straight month at zero)</li>
+      <li><span class="tier">Secondary</span>Banking Dive, “First Citizens acquires assets of failed Indiana bank”, 30 November 2026 — <a href="https://www.bankingdive.com/news/indiana-bank-failure-united-fidelity-first-citizens-fdic/875877/">bankingdive.com</a> (seventh failure, 71% NPL, analyst notes)</li>
+      <li><span class="tier">Secondary</span>Federal Reserve Bank of St. Louis (FRED), RPONTTLD, WRESBAL, WTREGEN, WLCFLPCL, RRPONTSYD — <a href="https://fred.stlouisfed.org/series/RPONTTLD">fred.stlouisfed.org</a> (republication of Federal Reserve and Treasury series)</li>
+      <li><span class="tier">Secondary</span>TokenPost, “Fed's standing repo supplies $64.818 billion over two days”, 1 December 2026 — <a href="https://www.tokenpost.kr/news/economy/447009">tokenpost.kr</a> (Korean summary citing Reuters)</li>
+    </ol>
+    <div class="grp">Treated as single-source or estimate</div>
+    <ol>
+      <li><span class="tier">Single source</span>The 4.13% GC high on 30 November and 4.10% on 27 November come from Curvature Securities as cited by Reuters; they are intraday highs, and the close was 4.00%.</li>
+      <li><span class="tier">Single source</span>The "$82 billion drained" figure is Reuters' market estimate; the Treasury statement shows a $66.2 billion increase in the TGA. Ranges differ.</li>
+      <li><span class="tier">Single source</span>The failed bank's non-performing and capital ratios and the analyst assessments are from sell-side notes cited by Banking Dive, not from the bank or its regulators.</li>
+      <li><span class="tier">Single source</span>SRF operation amounts are accepted amounts, not balances. Counterparty allocations and motives are not published.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This is an information and analysis piece based on public primary documents and reporting. It does not recommend buying or selling any security or asset, set a target price, or suggest timing. Figures cited were published through 1 December 2026 (US); the 1 December Treasury statement and SOFR and the 3 December H.4.1 had not been released. Standing repo amounts are per-operation figures, not balances, and counterparties and motives are not disclosed. "Likelihood" in the scenario table is editorial judgment, not a calculated probability. Reported figures are labelled as such; values not confirmed by an official source may differ from the underlying facts. All investment decisions remain the reader's.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads the change first</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past issues</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-02" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

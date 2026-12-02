@@ -4,7 +4,7 @@
   "author": "글 쓰는 범고래 (ORCA)",
   "canonical_site": "https://thesignal-orca.pages.dev",
   "feed_url": "https://thesignal-orca.pages.dev/signals.json",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-02",
   "language": "ko",
   "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
   "archive_url": "https://thesignal-orca.pages.dev/archive",
@@ -12,11 +12,11 @@
   "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
   "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
   "counts": {
-    "items": 18,
+    "items": 19,
     "legacy_items": 14,
     "books": 3,
     "by_series": {
-      "daily": 1,
+      "daily": 2,
       "weekly": 9,
       "weekly-map": 2,
       "deep-research": 6
@@ -35,10 +35,163 @@
   },
   "items": [
     {
+      "id": "daily-02",
+      "series": "daily",
+      "number": 2,
+      "title": "담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유",
+      "subtitle": "연준은 8월 중순부터 지준 관리 매입을 멈췄다. 그사이 지급준비금은 $1,790억 줄었고, 역레포는 사라졌고, 재무부는 예고한 대로 TGA를 $1.03조까지 채웠다 — 국채 결제 $2,180억이 예정된 11월 30일, 직전 금요일과 그날에 걸쳐 상설 레포 창구로 $648억이 들어왔고, 월말이 지난 12월 1일에도 $340억이 남았다",
+      "published_at": "2026-12-02",
+      "url": "https://thesignal-orca.pages.dev/daily-02",
+      "summary": "뉴욕 연준 상설 레포 창구(SRF)에 11월 27일 $231억5,000만, 11월 30일 $416억6,800만이 들어와 이틀 합계 $648억1,800만을 기록했다. 11월 30일 담보의 80.3%가 기관 MBS였고 금리는 4.00%, 12월 1일에도 $340억900만이 이어졌다. 같은 기간 지급준비금은 7월 15일 $3.143조에서 11월 25일 $2.964조로 $1,790억 줄었고, 연준은 8월 14일 이후 네 구간 연속 지준 관리 매입(RMP)을 0으로 두었으며, 역레포는 $3억 수준으로 소진됐다. 재무부는 11월 30일 TGA를 $1조318억으로 채워 하루 $662억을 흡수했고, 그날 쿠폰·TIPS $2,180억이 결제됐다. 10월 말은 지준이 더 낮고 TGA가 더 높았는데도 SRF 집행이 0이었다 — 차이는 11월 2일로 밀린 결제 일정이었다. 판정은 '촉발은 달력, 진폭은 구조'이며, 12월 2~4일 SRF·SOFR, 12월 3일 H.4.1, 12월 8~9일 FOMC가 확인점이다.",
+      "key_metrics": [
+        {
+          "name": "11월 30일 SRF 집행",
+          "value": "$41.668B",
+          "unit": "USD",
+          "as_of": "2026-11-30",
+          "note": "오전 $24.750B + 오후 $16.918B. 2026년 최대 일일, 4.00% 전량 낙찰"
+        },
+        {
+          "name": "이틀 SRF 집행 합계",
+          "value": "$64.818B",
+          "unit": "USD",
+          "as_of": "2026-11-30",
+          "note": "11/27 $23.150B + 11/30 $41.668B. 2025-12-31 $74.6B 이후 최대"
+        },
+        {
+          "name": "11월 30일 MBS 담보 비중",
+          "value": "80.3",
+          "unit": "%",
+          "as_of": "2026-11-30",
+          "note": "MBS $33.451B / 국채 $8.216B / 기관채 $0.001B"
+        },
+        {
+          "name": "12월 1일 SRF 집행",
+          "value": "$34.009B",
+          "unit": "USD",
+          "as_of": "2026-12-01",
+          "note": "월말 다음 날. 국채 $22.353B, MBS $11.653B"
+        },
+        {
+          "name": "SRF 금리",
+          "value": "4.00",
+          "unit": "%",
+          "as_of": "2026-10-28",
+          "note": "FOMC 상설 레포 금리, 정책범위 3.75~4.00% 상단. IORB 3.90%"
+        },
+        {
+          "name": "지급준비금",
+          "value": "$2.964T",
+          "unit": "USD",
+          "as_of": "2026-11-25",
+          "note": "주평균. 수요일 $2.929T. 7월 15일 $3.143T 대비 −$179B"
+        },
+        {
+          "name": "TGA 마감",
+          "value": "$1.0318T",
+          "unit": "USD",
+          "as_of": "2026-11-30",
+          "note": "11/27 $965.6B에서 하루 +$66.2B. 재무부 예고 상단($1.025조±$500억) 안"
+        },
+        {
+          "name": "11월 30일 국채 결제",
+          "value": "$218B",
+          "unit": "USD",
+          "as_of": "2026-11-30",
+          "note": "2년 $69B·5년 $70B·7년 $44B·20년 $16B·10년 TIPS $19B"
+        },
+        {
+          "name": "SOFR",
+          "value": "4.03",
+          "unit": "%",
+          "as_of": "2026-11-30",
+          "note": "IORB 3.90% 대비 +13bp, SRF 금리 4.00% 상회. 11/27 3.98%"
+        },
+        {
+          "name": "RMP",
+          "value": "0",
+          "unit": "USD",
+          "as_of": "2026-11-16~12-11",
+          "note": "8월 14일 이후 네 구간 연속 0. 같은 구간 재투자 $14.0B"
+        }
+      ],
+      "primary_sources": [
+        {
+          "tier": "primary",
+          "source": "Federal Reserve Bank of New York, Repo operations results (RP 112726 25-26, RP 113026 25-26, RP 120126 25-26), 2026-11-27 ~ 12-01",
+          "url": "https://markets.newyorkfed.org/api/rp/all/all/results/last/12.json"
+        },
+        {
+          "tier": "primary",
+          "source": "Federal Reserve Bank of New York, “FAQs: Standing Repo Facility”, 2025-11-14",
+          "url": "https://www.newyorkfed.org/markets/repo-agreement-ops-faq-251114"
+        },
+        {
+          "tier": "primary",
+          "source": "Federal Reserve Bank of New York, “Standing Repo Counterparties”, updated 2026-08-14",
+          "url": "https://www.newyorkfed.org/markets/standing-repo-counterparties"
+        },
+        {
+          "tier": "primary",
+          "source": "Federal Reserve Bank of New York, “Treasury Securities Operational Details” (monthly reinvestment and RMP schedule)",
+          "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+        },
+        {
+          "tier": "primary",
+          "source": "Federal Reserve Bank of New York, SOFR, EFFR, TGCR and BGCR reference rates, 2026-11-25 ~ 11-30",
+          "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/12.json"
+        },
+        {
+          "tier": "primary",
+          "source": "Board of Governors, “Factors Affecting Reserve Balances (H.4.1)”, released 2026-11-27",
+          "url": "https://www.federalreserve.gov/releases/h41/current/"
+        },
+        {
+          "tier": "primary",
+          "source": "Board of Governors, “Federal Reserve issues FOMC statement”, 2026-10-28",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+        },
+        {
+          "tier": "primary",
+          "source": "Board of Governors, “Implementation Note issued October 28, 2026”",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
+        },
+        {
+          "tier": "primary",
+          "source": "Board of Governors, “Minutes of the FOMC, October 27-28, 2026”, 2026-11-18",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+        },
+        {
+          "tier": "primary",
+          "source": "U.S. Department of the Treasury, Daily Treasury Statement — Operating Cash Balance, 2026-11-24 ~ 11-30",
+          "url": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance"
+        },
+        {
+          "tier": "primary",
+          "source": "U.S. Department of the Treasury, TreasuryDirect Auction Results, 2026-10-22 ~ 12-03",
+          "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=45"
+        },
+        {
+          "tier": "primary",
+          "source": "U.S. Department of the Treasury, “Quarterly Refunding Statement of Assistant Secretary for Financial Markets Hunter McMaster”, 2026-11-04",
+          "url": "https://home.treasury.gov/news/press-releases/sb0678"
+        }
+      ],
+      "source_count": 26,
+      "domains": [
+        "자본",
+        "통화정책",
+        "금융시장"
+      ],
+      "domain": "자본",
+      "domain_en": "Capital",
+      "verification": "ledger-verified",
+      "title_en": "The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages",
+      "url_en": "https://thesignal-orca.pages.dev/daily-02-en"
+    },
+    {
       "id": "weekly-08",
       "series": "weekly",
-      "domain": "산업",
-      "domain_en": "Industry",
       "number": 8,
       "title": "허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다",
       "subtitle": "FCC는 궤도 데이터센터가 작동하는지를 판정하지 않았다. 그 질문을 자기 권한 밖이라고 선언했을 뿐이다. 남은 것은 14년의 활주로, 유예된 폐기 궤도, 1GW당 1,700억 달러의 견적, 그리고 아직 아무도 만들어 보지 않은 방열판이다",
@@ -261,6 +414,8 @@
         "규제",
         "자본"
       ],
+      "domain": "산업",
+      "domain_en": "Industry",
       "verification": "ledger-verified",
       "title_en": "The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope",
       "url_en": "https://thesignal-orca.pages.dev/weekly-08-en"
@@ -268,8 +423,6 @@
     {
       "id": "daily-01",
       "series": "daily",
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
       "number": 1,
       "title": "일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다",
       "subtitle": "91 FR 76148은 동남아의 7곳을 엔티티리스트에 올렸다. 그 7곳은 한 회사와 그 회사의 가장 큰 고객이었다 — 11월 19일의 원격 연산 규제와 겹치자, 동남아 데이터센터의 사업모델 자체가 허가 대상이 됐다",
@@ -409,6 +562,8 @@
         "기술",
         "자본"
       ],
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "verification": "ledger-verified",
       "title_en": "Seven Names, One Company — What Washington Closed Was a Route, Not a Firm",
       "url_en": "https://thesignal-orca.pages.dev/daily-01-en"
@@ -416,8 +571,6 @@
     {
       "id": "deep-05",
       "series": "deep-research",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 5,
       "title": "돌아온 사람, 쓰이지 않은 서류",
       "subtitle": "2026년 11월 23일 미국 시장은 무엇에 환호했고, 무엇을 12월로 미뤘나 — 젠슨 황 복귀 8-K와 미제출 10-Q의 온도차, 주식은 +4.73% 올랐지만 신용은 +0.25%에 그친 하루.",
@@ -503,14 +656,14 @@
         "자본",
         "거버넌스"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified",
       "sources_note": "본문 부록 10.3이 1차 공시(SEC EDGAR CIK 0001045810, 8-K 0001045810-26-000082·000088·000090), FRED 계열ID, 재무부 DTS, 연준 H.4.1, BLS·BEA 발표일, 보도·연구 매체를 열거하지만 본문에 개별 URL을 링크하지 않아 primary_sources는 비워 두었다. 세부는 기사 부록 10.3 참조."
     },
     {
       "id": "deep-04",
       "series": "deep-research",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 4,
       "title": "조정은 확인되었고, 바닥은 확인되지 않았다",
       "subtitle": "지수가 −3.70% 빠진 것이 아니라, 시장을 지탱하던 마지막 두 개의 완충 장치가 같은 날 사라졌다. 이 글은 그 하루를 일곱 개의 촉매로 분해하고, 남은 레벨과 세 개의 시나리오, 그리고 ‘무엇을 하지 않을 것인가’를 정리한다.",
@@ -581,14 +734,14 @@
         "자본",
         "지정학"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified",
       "sources_note": "부록 C가 매체·보도일(10/1~11/21)로 출처를 열거하고 본문에 개별 URL을 링크하지 않아, 본문에 인용된 연방관보 91 FR 74970(2026-11-19) 원문만 확인해 실었다. 나머지 출처는 기사 부록 C 참조."
     },
     {
       "id": "map-02",
       "series": "weekly-map",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 2,
       "title": "선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다",
       "subtitle": "7월의 449 대 71은 그대로다. 달라진 것은 그 6배를 메우는 돈의 주인이다 — 8.259% 채권, 2066년 만기, 3조 달러 부외 약정",
@@ -741,6 +894,8 @@
         "자본",
         "기술"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified",
       "related_ids": [
         "map-01",
@@ -750,8 +905,6 @@
     {
       "id": "weekly-07",
       "series": "weekly",
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
       "number": 7,
       "title": "만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구",
       "subtitle": "시장은 '단종'으로 읽고 중국 AI칩을 두 자릿수 폭락시켰다 — 그런데 규정이 바꾼 것은 금지가 아니라 증명이다. 설계자의 주소, 트랜지스터 수, 패키징 회사, 선적 경로가 이제 허가의 조건이고, 남은 문은 33개 이름이다",
@@ -870,13 +1023,13 @@
         "기술",
         "자본"
       ],
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "verification": "ledger-verified"
     },
     {
       "id": "weekly-06",
       "series": "weekly",
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
       "number": 6,
       "title": "칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경",
       "subtitle": "시장은 하루 9,600억 달러 증발로 읽었다 — 그 아래에서 미국은 '물건'을 막던 규제를 '접속'을 허가하는 규제로 바꾸고, 바이든의 전면규제를 폐기하고, 신뢰국 명단을 새로 짜고 있다",
@@ -981,13 +1134,13 @@
         "기술",
         "자본"
       ],
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "verification": "ledger-verified"
     },
     {
       "id": "deep-03-part2",
       "series": "deep-research",
-      "domain": "AI",
-      "domain_en": "AI",
       "number": 3,
       "title": "팔란티어와 젠슨 황이 서 있는 안보의 재정의",
       "subtitle": "폐쇄형 진영은 과거의 패배를 극복할 것인가, 또 다시 패배할 것인가?",
@@ -1048,6 +1201,8 @@
         "지정학",
         "산업"
       ],
+      "domain": "AI",
+      "domain_en": "AI",
       "verification": "ledger-verified",
       "related_ids": [
         "deep-03"
@@ -1056,8 +1211,6 @@
     {
       "id": "deep-03",
       "series": "deep-research",
-      "domain": "AI",
-      "domain_en": "AI",
       "number": 3,
       "title": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 시작되었다",
       "subtitle": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다",
@@ -1128,6 +1281,8 @@
         "지정학",
         "산업"
       ],
+      "domain": "AI",
+      "domain_en": "AI",
       "verification": "ledger-verified",
       "related_ids": [
         "deep-03-part2"
@@ -1136,8 +1291,6 @@
     {
       "id": "deep-02",
       "series": "deep-research",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 2,
       "title": "\"LOL, 아직 접속되네\"",
       "subtitle": "애플이 오픈AI를 영업비밀 절도로 고소했다. 41쪽 소장에는 웃자고 보낸 메시지, 몰래 들고 나온 부품, 퇴사 절차를 빠져나가는 요령이 빼곡하다. 그런데 이 소송은 이기려고 낸 것이 아닐 수 있다.",
@@ -1228,6 +1381,8 @@
         "기술",
         "산업"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified",
       "related_ids": [
         "deep-03"
@@ -1236,8 +1391,6 @@
     {
       "id": "weekly-05",
       "series": "weekly",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 5,
       "title": "버핏이 옳았다, 그런데 그가 본 것은 아니다",
       "subtitle": "시장은 capex 논쟁을 아마존 실적으로 덮었다 — 그 아래서 메모리는 이미 되돌릴 수 없이 재배치되고 있다",
@@ -1322,13 +1475,13 @@
         "자본",
         "산업"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified"
     },
     {
       "id": "weekly-04",
       "series": "weekly",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 4,
       "title": "워시가 말을 멈추자, 표를 던진 건 세 총재였다",
       "subtitle": "9-3 표결 — 무게중심은 매파 쪽으로 쏠렸지만, 시장은 아직 확신을 주지 않았다",
@@ -1356,14 +1509,14 @@
       "domains": [
         "자본"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified",
       "sources_note": "출처 목록이 매체·문서명·일자로만 열거되어 있고 본문에 개별 URL 링크가 없어 primary_sources를 비웠다. 모두발언 전문·번역·주석은 부록(weekly-04-appendix)에 있다."
     },
     {
       "id": "weekly-04-appendix",
       "series": "weekly",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 4,
       "title": "워시의 말, 전문 — 그리고 그 사이사이",
       "subtitle": "7월 29일 기자회견 모두발언 전문을 문단 순서 그대로, 생략 없이 원문·번역으로 나란히 놓았다.",
@@ -1376,6 +1529,8 @@
       "domains": [
         "자본"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified",
       "kind": "appendix",
       "parent_id": "weekly-04"
@@ -1383,8 +1538,6 @@
     {
       "id": "weekly-03",
       "series": "weekly",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 3,
       "title": "확신이 담보로 바뀌는 순간",
       "subtitle": "아셴브레너의 439% 헤지펀드가 시타델에 넘어간 하루 — 레버리지는 테제를 묻지 않는다",
@@ -1459,13 +1612,13 @@
         "자본",
         "AI"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified"
     },
     {
       "id": "map-01",
       "series": "weekly-map",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 1,
       "title": "빚을 낸 게 아니라, 도착할 비용을 선불한 것이다",
       "subtitle": "하이퍼스케일러 감가상각 벽 — 지은 것과 비용으로 인식한 것 사이의 갭이 손익계산서로 오는 시점",
@@ -1500,6 +1653,8 @@
         "자본",
         "기술"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified",
       "related_ids": [
         "weekly-02"
@@ -1508,8 +1663,6 @@
     {
       "id": "weekly-02",
       "series": "weekly",
-      "domain": "자본",
-      "domain_en": "Capital",
       "number": 2,
       "title": "적자가 아니라, 빚으로 갈아탄 것이다",
       "subtitle": "시장은 무엇을 걱정하는가 — 알파벳 첫 현금 적자가 드러낸 조달 구조의 전환",
@@ -1599,13 +1752,13 @@
         "기술",
         "산업"
       ],
+      "domain": "자본",
+      "domain_en": "Capital",
       "verification": "ledger-verified"
     },
     {
       "id": "deep-01",
       "series": "deep-research",
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
       "number": 1,
       "title": "관할권이라는 초크포인트",
       "subtitle": "2026년, 희토류 통제는 물질에서 '누구의 법이 국경 밖까지 미치는가'로 옮겨갔다 — 그리고 그 무기는, 미국이 먼저 벼린 것이었다.",
@@ -1689,13 +1842,13 @@
         "산업",
         "자본"
       ],
+      "domain": "지정학",
+      "domain_en": "Geopolitics",
       "verification": "ledger-verified"
     },
     {
       "id": "weekly-01",
       "series": "weekly",
-      "domain": "AI",
-      "domain_en": "AI",
       "number": 1,
       "title": "아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다",
       "subtitle": "중국 Kimi K3는 성능으로 이긴 게 아니다 — \"열겠다\"는 약속 하나로 폐쇄 AI의 해자를 흔들었다",
@@ -1749,6 +1902,8 @@
         "AI",
         "지정학"
       ],
+      "domain": "AI",
+      "domain_en": "AI",
       "verification": "ledger-verified"
     }
   ],

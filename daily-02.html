@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .status{background:var(--cap); color:#fff; padding:12px 20px; border-radius:6px; font-size:13px; margin-bottom:20px; letter-spacing:.02em;}
+  .status b{color:#ffd7d2;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .masthead .tag{color:var(--l3); font-family:-apple-system,sans-serif; letter-spacing:0; font-size:.8rem; margin-left:10px;}
+
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  .f{text-decoration:underline; text-decoration-color:#9aa1a8; text-underline-offset:4px; text-decoration-thickness:1.5px;}
+  .f-id{font-size:.72em; color:var(--accent); font-weight:700; vertical-align:super; margin-left:1px;}
+  .f-l3{text-decoration:underline; text-decoration-color:var(--l3); text-underline-offset:4px; text-decoration-thickness:2px; background:var(--l3bg); padding:0 2px; border-radius:2px;}
+  .f-l3 .f-id{color:var(--l3);}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  /* 마진 원장 카드 */
+  .margin{display:flex; flex-direction:column; gap:8px; position:sticky; top:20px;}
+  .card{border:1px solid var(--boxline); border-radius:5px; padding:10px 13px; background:var(--card); font-size:12px; line-height:1.6;}
+  .card .id{font-weight:800; color:var(--accent); font-size:12.5px;}
+  .card.l3{border-color:var(--l3); background:var(--l3bg);}
+  .card.l3 .id{color:var(--l3);}
+  .card .tier{color:var(--muted); font-size:10.5px; margin-bottom:3px;}
+  .card .excerpt{color:#333; font-style:italic; margin:4px 0;}
+  .card .q{color:var(--l3); font-size:11px; margin-top:5px; font-weight:600;}
+  .card a{color:var(--accent); font-size:10.5px; word-break:break-all;}
+
+  @media (max-width:1100px){ .grid{grid-template-columns:1fr;} .margin{position:static;} }
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.srf{font-size:.82rem;}
+  table.dt.srf td, table.dt.srf th{padding:8px 7px;}
+  table.dt.srf td:first-child, table.dt.srf th:first-child{padding-left:9px;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.srf{font-size:.72rem;line-height:1.45;}
+    table.dt.srf td, table.dt.srf th{padding:6px 4px;}
+    table.dt.srf td:first-child, table.dt.srf th:first-child{padding-left:6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://thesignal-orca.pages.dev/daily-02">
+<link rel="alternate" hreflang="ko" href="https://thesignal-orca.pages.dev/daily-02">
+<link rel="alternate" hreflang="en" href="https://thesignal-orca.pages.dev/daily-02-en">
+<link rel="alternate" hreflang="x-default" href="https://thesignal-orca.pages.dev/daily-02">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유">
+<meta property="og:description" content="연준은 8월 중순부터 지준 관리 매입을 멈췄다. 지급준비금은 $1,790억 줄고 역레포는 사라졌다. 국채 결제 $2,180억이 예정된 11월 30일, 직전 금요일과 그날에 걸쳐 상설 레포 창구로 $648억이 들어왔고, 월말이 지난 12월 1일에도 $340억이 남았다.">
+<meta property="og:url" content="https://thesignal-orca.pages.dev/daily-02">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a class="on" href="/daily-02">KO</a><span>|</span><a href="/daily-02-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">자본<span class="en">Capital</span></div>
+  <div class="meta">
+    <b>발행</b> · Daily No.02 · 2026년 12월 2일<br>
+    <b>도메인</b> · 자본 × 통화정책 × 금융시장<br>
+    <b>신선도</b> · 2026년 12월 1일(미 동부) 뉴욕 연준 집행 결과와 11월 27일 발표 H.4.1(11월 25일 기준)까지. 12월 1일 재무부 일별잔액(DTS)·SOFR, 12월 3일 H.4.1은 발표 전
+  </div>
+
+  <h1>담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유</h1>
+  <h2 class="sub">연준은 8월 중순부터 지준 관리 매입을 멈췄다. 그사이 지급준비금은 $1,790억 줄었고, 역레포는 사라졌고, 재무부는 예고한 대로 TGA를 $1.03조까지 채웠다. 국채 결제 $2,180억이 예정된 11월 30일, 직전 금요일과 그날에 걸쳐 상설 레포 창구로 $648억이 들어왔고, 월말이 지난 12월 1일에도 $340억이 남았다</h2>
+
+  <p class="lead">11월 30일 오전 8시 15분(미 동부시간), 뉴욕 연준의 상설 레포 창구(SRF)에 $247억5,000만이 들어왔다. 15분짜리 입찰이 끝났을 때 낙찰액은 신청액과 같았다. 오후 1시 30분 회차에 $169억1,800만이 더 들어왔다. 하루 합계 <strong>$416억6,800만</strong>. 금리는 4.00%, 담보의 <strong>80.3%가 기관 주택저당증권(MBS)</strong>이었다. 사흘 전 금요일의 $231억5,000만까지 더하면 이틀에 $648억1,800만이다. 2026년 최대 일일 집행을 포함한 금액이고, 지난해 마지막 날 이후 가장 큰 이틀이다.</p>
+
+  <p>그런데 이 사건을 읽는 열쇠는 11월 30일이 아니라 그다음 날에 있다. 12월 1일 화요일, 월말이 끝났는데도 창구에는 <strong>$340억900만</strong>이 다시 들어왔다. 이번엔 담보가 뒤집혀 국채가 65.7%였다. 장부를 예쁘게 만들려고 하루 몸을 사린 것이라면, 다음 날 아침에 같은 금액의 82%가 다시 나올 이유가 약하다. 물론 12월 1일에는 단기채 결제 $2,800억이 예정돼 있었다. 그래서 이 글의 질문은 하나로 좁혀진다. <strong>이 이틀은 달력의 값인가, 구조의 값인가.</strong></p>
+
+  <h3>이틀의 영수증</h3>
+  <p>뉴욕 연준이 공개한 집행 결과다. 11월 27일분은 주말을 낀 3일물(만기 11월 30일), 11월 30일분은 12월 1일 만기, 12월 1일분은 12월 2일 만기다.</p>
+
+  <table class="dt compact srf">
+    <thead><tr><th style="width:30%">일자 · 회차</th><th>낙찰액 ($B)</th><th>국채 ($B)</th><th>MBS ($B)</th><th style="width:44px">금리</th></tr></thead>
+    <tbody>
+      <tr><td>11/27 오전</td><td><strong>23.150</strong></td><td>22.750</td><td>0.400</td><td>4.00%</td></tr>
+      <tr><td>11/27 오후</td><td>0</td><td>—</td><td>—</td><td>4.00%</td></tr>
+      <tr><td>11/30 오전</td><td>24.750</td><td>4.750</td><td>20.000</td><td>4.00%</td></tr>
+      <tr><td>11/30 오후</td><td>16.918</td><td>3.466</td><td>13.451</td><td>4.00%</td></tr>
+      <tr><td>11/30 합계</td><td><strong>41.668</strong></td><td>8.216</td><td><strong>33.451</strong></td><td>4.00%</td></tr>
+      <tr><td>12/1 오전</td><td><strong>34.009</strong></td><td>22.353</td><td>11.653</td><td>4.00%</td></tr>
+      <tr><td>12/1 오후</td><td>0.001</td><td>0.001</td><td>—</td><td>4.00%</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">단위: $10억. 뉴욕 연준 공개 결과의 회차별 집행액이며 잔액이 아니다. MBS 비중 80.3%는 11월 30일 집행분 기준이고, 이틀 합계로는 52.2%다(11월 27일은 국채가 98.3%). 기관채 담보는 사흘 합계 $400만이었다.</p>
+
+  <p>규모를 감으로 잡으려면 이력이 필요하다. 올해 이 창구가 $10억을 넘긴 날은 여덟 번뿐이다. 1월 2일 $228억, 2월 17일 $305억, 3월 2일 $90억, 4월 15일 $104억6,300만, 9월 30일 $12억, 그리고 11월 27일·30일·12월 1일. 나머지 날은 0이거나 4월 1일($7억5,000만)을 제외하면 최대 $3억(5월 22일) 안팎의 시스템 점검이었다. 그중 <strong>10월 말일에는 $0</strong>이었다. 11월 30일의 $416억6,800만은 2026년 최대 일일 집행이고, 12월 1일의 $340억은 두 번째다.</p>
+
+  <p>창구의 설계도다. 오전 회차는 08:15~08:30, 오후는 13:30~13:45(모두 미 동부). 회차당 총한도 $5,000억, 담보 종류별로 건당 $200억까지 두 건, <strong>최저입찰금리 4.00%</strong>, 당일 결제. 적격 상대방은 프라이머리딜러와 예금취급기관이고, 담보는 국채·기관채·기관 MBS다. 이틀 $648억은 규모의 문제가 아니었다. 11월 30일 집행액 $416억6,800만은 회차 총한도 $5,000억의 8.3%였다. <strong>한도가 모자라서가 아니라, 값이 맞아서 사람들이 온 것이다.</strong></p>
+
+  <h3>같은 값, 다른 담보</h3>
+  <p>창구는 담보 종류에 관계없이 4.00%를 받는다. 같은 값이라면 차입자는 <strong>자기가 가장 아끼지 않는 담보</strong>를 낸다. 금요일에는 국채가 98.3%였고, 월요일에는 MBS가 80.3%였다. 사흘 사이에 담보가 뒤집힌 것이다.</p>
+
+  <p>이 뒤집힘은 두 가지로 읽힌다. 첫째는 달력이다. 금요일 집행분은 금요일에 결제되고, 만기는 11월 30일 즉 월말 당일이었다. 차입자는 월말 결제일에 국채를 자기 레포와 담보 관리에 써야 했고, 상대적으로 값싼 MBS를 연준에 냈다. 둘째는 재고다. 연준은 여전히 MBS를 줄이는 중이다. 보유 MBS는 $1조8,796억으로 1년 전보다 $1,833억 줄었고, 같은 기간 단기채 보유는 $3,874억 늘었다. <strong>MBS는 시장에, 국채는 연준 장부에 쌓이고 있다.</strong> 딜러 입장에서 창구에 내기 쉬운 담보가 MBS인 이유다.</p>
+
+  <p>숫자 하나가 눈에 걸린다. 11월 30일 오전 회차의 MBS 낙찰액은 <strong>정확히 $200억</strong>이었다. 공개된 건별 상한과 같은 금액이다. 다만 상한은 거래상대방당 두 건까지 허용되므로, 이 숫자만으로 "상한에 막혔다"고 단정할 수 없다. 확인되지 않는 것은 확인되지 않는다고 남긴다.</p>
+
+  <blockquote><p>금요일은 국채로, 월요일은 MBS로. 같은 4.00%의 창구에서 담보만 바뀌었다는 것은, 창구가 비싸서가 아니라 <strong>다른 시장이 더 비싸서</strong> 사람들이 왔다는 뜻이다.</p></blockquote>
+
+  <p>그 "다른 시장"의 가격이 실제로 창구 금리를 넘었다. 11월 30일 <strong>SOFR는 4.03%</strong>였다. 국채를 담보로 한 익일물 거래의 거래량 가중 중앙값이, 연준이 4.00%에 열어 둔 창구보다 높았다는 뜻이다. 같은 날 일반담보(GC) 레포는 장중 <strong>4.13%</strong>까지 올랐다가 4.00%에 마감했다(커버처 시큐리티즈 집계, 로이터 인용). 3자 일반담보(TGCR)는 3.99%, 지준부리(IORB)는 3.90%, 실효연방기금금리(EFFR)는 3.89%였다.</p>
+
+  <p>왜 천장이 새는가. 창구는 은행·저축기관·신용조합과 딜러에게만 열려 있고, 현금을 대는 쪽인 머니마켓펀드는 명단에 없다. 은행이 4.00%에 빌려 4.13%에 대주면 차익이 남지만, 그 거래는 월말에 장부를 키우는 일이다. 장부를 줄이려는 날에 장부를 키워 차익을 먹는 은행은 드물다. <strong>천장은 가격이 아니라 자격으로 새고 있었다.</strong></p>
+
+  <h3>달력이 만든 하루</h3>
+  <p>11월 30일은 세 가지가 같은 날에 겹쳤다. 월말, 대형 국채 결제, 그리고 재무부 금고(TGA)의 고점(11월 말)이다.</p>
+
+  <p>결제 규모부터 보자. 그날 발행된 국채는 2년 $690억(4.700%), 5년 $700억(4.719%), 7년 $440억(4.708%), 20년 $160억(5.459%), 10년 물가연동채 리오픈 $190억(실질 2.903%)이다. <strong>합계 $2,180억</strong>이 하루에 결제됐다. 그 전후로도 결제가 이어졌다. 11월 27일 $3,490억, 12월 1일 $2,800억, 12월 3일 $2,670억. <strong>11월 27일부터 12월 3일까지 닷새에 $1조1,140억</strong>이 결제된다. 총액은 유통물의 차환이라 순현금과 다르지만, 딜러의 장부와 현금이 하루 단위로 얼마나 크게 흔들리는지를 보여준다.</p>
+
+  <p>금고도 같은 날 채워졌다. 재무부 일별잔액(DTS)에 따르면 TGA는 11월 27일 마감 $9,656억에서 11월 30일 마감 <strong>$1조0,318억</strong>으로 하루에 $662억 늘었다. 국채 대금이 은행권 예금에서 재무부 계좌로 옮겨간 것이다. 재무부는 이미 11월 4일 분기 차환 성명에서 이 일정을 예고했다. "TGA가 11월 말과 1월 말에 <strong>$1조250억(±$500억)</strong>까지 오를 수 있다." 실제 값은 예고 범위의 위쪽에 정확히 들어왔다. <strong>빠져나간 것은 사고가 아니라 공지된 유출이었다.</strong></p>
+
+  <p>그런데 여기서 반드시 짚어야 할 것이 있다. 10월 말은 11월 말보다 <em>더</em> 긴축적이었다. 10월 28일 주간 지급준비금은 $2조8,940억으로 11월 25일($2조9,640억)보다 낮았고, TGA는 $9,997억으로 더 높았다. 그런데 10월 말일의 SRF 집행은 $0이었다. 이유는 달력이다. 10월의 2·5·7년물 $1,830억은 월말이 아니라 <strong>11월 2일</strong>에 결제됐다. 10월 30일에는 5년물 $260억만 결제됐다. 반면 11월 30일은 월말과 $2,180억 결제가 같은 날이었다.</p>
+
+  <table class="dt compact srf">
+    <thead><tr><th style="width:26%">기준일</th><th>SRF</th><th>지준</th><th>TGA</th><th style="width:20%">결제</th></tr></thead>
+    <tbody>
+      <tr><td>2025-12-31<br>연말</td><td><strong>74.6B</strong></td><td>2.957T</td><td>—</td><td>—</td></tr>
+      <tr><td>2026-09-30<br>분기말</td><td>1.2B</td><td>2.948T</td><td>948.7B</td><td>—</td></tr>
+      <tr><td>2026-10-30<br>월말</td><td><strong>0</strong></td><td>2.894T*</td><td>999.7B*</td><td>26B</td></tr>
+      <tr><td>2026-11-30<br>월말</td><td><strong>41.668B</strong></td><td>2.964T</td><td>1,031.8B</td><td>218B</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">*지준·TGA는 주간 값(10월은 10월 28일, 11월은 11월 25일). 11월 30일 TGA만 일별잔액(DTS)이다.</p>
+
+  <p>표가 말하는 것은 이렇다. 지급준비금의 <em>수준</em>으로는 10월과 11월의 차이를 설명할 수 없다. 10월이 더 낮았는데 창구는 비어 있었다. 다른 것은 <strong>하루의 현금 소용돌이</strong>였다. 11월 30일은 지준이 낮았던 날이 아니라, 하루에 $2,180억이 결제되고 금고가 하루에 $662억 채워진 날이었다.</p>
+
+  <h3>$3조 아래, 그러나 그것만으로는 설명되지 않는다</h3>
+  <p>11월 27일 발표된 H.4.1(11월 25일 기준)의 숫자다. 지급준비금은 주평균 <strong>$2조9,637억</strong>, 수요일 기준 <strong>$2조9,287억</strong>이다. TGA는 주평균 $9,020억, 수요일 $9,236억. 역레포 중 '기타'(외국 공적 계좌를 뺀 나머지)는 수요일 $3억이었다. 일별로 보면 11월 30일 $2억4,200만, 12월 1일 $5억7,000만이다. 2022년 말 $2조5,500억을 담고 있던 완충장치가 <strong>사실상 0이 됐다</strong>는 뜻이다.</p>
+
+  <p>이 조합이 중요한 이유는 회계다. 역레포가 남아 있으면 재무부가 금고를 채워도 그 돈은 역레포에서 나가 지준은 그대로다. 역레포가 0이면 <strong>금고가 채워지는 만큼 지준이 정확히 줄어든다.</strong> 다른 요인이 없었다면 11월 30일의 $662억도 그대로 지준에서 빠진다. 확인은 12월 3일 H.4.1이다.</p>
+
+  <p>더 긴 추세가 있다. 지급준비금은 7월 15일 $3조1,430억으로 정점을 찍고, 11월 25일 $2조9,640억까지 <strong>$1,790억 줄었다</strong>. 같은 기간 연준은 지준 관리 매입(RMP)을 멈춰 두었다. 마지막 RMP 구간은 7월 14일~8월 13일의 $100억이었고, 8월 14일 이후 네 구간 연속 0이다. 11월 16일~12월 11일 구간도 "재투자 $140억, RMP 0"이다. RMP가 월 $400억씩 돌던 시절과 비교하면, <strong>매달 $400억씩 채우던 물을 그만 붓고 그대로 둔 셈</strong>이고, 그만큼 수위가 내려갔다. 다만 이것은 상관이고, 인과의 몫은 TGA·유통화폐·재투자 흐름이 나눠 갖는다.</p>
+
+  <p>연준의 장부는 성격이 바뀌었다. 보유증권 $6조4,716억 가운데 MBS는 $1조8,796억으로 줄고 있고, 단기채는 $5,829억으로 1년 새 $3,874억 늘었다. <strong>장부는 커지지 않지만 만기는 짧아졌다.</strong> 할인창구 프라이머리 크레딧은 수요일 기준 $88억8,600만이었다. 2026년 최고치(10월 14일 $110억4,400만)보다는 낮지만, 2024~2025년 주평균이 $43억·최저 $14억이었고 2026년 최저가 $35억이었던 것과 비교하면 여전히 높다. 이 값이 12월 3일 H.4.1에서 어떻게 나오는지가 첫 번째 확인점이다.</p>
+
+  <h3>연준의 두 문장</h3>
+  <p>10월 28일 FOMC 의사록(11월 18일 공개)은 이렇게 적었다. "9월 법인세 납부일과 3분기 말은 별일 없이 지나갔다." "지급준비금은 ample 공급과 일치하는 범위에 있는 것으로 보였다." 그래서 데스크는 "현 매입 구간의 RMP를 0으로 유지"했다. 회의 표결은 <strong>10 대 2</strong>였고, 반대한 두 사람(Lisa D. Cook, Beth M. Hammack)은 <strong>금리를 25bp 올리자</strong>고 했다. 성명은 "물가 상승이 여전히 높다"고 적었다. 의사록의 스태프 추정으로 9월 PCE는 3.6%, 근원은 3.1%다.</p>
+
+  <p>두 문장을 나란히 놓으면 긴장이 보인다. 한쪽은 "지준은 충분하고 시장은 조용하다"였고, 다른 쪽은 "물가는 높고, 인상 의견이 있다"였다. 이 조합에서 연준이 택할 수 있는 카드는 세 장이다. RMP를 재개해 장부를 늘린다(물가가 3.6%인 국면에서 방어가 필요하다). 0을 유지하고 창구가 받아내게 한다(창구 금리는 4.00%로 정책범위 상단이다). 또는 창구 파라미터를 손본다. 뉴욕 연준의 SOMA 관리자 로베르토 펄리는 3월 연설에서 "SRP 운영은 repo 금리가 SRP 금리를 때때로 웃돌기 때문에 이따금 사용이 나타나는 것"이 정상이라고 설명했다. 그 정의대로라면 이번 사용은 <strong>제도가 설계대로 작동한 증거</strong>다. 문제는 그 사용이 "이따금"의 크기가 아니라는 점, 그리고 값이 천장을 넘었다는 점이다.</p>
+
+  <p>다음 회의는 <strong>12월 8~9일</strong>이고 경제전망 요약이 함께 나온다. 11월 28일부터 12월 10일까지는 블랙아웃이라, 그 전까지 연준 인사가 이 사안을 말로 정리할 창구도 없다. 결정은 회의장에서만 나온다.</p>
+
+  <h3>앞단이 매긴 두 개의 값</h3>
+  <p>같은 주에 단기채 시장은 다른 말을 했다. 12월 1일 결제된 4주물 투자수익률은 4.186%, 8주물 4.204%, 17주물 4.370%. 12월 3일 결제되는 6주물 4.218%, 13주물 4.325%, 26주물은 <strong>4.531%</strong>였다. 정책범위 상단이 4.00%, IORB가 3.90%인데 <strong>6개월물이 IORB보다 63bp 높다</strong>.</p>
+
+  <p>이건 익일물의 이야기가 아니다. 익일물 시장은 담보가 귀해서 오른 것이고, 6개월물은 <strong>발행물이 많아서</strong> 오른 것이다. 11월 30일 낙찰 수익률도 높다. 2년 4.700%, 5년 4.719%, 7년 4.708%, 20년 5.459%. 커브 전체가 정책금리 위에 서 있다. 연준이 인상을 하지 않는데도 시장은 앞단에서 인상 위험과 공급 물량을 함께 값에 넣고 있다.</p>
+
+  <p>재무부는 12월에 짧은 만기 단기채 규모를 줄이겠다고 예고했다. 일정은 12월 중순 법인세 예납 시기와 겹치도록 잡혀 있다. 그리고 1월에는 단기물 전 구간을 늘린다. <strong>12월은 발행이 줄고 금고는 $8,500억까지 내려간다</strong>(재무부 가정). 장부상으로는 12월이 11월보다 편하다. 반대로 1월 말은 TGA가 다시 $1조250억을 향하고, 발행은 늘어난다.</p>
+
+  <p>그래서 TGA 흡수는 자동으로 '단기채 매입' 압력이 된다. 역레포가 0인 상태에서 금고가 차오르면 지준이 그만큼 줄고, 지준을 되돌리는 가장 직접적인 수단이 단기채 매입(RMP)이다. 재무부가 11월 말까지 단기채 규모를 유지하고 단기 CMB를 발행했으며, 12월에 줄이겠다고 한 것도 같은 계산이다. 연준이 RMP를 재개하면 그 매입은 4.2~4.5%의 단기채에서 이뤄진다. 정책금리를 내리지 않고도 앞단의 자금 사정을 완화하는 셈이고, 재개하지 않으면 4.00%의 창구가 그 자리를 메운다. 두 경로의 차이는 유동성의 양이 아니라 값을 누가 매기는가다.</p>
+
+  <h3>같은 날 닫힌 은행</h3>
+  <p>11월 27일, 인디애나 에번스빌의 United Fidelity Bank, fsb가 OCC에 의해 폐쇄됐다. FDIC가 관리인이 되고, 퍼스트시티즌스가 예금 전액과 자산 대부분을 인수했다. 9월 30일 기준 자산 $59억, 예금 $54억, 예금보험기금 비용 추정 $18억3,000만. 올해 일곱 번째 파산이고 2024년 4월 이후 최대다. 3분기 부실채권비율이 71%, 대출의 90%가 다세대 주택이었다. 주요 증권사 애널리스트들은 "개별 요인"으로 평가했다.</p>
+
+  <p>같은 날 SRF에 $231억이 들어왔으니 둘을 붙이고 싶은 유혹이 있다. 붙이지 않는다. 금요일 SRF 회차는 오전 8시 15분에 시작해 8시 30분에 끝났고, OCC 발표는 같은 날 낮 12시 55분(17:55 UTC) 표기다. <strong>집행이 발표보다 앞선다.</strong> 파산 은행이 창구를 썼는지, 할인창구를 썼는지는 공개되지 않았다. 12월 3일 H.4.1(12월 2일 기준)이 그 주를 처음 담는다. 확인되지 않은 인과를 붙이는 것은 이 글의 방식이 아니다.</p>
+
+  <h3>판정 — 촉발은 달력, 진폭은 구조</h3>
+  <p>지금 손에 있는 증거로 가장 방어적인 문장은 이렇다. <strong>방아쇠는 달력이 당겼고, 진폭은 얇아진 완충이 만들었다.</strong> 11월 30일의 결제 폭탄과 금고 정점은 예고된 달력이었다. 그러나 그 달력이 이만큼의 금리를 만들려면, 시스템에 여유가 없어야 했다. 역레포 0, RMP 0, 지준 $1,790억 감소가 그 여유를 지웠다.</p>
+
+  <p>12월 1일의 $340억은 이 판정을 흔든다. 월말이 끝났는데도 절반 이상이 남았다. 다만 그날도 단기채 결제 $2,800억이 있었다. 그래서 12월 2~4일이 진짜 시험이다. 12월 2일과 4일은 큰 결제가 없고 월말도 아니다. 3일에는 단기채 $2,670억 결제가 있으므로 3일 결과는 달력 효과와 분리해 읽어야 한다.</p>
+
+  <p>세 갈래로 나눠 본다. A는 창구가 제 역할을 하고 정책은 바뀌지 않는 경로, B는 여유가 얇아진 상태가 상시화해 RMP 재개나 상시 사용으로 가는 경로, C는 특정 기관의 문제가 드러나는 경로다. 각각의 확인 조건과 반증 조건은 이렇다.</p>
+
+  <table class="dt compact srf">
+    <thead><tr><th style="width:22%">경로</th><th style="width:18%">가능성</th><th>확인 · 반증 조건</th></tr></thead>
+    <tbody>
+      <tr><td>A. 달력</td><td>높음</td><td>12월 2일·4일 SRF가 한 자릿수로 내려오고 SOFR−IORB가 +3bp 안으로 복귀(3일은 단기채 $2,670억 결제일이라 별도 해석). 반증: 12월 4일 이후에도 두 자릿수 지속</td></tr>
+      <tr><td>B. 구조</td><td>중간</td><td>12월 8~9일 FOMC의 RMP 재개 신호, 또는 12월 중 SRF 두 자릿수 반복. 반증: 12월 내내 SRF $0~수억, 지준 $3조 회복</td></tr>
+      <tr><td>C. 신용</td><td>낮음</td><td>12월 3일 H.4.1의 할인창구 급증, 파산 은행 관련 예금 이동. 반증: 할인창구 $100억 아래 유지</td></tr>
+    </tbody>
+  </table>
+
+  <p>"가능성"은 이 글의 판단이며 확률 계산이 아니다. A와 B의 차이는 정책이 아니라 <strong>빈도</strong>다. A에서도 12월 31일은 위험하다. 지난해 마지막 날 창구에 $746억이 들어왔고, 이틀 전인 12월 29일에는 $260억이 들어왔다(12월 30일은 $30억). 연말 장부 마감은 월말보다 크다.</p>
+
+  <p>한국 쪽에서 연결되는 고리는 두 개다. 하나는 외은지점과 국내 기관의 달러 조달 비용이다. 다른 하나는 연준이 RMP를 재개할 경우의 달러 유동성 방향이다. 다만 이 글에서 확인한 자료는 전부 미국 시장의 것이고, 국내 스왑레이트·단기자금으로의 전이는 별도 확인이 필요하다. 확인하지 않은 것을 확인한 것처럼 쓰지 않는다.</p>
+
+  <h3>지켜볼 시각</h3>
+  <p><strong>12월 2일 밤(한국시간 22:15, 다음날 03:30)</strong> — SRF 두 회차. 이틀 연속 대규모 집행이 끊기는지, 아니면 이어지는지. 이 글의 판정이 걸린 첫 시험이다.</p>
+  <p><strong>12월 2일 22:00(한국시간)</strong> — 12월 1일 SOFR. 4.00% 위에 머무는지, 3.9%대로 내려오는지.</p>
+  <p><strong>12월 3일 16:30 ET(12월 4일 06:30 한국시간)</strong> — H.4.1(12월 2일 기준). 지준, TGA, 할인창구, 역레포. $2,180억 결제와 파산 은행 주간이 처음으로 한 장에 담긴다.</p>
+  <p><strong>12월 8~9일</strong> — FOMC와 경제전망 요약. RMP 재개 여부, 지준 관련 문구의 변화.</p>
+  <p><strong>12월 15일</strong> — 법인세 4분기 예납 마감(IRS Pub. 509·26 U.S.C. § 6655). 금고가 다시 차오르고 지준이 빠진다.</p>
+  <p><strong>12월 31일</strong> — 연말. 지난해 $746억의 전례. 1월 말 TGA 재정점($1조250억 전망)과 1월 단기물 증액이 그 뒤를 잇는다.</p>
+
+  <div class="weak">
+    <b>약한 고리 — 확인하지 못한 것</b><br>
+    ① SRF 집행액은 회차별 금액이며 잔액이 아니다. 11월 27일분과 30일분은 만기가 달라 단순 합산은 거래량이다. ② 거래상대방과 동기는 공개되지 않는다. 12월 1일 $340억이 월말 이월인지 단기채 결제 때문인지 구분할 수 없다. ③ 11월 30일 오전 MBS $200억은 건별 상한과 일치하지만, 상한은 거래상대방당 두 건이라 상한 도달로 단정할 수 없다. ④ GC 레포 4.13%는 커버처 시큐리티즈 단일 집계(장중 고가)이고, 마감은 4.00%였다. ⑤ 로이터의 "$82B 유출"은 시장 집계이며, DTS의 TGA 증가분은 +$66.2B다. 두 수치는 범위가 다르다. ⑥ 파산 은행과 SRF 급증의 인과는 확인되지 않았다. ⑦ 12월 1일 DTS·SOFR, 12월 3일 H.4.1은 이 글 작성 시점에 발표 전이다. ⑧ 지준은 주평균과 수요일 값이 다르고, TGA도 주간과 일별이 다르다. 본문은 값을 쓸 때 기준을 밝혔다.
+  </div>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 연준·재무부·예금보험공사</div>
+    <ol>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, Repo operations results, RP 112726 25·26 / RP 113026 25·26 / RP 120126 25·26 (2026-11-27 ~ 12-01) — <a href="https://markets.newyorkfed.org/api/rp/all/all/results/last/12.json">markets.newyorkfed.org (Markets Data API)</a></li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, “FAQs: Standing Repo Facility”, 2025-11-14 — <a href="https://www.newyorkfed.org/markets/repo-agreement-ops-faq-251114">newyorkfed.org</a> (회차 시각·총한도 $500B·건별 $20B·최저입찰 4.00%·적격 상대방)</li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, “Standing Repo Counterparties”, 2026-08-14 갱신 — <a href="https://www.newyorkfed.org/markets/standing-repo-counterparties">newyorkfed.org</a></li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, “Treasury Securities Operational Details” — <a href="https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details">newyorkfed.org</a> (월간 재투자·RMP 계획표)</li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, SOFR·EFFR·TGCR·BGCR reference rates, 2026-11-25 ~ 11-30 — <a href="https://markets.newyorkfed.org/api/rates/secured/sofr/last/12.json">markets.newyorkfed.org</a></li>
+      <li><span class="tier">1차</span>Board of Governors, “Factors Affecting Reserve Balances (H.4.1)”, released 2026-11-27 — <a href="https://www.federalreserve.gov/releases/h41/current/">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, “Federal Reserve issues FOMC statement”, 2026-10-28 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, “Implementation Note issued October 28, 2026” — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, “Minutes of the FOMC, October 27-28, 2026”, 2026-11-18 — <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Department of the Treasury, Daily Treasury Statement — Operating Cash Balance, 2026-11-24 ~ 11-30 — <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance">fiscaldata.treasury.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Department of the Treasury, TreasuryDirect Auction Results, 2026-10-22 ~ 12-03 — <a href="https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&amp;days=45">treasurydirect.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Department of the Treasury, “Quarterly Refunding Statement of Assistant Secretary for Financial Markets Hunter McMaster”, 2026-11-04 — <a href="https://home.treasury.gov/news/press-releases/sb0678">home.treasury.gov</a></li>
+      <li><span class="tier">1차</span>Internal Revenue Service, Publication 509 (2026), “Tax Calendars” — Corporations and S Corporations, Estimated tax payments (12월 15일이 4분기 납부일) — <a href="https://www.irs.gov/publications/p509">irs.gov</a></li>
+      <li><span class="tier">1차</span>26 U.S.C. § 6655(c)(2), “Time for payment of installments” (4th installment: December 15) — <a href="https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap68-subchapA-sec6655.htm">govinfo.gov</a></li>
+      <li><span class="tier">1차</span>Federal Deposit Insurance Corporation, “First-Citizens Bank &amp; Trust Company … Assumes Substantially All Deposits … of United Fidelity Bank, fsb”, 2026-11-27 — <a href="https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes">fdic.gov</a></li>
+      <li><span class="tier">1차</span>Office of the Comptroller of the Currency, “OCC Appoints Receiver for United Fidelity Bank”, News Release 2026-106, 2026-11-27 — <a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html">occ.gov</a></li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, “Reflections on the Early Days of Reserve Management Purchases and the Maintenance of Ample Reserves” (Roberto Perli), 2026-03-26 — <a href="https://www.newyorkfed.org/newsevents/speeches/2026/per260326">newyorkfed.org</a></li>
+    </ol>
+    <div class="grp">2차 — 보도·시장 자료</div>
+    <ol>
+      <li><span class="tier">2차</span>Reuters, “US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs”, 2026-11-30 — <a href="https://www.investing.com/news/economy-news/us-banks-tap-fed-repo-facility-for-65-billion-as-monthend-funding-pressure-weighs-5057074">investing.com (Reuters)</a> (GC 4.13%·$82B 유출·인용)</li>
+      <li><span class="tier">2차</span>Bloomberg Law, “Fed Extends Halt to Reserve Management Purchases to Mid-December”, 2026-11-13 — <a href="https://news.bloomberglaw.com/banking-law/fed-extends-halt-to-reserve-management-purchases-to-mid-december">bloomberglaw.com</a> (네 달 연속 RMP 0)</li>
+      <li><span class="tier">2차</span>Banking Dive, “First Citizens acquires assets of failed Indiana bank”, 2026-11-30 — <a href="https://www.bankingdive.com/news/indiana-bank-failure-united-fidelity-first-citizens-fdic/875877/">bankingdive.com</a> (2026년 7번째·부실채권 71%·애널리스트 평가)</li>
+      <li><span class="tier">2차</span>Federal Reserve Bank of St. Louis (FRED), RPONTTLD·WRESBAL·WTREGEN·WLCFLPCL·RRPONTSYD — <a href="https://fred.stlouisfed.org/series/RPONTTLD">fred.stlouisfed.org</a> (연준·재무부 원계열 재게시)</li>
+      <li><span class="tier">2차</span>토큰포스트, 「미 연준 상설 레포, 이틀간 648억1800만달러 공급」, 2026-12-01 — <a href="https://www.tokenpost.kr/news/economy/447009">tokenpost.kr</a> (로이터 인용, 국문 정리)</li>
+    </ol>
+    <div class="grp">단일출처·추정치로 취급한 항목</div>
+    <ol>
+      <li><span class="tier">단일출처</span>11월 30일 GC 레포 장중 고가 4.13%, 11월 27일 4.10%는 커버처 시큐리티즈 집계를 로이터가 인용한 값입니다. 장중 고가이며 마감은 4.00%였습니다.</li>
+      <li><span class="tier">단일출처</span>"11월 30일 국채 결제로 $82B 유출"은 로이터의 시장 집계입니다. 재무부 DTS의 TGA 증가분은 +$66.2B로, 두 수치는 범위가 다릅니다.</li>
+      <li><span class="tier">단일출처</span>파산 은행의 부실채권비율·자본비율·애널리스트 평가는 Banking Dive가 인용한 증권사 노트로, 은행이나 당국이 공표한 값이 아닙니다.</li>
+      <li><span class="tier">단일출처</span>SRF 회차별 금액은 집행액이며 잔액이 아닙니다. 거래상대방별 배분과 동기는 공개되지 않습니다.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 인용된 수치는 2026년 12월 1일(미 동부)까지 공개된 값이며, 12월 1일 DTS·SOFR과 12월 3일 H.4.1은 발표 전입니다. SRF 집행액은 회차별 금액으로 잔액이 아니고, 거래상대방과 동기는 공개되지 않습니다. 시나리오의 "가능성"은 편집자의 판단이며 확률 계산이 아닙니다. 보도에 기반한 수치는 본문과 출처 목록에서 성격을 밝혔으나, 당국이 확인하지 않은 값은 실제와 다를 수 있습니다. 투자 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-02-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
