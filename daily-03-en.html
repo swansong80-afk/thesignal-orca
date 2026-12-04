@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12% — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#12355C; --accent:#2A5CA8;
+    --box:#f3f7fc; --boxline:#cfdff0;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.28rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.06rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.8rem; font-weight:500; color:var(--muted); letter-spacing:.01em;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://thesignal-orca.pages.dev/daily-03-en">
+<link rel="alternate" hreflang="ko" href="https://thesignal-orca.pages.dev/daily-03">
+<link rel="alternate" hreflang="en" href="https://thesignal-orca.pages.dev/daily-03-en">
+<link rel="alternate" hreflang="x-default" href="https://thesignal-orca.pages.dev/daily-03">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — research that reads the change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%">
+<meta property="og:description" content="Three U.S. agencies wrote that recent AI advances 'do not present an immediate and widespread threat', then accelerated Executive Order 14412 in the same statement. Eight companies signed 54 words. On 3 December bitcoin fell to $50,910 and almost every liquidation was a long.">
+<meta property="og:url" content="https://thesignal-orca.pages.dev/daily-03-en">
+</head>
+<body>
+<div class="wrap">
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a href="/daily-03">KO</a><span>|</span><a class="on" href="/daily-03-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Technology<span class="en">기술</span></div>
+  <div class="meta">
+    <b>Published</b> · Daily No.03 · 4 December 2026<br>
+    <b>Domain</b> · Technology × AI × Capital<br>
+    <b>As of</b> · 10:00 KST, 4 December 2026. The tri-agency statement and NSA advisory of 2 December; the NIST statement, Cloudflare's post and the bitcoin developers' statement of 3 December; prices at 10:00 KST on 4 December. Anthropic's four papers are not yet peer reviewed
+  </div>
+
+  <h1>The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%</h1>
+  <h2 class="sub">Frontier SI models pushed the mathematics of lattices. The government wrote that this poses no immediate and widespread threat, and in the same statement accelerated Executive Order 14412. That day bitcoin fell to $50,910, and almost every dollar liquidated was a long. The same night, nine bitcoin developers said they would have drafts by January — the market and the technology were reading different documents</h2>
+
+  <p class="lead">On 3 December, bitcoin fell intraday to <strong>$50,910.18</strong>, its lowest since August 2024, down 12% on the day. The total value of crypto assets slipped below $2 trillion for the first time since September 2024. Liquidations over 24 hours ran between $1.86 billion and $2 billion depending on the tracker — and almost all of it was <strong>longs</strong>, bets that the price would rise. The same day, cybersecurity and quantum-related equities rose 6–10% before the open. One event was a loss on one screen and revenue on another.</p>
+
+  <p>The primary document is <strong>54 words</strong>. Two sentences, one paragraph. No date, no obligation, no technical claim, and no statement of which systems are at risk.</p>
+
+  <blockquote>
+    <p>"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."</p>
+    <span class="src">Joint statement, 2 December 2026</span>
+  </blockquote>
+
+  <p>Those 54 words do not contain the phrase "quantum computer". They do not contain "RSA" (public-key encryption resting on factoring), "ECC" (elliptic-curve cryptography) or "bitcoin". What they contain is a request to move to NIST's <strong>PQC</strong> standards — post-quantum cryptography, public-key encryption designed to resist both classical and quantum attack — "as soon as possible", and the fact that the U.S. government asked for it. Eight companies signed it. Yet the page of one company that published the same sentence lists <strong>nine</strong>. Here is what happened in that day, what the market read, and what the technology received.</p>
+
+  <h3>What the government actually wrote</h3>
+  <p>On 2 December three U.S. agencies published a joint statement with one title: <strong>ONCD</strong> (the Office of the National Cyber Director, which sits in the Executive Office of the President), the <strong>NSA</strong> (National Security Agency, the country's signals-intelligence and cryptology service) and <strong>CISA</strong> (the Cybersecurity and Infrastructure Security Agency, under the Department of Homeland Security).</p>
+
+  <p>The first factual paragraph does not begin with quantum computers. It begins with <strong>SI</strong> — Super Intelligence, the term this administration uses in place of "AI". "The latest generation of SI models—so-called 'frontier' models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics." Those capabilities, it says, have "real implications for the digital security systems—often referred to as 'cryptographic' systems—that secure our communications systems and other digital infrastructure."</p>
+
+  <p>The next paragraph carries the most important sentence in this story. <strong>"Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography."</strong> In the same breath: "it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure." An assessment that lowers the threat and a demand to hurry, in one paragraph.</p>
+
+  <p>The stated reason to hurry is not a new standard or a new finding. It is a <strong>June executive order</strong>. "In June, President Trump signed Executive Order 14412 ('Securing the Nation Against Advanced Cryptographic Attacks') to accelerate the nation's transition to a post-quantum cryptography readiness posture. As SI capabilities have advanced, the Administration has further accelerated this effort." What the statement actually announces, then, is not a new fact but the acceleration of an existing schedule.</p>
+
+  <p>That schedule already had dates. EO 14412 was signed on 22 June 2026 and published on 25 June at 91 FR 38483. Two dates matter: federal <strong>high-value assets and high-impact systems</strong> must move key establishment to PQC by <strong>31 December 2030</strong> and digital signatures by <strong>31 December 2031</strong>. A NIST pilot is due by the end of 2027, and a proposed Federal Acquisition Regulation rule within 180 days.</p>
+
+  <p>The same day, the NSA issued a sharper document aimed at owners, operators and vendors of National Security Systems (NSS): accelerate the transition "immediately". Its reasoning: "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a <strong>significant threat</strong> to cryptographic systems protecting sensitive information." And it named <strong>HNDL</strong> — harvest now, decrypt later: "Adversaries are already collecting encrypted information to decrypt once the capabilities become available."</p>
+
+  <p>The difference in tone has to be read precisely. The tri-agency statement says <strong>no immediate and widespread threat</strong>; the NSA advisory says <strong>significant threat</strong>. Both are true, and both appeared the same day, because the audiences differ. The joint statement speaks to society; the advisory speaks to national security systems and their procurement. From 1 January 2027, new national-security acquisitions must use CNSA 2.0 (the Commercial National Security Algorithm Suite 2.0). The advisory landed 30 days before that gate.</p>
+
+  <p>The next day NIST added a third sentence. "NIST has assessed the recent research results reported by Anthropic and remains confident in the security of our post-quantum cryptography standards." It asked for two things: aggressively accelerate migration, prioritising high-risk and critical systems; and re-evaluate "projections about how long quantum-vulnerable encryption algorithms and standards will continue to be adequate". The last line is the news for next quarter: <strong>"NIST … will soon release a revised and more aggressive deprecation timeline that emphasizes PQC deployment."</strong> It has not been released.</p>
+
+  <div class="box">
+    <div class="h">The abbreviations in this piece</div>
+    <div class="l"><b>ONCD</b> Office of the National Cyber Director (Executive Office of the President) · <b>NSA</b> National Security Agency · <b>CISA</b> Cybersecurity and Infrastructure Security Agency</div>
+    <div class="l"><b>SI</b> Super Intelligence, the administration's term · <b>NIST</b> National Institute of Standards and Technology</div>
+    <div class="l"><b>PQC</b> post-quantum cryptography · <b>ML-KEM</b> lattice-based key-encapsulation standard (FIPS 203) · <b>ML-DSA</b> lattice-based signature standard (FIPS 204) · <b>SLH-DSA</b> hash-based signatures (FIPS 205)</div>
+    <div class="l"><b>RSA</b> older public-key encryption resting on factoring · <b>ECC</b> elliptic-curve cryptography · <b>CNSA 2.0</b> Commercial National Security Algorithm Suite 2.0</div>
+    <div class="l"><b>EO 14412</b> the June 22, 2026 executive order on advanced cryptographic attacks · <b>HNDL</b> harvest now, decrypt later</div>
+  </div>
+
+  <h3>What was found — four papers on 30 November</h3>
+  <p>What the government calls a "discovery" had been public for three days. On 30 November Anthropic published four theoretical papers on lattice cryptography. Its own summary: "The results do not have practical, real-world consequences for today's security systems." The main result is "an algorithm that, in theory, solves some of the math problems behind two 'post-quantum' standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods", but "only for very large key sizes", and "for real-world key sizes, the method is still dramatically slower than the methods that already exist." The company says it tested whether the method could be extended into a practical threat, and "it could not".</p>
+
+  <p>One more sentence sits in the same announcement. <strong>"These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely."</strong> And in the same paragraph: "the other three papers we're releasing today raise our overall confidence in unstructured lattices." One guarantee was trimmed, another raised.</p>
+
+  <p>A lattice, briefly, is a regular grid of points. Lattice cryptography rests on problems such as finding the shortest vector (SVP) or the closest vector (CVP) in a grid of hundreds of dimensions; the difficulty grows steeply with dimension, and quantum computers are not believed to help much. That is why NIST, when it chose standards in 2022, took <strong>structured</strong> lattices — rings and modules, algebraic symmetry layered on top to make keys smaller and operations faster. The symmetry is the efficiency, and the symmetry is also the opening.</p>
+
+  <p>Anthropic's algorithm takes that opening. The abstract: "We give quasi-polynomial-time quantum algorithms for several lattice problems… For module lattices of polylogarithmic rank over power-of-two cyclotomic rings, we approximate SVP, SIVP and CVP within a factor linear in the dimension… The algorithms are <strong>galactic</strong>: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA."</p>
+
+  <p>"Galactic" is the field's own joke: fast once the input grows to cosmic size, slower than the age of the universe at real sizes. The question is how long the joke holds.</p>
+
+  <p>Outside assessment pointed the same way. The <strong>CIRG</strong> (Cryptography Incident Review Group), a group of cryptographers to whom Anthropic circulated a draft on 16 November, published an initial assessment on 30 November. Three points. First, against the NIST standards the attack "requires vastly more computation than the best previously known attacks" and "the scale of the new attack is galactic." A footnote fixes the scale: <strong>"even (say) 2^1000 quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44), even under assumptions favorable to the attacker."</strong> Second, "Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones." Third, "The significance of the new attack is asymptotic", and "It is reasonable to expect that the attack will be improved in the near future."</p>
+
+  <p>Scott Aaronson, a quantum-computing theorist at UT Austin, added a technical detail on 30 November. The running time scales as n^O(log n) in the structure degree n but is exponential in the lattice <strong>rank</strong> r — and ML-KEM-512 uses rank 2. "Personally, I'm deeply uncomfortable with any cryptosystem whose security rests only on constant factors," he wrote. "Astronomical constants can be and often are astronomically improved."</p>
+
+  <p>So what changed on 30 November was not that a standard had broken but that <strong>the margin in the assumption behind it had narrowed</strong> — and the assessment came not from the government but from a company the government trusts and the outside cryptographers that company convened. CIRG's advice was unambiguous: continue the transition; choose the <strong>highest security level</strong> each application can support; use <strong>hybrids</strong> built on different mathematics; design <strong>agile</strong> systems that can swap a scheme quickly; and ask NIST to standardise more designs, even at some cost in efficiency.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:52%">What changed on 30 November / what did not</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Cryptography in use today is broken</td><td><strong>No.</strong> The attack needs a quantum computer and is slower than existing attacks at real key sizes</td></tr>
+      <tr><td>A new classical attack appeared</td><td><strong>No.</strong> CIRG: no improvement in classical attacks</td></tr>
+      <tr><td>ML-KEM and ML-DSA are useless</td><td><strong>No.</strong> NIST "remains confident"</td></tr>
+      <tr><td>The long-term guarantee for structured lattices narrowed</td><td><strong>Yes.</strong> Stated by Anthropic</td></tr>
+      <tr><td>Confidence in unstructured lattices rose</td><td><strong>Yes.</strong> The other three papers</td></tr>
+      <tr><td>Migration dates moved forward</td><td><strong>Yes.</strong> Cloudflare 2027, Google 2029, NIST re-opening its deprecation timeline</td></tr>
+    </tbody>
+  </table>
+
+  <h3>The signatory list came in two versions: eight and nine</h3>
+  <p>The corporate statement came two days later. Fifty-four words, eight signatories: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle. But the companies that published the same sentence list it differently. <strong>Anthropic's page includes Meta, making nine.</strong> <strong>OpenAI and Google list eight, without Meta.</strong> Reuters, CNA, Euronews, Anadolu, Al Jazeera and The Block all counted eight.</p>
+
+  <p>This is not a scandal. It is, however, exactly the kind of fact this piece is about: <strong>even the signatory list of the most-quoted sentence in the story differs by one depending on who published it.</strong> Whether Meta actually signed is unconfirmed, and what is unconfirmed stays unconfirmed.</p>
+
+  <p>Without Meta, the eight are the companies that hold the internet's plumbing: cloud (Amazon, Microsoft, Google, Oracle), operating systems and devices (Apple, Google), network (Cloudflare), models (Anthropic, OpenAI). Their sentence is therefore not a legal instrument but an <strong>operational signal</strong>. What they will actually do was in other documents.</p>
+
+  <p>Cloudflare answered the next morning in a blog post. "Earlier this year we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027." Two reasons: "When we started upgrading to post-quantum cryptography in 2016, the reason was quantum computers. <strong>AI-accelerated research has given us a second reason, and a reason to move faster.</strong>" And one precise sentence: "For us, that means moving every system that depends on <strong>RSA or elliptic curve cryptography</strong> … to post-quantum cryptography." It did not say those are broken. It said they are being replaced. The post also notes that 73% of browser connections to Cloudflare are already post-quantum encrypted.</p>
+
+  <p>Google already had a 2029 timeline. In its post it restated that it has "been championing this transition since 2015 — and we accelerated our timeline to 2029." Both dates come before the government's 2030 and 2031. Of the eight signatories, these are the two whose own dates this piece could confirm.</p>
+
+  <h3>The sentence the market read, the document the technology received</h3>
+  <p>The fall on 3 December was driven in significant part not by the government statement but by its <strong>interpretation</strong>. CoinDesk's headline at midday that day was exact: bitcoin slid on a cryptography warning that <em>never said which systems were at risk</em>. The tri-agency statement did not name an affected cryptosystem. Neither did the NSA advisory. The corporate statement is shorter still.</p>
+
+  <p>The market filled the gap two ways: "cryptography is broken", and "bitcoin is exposed". The structure of the event fits neither.</p>
+
+  <p>Bitcoin signs with <strong>ECDSA</strong> (elliptic-curve digital signatures) and Schnorr signatures over the secp256k1 curve: 64 bytes for Schnorr, up to 72 for ECDSA. What Anthropic attacked were <strong>ML-KEM and ML-DSA</strong>, the lattice-based standards built for the post-quantum era. Bitcoin does not use them. Not yet.</p>
+
+  <blockquote>
+    <p>The asset that was sold that day was not the target. The attack was on cryptography bitcoin does not use — <strong>the lattice standards it has not yet adopted</strong> — not the elliptic curves it uses now.</p>
+  </blockquote>
+
+  <p>There is overlap, of course. Elliptic curves have been known to be vulnerable to a large quantum computer since Shor's algorithm in 1994. That old fact — not the new paper — is why bitcoin has a quantum problem at all, and it arrives when quantum machines actually get large. That is also why HNDL exists, and why the NSA wrote that adversaries are already collecting. But nothing published that day contained evidence that bitcoin's signatures had been broken.</p>
+
+  <p>The numbers describe the day. Roughly 90% of the $1.86–2 billion liquidated was long. <strong>The people who were wiped out were not betting on a fall; they were betting on a rise.</strong> By The Block's count more than 247,000 traders were liquidated, the largest a $42.1 million bitcoin long on Hyperliquid. Altcoins fell less than bitcoin on the day — ether 3–11% depending on when the snapshot was taken, Solana 8–13% — and CoinDesk attributed that to a market view that they are further along in post-quantum migration. That reading is unverified; what it shows is the criterion the market used to sort names.</p>
+
+  <p>One on-chain marker adds a line. Bitcoin touched its <strong>realized price</strong> — the weighted average at which the whole supply last moved, a proxy for the market's aggregate cost basis — at $52,800–52,900, the first touch since March 2023. A price crossing the average entry is where psychology turns into selling. A day earlier, on 2 December, U.S. spot bitcoin ETFs took in $190 million net, ending ten sessions of outflows. Inflow and crash were one day apart.</p>
+
+  <p>On the other side a different calculation ran. Cybersecurity and quantum names — CrowdStrike, Palo Alto Networks, IBM, IonQ — rose 6–10% premarket. It is more accurate to say <strong>one market sold the threat while another bought the preparation</strong> than that the same event was priced in opposite directions.</p>
+
+  <p>The language on the ground split too. James Butterfill of CoinShares: "today's selling is being driven in significant part by fears around cryptographic security", but "there has been no demonstrated attack that compromises Bitcoin, nor any evidence that its cryptographic security has suddenly failed." Jayke Kyndrede of QCP: "no public evidence that this encryption has been broken." Daniele Micciancio of UCSD went to the root: "Without knowing what specific nonpublic briefings prompted today's statements, it is hard to say exactly what sits behind them." The UK NCSC's CTO Ollie Whitehouse: "Our advice to organisations remains unchanged."</p>
+
+  <p>The hardest push came from Cloudflare CEO Matthew Prince: "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards." On the other side, Cory Klippsten of Swan Bitcoin called that "fear-based marketing", and Jonas Nick, a co-author of bitcoin's Schnorr standard, wrote "I think that evidence is very thin", quoting the NSA's own line — no immediate and widespread threat, and decryption "once the capabilities become available".</p>
+
+  <p>One fact survives the argument: <strong>the content of the briefing was not published.</strong> That Prince was briefed is an executive's statement, not a document. What the government saw when it wrote "significant threat" is written nowhere. That gap is the largest unknown in the story.</p>
+
+  <h3>The same night, nine developers</h3>
+  <p>On the evening of 3 December, nine bitcoin developers published a joint statement: Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille, Tim Ruffing. They signed as individuals, not for any organisation or project.</p>
+
+  <p><strong>"We are making the availability of post-quantum signatures in Bitcoin our top priority."</strong> "We intend to draft a set of proposals by the end of January 2027 for transacting safely on Bitcoin without relying solely on elliptic curve cryptography. They will include a post-quantum signature scheme, its integration into Bitcoin Script, and at least one new output type." And they named the link to the government: "Recent events, including the discoveries referred to by the U.S. government on December 2nd, raise the priority of this work and accelerate its timeline. We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now."</p>
+
+  <p>Bitcoin rose about $2,000 off its low after the statement, to $53,450. The technical document bitcoin actually received that day was not the government's statement but these nine signatures.</p>
+
+  <p>The technical background: bitcoin's exposure appears where a public key is already on chain. A large quantum computer could derive a private key from a public key (Shor's algorithm) and spend without a signature. Not every output is equally exposed. BIP-360, a draft for Pay-to-Merkle-Root (P2MR), tabulates it: <strong>P2PK outputs</strong> (early miners, the Satoshi-era coins), <strong>reused addresses</strong> and <strong>taproot (bc1p) outputs</strong> are vulnerable to long-exposure attacks because the public key sits exposed on the chain. Common P2PKH and P2WPKH addresses become vulnerable only when a script reveals the key. That is why the January proposals include a new output type.</p>
+
+  <p>There is a cost, and the sizes explain why this is measured in years rather than months.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:34%">Item</th><th>Public key</th><th>Signature / ciphertext</th><th>Standard</th></tr></thead>
+    <tbody>
+      <tr><td>Schnorr (bitcoin today)</td><td>32 B</td><td><strong>64 B</strong></td><td>BIP-340</td></tr>
+      <tr><td>ECDSA P-256 (classical)</td><td>64 B</td><td>64 B</td><td>—</td></tr>
+      <tr><td>ML-DSA-65 (post-quantum signature)</td><td>1,952 B</td><td><strong>3,309 B</strong></td><td>FIPS 204</td></tr>
+      <tr><td>ML-KEM-768 (post-quantum key establishment)</td><td>1,184 B</td><td>1,088 B</td><td>FIPS 203</td></tr>
+      <tr><td>SLH-DSA-128s (hash-based)</td><td>32 B</td><td>7,856 B</td><td>FIPS 205</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">An ML-DSA-65 signature is about 52 times a Schnorr signature and its public key 61 times. On a chain with fixed block space, that difference turns directly into fees and throughput. The hash-based SLH-DSA has tiny keys and a 7,856-byte signature.</p>
+
+  <p>So bitcoin's quantum preparation runs on two tracks: reduce exposure now (new output types such as P2MR), and change the signature itself (post-quantum signatures). The January drafts are the second track, and drafting is not adoption. Bitcoin has no committee; proposals go through public review and a decentralised adoption process. The nine set no activation date and no algorithm.</p>
+
+  <h3>Four calendars</h3>
+  <p>Read only as fear, the event is missed. What governments and companies actually changed was not the sentence but the <strong>dates</strong> — and each date binds a different party.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:30%">Who</th><th style="width:38%">What</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td>National Security Systems</td><td>CNSA 2.0 required for new acquisitions</td><td><strong>2027-01-01</strong></td></tr>
+      <tr><td>Cloudflare</td><td>All products and internal infrastructure fully post-quantum</td><td><strong>2027</strong> (moved from 2029)</td></tr>
+      <tr><td>Nine bitcoin developers</td><td>Drafts for post-quantum signatures</td><td><strong>end of January 2027</strong></td></tr>
+      <tr><td>Google</td><td>Complete PQC migration</td><td><strong>2029</strong></td></tr>
+      <tr><td>Federal HVAs and high-impact systems</td><td>PQC key establishment</td><td><strong>2030-12-31</strong></td></tr>
+      <tr><td>Federal HVAs and high-impact systems</td><td>PQC digital signatures</td><td><strong>2031-12-31</strong></td></tr>
+      <tr><td>CNSA 2.0 targets</td><td>Browsers and operating systems</td><td><strong>2033</strong></td></tr>
+      <tr><td>U.S. federal government</td><td>Elliptic-curve cryptography disallowed (hybrid exception)</td><td><strong>2035</strong> (NIST IR 8547)</td></tr>
+    </tbody>
+  </table>
+
+  <p>The table reads this way: most of the "urgency" is a modifier attached to <strong>dates that already existed</strong>. Only two are new — Cloudflare's 2027 and the developers' January 2027. The rest come from the June executive order, the 2024 standards and each institution's existing plan. Only NIST's promised "more aggressive deprecation timeline" has no number yet.</p>
+
+  <p>So the real question is not whether cryptography broke. It is <strong>who moves first, who moves later, and what becomes exposed in between</strong>. The federal government and the largest platforms arrive between 2027 and 2031. The rest of the world — hospital firmware, factory controllers, old bank terminals, millions of wallets — is not on that table. This is why the NSA advisory singled out firmware signatures and hardware roots of trust: once shipped, they are hard or impossible to update. Often the only fix is replacing the device.</p>
+
+  <h3>The verdict — what broke was an assumption, and what paid was what hadn't moved yet</h3>
+  <p>The most defensible sentence available: <strong>what changed technically was the guarantee attached to the destination; what the market priced was the asset that has not reached the destination.</strong> The long-term assumption behind the PQC standards narrowed, and the prescriptions were speed, higher security levels, hybrids and agility. There is no evidence anywhere that cryptography in use today was broken.</p>
+
+  <p>Three paths. A: <strong>the sentence overshot</strong> — no follow-up weakens the attack within weeks, NIST keeps its deprecation timeline in the late 2030s, bitcoin recovers above its realized price. B: <strong>the sentence was the minimum</strong> — the constants improve quickly, NIST moves the retirement date forward, other bodies raise default parameters. C: <strong>the briefing contained more</strong> — undisclosed findings surface in documents within months.</p>
+
+  <div class="box">
+    <div class="h">What would overturn the verdict</div>
+    <div class="l"><b>If A</b> — ① no follow-up paper lowers the cost of attacking ML-KEM or ML-DSA by January ② NIST's new deprecation timeline stays in the late 2030s ③ bitcoin stabilises above $52,800 (realized price)</div>
+    <div class="l"><b>If B</b> — ① a follow-up improves the constant factors Aaronson flagged ② NIST pulls the retirement date into the late 2020s ③ companies raise default parameters to ML-KEM-1024 and ML-DSA-87</div>
+    <div class="l"><b>If C</b> — ① the government publishes part of what it was briefed ② CIRG changes its assessment ③ another lab reports a similar or stronger result</div>
+  </div>
+
+  <p>No probabilities are given. This piece does not have the basis for them. One thing can be said plainly: <strong>the most informative document in this story is not the 54-word statement but the sentence nine developers wrote about what they do not know.</strong> "We are not aware of any concrete attacks, and have no non-public information, but feel the time to act is now." Between the government's "significant threat" and the market's −12%, the technology marked the boundary of its own knowledge and moved its schedule.</p>
+
+  <h3>Dates to watch</h3>
+  <p><strong>Any day</strong> — NIST's "revised and more aggressive deprecation timeline". The number decides the character of the story: late 2030s means A, late 2020s means B.</p>
+  <p><strong>End of January 2027</strong> — the nine developers' proposals: a post-quantum signature scheme, Script integration, at least one new output type. Drafts open the adoption argument; without adoption, the market's concern stays in the price.</p>
+  <p><strong>January–February</strong> — CIRG's second assessment and independent verification. The four papers are not peer reviewed; outside checks of the proofs are the fork between B and C.</p>
+  <p><strong>Q1 2027</strong> — Cloudflare's readiness to issue post-quantum (MTC) certificates. The first physical test of whether a Big Tech date holds.</p>
+  <p><strong>9 December</strong> — the FOMC. Not this piece's subject, but a second pressure on already fragile sentiment, and it should not drop out of any market reading.</p>
+
+  <div class="weak">
+    <b>Weak links — what could not be confirmed</b><br>
+    ① The content of the briefings given to government and companies is not public. Neither the tri-agency statement, the NSA advisory nor the corporate statement says what was found; Prince's "we were briefed" is an executive's remark, not a document. ② The scope of affected cryptography is stated only as "some cryptography currently in use". ③ Whether Meta actually signed is unconfirmed; the nine-name version appears only on Anthropic's page. ④ Bitcoin's intraday low on 3 December differs by source — Coinbase hourly $50,730, CoinMetrics $50,910.18, Reuters $50,861, CoinGecko hourly aggregate $51,289. This piece used the CoinMetrics figure. ⑤ Liquidation totals vary from $1.3 billion to $2.07 billion depending on the snapshot time and exchange coverage; the text uses the $1.86–2.0 billion figure from the CoinGlass and The Block tallies. ⑥ NIST's new deprecation timeline is announced but undated. ⑦ The report that four wallets dormant since around 2010 each moved 50 BTC is single-sourced (CoinDesk) and was not verified on chain here. ⑧ The four papers are not peer reviewed, and the machine-checked proofs in the repository were written by AI models. ⑨ Whether the January drafts appear, and whether they are adopted by soft fork, is unknown. ⑩ Korea's PQC schedule and the effect on Korean financial institutions were not assessed in this piece.
+  </div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — government and standards bodies</div>
+    <ol>
+      <li><span class="tier">Primary</span>ONCD, NSA and CISA, "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities", 2026-12-02 — <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">cisa.gov</a> / <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">nsa.gov</a></li>
+      <li><span class="tier">Primary</span>NSA, "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems" and CSA "Immediate Actions to Push Toward Post-Quantum" (PP-26-4956), 2026-12-02 — <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">nsa.gov</a></li>
+      <li><span class="tier">Primary</span>The White House, Executive Order 14412, 2026-06-22 — <a href="https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/">whitehouse.gov</a> / 91 FR 38483 — <a href="https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks">federalregister.gov</a></li>
+      <li><span class="tier">Primary</span>NIST, "NIST Statement on Implications of Recent Research on Cryptographic Security", 2026-12-03 — <a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">nist.gov</a></li>
+      <li><span class="tier">Primary</span>NIST, "NIST Releases First 3 Finalized Post-Quantum Encryption Standards" (FIPS 203/204/205), 2024-08-13 — <a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">nist.gov</a></li>
+    </ol>
+    <div class="grp">Primary — research, companies, standards</div>
+    <ol>
+      <li><span class="tier">Primary</span>Anthropic, four lattice papers and announcement, 2026-11-30 — <a href="https://github.com/anthropics/formal-math/tree/main/lattices">github.com/anthropics/formal-math</a> / <a href="https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">paper 1 (PDF)</a></li>
+      <li><span class="tier">Primary</span>Cryptography Incident Review Group, "Initial Assessment of Anthropic's Findings on Lattice Cryptography", 2026-11-30 — <a href="https://cirg.org/statements/1/">cirg.org</a></li>
+      <li><span class="tier">Primary</span>Scott Aaronson, "Now It Can Be Told", Shtetl-Optimized, 2026-11-30 — <a href="https://scottaaronson.blog/?p=10405">scottaaronson.blog</a></li>
+      <li><span class="tier">Primary</span>Corporate joint statement — Anthropic (nine names) <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">anthropic.com</a> / OpenAI (eight) <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">openai.com</a> / Google (eight) <a href="https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/">blog.google</a>, 2026-12-02~03</li>
+      <li><span class="tier">Primary</span>Cloudflare, "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027", 2026-12-03 — <a href="https://blog.cloudflare.com/project-quantum-leap/">blog.cloudflare.com</a></li>
+      <li><span class="tier">Primary</span>BIP-340 "Schnorr Signatures for secp256k1" — <a href="https://bips.dev/340/">bips.dev/340</a> / BIP-360 "Pay-to-Merkle-Root (P2MR)" — <a href="https://bips.dev/360/">bips.dev/360</a></li>
+    </ol>
+    <div class="grp">Secondary — reporting and market data</div>
+    <ol>
+      <li><span class="tier">Secondary</span>CNBC, "Bitcoin drops 12% as quantum security worries grow", 2026-12-03 — <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">cnbc.com</a></li>
+      <li><span class="tier">Secondary</span>Reuters, "Crypto market value plunges below $2 trillion after big tech encryption warning", 2026-12-03 — <a href="https://www.livemint.com/market/cryptomarket-value-plunges-below-2-trillion-after-big-tech-encryption-warning-11796325827068.html">livemint.com (Reuters)</a></li>
+      <li><span class="tier">Secondary</span>CoinDesk live blog, "Bitcoin Nosedives Below $53,000 as Quantum Fears Grip Crypto", 2026-12-03 — <a href="https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto">coindesk.com</a></li>
+      <li><span class="tier">Secondary</span>CoinDesk, "Bitcoin slid on a cryptography warning that never said which systems were at risk", 2026-12-03 — <a href="https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk">coindesk.com</a></li>
+      <li><span class="tier">Secondary</span>The Block, "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion", 2026-12-03 — <a href="https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627">theblock.co</a></li>
+      <li><span class="tier">Secondary</span>CyberScoop, "NSA urges faster move to quantum-resistant encryption" (the CNSA 2.0 gate of 1 January 2027), 2026-12-02 — <a href="https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/">cyberscoop.com</a></li>
+      <li><span class="tier">Secondary</span>InsideBitcoins, "Bitcoin touches realized price for first time since 2023" (realized-price touch, ETF inflow, rate-futures odds), 2026-12-04 — <a href="https://insidebitcoins.com/news/bitcoin-realized-price-nsa-quantum-warning">insidebitcoins.com</a></li>
+      <li><span class="tier">Secondary</span>Decrypt, "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now" (CIRG's 21 members), 2026-12-03 — <a href="https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now">decrypt.co</a></li>
+      <li><span class="tier">Secondary</span>news.bitcoin.com, "9 Bitcoin Developers Make Joint Statement Prioritizing Quantum Defense", 2026-12-03 — <a href="https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/">news.bitcoin.com</a></li>
+      <li><span class="tier">Secondary</span>Al Jazeera, "Tech giants urge shift to post-quantum encryption after US gov't warning", 2026-12-03 — <a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning">aljazeera.com</a></li>
+      <li><span class="tier">Secondary</span>Nature, "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now", 2026-12-01 — <a href="https://www.nature.com/articles/d41586-026-03913-3">nature.com</a></li>
+      <li><span class="tier">Secondary</span>CoinGecko and Coinbase Exchange market data, retrieved 2026-12-02~04 — <a href="https://www.coingecko.com">coingecko.com</a> · <a href="https://api.exchange.coinbase.com/products/BTC-USD/candles">Coinbase API</a></li>
+    </ol>
+    <div class="grp">Treated as single-source or estimate</div>
+    <ol>
+      <li><span class="tier">Single-source</span>CIRG's 21 members come from Decrypt; CIRG's own statement says only "several of us".</li>
+      <li><span class="tier">Single-source</span>The realized-price touch, the $190 million ETF inflow and the 91.8% probability of a December rate rise are single-sourced to InsideBitcoins.</li>
+      <li><span class="tier">Single-source</span>The movement of four wallets dormant since around 2010 is single-sourced to CoinDesk and was not verified on chain.</li>
+      <li><span class="tier">Single-source</span>Quotes from Micciancio, Whitehouse, Klippsten and Nick each come from one outlet.</li>
+      <li><span class="tier">Single-source</span>Liquidation totals, the largest single liquidation and venue-level lows differ between trackers; the text gives the range and the source.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This article is for information and analysis, based on public primary documents and reporting. It does not recommend buying or selling any security or asset, nor offer a target price or timing. Figures are as of 10:00 KST on 4 December 2026; Anthropic's four papers are not peer reviewed and NIST's new deprecation timeline has not been published. The content of government and corporate briefings, and the scope of affected cryptosystems, remain undisclosed. Bitcoin's intraday low and liquidation totals differ by tracker, and sources are given alongside each figure. The A/B/C paths are the editor's judgement, not probability calculations. Reported figures are attributed; values not confirmed by authorities may differ from fact. Final responsibility for any investment decision rests with the reader.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads the change first</div>
+  </div>
+
+</article>
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past issues</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-03" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

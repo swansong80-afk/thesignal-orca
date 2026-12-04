@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#12355C; --accent:#2A5CA8;
+    --box:#f3f7fc; --boxline:#cfdff0;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .status{background:var(--cap); color:#fff; padding:12px 20px; border-radius:6px; font-size:13px; margin-bottom:20px; letter-spacing:.02em;}
+  .status b{color:#ffd7d2;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .masthead .tag{color:var(--l3); font-family:-apple-system,sans-serif; letter-spacing:0; font-size:.8rem; margin-left:10px;}
+
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.8rem; font-weight:500; color:var(--muted); letter-spacing:.01em;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 기술 #2A5CA8 */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://thesignal-orca.pages.dev/daily-03">
+<link rel="alternate" hreflang="ko" href="https://thesignal-orca.pages.dev/daily-03">
+<link rel="alternate" hreflang="en" href="https://thesignal-orca.pages.dev/daily-03-en">
+<link rel="alternate" hreflang="x-default" href="https://thesignal-orca.pages.dev/daily-03">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장">
+<meta property="og:description" content="백악관·정보·사이버 3기관은 '즉각적이고 광범위한 위협은 아니다'라고 썼고, 같은 성명에서 행정명령 14412를 앞당겼다. 8개사가 서명한 문장은 54단어였다. 12월 3일 비트코인은 $50,910까지 밀렸고, 청산의 거의 전부가 롱이었다.">
+<meta property="og:url" content="https://thesignal-orca.pages.dev/daily-03">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a class="on" href="/daily-03">KO</a><span>|</span><a href="/daily-03-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">기술<span class="en">Technology</span></div>
+  <div class="meta">
+    <b>발행</b> · Daily No.03 · 2026년 12월 4일<br>
+    <b>도메인</b> · 기술 × AI × 자본<br>
+    <b>신선도</b> · 2026년 12월 4일 10시(한국시간)까지. 12월 2일 3기관 공동성명·NSA 권고, 12월 3일 NIST 성명·클라우드플레어 발표·비트코인 개발자 성명, 12월 4일 10시 시세. Anthropic 논문 4편은 동료평가 전
+  </div>
+
+  <h1>그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장</h1>
+  <h2 class="sub">SI 프런티어 모델이 격자 문제의 수학을 밀었다. 정부는 '즉각적이고 광범위한 위협은 아니다'라고 먼저 썼고, 같은 성명에서 EO 14412를 앞당겼다. 그날 비트코인은 $50,910까지 밀렸고, 청산의 거의 전부가 롱이었다. 같은 밤 비트코인 개발자 9명은 1월까지 초안을 내겠다고 했다 — 시장이 읽은 문서와 기술이 받은 문서는 달랐다</h2>
+
+  <p class="lead">12월 3일(미 동부), 비트코인은 장중 <strong>$50,910.18</strong>까지 밀렸다. 2024년 8월 이후 가장 낮은 값이고, 하루 낙폭은 12%였다. 전 세계 암호화폐 시가총액은 $2조 아래로 내려갔고(2024년 9월 이후 처음), 24시간 청산은 집계에 따라 $18억6,000만에서 $20억 사이 — 그 거의 전부가 <strong>오를 것으로 걸었던 롱</strong>이었다. 같은 날 사이버보안·양자 관련 주식은 개장 전 6~10% 올랐다. 같은 사건이 한쪽에서는 손실이고, 다른 쪽에서는 매출이었다.</p>
+
+  <p>그 사건의 원문은 <strong>54단어</strong>다. 두 문장, 한 문단. 날짜도, 의무도, 기술적 주장도, 어느 시스템이 위험하다는 말도 없다.</p>
+
+  <blockquote>
+    <p>"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."</p>
+    <span class="src">기업 공동성명 전문, 2026-12-02</span>
+  </blockquote>
+
+  <p>이 54단어 안에 '양자컴퓨터'는 없다. 'RSA'(큰 수의 소인수분해 어려움에 기대는 옛 공개키 암호)도 'ECC'(타원곡선암호)도 '비트코인'도 없다. 있는 것은 NIST(미 국립표준기술연구소)의 <strong>PQC</strong>(양자내성암호, post-quantum cryptography — 양자컴퓨터로도 풀기 어렵게 설계한 새 공개키 암호) 표준으로 "가능한 한 빨리" 옮기라는 요청과, 그 요청을 미 정부가 했다는 사실이다. 서명자는 8개사다. 그런데 같은 문장을 올린 회사 한 곳의 페이지에는 <strong>9개사</strong>가 적혀 있다. 그 하루에 무슨 일이 있었고, 시장은 무엇을 읽었고, 기술은 무엇을 받았는가.</p>
+
+  <h3>정부가 실제로 쓴 문장</h3>
+  <p>12월 2일, 미국의 세 기관이 같은 제목의 공동성명을 냈다. <strong>ONCD</strong>(국가사이버국장실, Office of the National Cyber Director — 백악관 직속), <strong>NSA</strong>(국가안보국, National Security Agency — 신호정보와 암호를 담당하는 기관), <strong>CISA</strong>(사이버보안·인프라보안국, Cybersecurity and Infrastructure Security Agency — 국토안보부 산하)다. 제목은 「최근의 암호·사이버보안 역량 진전에 관한 공동성명」.</p>
+
+  <p>문서의 첫 사실 문단은 '양자컴퓨터'가 아니라 <strong>SI</strong>(초지능, Super Intelligence — 이 문서가 AI 대신 쓰는 표기)로 시작한다. "미국 기업들이 개발한 최신 세대의 SI 모델, 이른바 '프런티어' 모델은 수학 분야에서 가장 복잡하고 지금까지 풀리지 않았던 문제 일부를 해결하는 능력을 보여주었다." 그리고 그 능력이 "통신과 디지털 인프라를 지키는 암호 체계에 실질적 함의를 갖는다"고 썼다.</p>
+
+  <p>바로 다음 문단이 이 글에서 가장 중요한 문장이다. 정부는 이렇게 적었다. <strong>"최근의 SI 진전은 그 암호에 즉각적이고 광범위한 위협을 제시하지는 않는다."</strong> 그러면서 같은 호흡으로 "산업과 정부가 함께 신속히 디지털 인프라와 사이버보안 역량을 업그레이드하는 것이 의무"라고 덧붙였다. 위협의 크기를 낮게 평가하는 문장과, 서두르라는 문장이 같은 문단에 있다.</p>
+
+  <p>서두르라는 근거로 제시된 것은 새 표준도, 새 기술도 아니다. <strong>6월의 행정명령</strong>이다. "6월에 트럼프 대통령은 <strong>EO 14412</strong>('첨단 암호 공격으로부터 국가를 지키는 것에 관하여')에 서명해 양자내성암호 준비 태세로의 전환을 가속했다. SI 역량이 진전되면서 행정부는 이 노력을 더 가속했다." 즉 이 성명이 실제로 발표한 것은 <em>새로운 사실</em>이 아니라 <em>이미 있던 일정의 가속</em>이다.</p>
+
+  <p>그 일정은 6월에 이미 숫자로 못 박혀 있었다. EO 14412는 2026년 6월 22일 서명돼 6월 25일 연방관보(91 FR 38483)에 실렸다. 핵심은 두 개의 날짜다. 연방 정부의 <strong>고가치자산과 고영향 시스템</strong>은 <strong>2030년 12월 31일</strong>까지 키 설정을, <strong>2031년 12월 31일</strong>까지 전자서명을 PQC로 옮겨야 한다. NIST 내부 파일럿은 2027년 말까지, 연방 조달 규정(FAR) 개정 제안은 180일 안에 나와야 한다.</p>
+
+  <p>같은 날 NSA는 한 겹 더 센 문서를 냈다. 국가안보시스템(NSS) 운영자·공급자를 향해 "즉시 양자내성암호 전환을 가속하라"고 했다. 그 문장에는 이유가 붙어 있다. "프런티어 SI 기업들이 최근의 발견을 미국 정부에 책임 있게 공개했다. 이 위협은 양자컴퓨팅에 대한 기존 우려와 함께, 민감 정보를 지키는 암호 체계에 <strong>중대한 위협</strong>을 제시한다." 그리고 <strong>HNDL</strong>(선수집 후해독, harvest now, decrypt later — 지금 암호문을 긁어모아 두었다가 나중에 풀겠다는 전략)을 명시했다. "적들은 이미 역량이 확보되면 해독할 목적으로 암호화된 정보를 수집하고 있다."</p>
+
+  <p>여기서 어조의 차이를 정확히 봐야 한다. 3기관 공동성명은 <strong>'즉각적이고 광범위한 위협은 아니다'</strong>라고 썼고, NSA 권고는 <strong>'중대한 위협'</strong>이라고 썼다. 둘 다 사실이고, 둘 다 같은 날 나왔다. 대상이 다르기 때문이다. 공동성명은 사회 전체를 향하고, NSA 권고는 국가안보시스템과 그 조달을 향한다. 2027년 1월 1일부터 국가안보 분야 신규 조달에는 CNSA 2.0(국가안보용 암호 스위트 2.0)이 요구된다. 권고는 그 문턱 30일 전에 나왔다.</p>
+
+  <p>다음 날 NIST가 세 번째 문장을 냈다. "NIST는 Anthropic이 보고한 최근 연구 결과를 평가했고, 우리의 양자내성암호 표준의 안전성에 여전히 확신을 갖는다." 그러면서 두 가지를 요구했다. 고위험·핵심 시스템부터 전환을 "공격적으로 가속"할 것, 그리고 "양자취약 암호가 얼마나 오래 충분할지에 대한 전망을 재평가"할 것. 마지막 문장이 다음 분기의 실제 뉴스다. <strong>"NIST는 머지않아 PQC 배치를 강조하는, 수정되고 더 공격적인 폐기 일정을 발표할 것이다."</strong> 아직 나오지 않았다.</p>
+
+  <div class="box">
+    <div class="h">이 글에 나오는 약어</div>
+    <div class="l"><b>ONCD</b> 국가사이버국장실(백악관 직속) · <b>NSA</b> 국가안보국 · <b>CISA</b> 사이버보안·인프라보안국(국토안보부 산하)</div>
+    <div class="l"><b>SI</b> 초지능(Super Intelligence) — 정부 문서가 AI 대신 쓰는 표기 · <b>NIST</b> 미 국립표준기술연구소</div>
+    <div class="l"><b>PQC</b> 양자내성암호 · <b>ML-KEM</b> 격자 기반 키 설정 표준(FIPS 203) · <b>ML-DSA</b> 격자 기반 전자서명 표준(FIPS 204) · <b>SLH-DSA</b> 해시 기반 서명(FIPS 205)</div>
+    <div class="l"><b>RSA</b> 큰 수의 소인수분해 어려움에 기대는 옛 공개키 암호 · <b>ECC</b> 타원곡선암호 · <b>CNSA 2.0</b> 국가안보용 암호 스위트 2.0</div>
+    <div class="l"><b>EO 14412</b> 2026년 6월 22일 서명된 '첨단 암호 공격으로부터 국가를 지키는 것에 관한' 행정명령 · <b>HNDL</b> 선수집 후해독</div>
+  </div>
+
+  <h3>무엇이 발견되었는가 — 11월 30일의 네 편</h3>
+  <p>정부가 '발견'이라고 부른 것의 실체는 사흘 전에 이미 공개돼 있었다. 11월 30일, Anthropic은 격자 암호에 관한 이론 논문 4편을 냈다. 회사가 직접 밝힌 요지는 이렇다. "이 결과들은 오늘의 보안 시스템에 실질적이고 현실적인 결과를 갖지 않는다." 주된 결과는 "ML-KEM과 ML-DSA 두 '양자내성' 표준 뒤에 있는 수학 문제 일부를 양자컴퓨터에서 기존에 알려진 방법보다 점근적으로 더 빠르게 푸는 알고리즘"이지만, "그것도 매우 큰 키 크기에서만"이고, "실제 크기에서는 기존 방법보다 여전히 극적으로 느리다". 회사는 "실제 위협으로 확장될 수 있는지 시험했고, 그럴 수 없었다"고 썼다.</p>
+
+  <p>그런데 같은 발표문에 한 문장이 더 있다. <strong>"이 결과들은, 두 표준이 의존하는 구조 격자(structured lattices)에 대한 우리의 장기적 확신을 낮춘다."</strong> 동시에 "오늘 함께 내는 나머지 세 편의 논문은 비구조 격자(unstructured lattices)에 대한 우리의 전반적 확신을 높인다"고도 썼다. 한쪽의 보증을 깎고, 다른 쪽의 보증을 올린 것이다.</p>
+
+  <p>격자가 무엇인지부터 짧게 짚자. 격자(lattice)는 규칙적으로 늘어선 점들의 격자판이다. 암호에서는 수백 차원의 격자 위에서 "가장 가까운 점을 찾는 문제"나 "가장 짧은 벡터를 찾는 문제"를 쓴다. 차원이 커지면 이 문제는 급격히 어려워지고, 양자컴퓨터도 이 어려움에는 크게 유리하지 않다고 믿겨 왔다. 그래서 NIST는 2022년 표준을 고를 때 <strong>구조가 있는</strong> 격자 — 링(ring)과 모듈(module)이라는 대칭 구조를 얹어 키를 작게 만든 격자 — 를 택했다. 대칭 구조는 계산을 빠르게 하고 키를 작게 한다. 대신 그 구조 자체가 공격의 실마리가 될 수 있다.</p>
+
+  <p>Anthropic의 알고리즘은 바로 그 실마리를 잡았다. 논문 초록은 이렇게 쓴다. "우리는 여러 격자 문제에 준다항 시간(quasi-polynomial time) 양자 알고리즘을 제시한다. … 2의 거듭제곱인 원분환(cyclotomic ring) 위에서 다항로그 랭크의 모듈 격자에 대해, 우리는 SVP(최단벡터 문제)·SIVP(최단독립벡터 문제)·CVP(최근접벡터 문제)를 차원에 선형인 인수 안에서 근사한다. … 이 알고리즘들은 <strong>'은하급'(galactic)</strong>이다. 실행 시간의 한계가 점근적이고, ML-KEM과 ML-DSA의 파라미터 집합에서는 실용적이지 않다."</p>
+
+  <p>'은하급'은 암호학의 농담 같은 용어다. 입력이 우주적 크기로 커지면 빨라지지만, 실제 크기에서는 우주의 나이보다 오래 걸린다는 뜻이다. 문제는 그 농담이 얼마나 오래 유효하냐다.</p>
+
+  <p>외부 평가도 같은 방향이었다. Anthropic이 11월 16일 초안을 공유한 암호학자들이 만든 <strong>CIRG</strong>(Cryptography Incident Review Group, 암호 사고 검토 그룹)는 11월 30일 초기 평가를 냈다. 요지 셋. 첫째, NIST 표준에 대한 공격 비용은 "기존의 최선 공격보다 훨씬 많은 연산"을 요구하고 "그 규모는 은하급"이다. 각주로 규모를 이렇게 못 박았다. <strong>"예컨대 2^1000번의 양자 연산조차, 공격자에게 유리한 가정에서도 가장 작은 파라미터(ML-KEM-512, ML-DSA-44)의 비용에 훨씬 못 미친다."</strong> 둘째, "Anthropic은 두 종류 어느 쪽에 대해서도 고전(비양자) 공격의 개선을 찾지 못했고, 비구조 격자에 대한 양자 공격에서도 찾지 못했다"고 밝혔다. 셋째, "의미는 점근적"이며, "공격이 가까운 미래에 개선될 것으로 기대하는 것이 합리적"이다.</p>
+
+  <p>스콧 애런슨(텍사스대 오스틴, 양자컴퓨팅 이론)은 11월 30일 자신의 블로그에 기술적 단서를 하나 더 남겼다. 이 공격의 실행 시간은 구조 차원 n에 대해 n^O(log n)이지만, 격자 <strong>랭크 r</strong>에 대해서는 지수적이다. 즉 랭크가 커지면 공격이 급격히 무거워진다. 그런데 ML-KEM-512는 랭크가 2에 불과하다. 애런슨은 이렇게 썼다. "나는 보안이 오직 상수 인자에만 기대는 암호 체계에 깊은 불편을 느낀다. 천문학적 상수는 천문학적으로 개선될 수 있고, 자주 개선됐다."</p>
+
+  <p>정리하면 이렇다. 11월 30일에 바뀐 것은 <strong>표준이 깨졌다는 사실이 아니라, 표준이 기대는 가정의 여유가 줄었다는 평가</strong>다. 그리고 그 평가를 낸 주체가 정부가 아니라, 정부가 신뢰하는 회사와 그 회사가 부른 외부 암호학자들이었다. CIRG의 권고는 명확했다. 전환을 계속하라. 각 응용이 감당할 수 있는 <strong>가장 높은 보안 수준</strong>을 골라라. 서로 다른 수학에 기대는 <strong>하이브리드</strong>를 써라. 문제가 생기면 빠르게 갈아탈 수 있는 <strong>민첩한</strong> 시스템을 설계하라. NIST에는 더 다양한 설계의 표준을 서둘러 달라고 요구했다.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:52%">11월 30일에 바뀐 것 / 바뀌지 않은 것</th><th>상태</th></tr></thead>
+    <tbody>
+      <tr><td>오늘 쓰이는 암호가 깨졌다</td><td><strong>아니다.</strong> 공격은 양자컴퓨터를 전제하고, 실제 키 크기에서는 기존 공격보다 느리다</td></tr>
+      <tr><td>고전 컴퓨터로 새 공격이 나왔다</td><td><strong>아니다.</strong> CIRG: 고전 공격 개선 없음</td></tr>
+      <tr><td>ML-KEM·ML-DSA가 무의미해졌다</td><td><strong>아니다.</strong> NIST "표준의 안전성에 여전히 확신"</td></tr>
+      <tr><td>구조 격자의 장기 보증이 깎였다</td><td><strong>그렇다.</strong> Anthropic이 직접 표기</td></tr>
+      <tr><td>비구조 격자의 보증은 올라갔다</td><td><strong>그렇다.</strong> 나머지 세 편의 결론</td></tr>
+      <tr><td>전환 일정이 앞당겨졌다</td><td><strong>그렇다.</strong> Cloudflare 2027, Google 2029, NIST 폐기 일정 재검토</td></tr>
+    </tbody>
+  </table>
+
+  <h3>명단이 8개사와 9개사 사이에서 갈렸다</h3>
+  <p>기업 공동성명은 이틀 뒤에 나왔다. 문장은 54단어, 서명자는 8개사 — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle. 그런데 이 문장을 자기 사이트에 올린 회사들의 명단이 서로 다르다. <strong>Anthropic의 게시본에는 Meta가 들어 있어 9개사</strong>이고, <strong>OpenAI와 Google의 게시본에는 Meta가 없어 8개사</strong>다. 로이터·CNA·유로뉴스·AA·알자지라·더블록은 모두 8개사로 셌다.</p>
+
+  <p>이 차이가 대단한 사건은 아니다. 그러나 이 글의 주제와 정확히 같은 종류의 사실이다. <strong>가장 많이 인용된 문장의 서명자 목록조차 게시한 회사에 따라 한 명씩 다르다.</strong> Meta가 실제로 서명했는지는 확인되지 않는다. 확인되지 않는 것은 확인되지 않는다고 남긴다.</p>
+
+  <p>Meta를 빼고 보면, 남은 8개사는 인터넷의 배관을 쥔 회사들이다. 클라우드(Amazon, Microsoft, Google, Oracle), 운영체제와 단말(Apple, Google), 네트워크(Cloudflare), 그리고 모델(Anthropic, OpenAI). 이 조합이 서명한 문장은 그래서 법적 효력이 아니라 <strong>운영상의 신호</strong>다. 이들이 실제로 무엇을 할 것인가는 다른 문서에 있었다.</p>
+
+  <p>Cloudflare는 다음 날 아침 블로그로 답했다. "올해 초 우리는 2029년까지 완전 양자내성으로 가겠다고 발표했다. 우리는 그 계획을 <strong>2027년</strong>으로 앞당긴다." 이유는 두 개다. "2016년에 양자내성암호로 업그레이드를 시작했을 때 이유는 양자컴퓨터였다. <strong>AI가 가속한 연구가 두 번째 이유를 주었고, 더 빨리 움직일 이유를 주었다.</strong>" 그리고 한 문장이 정확하다. "우리에게 그것은 <strong>RSA나 타원곡선암호</strong>에 의존하는 모든 시스템을 양자내성암호로 옮기는 것을 뜻한다." 깨졌다고 쓰지 않았고, 교체한다고 썼다. 현재 Cloudflare로 오는 브라우저 연결의 73%가 이미 양자내성 암호화라는 것도 함께 밝혔다.</p>
+
+  <p>Google은 이미 2029년 일정을 갖고 있었다. 이번 글에서 "2015년부터 이 전환을 주창해 왔고, 일정을 2029년으로 앞당겼다"고 다시 확인했다. 두 회사의 날짜는 정부의 2030·2031년보다 이르다. 서명한 8개사 가운데 자기 날짜를 이 글에서 확인한 것은 이 둘이다.</p>
+
+  <h3>시장이 읽은 문장, 기술이 받은 문장</h3>
+  <p>12월 3일의 하락은 정부 성명이 아니라 <strong>해석</strong>이 상당 부분 만들었다. 코인데스크는 그날 낮 이렇게 제목을 뽑았다. "비트코인은 <em>어느 시스템이 위험한지 말하지 않은</em> 암호 경고에 밀렸다." 정확한 요약이다. 3기관 성명은 어느 암호가 영향을 받았는지 쓰지 않았다. NSA 권고도 쓰지 않았다. 기업 성명은 더 짧다.</p>
+
+  <p>시장은 그 공백을 두 가지로 채웠다. 첫째, '암호가 깨졌다'. 둘째, '비트코인이 위험하다'. 그런데 이 사건의 구조를 보면 두 해석 모두 어긋난다.</p>
+
+  <p>비트코인은 <strong>ECDSA</strong>(타원곡선 전자서명)와 슈노르 서명을 secp256k1이라는 타원곡선 위에서 쓴다. 그 서명은 64바이트(슈노르) 또는 최대 72바이트(ECDSA)다. Anthropic이 공격한 것은 <strong>ML-KEM과 ML-DSA</strong>, 즉 양자컴퓨터를 대비해 새로 만든 격자 기반 표준이다. 비트코인은 그 표준을 쓰지 않는다. 아직.</p>
+
+  <blockquote>
+    <p>그날 팔린 자산은 공격 대상이 아니었다. 공격은 비트코인이 쓰는 암호(타원곡선)가 아니라, <strong>비트코인이 아직 쓰지 않는 암호(격자 기반 PQC 표준)</strong>를 향했다.</p>
+  </blockquote>
+
+  <p>물론 겹치는 부분이 있다. 타원곡선은 큰 양자컴퓨터 앞에서 오래전부터 취약하다고 알려져 있다(1994년 쇼어 알고리즘). 비트코인이 위험한 이유는 새 논문이 아니라 그 오래된 사실이고, 그 위험은 양자컴퓨터가 실제로 커질 때 온다. HNDL도 그래서 존재한다. NSA가 "적들이 이미 수집하고 있다"고 쓴 것은 이 오래된 위협에 대한 문장이다. 다만 그날 공개된 어떤 자료도 비트코인의 서명이 뚫렸다는 증거를 담고 있지 않다.</p>
+
+  <p>숫자가 그 하루의 성격을 말해준다. 청산 $18억6,000만~$20억 중 90% 안팎이 롱이었다. 즉 <strong>하락에 베팅한 사람이 아니라 상승에 베팅한 사람이 먼저 터졌다</strong>. 더블록 집계로 청산된 트레이더는 24만7,000명이 넘고, 최대 단일 청산은 하이퍼리퀴드의 비트코인 롱 $4,210만이었다. 알트코인은 낙폭이 작았다. 이더리움은 집계 시점에 따라 −3~11%, 솔라나는 −8~13%로 비트코인보다 방어적이었다. 코인데스크는 그 이유로 "양자내성 전환에서 더 앞서 있다고 여겨지기 때문"이라는 시장의 해석을 전했다. 근거가 확인된 명제는 아니지만, 시장이 <em>무엇을 기준으로</em> 종목을 갈랐는지는 보여준다.</p>
+
+  <p>온체인 지표도 한 줄을 더한다. 비트코인은 이날 <strong>실현가격</strong>(realized price, 모든 유통 물량이 마지막으로 이동한 가격의 가중평균 — 시장 전체의 평균 매입가에 가까운 값) $52,800~$52,900을 터치했다. 2023년 3월 이후 처음이다. 평균 매입가를 지나 내려간 가격은 심리적 손절선 역할을 한다. 하루 전인 12월 2일, 미국 현물 비트코인 ETF에는 $1억9,000만이 순유입돼 10거래일 연속 유출이 끝났다. 유입과 급락이 하루 간격으로 갈린 것이다.</p>
+
+  <p>반대편에서는 다른 계산이 돌았다. 사이버보안·양자 관련 주식(CrowdStrike, Palo Alto Networks, IBM, IonQ)은 개장 전 6~10% 올랐다. 같은 사건을 두 시장이 정반대로 값 매긴 것이 아니라, <strong>한 시장은 위협을 팔고 다른 시장은 대비를 샀다</strong>고 읽는 편이 정확하다.</p>
+
+  <p>현장의 언어도 갈렸다. 코인셰어즈 리서치 헤드 제임스 버터필은 "오늘의 매도는 NSA의 양자내성 업그레이드 촉구 이후 암호 보안에 대한 공포가 상당 부분을 차지한다"면서도 "비트코인을 훼손하는 시연된 공격은 없고, 암호 보안이 갑자기 실패했다는 증거도 없다"고 말했다. QCP의 제이크 킨드레데는 "이 암호가 깨졌다는 공개 증거는 없다"고 했다. UCSD의 다니엘레 미치안치오는 더 근본적인 곳을 짚었다. "어떤 비공개 브리핑이 오늘의 성명을 촉발했는지 모르는 채로는, 그 뒤에 무엇이 있는지 정확히 말하기 어렵다." 영국 NCSC의 CTO 올리 화이트하우스는 "기관들에 대한 우리의 조언은 변함없다"고 했다.</p>
+
+  <p>가장 세게 밀어붙인 것은 Cloudflare의 CEO 매튜 프린스였다. "무시하지 마라. 과소평가하지 마라. 그래, 우리는 뭔가를 브리핑받았다. 그래, 큰일이다. 아니, 아직 모든 세부를 말할 수 없다. 그러나 암호화된 시스템을 양자내성 — 어쩌면 '포스트 AI'라고 부르는 게 더 맞을 — 표준으로 옮기는 것은 긴급하다." 반대편에서는 스완 비트코인의 CEO 코리 클립스텐이 그 발언을 "공포 기반 마케팅"이라고 불렀고, 슈노르 서명 표준의 공저자 조나스 닉은 "증거는 매우 얇다"고 썼다. 닉은 같은 글에서 NSA의 문장을 그대로 인용했다 — "즉각적이고 광범위한 위협은 아니며", 역량이 "확보되면" 해독한다고 말한다고.</p>
+
+  <p>이 대립에서 확인 가능한 사실은 하나다. <strong>브리핑의 내용은 공개되지 않았다.</strong> 프린스가 브리핑을 받았다는 것은 경영진의 발언이고, 문서가 아니다. 정부가 무엇을 보고 '중대한 위협'이라고 썼는지는 어디에도 적혀 있지 않다. 그 공백이 이 사건의 가장 큰 미지수다.</p>
+
+  <h3>같은 밤, 9명의 개발자</h3>
+  <p>12월 3일 저녁(미 동부), 비트코인 개발자 9명이 공동성명을 냈다. Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille, Tim Ruffing. 이들은 개인 자격으로 서명했고, 어떤 단체나 프로젝트를 대표하지 않는다고 밝혔다.</p>
+
+  <p>문장은 이렇다. <strong>"우리는 비트코인에서 양자내성 서명의 가용성을 우리의 최우선 과제로 삼는다."</strong> "우리는 타원곡선암호에만 의존하지 않고 비트코인에서 안전하게 거래하기 위한 제안 묶음을 <strong>2027년 1월 말까지</strong> 초안으로 낼 계획이다. 여기에는 양자내성 서명 방식, 비트코인 스크립트로의 통합, 그리고 최소 하나의 새 출력 유형이 포함된다." 그리고 정부 성명과의 관계를 스스로 밝혔다. "미국 정부가 12월 2일 언급한 발견들을 포함한 최근 사건들은 이 작업의 우선순위를 높이고 일정을 앞당긴다. 우리는 구체적 공격을 알지 못하고, 비공개 정보도 없다. 그러나 지금 행동할 때라고 느낀다."</p>
+
+  <p>발표 직후 비트코인은 저점에서 약 $2,000 반등해 $53,450을 기록했다. 이날 비트코인이 실제로 받은 기술 문서는 정부 성명이 아니라 이 9명의 문장이었다.</p>
+
+  <p>기술적 배경은 이렇다. 비트코인의 취약점은 '공개키가 드러난 상태'에서 생긴다. 큰 양자컴퓨터는 공개키에서 개인키를 역산할 수 있고(쇼어 알고리즘), 그러면 서명 없이도 코인을 옮길 수 있다. 문제는 모든 출력이 똑같이 취약하지 않다는 점이다. BIP-360(P2MR, Pay-to-Merkle-Root) 초안이 정리한 표에 따르면, <strong>P2PK 출력(초기 채굴자·사토시 시대 코인), 재사용된 주소, 탭루트(bc1p) 출력</strong>은 공개키가 체인에 그대로 노출되어 장기 노출 공격에 취약하다. 반면 P2PKH·P2WPKH 같은 흔한 주소는 스크립트가 공개키를 드러내는 순간에만 취약해진다. 그래서 개발자들이 1월까지 내겠다는 제안에는 새 출력 유형이 포함된다.</p>
+
+  <p>비용도 있다. 크기를 보면 이 교체가 왜 몇 달이 아니라 몇 년인지 이해된다.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:34%">항목</th><th>공개키</th><th>서명/암호문</th><th>표준</th></tr></thead>
+    <tbody>
+      <tr><td>슈노르(비트코인 현재)</td><td>32 B</td><td><strong>64 B</strong></td><td>BIP-340</td></tr>
+      <tr><td>ECDSA P-256(고전)</td><td>64 B</td><td>64 B</td><td>—</td></tr>
+      <tr><td>ML-DSA-65(양자내성 서명)</td><td>1,952 B</td><td><strong>3,309 B</strong></td><td>FIPS 204</td></tr>
+      <tr><td>ML-KEM-768(양자내성 키 설정)</td><td>1,184 B</td><td>1,088 B</td><td>FIPS 203</td></tr>
+      <tr><td>SLH-DSA-128s(해시 기반)</td><td>32 B</td><td>7,856 B</td><td>FIPS 205</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">ML-DSA-65 서명은 슈노르 서명의 약 52배, 공개키는 61배다. 블록 공간이 한정된 체인에서 이 차이는 수수료와 처리량으로 바로 환산된다. 해시 기반 SLH-DSA는 키는 작지만 서명이 7,856바이트다.</p>
+
+  <p>그래서 비트코인의 양자 대비는 두 갈래로 진행 중이다. 하나는 <strong>지금 당장의 노출을 줄이는 것</strong>(P2MR 같은 출력 유형), 다른 하나는 <strong>서명 자체를 바꾸는 것</strong>(양자내성 서명 도입)이다. 9명이 1월까지 내겠다는 것은 후자의 초안이고, 채택은 별개다. 비트코인에는 위원회가 없고, 제안은 공개 검토와 채택 절차를 거쳐야 한다. 그들은 활성화 날짜도, 알고리즘도 정하지 않았다.</p>
+
+  <h3>네 개의 달력</h3>
+  <p>이 사건을 '공포'로만 읽으면 놓치는 것이 있다. 정부와 회사들이 실제로 바꾼 것은 문장이 아니라 <strong>날짜</strong>다. 그리고 그 날짜는 서로 다른 사람에게 걸린다.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:30%">누가</th><th style="width:38%">무엇을</th><th>언제</th></tr></thead>
+    <tbody>
+      <tr><td>국가안보시스템(NSS)</td><td>CNSA 2.0 신규 조달 요구</td><td><strong>2027-01-01</strong></td></tr>
+      <tr><td>Cloudflare</td><td>전 제품·내부 인프라 완전 양자내성</td><td><strong>2027</strong> (2029에서 앞당김)</td></tr>
+      <tr><td>비트코인 개발자 9인</td><td>양자내성 서명 제안 초안</td><td><strong>2027-01 말</strong></td></tr>
+      <tr><td>Google</td><td>PQC 전환 완료</td><td><strong>2029</strong></td></tr>
+      <tr><td>연방 고가치자산·고영향 시스템</td><td>키 설정 PQC 전환</td><td><strong>2030-12-31</strong></td></tr>
+      <tr><td>연방 고가치자산·고영향 시스템</td><td>전자서명 PQC 전환</td><td><strong>2031-12-31</strong></td></tr>
+      <tr><td>CNSA 2.0 대상</td><td>브라우저·운영체제 전환</td><td><strong>2033</strong></td></tr>
+      <tr><td>미 연방정부</td><td>타원곡선암호 허용 종료(하이브리드 예외)</td><td><strong>2035</strong> (NIST IR 8547)</td></tr>
+    </tbody>
+  </table>
+
+  <p>표를 읽는 방법은 이렇다. 이 사건의 '긴급'은 대부분 <strong>이미 있던 날짜</strong>에 붙은 수식어다. 새로 생긴 날짜는 두 개뿐이다 — Cloudflare의 2027년, 비트코인 개발자들의 2027년 1월. 나머지는 6월의 행정명령과 2024년의 표준, 그리고 각 기관의 기존 계획이다. NIST가 예고한 '더 공격적인 폐기 일정'만 아직 숫자가 없다.</p>
+
+  <p>그래서 이 사건의 실제 질문은 '암호가 깨졌는가'가 아니다. <strong>누가 먼저 옮기고, 누가 나중에 옮기며, 그 사이에 무엇이 위험해지는가</strong>다. 연방정부와 빅테크는 2027~2031년에 도착한다. 그런데 세계의 나머지 — 병원의 펌웨어, 공장의 제어기, 은행의 옛 단말, 그리고 수백만 개의 지갑 — 는 그 표에 없다. NSA 권고가 펌웨어 서명과 하드웨어 신뢰 루트를 따로 강조한 이유가 여기 있다. 그 둘은 <strong>한번 배포되면 고치기 어렵다</strong>. 장비를 바꾸는 것 외에 방법이 없는 경우가 많다.</p>
+
+  <h3>판정 — 깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽이다</h3>
+  <p>지금 손에 있는 증거로 가장 방어적인 문장은 이렇다. <strong>기술적으로 바뀐 것은 목적지의 보증이었고, 시장이 값을 매긴 것은 목적지에 아직 도착하지 않은 자산이었다.</strong> PQC 표준의 장기 안전 가정이 조금 깎였고, 그 대신 전환 속도와 보안 수준 선택, 하이브리드·민첩성이라는 세 가지 처방이 나왔다. 오늘 쓰이는 암호가 뚫렸다는 증거는 어디에도 없다.</p>
+
+  <p>세 갈래로 나눠 본다. A는 <strong>문장이 과했다</strong>는 경로다. 몇 주 안에 새 공격 개선이 나오지 않고, NIST의 폐기 일정이 2030년대 후반으로 유지되며, 비트코인은 실현가격 위로 회복한다. B는 <strong>문장이 최소한이었다</strong>는 경로다. 공격의 상수 인자가 빠르게 개선되고, NIST가 폐기 일정을 앞당기며, 다른 기관도 PQC 파라미터를 상향한다. C는 <strong>브리핑의 내용이 실제로 더 컸다</strong>는 경로다. 정부가 공개하지 않은 발견이 따로 있고, 그것이 몇 달 안에 문서로 나온다.</p>
+
+  <div class="box">
+    <div class="h">판정을 뒤집을 증거</div>
+    <div class="l"><b>A가 맞다면</b> — ① 1월까지 ML-KEM·ML-DSA 공격 비용을 낮추는 후속 논문이 없다 ② NIST의 새 폐기 일정이 2030년대 후반을 유지한다 ③ 비트코인이 $52,800(실현가격) 위에서 안정된다</div>
+    <div class="l"><b>B가 맞다면</b> — ① 상수 인자를 개선한 후속 결과가 나온다(애런슨이 지목한 취약점) ② NIST가 폐기 일정을 2020년대 말로 당긴다 ③ 기업들이 기본 파라미터를 ML-KEM-1024·ML-DSA-87로 올린다</div>
+    <div class="l"><b>C가 맞다면</b> — ① 정부가 브리핑 내용의 일부를 공개한다 ② CIRG가 2차 평가에서 태도를 바꾼다 ③ 다른 AI 연구소가 유사하거나 더 강한 결과를 낸다</div>
+  </div>
+
+  <p>세 경로의 확률을 숫자로 쓰지 않는다. 이 글에는 그 근거가 없다. 다만 하나는 분명히 말할 수 있다. <strong>이 사건에서 가장 정보량이 많은 문서는 54단어 성명이 아니라, 9명의 개발자가 쓴 '모른다'는 문장이다.</strong> "우리는 구체적 공격을 알지 못하고, 비공개 정보도 없다. 그러나 지금 행동할 때라고 느낀다." 정부의 '중대한 위협'과 시장의 '−12%' 사이에서, 기술은 자기 지식의 경계를 밝히고 일정을 앞당겼다.</p>
+
+  <h3>지켜볼 시각</h3>
+  <p><strong>수시</strong> — NIST의 "수정되고 더 공격적인 폐기 일정". 숫자가 나오는 순간 이 사건의 성격이 정해진다. 이것이 2030년대라면 A, 2020년대 말이라면 B다.</p>
+  <p><strong>2027년 1월 말</strong> — 비트코인 개발자 9인의 제안 묶음. 양자내성 서명 방식, 스크립트 통합, 새 출력 유형. 초안이 나오면 채택 논쟁이 시작되고, 채택되지 않으면 시장의 우려는 가격에 남는다.</p>
+  <p><strong>1~2월</strong> — CIRG의 2차 평가와 독립 검증. 논문 4편은 아직 동료평가 전이다. 외부에서 증명을 검증한 결과가 나오는지가 B·C 경로의 분기점이다.</p>
+  <p><strong>2027년 1분기</strong> — Cloudflare의 PQC 인증서(MTC) 발급 준비. 빅테크의 날짜가 지켜지는지 보여주는 첫 실물이다.</p>
+  <p><strong>12월 9일</strong> — 미 연준 FOMC. 이 글의 주제는 아니지만, 취약한 심리 위에 금리라는 두 번째 압력이 얹혀 있다는 점은 시장 해석에서 빠지면 안 된다.</p>
+
+  <div class="weak">
+    <b>약한 고리 — 확인하지 못한 것</b><br>
+    ① 정부와 기업이 브리핑받은 내용의 실체는 공개되지 않았다. 3기관 성명·NSA 권고·기업 성명 어디에도 '무엇이 발견되었는지'가 없다. 프린스의 "브리핑받았다"는 경영진 발언이며 문서가 아니다. ② 영향을 받은 암호 체계의 범위도 "some cryptography currently in use"라고만 쓰여 있다. ③ Meta가 실제로 서명했는지는 확인되지 않는다. 9개사 표기는 Anthropic 게시본에서만 나온다. ④ 12월 3일 비트코인 장중 저점은 집계기관별로 다르다 — 코인베이스 1시간봉 $50,730, 코인메트릭스 $50,910.18, 로이터 $50,861, 코인게코 시간별 집계 $51,289. 본문은 코인메트릭스 값을 썼다. ⑤ 청산 총액은 집계 시점·거래소 범위에 따라 $13억~$20억7,000만까지 편차가 있다. 본문은 그중 코인글라스·더블록 계열에서 확인된 $18억6,000만~$20억을 썼다. ⑥ NIST의 새 폐기 일정은 예고만 됐고 날짜가 없다. ⑦ 2010년대 지갑 4개가 각 50 BTC를 옮겼다는 보도는 단일 매체(코인데스크)이며 온체인에서 직접 확인하지 않았다. ⑧ 논문 4편은 동료평가 전이고, 저장소의 형식 검증은 AI가 작성했다. ⑨ 9명 개발자의 1월 초안이 실제로 나올지, 소프트포크로 채택될지는 알 수 없다. ⑩ 한국의 PQC 전환 일정과 국내 금융권 영향은 이 글에서 확인하지 않았다.
+  </div>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 정부·표준기관</div>
+    <ol>
+      <li><span class="tier">1차</span>ONCD·NSA·CISA, 「Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities」, 2026-12-02 — <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">cisa.gov</a> / <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/">nsa.gov</a></li>
+      <li><span class="tier">1차</span>NSA, 「NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems」 및 CSA 「Immediate Actions to Push Toward Post-Quantum」(PP-26-4956), 2026-12-02 — <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">nsa.gov</a></li>
+      <li><span class="tier">1차</span>The White House, Executive Order 14412 「Securing the Nation Against Advanced Cryptographic Attacks」, 2026-06-22 — <a href="https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/">whitehouse.gov</a> / 91 FR 38483 — <a href="https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks">federalregister.gov</a></li>
+      <li><span class="tier">1차</span>NIST, 「NIST Statement on Implications of Recent Research on Cryptographic Security」, 2026-12-03 — <a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">nist.gov</a></li>
+      <li><span class="tier">1차</span>NIST, 「NIST Releases First 3 Finalized Post-Quantum Encryption Standards」(FIPS 203·204·205), 2024-08-13 — <a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards">nist.gov</a></li>
+    </ol>
+    <div class="grp">1차 — 연구·기업·표준 문서</div>
+    <ol>
+      <li><span class="tier">1차</span>Anthropic, 격자 암호 논문 4편 및 발표, 2026-11-30 — <a href="https://github.com/anthropics/formal-math/tree/main/lattices">github.com/anthropics/formal-math</a> / 논문 1편 PDF <a href="https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">raw PDF</a></li>
+      <li><span class="tier">1차</span>Cryptography Incident Review Group, 「Initial Assessment of Anthropic’s Findings on Lattice Cryptography」, 2026-11-30 — <a href="https://cirg.org/statements/1/">cirg.org</a></li>
+      <li><span class="tier">1차</span>Scott Aaronson, 「Now It Can Be Told」, Shtetl-Optimized, 2026-11-30 — <a href="https://scottaaronson.blog/?p=10405">scottaaronson.blog</a></li>
+      <li><span class="tier">1차</span>기업 공동성명 — Anthropic 게시본(9개사 표기) <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">anthropic.com</a> / OpenAI 게시본(8개사) <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">openai.com</a> / Google(8개사) <a href="https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/">blog.google</a>, 2026-12-02~03</li>
+      <li><span class="tier">1차</span>Cloudflare, 「Project Quantum Leap: Cloudflare will be fully post-quantum in 2027」, 2026-12-03 — <a href="https://blog.cloudflare.com/project-quantum-leap/">blog.cloudflare.com</a></li>
+      <li><span class="tier">1차</span>BIP-340 「Schnorr Signatures for secp256k1」 — <a href="https://bips.dev/340/">bips.dev/340</a> / BIP-360 「Pay-to-Merkle-Root (P2MR)」 — <a href="https://bips.dev/360/">bips.dev/360</a></li>
+    </ol>
+    <div class="grp">2차 — 보도·시장 자료</div>
+    <ol>
+      <li><span class="tier">2차</span>CNBC, 「Bitcoin drops 12% as quantum security worries grow」, 2026-12-03 — <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">cnbc.com</a></li>
+      <li><span class="tier">2차</span>Reuters, 「Crypto market value plunges below $2 trillion after big tech encryption warning」, 2026-12-03 — <a href="https://www.livemint.com/market/cryptomarket-value-plunges-below-2-trillion-after-big-tech-encryption-warning-11796325827068.html">livemint.com (Reuters)</a></li>
+      <li><span class="tier">2차</span>CoinDesk, 라이브 「Bitcoin Nosedives Below $53,000 as Quantum Fears Grip Crypto」, 2026-12-03 — <a href="https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto">coindesk.com</a></li>
+      <li><span class="tier">2차</span>CoinDesk, 「Bitcoin slid on a cryptography warning that never said which systems were at risk」, 2026-12-03 — <a href="https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk">coindesk.com</a></li>
+      <li><span class="tier">2차</span>The Block, 「Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion」, 2026-12-03 — <a href="https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627">theblock.co</a></li>
+      <li><span class="tier">2차</span>CyberScoop, 「NSA urges faster move to quantum-resistant encryption」(CNSA 2.0 2027-01-01 문턱), 2026-12-02 — <a href="https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/">cyberscoop.com</a></li>
+      <li><span class="tier">2차</span>InsideBitcoins, 「Bitcoin touches realized price for first time since 2023」(실현가격 터치·ETF 순유입·금리선물 확률), 2026-12-04 — <a href="https://insidebitcoins.com/news/bitcoin-realized-price-nsa-quantum-warning">insidebitcoins.com</a></li>
+      <li><span class="tier">2차</span>Decrypt, 「Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now」(CIRG 구성원 21명), 2026-12-03 — <a href="https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now">decrypt.co</a></li>
+      <li><span class="tier">2차</span>news.bitcoin.com, 「9 Bitcoin Developers Make Joint Statement Prioritizing Quantum Defense」, 2026-12-03 — <a href="https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/">news.bitcoin.com</a></li>
+      <li><span class="tier">2차</span>Al Jazeera, 「Tech giants urge shift to post-quantum encryption after US gov’t warning」, 2026-12-03 — <a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning">aljazeera.com</a></li>
+      <li><span class="tier">2차</span>Nature, 「Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now」, 2026-12-01 — <a href="https://www.nature.com/articles/d41586-026-03913-3">nature.com</a></li>
+      <li><span class="tier">2차</span>코인게코 시세·코인베이스 캔들(2026-12-02~04 조회) — <a href="https://www.coingecko.com">coingecko.com</a> · <a href="https://api.exchange.coinbase.com/products/BTC-USD/candles">Coinbase Exchange API</a></li>
+    </ol>
+    <div class="grp">단일출처·추정치로 취급한 항목</div>
+    <ol>
+      <li><span class="tier">단일출처</span>CIRG 구성원 21명은 디크립트 보도 기준입니다. CIRG 성명 자체는 "several of us"라고만 씁니다.</li>
+      <li><span class="tier">단일출처</span>실현가격 터치, ETF 순유입 $1억9,000만, 12월 9일 금리 인상 확률 91.8%는 인사이드비트코인 단일 보도입니다.</li>
+      <li><span class="tier">단일출처</span>2010년대 지갑 4개의 이동은 코인데스크 단일 보도이며 온체인에서 직접 확인하지 않았습니다.</li>
+      <li><span class="tier">단일출처</span>미치안치오·화이트하우스·클립스텐·닉의 발언은 각각 1개 매체 인용입니다.</li>
+      <li><span class="tier">단일출처</span>청산 총액·최대 단일 청산·거래소별 저점은 집계기관마다 다릅니다. 본문은 범위와 출처를 함께 적었습니다.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 인용된 수치는 2026년 12월 4일 10시(한국시간)까지 공개된 값이며, Anthropic 논문 4편은 동료평가 전이고 NIST의 새 폐기 일정은 발표 전입니다. 정부·기업이 브리핑받은 내용의 실체와 영향을 받은 암호 체계의 범위는 공개되지 않았습니다. 비트코인 장중 저점과 청산 총액은 집계기관별로 다르며, 본문은 출처를 함께 적었습니다. 시나리오의 'A·B·C'는 편집자의 판단이며 확률 계산이 아닙니다. 보도에 기반한 수치는 성격을 밝혔으나, 당국이 확인하지 않은 값은 실제와 다를 수 있습니다. 투자 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-03-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

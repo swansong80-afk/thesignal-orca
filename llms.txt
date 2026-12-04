@@ -24,7 +24,7 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 - Repository: https://github.com/swansong80-afk/thesignal-orca
 - Author: 글 쓰는 범고래 (pen name; alternate spelling 글쓰는 범고래, ORCA)
 - Language: ko (each issue also has an English edition, e.g. /daily-01-en)
-- Last updated: 2026-12-02
+- Last updated: 2026-12-04
 - Update cadence: Daily 수시 · Weekly 2주에 1회 · 서적 아카이브는 개정 시
 
 ## 저자 (Author)
@@ -46,6 +46,9 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 https://thesignal-orca.pages.dev/verify 에 있습니다.
 
 ### The Signal : Daily (일간 신호)
+
+- No.03 (2026-12-04) 「그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장」 — 12/2 ONCD·NSA·CISA 공동성명: SI 프런티어 모델의 수학 진전이 암호에 실질적 함의를 갖지만 '즉각적이고 광범위한 위협은 아니다'. 근거는 6월 EO 14412(키 설정 2030-12-31, 전자서명 2031-12-31). 발단은 11/30 Anthropic 격자 논문 4편 — ML-KEM·ML-DSA 기대 모듈 격자를 준다항 시간에 푸는 양자 알고리즘이지만 '은하급'으로 실제 키에서는 기존 공격보다 느리고, CIRG는 2^1000 양자 연산으로도 부족하다고 평가. 54단어 기업 성명은 8개사(Anthropic 게시본만 9개사, Meta 확인 안 됨). 시장은 다르게 읽어 12/3 비트코인이 $50,910(2024-08 이후 최저)까지 밀리고 청산의 약 90%가 롱 — 그러나 공격 대상은 비트코인이 쓰지 않는 격자 표준. 같은 밤 개발자 9명이 양자내성 서명을 최우선으로 2027-01 말까지 초안. 판정: 깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽. https://thesignal-orca.pages.dev/daily-03
+  - English edition: The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%. https://thesignal-orca.pages.dev/daily-03-en
 
 - No.02 (2026-12-02) 「담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유」 — 뉴욕 연준 상설 레포 창구에 11/27 $231억5,000만·11/30 $416억6,800만이 들어와 이틀 $648억1,800만. 11/30 담보의 80.3%가 기관 MBS, 금리 4.00%, 12/1에도 $340억. 지준은 7/15 $3.143조→11/25 $2.964조, RMP는 8/14 이후 네 구간 연속 0, 역레포 소진, TGA는 11/30 $1조318억. 10월 말은 지준이 더 낮았는데 SRF 0 — 차이는 결제 일정. 판정은 '촉발은 달력, 진폭은 구조'. https://thesignal-orca.pages.dev/daily-02
   - English edition: The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages. https://thesignal-orca.pages.dev/daily-02-en
@@ -112,7 +115,7 @@ Weekly Legacy.01~09, Deep Research Legacy.01~03, 한 주의 지도 Legacy.01~02.
 - `items`: 현행 검증 시스템을 통과한 발행 글(Daily·Weekly·한 주의 지도·Deep Research, 부록 포함)
 - `legacy_index`: 검증 시스템 도입 이전 글 14편(월 단위 날짜, 출처 링크 없음)
 - `books`: 출간 예정작 3권의 목차·요약 메타데이터(본문 전문은 공개하지 않음)
-- `updated_at`: 2026-12-02 · 검증 정책: https://thesignal-orca.pages.dev/verify-system
+- `updated_at`: 2026-12-04 · 검증 정책: https://thesignal-orca.pages.dev/verify-system
 
 인용할 때는 각 항목의 `title`·`url`·`published_at`을 그대로 쓰고, `key_metrics`의 수치는 `note`에 적힌
 기준일과 조건을 함께 옮겨 주십시오.

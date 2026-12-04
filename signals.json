@@ -4,7 +4,7 @@
   "author": "글 쓰는 범고래 (ORCA)",
   "canonical_site": "https://thesignal-orca.pages.dev",
   "feed_url": "https://thesignal-orca.pages.dev/signals.json",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "language": "ko",
   "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
   "archive_url": "https://thesignal-orca.pages.dev/archive",
@@ -12,11 +12,11 @@
   "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
   "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
   "counts": {
-    "items": 19,
+    "items": 20,
     "legacy_items": 14,
     "books": 3,
     "by_series": {
-      "daily": 2,
+      "daily": 3,
       "weekly": 9,
       "weekly-map": 2,
       "deep-research": 6
@@ -34,6 +34,182 @@
     "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
   },
   "items": [
+    {
+      "id": "daily-03",
+      "series": "daily",
+      "number": 3,
+      "title": "그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장",
+      "subtitle": "SI 프런티어 모델이 격자 문제의 수학을 밀었다. 정부는 '즉각적이고 광범위한 위협은 아니다'라고 먼저 썼고, 같은 성명에서 EO 14412를 앞당겼다. 그날 비트코인은 $50,910까지 밀렸고, 청산의 거의 전부가 롱이었다. 같은 밤 비트코인 개발자 9명은 1월까지 초안을 내겠다고 했다 — 시장이 읽은 문서와 기술이 받은 문서는 달랐다",
+      "published_at": "2026-12-04",
+      "url": "https://thesignal-orca.pages.dev/daily-03",
+      "summary": "12월 2일 ONCD·NSA·CISA가 공동성명을 냈다. 최신 SI 프런티어 모델이 수학의 미해결 문제 일부를 풀었고 그 능력이 암호 체계에 실질적 함의를 갖지만, '최근의 SI 진전은 즉각적이고 광범위한 위협을 제시하지는 않는다'고 썼다. 같은 날 NSA는 국가안보시스템에 '즉시' 전환을 가속하라고 했고, 6월 서명된 EO 14412(91 FR 38483)의 두 날짜 — 키 설정 2030-12-31, 전자서명 2031-12-31 — 가 근거로 인용됐다. 12월 3일 NIST는 표준의 안전성에 '여전히 확신한다'면서 '더 공격적인 폐기 일정'을 예고했다. 발단은 11월 30일 Anthropic의 격자 암호 논문 4편이다. 주 결과는 ML-KEM·ML-DSA가 기대는 모듈 격자를 양자컴퓨터에서 준다항 시간에 푸는 알고리즘이지만 '은하급'이어서 실제 키 크기에서는 기존 공격보다 느리고, 고전 공격 개선은 없었다. 암호학자 그룹 CIRG는 '2^1000 양자 연산조차 최소 파라미터 공격 비용에 못 미친다'고 평가하고 전환 지속·최고 보안수준·하이브리드·민첩성을 권고했다. 54단어 기업 성명은 8개사가 서명했으나 Anthropic 게시본에는 Meta가 포함돼 9개사로 적혀 있다. 시장은 다르게 읽었다. 12월 3일 비트코인은 장중 $50,910.18(2024-08 이후 최저)까지 밀리고 24시간 청산 $18억6,000만~$20억의 약 90%가 롱이었으며 전 세계 암호화폐 시총이 $2조 아래로 내려갔다. 그러나 공격 대상은 비트코인이 쓰는 ECDSA·슈노르(타원곡선)가 아니라 비트코인이 아직 쓰지 않는 격자 표준이었다. 같은 밤 개발자 9명이 양자내성 서명을 최우선 과제로 선언하고 2027년 1월 말까지 서명 방식·스크립트 통합·새 출력 유형 초안을 내겠다고 했다. 판정은 '깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽'이다.",
+      "key_metrics": [
+        {
+          "name": "기업 공동성명 분량",
+          "value": "54",
+          "unit": "단어",
+          "as_of": "2026-12-02",
+          "note": "두 문장. '양자컴퓨터'·'RSA'·'비트코인' 미등장"
+        },
+        {
+          "name": "서명 기업 수",
+          "value": "8 / 9",
+          "unit": "개사",
+          "as_of": "2026-12-02",
+          "note": "8개사(OpenAI·Google 게시본, 보도) / 9개사(Anthropic 게시본에 Meta 포함)"
+        },
+        {
+          "name": "비트코인 장중 저점",
+          "value": "$50,910.18",
+          "unit": "USD",
+          "as_of": "2026-12-03",
+          "note": "코인메트릭스·CNBC. 2024년 8월 이후 최저. 로이터 $50,861, 코인베이스 1시간봉 $50,730"
+        },
+        {
+          "name": "비트코인 24시간 변동",
+          "value": "-10.72",
+          "unit": "%",
+          "as_of": "2026-12-04 10:03 KST",
+          "note": "$52,941 (코인게코)"
+        },
+        {
+          "name": "이더리움",
+          "value": "$1,610.42",
+          "unit": "USD",
+          "as_of": "2026-12-04 10:03 KST",
+          "note": "24시간 -3.01%. 장중 저점 약 $1,506"
+        },
+        {
+          "name": "암호화폐 시가총액",
+          "value": "2조 미만",
+          "unit": "USD",
+          "as_of": "2026-12-03",
+          "note": "2024년 9월 이후 처음. 24시간 약 $2,000억 감소(코인게코·로이터)"
+        },
+        {
+          "name": "24시간 청산",
+          "value": "$1.86B ~ $2.0B+",
+          "unit": "USD",
+          "as_of": "2026-12-03",
+          "note": "코인글라스 계열. 약 90%가 롱. 최대 단일 $4,210만 하이퍼리퀴드 BTC 롱"
+        },
+        {
+          "name": "비트코인 실현가격",
+          "value": "$52,800~52,900",
+          "unit": "USD",
+          "as_of": "2026-12-03",
+          "note": "2023년 3월 이후 첫 터치(글래스노드·크립토퀀트, 단일 매체)"
+        },
+        {
+          "name": "ML-DSA-65 서명 크기",
+          "value": "3,309",
+          "unit": "bytes",
+          "as_of": "FIPS 204",
+          "note": "슈노르 64B의 약 52배, 공개키 1,952B는 32B의 61배"
+        },
+        {
+          "name": "연방 PQC 전환 기한",
+          "value": "2030-12-31 / 2031-12-31",
+          "unit": "date",
+          "as_of": "2026-06-22",
+          "note": "EO 14412. 키 설정 / 전자서명. NIST 파일럿 2027-12-31"
+        },
+        {
+          "name": "빅테크 자체 기한",
+          "value": "2027 / 2029",
+          "unit": "연도",
+          "as_of": "2026-12-03",
+          "note": "Cloudflare 2027(2029에서 앞당김), Google 2029"
+        },
+        {
+          "name": "비트코인 개발자 초안 기한",
+          "value": "2027-01 말",
+          "unit": "date",
+          "as_of": "2026-12-03",
+          "note": "9인 공동성명. 양자내성 서명·스크립트 통합·새 출력 유형"
+        },
+        {
+          "name": "CIRG 공격 비용 하한",
+          "value": "2^1000",
+          "unit": "양자 연산",
+          "as_of": "2026-11-30",
+          "note": "최소 파라미터(ML-KEM-512·ML-DSA-44)에도 훨씬 못 미침"
+        }
+      ],
+      "primary_sources": [
+        {
+          "tier": "primary",
+          "source": "ONCD·NSA·CISA, “Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities”, 2026-12-02",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+        },
+        {
+          "tier": "primary",
+          "source": "NSA, “NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems” 및 CSA PP-26-4956, 2026-12-02",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "tier": "primary",
+          "source": "The White House, Executive Order 14412 “Securing the Nation Against Advanced Cryptographic Attacks”, 2026-06-22; 91 FR 38483",
+          "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+        },
+        {
+          "tier": "primary",
+          "source": "NIST, “NIST Statement on Implications of Recent Research on Cryptographic Security”, 2026-12-03",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        },
+        {
+          "tier": "primary",
+          "source": "NIST, “NIST Releases First 3 Finalized Post-Quantum Encryption Standards” (FIPS 203·204·205), 2024-08-13",
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+        },
+        {
+          "tier": "primary",
+          "source": "Anthropic, “Galactic quasi-polynomial quantum algorithms for integral and module lattices” 및 논문 4편, 2026-11-30",
+          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+        },
+        {
+          "tier": "primary",
+          "source": "Cryptography Incident Review Group, “Initial Assessment of Anthropic’s Findings on Lattice Cryptography”, 2026-11-30",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "tier": "primary",
+          "source": "Scott Aaronson, “Now It Can Be Told”, Shtetl-Optimized, 2026-11-30",
+          "url": "https://scottaaronson.blog/?p=10405"
+        },
+        {
+          "tier": "primary",
+          "source": "기업 공동성명 — Anthropic 게시본(9개사), 2026-12-02",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "tier": "primary",
+          "source": "기업 공동성명 — OpenAI 게시본(8개사), 2026-12-02",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+        },
+        {
+          "tier": "primary",
+          "source": "Cloudflare, “Project Quantum Leap: Cloudflare will be fully post-quantum in 2027”, 2026-12-03",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        },
+        {
+          "tier": "primary",
+          "source": "BIP-340 Schnorr 서명(64바이트) 및 BIP-360 Pay-to-Merkle-Root(P2MR)",
+          "url": "https://bips.dev/360/"
+        }
+      ],
+      "source_count": 26,
+      "domains": [
+        "기술",
+        "AI",
+        "자본"
+      ],
+      "domain": "기술",
+      "domain_en": "Technology",
+      "verification": "ledger-verified",
+      "title_en": "The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%",
+      "url_en": "https://thesignal-orca.pages.dev/daily-03-en"
+    },
     {
       "id": "daily-02",
       "series": "daily",
