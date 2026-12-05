@@ -324,7 +324,7 @@
 | 주주 환원(9개월) | 61,166 + 12,316 | **$73.5B** |
 | 주주 환원 + 지분 매입 + 설비 | 73,482 + 58,100 + 8,856 | **$140.4B** |
 | 잉여현금흐름(9개월) | — | **$113.7B** |
-| 그 차이 | 140,438 − 113,672 | **$26.8B** |
+| 그 차이 | 140,438 − 113,672 | **$26.8B** — ※2026-12-05 무맥락 독립 감사에서 이중 차감 확인: 140,438에는 설비투자 8,856이 포함돼 있고 113,672도 설비투자를 이미 뺀 값이라, 같은 설비투자가 두 번 빠졌다. 올바른 비교는 영업현금 122,675 대비 **$17.8B**(140,438 − 122,675)이며 본문은 이 값으로 수정했다. |
 | 시간외 제외 종가 하락 | 138.81 / 150.57 − 1 | **−7.81%** |
 | 52주 최고 대비 | 138.81 / 243.37 − 1 | **−43.0%** |
 | 나스닥 12/4 | 24,186.78 / 24,773.02 − 1 | **−2.37%** |
@@ -358,3 +358,14 @@
 ## J. 검증 이력
 
 - 2026-12-05: 원장 봉인. 모든 URL을 직접 열어 HTTP 상태와 본문을 대조했다(SEC 4건 200, 상원 3건 200, 하원 2건 200, 의원실 3건 200, 기관 리포트 2건 200, 보도 다수 200). 403으로 직접 링크하지 않은 곳: congress.gov(법안 원문), investing.com(로이터 전재), time.com, guardian.co.uk.
+
+### J-2. 2026-12-05 무맥락 독립 감사(제작 맥락 미전달, 원장+HTML만 대조)
+
+- 판정: **수정 후 통과**. 발견 4건을 본문에서 고쳤다.
+  1. 9개월 현금흐름 문단의 ‘그 차이 267억 달러’ — G표의 이중 차감(위 주석). 영업현금 대비 177억 달러로 수정.
+  2. 같은 문단의 “그 차이는 부채 249억과 채권 478억으로 메웠다” — 두 항목 합계 727억 달러가 267억과 맞지 않는 산술 오류. 금액을 나열하는 서술로 바꿈.
+  3. §9의 “정부의 54단어 성명” — 54단어는 **기업 공동성명**(daily-03 원장 F-22·F-24)이고 정부 성명(F-03)과 다른 문서. 귀속을 바로잡고 시점을 ‘다음 날’로 표기.
+  4. §10④ GAIN AI Act “이번에는 들어가는지” — F-45대로 상원 FY2027 NDAA(S.4784)·하원안(H.R.8800) 모두에 없는 상태이므로 “협상에서 다시 붙는지”로 수정.
+- 원장이 부분 인용이라 감사 때 원문에서 다시 확인한 항목(본문 서술과 일치, 수정 불필요): BlackRock “For six years, we've described an economic regime defined by supply constraints. 2026 is the year much of that was priced into markets.”(2027 Global Investment Outlook), J.P. Morgan “Though Anthropic's initial public offering was well received, it did little to ease concerns about valuations of AI-related companies… The hyperscalers fared relatively better”(2026-12-01), GAIN AI Act의 ‘미국 우선 구매권(right of first refusal for at least 15 business days)’ 성격(Traverse Intelligence 2026-11-18), 메가스피드의 싱가포르 법인 성격(CBS News 2026-11-25 “the Singapore-based computing company”).
+- U-01(황의 직함)에 대한 감사 의견: 11/12 8-K(사임·크레스 임시 CEO) → 11/17 보도자료(크레스 interim CEO) → 11/23 8-K(복귀) → 12/4 NT 10-Q(황 CEO)의 순서로 보면 두 표기는 각 시점의 사실과 맞아 화해된다. 본문의 ‘어느 한쪽이 오기일 수 있다’는 약한 고리 ①은 이 점을 반영해 후속 호에서 다듬을 수 있다(감사에서는 수정하지 않음).
+- 감사 기록 원본: `work/weekly-2026-12-05/independent-audit-20261205.md`
