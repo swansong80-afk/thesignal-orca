@@ -92,8 +92,23 @@
     line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
     border-radius:20px; margin:0 0 16px;}
   .xlink{color:var(--accent); font-weight:600; text-decoration:none; border-bottom:1px solid var(--boxline);}
+  /* 모바일 — 표를 카드로 (가로 스크롤·열 잘림 없이) */
+  @media(max-width:600px){
+    .tblscroll{overflow:visible;}
+    table{min-width:0; font-size:14px;}
+    table caption{display:block; width:100%; padding-bottom:10px;}
+    table thead{display:none;}
+    table, table tbody, table tr, table td{display:block; width:auto;}
+    table caption{display:block; width:auto;}
+    table tr{border-bottom:1px solid var(--rule); padding:10px 0;}
+    table tr:last-child{border-bottom:0;}
+    table td{border:0; padding:1px 0; text-align:left;}
+    table td.r{text-align:left; white-space:normal;}
+    table td[data-l]::before{content:attr(data-l) " · "; color:var(--muted); font-size:11px; letter-spacing:.05em;}
+    table tr.total td{font-weight:700; border:0; padding-top:6px;}
+  }
   @media(max-width:600px){ .wrap{padding:40px 20px 64px;} body{font-size:16px;} .sigrow{flex-direction:column; gap:2px; align-items:flex-start;} .sigrow .v{text-align:left;}
-    table{font-size:12.5px; min-width:460px;} th,td{padding:7px 5px;} td.r,th.r{white-space:normal;} }
+    table{font-size:14px; min-width:0;} th,td{padding:7px 5px;} td.r,th.r{white-space:normal;} }
   @media print{
     body{background:#fff;}
     .wrap{box-shadow:none; max-width:100%; padding:28px 34px;}
@@ -185,10 +200,10 @@
       <tr><th style="width:14%">Axis</th><th style="width:22%">What it assures</th><th>What this week revealed</th><th style="width:22%">New supplier of assurance</th></tr>
     </thead>
     <tbody>
-      <tr><td><b>Collateral</b></td><td>That an overnight loan will be repaid</td><td>Banks used the Fed window rather than the market; 80.3% of Monday’s collateral was MBS — the hardest asset to sell</td><td>The central bank</td></tr>
-      <tr><td><b>Cryptography</b></td><td>That a signature and a message are genuine</td><td>Government: “not an immediate threat.” Companies: “hurry.” Nobody: “it is safe.” The market: −23.5% in two days</td><td>Developers (drafts by Jan 2027) · government guidance</td></tr>
-      <tr><td><b>Internal control</b></td><td>That the accounts can be trusted</td><td>Auditor’s internal-control opinion withdrawn retroactively for a year; the cause was failed relationship reporting, not an accounting error</td><td>The board · “input” from senior levels of government</td></tr>
-      <tr class="total"><td>Common</td><td colspan="3">“What is protecting this promise?” — three markets, three different answers</td></tr>
+      <tr><td data-l="Axis"><b>Collateral</b></td><td data-l="What it assures">That an overnight loan will be repaid</td><td data-l="What this week revealed">Banks used the Fed window rather than the market; 80.3% of Monday’s collateral was MBS — the hardest asset to sell</td><td data-l="New supplier">The central bank</td></tr>
+      <tr><td data-l="Axis"><b>Cryptography</b></td><td data-l="What it assures">That a signature and a message are genuine</td><td data-l="What this week revealed">Government: “not an immediate threat.” Companies: “hurry.” Nobody: “it is safe.” The market: −23.5% in two days</td><td data-l="New supplier">Developers (drafts by Jan 2027) · government guidance</td></tr>
+      <tr><td data-l="Axis"><b>Internal control</b></td><td data-l="What it assures">That the accounts can be trusted</td><td data-l="What this week revealed">Auditor’s internal-control opinion withdrawn retroactively for a year; the cause was failed relationship reporting, not an accounting error</td><td data-l="New supplier">The board · “input” from senior levels of government</td></tr>
+      <tr class="total"><td colspan="4">Common — “What is protecting this promise?” · three markets, three different answers</td></tr>
     </tbody>
   </table></div>
 
@@ -206,14 +221,14 @@
     <caption>Equities and indices at the December 4 close; crypto around 09:30 KST on December 5. “Week” for crypto compares with the December 2 close.</caption>
     <thead><tr><th>Measure</th><th class="r">Level</th><th class="r">Change</th><th>What it measures</th></tr></thead>
     <tbody>
-      <tr><td>VIX</td><td class="r">21.67</td><td class="r">+17.4%</td><td>The price of future turbulence</td></tr>
-      <tr><td>US 10-year yield</td><td class="r">5.022%</td><td class="r">−5bp</td><td>The long-term price of money</td></tr>
-      <tr><td>S&amp;P 500</td><td class="r">7,297.07</td><td class="r">−1.47%</td><td>US large caps</td></tr>
-      <tr><td>Nasdaq Composite</td><td class="r">24,186.78</td><td class="r">−2.37%</td><td>Technology</td></tr>
-      <tr><td>Nvidia</td><td class="r">$138.81</td><td class="r">−7.81%</td><td>The flagship of AI infrastructure</td></tr>
-      <tr><td>Bitcoin</td><td class="r">$45,039</td><td class="r">−23.5%</td><td>Trust in algorithmic money</td></tr>
-      <tr><td>Ether</td><td class="r">$1,417</td><td class="r">−13.9%</td><td>The same trust, differently expressed</td></tr>
-      <tr><td>SRF, two days</td><td class="r">$64.8B</td><td class="r">—</td><td>What banks borrowed at the window</td></tr>
+      <tr><td data-l="Measure">VIX</td><td class="r" data-l="Level">21.67</td><td class="r" data-l="Change">+17.4%</td><td data-l="What it measures">The price of future turbulence</td></tr>
+      <tr><td data-l="Measure">US 10-year yield</td><td class="r" data-l="Level">5.022%</td><td class="r" data-l="Change">−5bp</td><td data-l="What it measures">The long-term price of money</td></tr>
+      <tr><td data-l="Measure">S&amp;P 500</td><td class="r" data-l="Level">7,297.07</td><td class="r" data-l="Change">−1.47%</td><td data-l="What it measures">US large caps</td></tr>
+      <tr><td data-l="Measure">Nasdaq Composite</td><td class="r" data-l="Level">24,186.78</td><td class="r" data-l="Change">−2.37%</td><td data-l="What it measures">Technology</td></tr>
+      <tr><td data-l="Measure">Nvidia</td><td class="r" data-l="Level">$138.81</td><td class="r" data-l="Change">−7.81%</td><td data-l="What it measures">The flagship of AI infrastructure</td></tr>
+      <tr><td data-l="Measure">Bitcoin</td><td class="r" data-l="Level">$45,039</td><td class="r" data-l="Change">−23.5%</td><td data-l="What it measures">Trust in algorithmic money</td></tr>
+      <tr><td data-l="Measure">Ether</td><td class="r" data-l="Level">$1,417</td><td class="r" data-l="Change">−13.9%</td><td data-l="What it measures">The same trust, differently expressed</td></tr>
+      <tr><td data-l="Measure">SRF, two days</td><td class="r" data-l="Level">$64.8B</td><td class="r" data-l="Change">—</td><td data-l="What it measures">What banks borrowed at the window</td></tr>
     </tbody>
   </table></div>
   <p class="tiny">Sources: Yahoo Finance (indices, equities, crypto); New York Fed SRF results. Percentages calculated here. The −5bp on the 10-year is against the December 3 close (5.076%).</p>

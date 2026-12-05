@@ -100,8 +100,23 @@
     border-radius:20px; margin:0 0 16px;}
   .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
   .xlink{color:var(--accent); font-weight:600; text-decoration:none; border-bottom:1px solid var(--boxline);}
+  /* 모바일 — 표를 카드로 (가로 스크롤·열 잘림 없이) */
+  @media(max-width:600px){
+    .tblscroll{overflow:visible;}
+    table{min-width:0; font-size:14px;}
+    table caption{display:block; width:100%; padding-bottom:10px;}
+    table thead{display:none;}
+    table, table tbody, table tr, table td{display:block; width:auto;}
+    table caption{display:block; width:auto;}
+    table tr{border-bottom:1px solid var(--rule); padding:10px 0;}
+    table tr:last-child{border-bottom:0;}
+    table td{border:0; padding:1px 0; text-align:left;}
+    table td.r{text-align:left; white-space:normal;}
+    table td[data-l]::before{content:attr(data-l) " · "; color:var(--muted); font-size:11px; letter-spacing:.05em;}
+    table tr.total td{font-weight:700; border:0; padding-top:6px;}
+  }
   @media(max-width:600px){ .wrap{padding:40px 20px 64px;} body{font-size:16px;} .sigrow{flex-direction:column; gap:2px; align-items:flex-start;} .sigrow .v{text-align:left;}
-    table{font-size:12.5px; min-width:460px;} th,td{padding:7px 5px;} td.r,th.r{white-space:normal;} }
+    table{font-size:14px; min-width:0;} th,td{padding:7px 5px;} td.r,th.r{white-space:normal;} }
   @media print{
     body{background:#fff;}
     .wrap{box-shadow:none; max-width:100%; padding:28px 34px;}
@@ -194,10 +209,10 @@
       <tr><th style="width:15%">축</th><th style="width:24%">무엇을 보증하나</th><th>이번 주에 드러난 것</th><th style="width:23%">보증의 새 공급자</th></tr>
     </thead>
     <tbody>
-      <tr><td><b>담보</b></td><td>하루짜리 대출이 갚아질 것</td><td>은행이 민간 시장 대신 연준 창구로. 월요일 담보의 80.3%가 MBS — 가장 팔기 어려운 자산</td><td>중앙은행</td></tr>
-      <tr><td><b>암호</b></td><td>서명과 통신이 진짜일 것</td><td>정부는 “즉각적 위협 아님”, 기업은 “서두르자”. 아무도 “안전하다”고 말하지 않음. 시장이 −23.5%(이틀)</td><td>개발자(2027년 1월 초안) · 정부 지침</td></tr>
-      <tr><td><b>내부통제</b></td><td>재무제표를 믿을 수 있을 것</td><td>감사인의 내부통제 의견이 1년 치 소급 철회. 사유는 회계 오류가 아니라 ‘관계 보고의 실패’</td><td>이사회 · 정부 고위층의 ‘입력’</td></tr>
-      <tr class="total"><td>공통</td><td colspan="3">“이 약속은 무엇이 지켜 주는가” — 세 시장이 같은 질문에 각자 다른 답을 냈다</td></tr>
+      <tr><td data-l="축"><b>담보</b></td><td data-l="무엇을 보증하나">하루짜리 대출이 갚아질 것</td><td data-l="이번 주에 드러난 것">은행이 민간 시장 대신 연준 창구로. 월요일 담보의 80.3%가 MBS — 가장 팔기 어려운 자산</td><td data-l="보증의 새 공급자">중앙은행</td></tr>
+      <tr><td data-l="축"><b>암호</b></td><td data-l="무엇을 보증하나">서명과 통신이 진짜일 것</td><td data-l="이번 주에 드러난 것">정부는 “즉각적 위협 아님”, 기업은 “서두르자”. 아무도 “안전하다”고 말하지 않음. 시장이 −23.5%(이틀)</td><td data-l="보증의 새 공급자">개발자(2027년 1월 초안) · 정부 지침</td></tr>
+      <tr><td data-l="축"><b>내부통제</b></td><td data-l="무엇을 보증하나">재무제표를 믿을 수 있을 것</td><td data-l="이번 주에 드러난 것">감사인의 내부통제 의견이 1년 치 소급 철회. 사유는 회계 오류가 아니라 ‘관계 보고의 실패’</td><td data-l="보증의 새 공급자">이사회 · 정부 고위층의 ‘입력’</td></tr>
+      <tr class="total"><td colspan="4">공통 — “이 약속은 무엇이 지켜 주는가” · 세 시장이 같은 질문에 각자 다른 답을 냈다</td></tr>
     </tbody>
   </table></div>
 
@@ -215,14 +230,14 @@
     <caption>주식·지수는 2026-12-04(금) 종가, 암호화폐는 12-05 09:30경 시세. 암호화폐의 ‘이번 주’는 12-02 종가 대비.</caption>
     <thead><tr><th>지표</th><th class="r">값</th><th class="r">변화</th><th>무엇을 재는가</th></tr></thead>
     <tbody>
-      <tr><td>VIX(변동성 지수)</td><td class="r">21.67</td><td class="r">+17.4%</td><td>앞으로의 흔들림에 대한 값</td></tr>
-      <tr><td>미 10년물 금리</td><td class="r">5.022%</td><td class="r">−5bp</td><td>돈의 값(장기)</td></tr>
-      <tr><td>S&amp;P 500</td><td class="r">7,297.07</td><td class="r">−1.47%</td><td>미국 대형주</td></tr>
-      <tr><td>나스닥 종합</td><td class="r">24,186.78</td><td class="r">−2.37%</td><td>기술주</td></tr>
-      <tr><td>엔비디아</td><td class="r">$138.81</td><td class="r">−7.81%</td><td>AI 인프라의 대표주</td></tr>
-      <tr><td>비트코인</td><td class="r">$45,039</td><td class="r">−23.5%</td><td>‘알고리즘 화폐’의 신뢰</td></tr>
-      <tr><td>이더리움</td><td class="r">$1,417</td><td class="r">−13.9%</td><td>같은 신뢰의 다른 표현</td></tr>
-      <tr><td>SRF 이틀 집행</td><td class="r">$64.8B</td><td class="r">—</td><td>은행이 창구에서 빌린 양</td></tr>
+      <tr><td data-l="지표">VIX(변동성 지수)</td><td class="r" data-l="값">21.67</td><td class="r" data-l="변화">+17.4%</td><td data-l="무엇을 재는가">앞으로의 흔들림에 대한 값</td></tr>
+      <tr><td data-l="지표">미 10년물 금리</td><td class="r" data-l="값">5.022%</td><td class="r" data-l="변화">−5bp</td><td data-l="무엇을 재는가">돈의 값(장기)</td></tr>
+      <tr><td data-l="지표">S&amp;P 500</td><td class="r" data-l="값">7,297.07</td><td class="r" data-l="변화">−1.47%</td><td data-l="무엇을 재는가">미국 대형주</td></tr>
+      <tr><td data-l="지표">나스닥 종합</td><td class="r" data-l="값">24,186.78</td><td class="r" data-l="변화">−2.37%</td><td data-l="무엇을 재는가">기술주</td></tr>
+      <tr><td data-l="지표">엔비디아</td><td class="r" data-l="값">$138.81</td><td class="r" data-l="변화">−7.81%</td><td data-l="무엇을 재는가">AI 인프라의 대표주</td></tr>
+      <tr><td data-l="지표">비트코인</td><td class="r" data-l="값">$45,039</td><td class="r" data-l="변화">−23.5%</td><td data-l="무엇을 재는가">‘알고리즘 화폐’의 신뢰</td></tr>
+      <tr><td data-l="지표">이더리움</td><td class="r" data-l="값">$1,417</td><td class="r" data-l="변화">−13.9%</td><td data-l="무엇을 재는가">같은 신뢰의 다른 표현</td></tr>
+      <tr><td data-l="지표">SRF 이틀 집행</td><td class="r" data-l="값">$64.8B</td><td class="r" data-l="변화">—</td><td data-l="무엇을 재는가">은행이 창구에서 빌린 양</td></tr>
     </tbody>
   </table></div>
   <p class="tiny">출처: Yahoo Finance 시세(지수·개별주·암호화폐), 뉴욕 연은 SRF 집행 결과. 변화율은 이 지도에서 계산했다. 10년물의 −5bp는 12-03 종가(5.076%) 대비다.</p>
