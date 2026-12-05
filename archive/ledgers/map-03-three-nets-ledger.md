@@ -12,6 +12,8 @@
 - **연결**: 이 지도는 이번 주 발행된 세 글을 잇는다 — Daily No.02(`daily-02-ledger.md`), Daily No.03(`daily-03-ledger.md`), Weekly No.09(`weekly-09-nt10q-ledger.md`). 세 원장의 F 번호를 그대로 인용하고, 이 지도에서 새로 확인한 것만 `M-` 번호로 붙인다.
 
 > 표기: 금액은 달러. `$1B` = 10억 달러. 시각은 명시하지 않으면 한국시간(KST). 주식·지수는 2026-12-04(금) 종가, 암호화폐는 2026-12-05 오전 시세.
+>
+> **주요 날짜(한국어·영문 병기)**: 11월 27일/November 27 · 11월 30일/November 30(월말·국채 결제) · 12월 2일/December 2(성명) · 12월 3일/December 3(청문회·비트코인 −12%) · 12월 4일/December 4(10-Q 지연·종가) · 12월 5일/December 5(발행) · 12월 8~9일/December 8–9(FOMC) · 12월 9일/December 9(10-Q 유예 마지막 날) · 12월 15일/December 15(법인세 예납) · 12월 17일/December 17(럿닉 청문회) · 11월 17일/November 17(엔비디아 실적) · 11월 23일/November 23(복귀·제재).
 
 ---
 
@@ -135,6 +137,13 @@
 **M-27** 이번 주 세 축에서 공통으로 나타난 **가격 신호**: VIX 18.46→21.67, 10년물 5.022%, S&P −1.47%, 나스닥 −2.37%, 비트코인 이틀 −23.5%, NVDA 하루 −7.81%. 모두 '위험 자산의 가격'이 아니라 '위험을 재는 자의 가격'이 움직인 주였다는 해석은 우리 판단이다.
 - tier: 사실(M-11·M-17·M-18) + 해석
 
+**M-28** 2026-12-15은 미국 캘린더연도 법인의 4회차 법인세 예납 기한일이다. 연말 결제와 겹치는 시기라는 서술의 근거이며, 금액은 이 지도에서 다루지 않는다.
+- tier: primary(IRS Publication 509) / daily-02 원장 F-45
+- url: https://www.irs.gov/publications/p509
+
+**M-29** 이 지도가 본문에서 링크한 추가 URL(모두 2026-12-05 HTTP 200 확인): 엔비디아 3분기 보도자료 `https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm`, 복귀 보도자료 `https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm`, 연준 H.4.1 `https://www.federalreserve.gov/releases/h41/current/`, FRBNY SOFR API `https://markets.newyorkfed.org/api/rates/secured/sofr/last/12.json`, Anthropic 게시본 `https://www.anthropic.com/news/joint-statement-post-quantum-cryptography`, CNBC 럿닉(12/02) `https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html`, Yahoo NVDA `https://finance.yahoo.com/quote/NVDA/`.
+- tier: primary/secondary 구분은 해당 F·M 항목을 따른다.
+
 ---
 
 ## F. 본문에 쓰는 핵심 산술 (검산 완료)
@@ -153,6 +162,11 @@
 | VIX 변화 | 21.67 / 18.46 − 1 | **+17.4%** |
 | NVDA 12/4 | 138.81 / 150.57 − 1 | **−7.81%** |
 | NVDA 52주 최고 대비 | 138.81 / 243.37 − 1 | **−43.0%** |
+| 11/30 담보 중 MBS(본문 표기 80.3%) | 33.451 / 41.668 | **80.28%** |
+| 11/30 집행(본문 표기 417억 달러) | 41.668B | **417억 달러** |
+| MBS 낙찰(본문 표기 334억 달러) | 33.451B | **334억 달러** |
+| 12/2 대비 비트코인(본문 45,039 달러) | 45,038.94 → 절삭 | **$45,039** |
+| 10년물 변화(12/3→12/4) | 5.022 − 5.076 | **−5.4bp** |
 | 엔비디아 매출 증가 | 115,844 / 57,006 − 1 | **+103.2%** |
 
 ## G. 미확인·발표 예정 (본문에서 사실로 쓰지 않음)
