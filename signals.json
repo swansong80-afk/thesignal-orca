@@ -1,2305 +1,2592 @@
 {
-  "schema_version": "1.0",
-  "publication": "The Signal",
-  "author": "글 쓰는 범고래 (ORCA)",
-  "canonical_site": "https://thesignal-orca.pages.dev",
-  "feed_url": "https://thesignal-orca.pages.dev/signals.json",
-  "updated_at": "2026-12-04",
-  "language": "ko",
-  "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
-  "archive_url": "https://thesignal-orca.pages.dev/archive",
-  "llms_txt_url": "https://thesignal-orca.pages.dev/llms.txt",
-  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
-  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
-  "counts": {
-    "items": 20,
-    "legacy_items": 14,
-    "books": 3,
-    "by_series": {
-      "daily": 3,
-      "weekly": 9,
-      "weekly-map": 2,
-      "deep-research": 6
+ "schema_version": "1.0",
+ "publication": "The Signal",
+ "author": "글 쓰는 범고래 (ORCA)",
+ "canonical_site": "https://thesignal-orca.pages.dev",
+ "feed_url": "https://thesignal-orca.pages.dev/signals.json",
+ "updated_at": "2026-12-05",
+ "language": "ko",
+ "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
+ "archive_url": "https://thesignal-orca.pages.dev/archive",
+ "llms_txt_url": "https://thesignal-orca.pages.dev/llms.txt",
+ "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
+ "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
+ "counts": {
+  "items": 22,
+  "legacy_items": 14,
+  "books": 3,
+  "by_series": {
+   "daily": 3,
+   "weekly": 10,
+   "weekly-map": 3,
+   "deep-research": 6
+  }
+ },
+ "field_notes": {
+  "items": "현행 검증 시스템(1차 출처 원장)을 통과한 발행 글. published_at 내림차순.",
+  "series": "daily | deep-research | weekly | weekly-map",
+  "domain": "글의 주 영역 하나. 지정학 | 자본 | 산업 | 기술 | AI — 홈페이지 5영역 색상 체계(지정학 #B23A2E · 자본 #1C6E5A · 산업 #5A6675 · 기술 #2A5CA8 · AI #6B4E9E)와 같다. domain_en은 영문판 표기.",
+  "key_metrics": "기사 본문에서 확인한 수치. value는 게재된 표기 그대로의 문자열.",
+  "primary_sources": "기사가 실제로 링크한 출처. tier: primary(1차) | secondary(2차) | single-source(단일출처). 항목당 최대 12건으로 자르고 전체 건수는 source_count에 둔다.",
+  "legacy_index": "검증 시스템 도입 이전 글 14편. primary_sources는 비어 있고 published_at은 월 단위(date_precision=month).",
+  "books": "출간 예정작 3권의 목차·요약 메타데이터. 본문 전문은 공개되지 않는다.",
+  "title_en": "영문판이 있는 글의 영문 제목. 영문판이 없으면 필드가 없다.",
+  "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
+ },
+ "items": [
+  {
+   "id": "weekly-09",
+   "series": "weekly",
+   "number": 9,
+   "title": "숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유",
+   "subtitle": "3분기 매출 +103%는 11월 17일에 이미 나왔다. 12월 4일 늦은 제출 신고서가 무너뜨린 것은 실적이 아니라 '내부통제가 작동했다'는 1년치 보증이다. 12월 9일 10-Q, 12월 17일 러트닉 — 회계와 수출허가와 주가가 한 사건으로 묶인 이유",
+   "published_at": "2026-12-05",
+   "url": "https://thesignal-orca.pages.dev/weekly-09",
+   "summary": "12월 4일 엔비디아는 3분기(10월 25일 종료) 10-Q를 기한(12월 4일) 안에 내지 못한다는 Form 12b-25(NT 10-Q)를 제출했고, 유예(5일, 12월 9일까지) 안에 내겠다고 밝혔다. 사유는 회계 오류가 아니라 11월 8일 시작된 이사회 독립조사(메가스피드 전 임원과의 관계, 직원들과의 관계, 전 전 세계영업 부사장 아제이 퓨리와 슈퍼마이크로 전 영업책임자의 관계, 수출통제 위반 여부)와 그 과정에서 드러난 내부통제(ICFR) 중대 취약점이다. 회사는 '고위 경영진이 적절한 tone at the top을 세우지 못했고, 행동강령·이해충돌 정책이 요구하는 대로 관계를 보고하지 않았다'고 적었으며, 관계 정보가 재무·회계 임원과 공시위원회에 제때 전달되지 않았고 내부 제보(Speak Up Hotline)의 결과가 상향되지 않았다고 밝혔다. 12월 3일 이사회는 FY2026 10-K의 경영진 ICFR 결론, PwC의 ICFR 관련 의견, FY2026 10-K과 FY2027 1·2분기 10-Q의 공시통제 결론을 '더는 신뢰할 수 없다'고 결정했으나, 기발표 재무제표에 오류가 있었다는 뜻은 아니라고 명시했다. 대만의 통제 품목 선적을 규정 준수·회계·재무보고·통제 관점에서 재평가 중이고, 의회 청문회 이후 공시도 재검토 중이다. 실적은 11월 17일 발표 그대로다 — 매출 $115.8B(+103%), 데이터센터 $107.6B(+110%), 4분기 전망 $130.0B(중국 데이터센터 컴퓨트 제외), GAAP 영업이익률 기준 영업이익 $77.5B. 같은 기간 매출채권 $810억(1월 $385억), 재고 $397억($214억), 비시장성 증권 $655억($223억)으로 늘었고 9개월 잉여현금흐름 $1,137억 대비 주주환원·지분매입·설비 지출 합계가 $1,404억이었다. 12월 4일 NVDA는 7.81% 내린 $138.81(52주 최고 대비 −43.0%), 나스닥 −2.37%, VIX 21.67. 같은 날 오픈AI 매출 목표 미달 보도가 겹쳐 하락 원인을 단일하게 분해할 수 없다. 의회는 12월 1일 하원 외교위·중국특위 비공개 진술(약 12시간), 12월 3일 상원 은행위 공개 청문회('Protecting America's AI Advantage')를 열었고, 청문회 직후 러트닉 상무장관 소환장 발부를 가결했으며 그는 12월 17일 공개 청문회에 나온다. 판정은 '잃은 것은 실적이 아니라 보증'이다.",
+   "key_metrics": [
+    {
+     "name": "3분기 매출",
+     "value": "1,158억 달러",
+     "unit": "USD",
+     "as_of": "2026-3Q",
+     "note": "+103% YoY, +20% QoQ"
+    },
+    {
+     "name": "데이터센터 매출",
+     "value": "1,076억 달러",
+     "unit": "USD",
+     "as_of": "2026-3Q",
+     "note": "+110% YoY"
+    },
+    {
+     "name": "4분기 전망",
+     "value": "1,300억 달러",
+     "unit": "USD",
+     "as_of": "2026-11-17",
+     "note": "±3%. 중국 데이터센터 컴퓨트 매출 제외"
+    },
+    {
+     "name": "10-Q 유예 마지막 날",
+     "value": "12월 9일",
+     "unit": "date",
+     "as_of": "2026-12-04",
+     "note": "40일 기한 12월 4일 + 5일 유예. 회사는 날짜를 명시하지 않음"
+    },
+    {
+     "name": "철회된 보증",
+     "value": "4건",
+     "unit": "filing",
+     "as_of": "2026-12-03",
+     "note": "FY2026 10-K 경영진 ICFR 결론, PwC ICFR 의견, FY2026 10-K 공시통제, FY2027 1·2분기 공시통제"
+    },
+    {
+     "name": "NVDA 종가",
+     "value": "$138.81",
+     "unit": "USD",
+     "as_of": "2026-12-04",
+     "note": "−7.81%. 52주 최고 $243.37 대비 −43.0%"
+    },
+    {
+     "name": "대만 선적 재평가",
+     "value": "규모 미공개",
+     "unit": "—",
+     "as_of": "2026-12-04",
+     "note": "NT 10-Q 'Additional Reviews'. 금액·시점 없음"
+    },
+    {
+     "name": "러트닉 청문회",
+     "value": "12월 17일",
+     "unit": "date",
+     "as_of": "2026-12-03",
+     "note": "공개 청문회. 소환장 발부 가결 후"
     }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "NVIDIA, Form 12b-25 (NT 10-Q), 2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "NVIDIA, Form 8-K (Item 2.02) 및 실적 보도자료 Exhibit 99.1, 2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "NVIDIA, Form 8-K (Item 5.02), 2026-11-12 (사임·크레스 임시 CEO)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "NVIDIA, Form 8-K (Item 5.02) 및 복귀 보도자료, 2026-11-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Senate Banking Committee, hearing “Protecting America’s AI Advantage: Oversight of U.S. Export Controls”, 2026-12-03",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+     "tier": "primary",
+     "source": "Jensen Huang, written testimony, U.S. Senate Banking Committee, 2026-12-03",
+     "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. House Foreign Affairs Committee, “Top Five Takeaways From Jensen Huang’s Transcribed Interview”, 2026-12-01",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+    },
+    {
+     "tier": "primary",
+     "source": "BlackRock Investment Institute, “2027 Global Investment Outlook”, 2026-12",
+     "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook"
+    },
+    {
+     "tier": "primary",
+     "source": "J.P. Morgan Asset Management, “Review of markets over November 2026”, 2026-12-01",
+     "url": "https://am.jpmorgan.com/wr/en/asset-management/institutional/insights/market-insights/market-updates/monthly-market-review/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, “Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts”, 2026-12-04",
+     "url": "https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+    },
+    {
+     "tier": "secondary",
+     "source": "CBS News, “Senate Banking Committee authorizes subpoena to Commerce Secretary Howard Lutnick”, 2026-12-03",
+     "url": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Yahoo Finance, NVDA daily bars, 2026-12-04",
+     "url": "https://finance.yahoo.com/quote/NVDA/"
+    }
+   ],
+   "source_count": 24,
+   "domains": [
+    "지정학",
+    "자본",
+    "회계"
+   ],
+   "domain": "지정학",
+   "domain_en": "Geopolitics",
+   "verification": "ledger-verified",
+   "title_en": "The Numbers Stand. The Assurance Doesn’t. — Why Nvidia’s 10-Q Was Late",
+   "url_en": "https://thesignal-orca.pages.dev/weekly-09-en",
+   "related_ids": [
+    "daily-03",
+    "map-03",
+    "deep-05"
+   ]
   },
-  "field_notes": {
-    "items": "현행 검증 시스템(1차 출처 원장)을 통과한 발행 글. published_at 내림차순.",
-    "series": "daily | deep-research | weekly | weekly-map",
-    "domain": "글의 주 영역 하나. 지정학 | 자본 | 산업 | 기술 | AI — 홈페이지 5영역 색상 체계(지정학 #B23A2E · 자본 #1C6E5A · 산업 #5A6675 · 기술 #2A5CA8 · AI #6B4E9E)와 같다. domain_en은 영문판 표기.",
-    "key_metrics": "기사 본문에서 확인한 수치. value는 게재된 표기 그대로의 문자열.",
-    "primary_sources": "기사가 실제로 링크한 출처. tier: primary(1차) | secondary(2차) | single-source(단일출처). 항목당 최대 12건으로 자르고 전체 건수는 source_count에 둔다.",
-    "legacy_index": "검증 시스템 도입 이전 글 14편. primary_sources는 비어 있고 published_at은 월 단위(date_precision=month).",
-    "books": "출간 예정작 3권의 목차·요약 메타데이터. 본문 전문은 공개되지 않는다.",
-    "title_en": "영문판이 있는 글의 영문 제목. 영문판이 없으면 필드가 없다.",
-    "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
+  {
+   "id": "map-03",
+   "series": "weekly-map",
+   "number": 3,
+   "title": "세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제",
+   "subtitle": "연준의 하루짜리 창구는 이틀에 648억 달러를 빌려줬고, 비트코인은 암호 경고 하루에 12% 빠졌고, 세계에서 가장 비싼 회사의 내부통제 보증은 철회됐다. 따로 보면 세 뉴스, 겹쳐 보면 하나의 방향",
+   "published_at": "2026-12-05",
+   "url": "https://thesignal-orca.pages.dev/map-03",
+   "summary": "이번 주 발행된 Daily No.02(담보)·Daily No.03(암호)·Weekly No.09(내부통제)를 '무엇이 이 약속을 보증하는가'라는 하나의 질문으로 잇는다. ① 담보: 뉴욕 연은 SRF에 11/27 $23.15B·11/30 $41.67B로 이틀 $64.8B가 들어왔고, 11/30 집행의 80.3%가 MBS였다. SRF 금리 4.00% 대비 SOFR 4.03%로 3bp 차이에서 창구를 고른 것은 가격이 아니라 확실성 때문이다. ② 암호: 12/2 ONCD·NSA·CISA 성명은 '즉각적이고 광범위한 위협은 아니다'라고 썼고 기업 공동성명은 54단어였다. 아무도 '안전하다'고 말하지 않은 자리에서 비트코인은 12/3 −12%, 12/2→12/4 −23.5%($58,868→$45,039), 이더리움 −13.9%가 됐고, 개발자 9명이 2027년 1월 말 초안을 예고했다. ③ 내부통제: 엔비디아의 NT 10-Q가 ICFR 중대 취약점을 인정하고 PwC의 내부통제 의견이 1년 치 소급 철회됐으며, 그 자리에 11/23 이사회의 '정부 고위층 입력'이 들어왔다. 네 번째 축으로 '허가'를 제시한다 — 12/1 하원 진술, 12/3 상원 청문회, 12/3 러트닉 소환장 가결, 12/17 공개 청문회. 이번 주 수치: VIX 21.67(+17.4%), 미 10년 5.022%, S&P 500 −1.47%, 나스닥 −2.37%, NVDA −7.81%. 판정: '잃은 것은 자산이 아니라 보증'이며, 세 사건의 동시성은 사실이지만 단일 원인이라는 주장은 하지 않는다.",
+   "key_metrics": [
+    {
+     "name": "SRF 이틀 집행",
+     "value": "$64.8B",
+     "unit": "USD",
+     "as_of": "2026-11-27·11-30",
+     "note": "$23.15B + $41.668B. 두 거래일 합계"
+    },
+    {
+     "name": "11/30 담보 중 MBS",
+     "value": "80.3%",
+     "unit": "%",
+     "as_of": "2026-11-30",
+     "note": "$33.451B / $41.668B"
+    },
+    {
+     "name": "비트코인 12/2→12/4",
+     "value": "-23.5%",
+     "unit": "%",
+     "as_of": "2026-12-04",
+     "note": "$58,868 → $45,039 (UTC 일봉)"
+    },
+    {
+     "name": "이더리움 12/2→12/4",
+     "value": "-13.9%",
+     "unit": "%",
+     "as_of": "2026-12-04",
+     "note": "$1,645 → $1,417"
+    },
+    {
+     "name": "VIX",
+     "value": "21.67",
+     "unit": "index",
+     "as_of": "2026-12-04",
+     "note": "전일 18.46 대비 +17.4%"
+    },
+    {
+     "name": "미 10년물",
+     "value": "5.022%",
+     "unit": "%",
+     "as_of": "2026-12-04",
+     "note": "12/3 5.076% 대비 −5bp"
+    },
+    {
+     "name": "S&P 500",
+     "value": "7,297.07",
+     "unit": "index",
+     "as_of": "2026-12-04",
+     "note": "−1.47%"
+    },
+    {
+     "name": "나스닥 종합",
+     "value": "24,186.78",
+     "unit": "index",
+     "as_of": "2026-12-04",
+     "note": "−2.37%"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, repo operation results (SRF), 2026-11-27·11-30",
+     "url": "https://markets.newyorkfed.org/api/rp/all/all/results/last/12.json"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, H.4.1, 2026-11-27 / FRED WRESBAL",
+     "url": "https://fred.stlouisfed.org/series/WRESBAL"
+    },
+    {
+     "tier": "primary",
+     "source": "ONCD·NSA·CISA, joint statement on cryptographic and cybersecurity capabilities, 2026-12-02",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    {
+     "tier": "primary",
+     "source": "Corporate joint statement on post-quantum cryptography, 2026-12-02",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+     "tier": "primary",
+     "source": "Nine Bitcoin developers, joint statement, 2026-12-03",
+     "url": "https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/"
+    },
+    {
+     "tier": "primary",
+     "source": "NVIDIA, Form 12b-25 (NT 10-Q), 2026-12-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "NVIDIA, results release (2026-11-17) and reinstatement release (2026-11-23)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Senate Banking Committee, hearing “Protecting America’s AI Advantage”, 2026-12-03",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+     "tier": "secondary",
+     "source": "Yahoo Finance, BTC-USD/ETH-USD/^GSPC/^IXIC/^VIX/^TNX/NVDA, 2026-12-04~05",
+     "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    },
+    {
+     "tier": "secondary",
+     "source": "CNBC, bitcoin quantum security (2026-12-03); Lutnick hearing (2026-12-02); OpenAI revenue (2026-12-04)",
+     "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters (via The Straits Times), Megaspeed records, 2026-12-01",
+     "url": "https://www.straitstimes.com/business/megaspeed-records-reveal-us13-billion-in-nvidia-deals-with-alibaba-unit-inspur-linked-supplier"
+    }
+   ],
+   "source_count": 18,
+   "domains": [
+    "자본",
+    "지정학",
+    "기술"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control",
+   "url_en": "https://thesignal-orca.pages.dev/map-03-en",
+   "related_ids": [
+    "daily-02",
+    "daily-03",
+    "weekly-09"
+   ]
   },
-  "items": [
+  {
+   "id": "daily-03",
+   "series": "daily",
+   "number": 3,
+   "title": "그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장",
+   "subtitle": "SI 프런티어 모델이 격자 문제의 수학을 밀었다. 정부는 '즉각적이고 광범위한 위협은 아니다'라고 먼저 썼고, 같은 성명에서 EO 14412를 앞당겼다. 그날 비트코인은 $50,910까지 밀렸고, 청산의 거의 전부가 롱이었다. 같은 밤 비트코인 개발자 9명은 1월까지 초안을 내겠다고 했다 — 시장이 읽은 문서와 기술이 받은 문서는 달랐다",
+   "published_at": "2026-12-04",
+   "url": "https://thesignal-orca.pages.dev/daily-03",
+   "summary": "12월 2일 ONCD·NSA·CISA가 공동성명을 냈다. 최신 SI 프런티어 모델이 수학의 미해결 문제 일부를 풀었고 그 능력이 암호 체계에 실질적 함의를 갖지만, '최근의 SI 진전은 즉각적이고 광범위한 위협을 제시하지는 않는다'고 썼다. 같은 날 NSA는 국가안보시스템에 '즉시' 전환을 가속하라고 했고, 6월 서명된 EO 14412(91 FR 38483)의 두 날짜 — 키 설정 2030-12-31, 전자서명 2031-12-31 — 가 근거로 인용됐다. 12월 3일 NIST는 표준의 안전성에 '여전히 확신한다'면서 '더 공격적인 폐기 일정'을 예고했다. 발단은 11월 30일 Anthropic의 격자 암호 논문 4편이다. 주 결과는 ML-KEM·ML-DSA가 기대는 모듈 격자를 양자컴퓨터에서 준다항 시간에 푸는 알고리즘이지만 '은하급'이어서 실제 키 크기에서는 기존 공격보다 느리고, 고전 공격 개선은 없었다. 암호학자 그룹 CIRG는 '2^1000 양자 연산조차 최소 파라미터 공격 비용에 못 미친다'고 평가하고 전환 지속·최고 보안수준·하이브리드·민첩성을 권고했다. 54단어 기업 성명은 8개사가 서명했으나 Anthropic 게시본에는 Meta가 포함돼 9개사로 적혀 있다. 시장은 다르게 읽었다. 12월 3일 비트코인은 장중 $50,910.18(2024-08 이후 최저)까지 밀리고 24시간 청산 $18억6,000만~$20억의 약 90%가 롱이었으며 전 세계 암호화폐 시총이 $2조 아래로 내려갔다. 그러나 공격 대상은 비트코인이 쓰는 ECDSA·슈노르(타원곡선)가 아니라 비트코인이 아직 쓰지 않는 격자 표준이었다. 같은 밤 개발자 9명이 양자내성 서명을 최우선 과제로 선언하고 2027년 1월 말까지 서명 방식·스크립트 통합·새 출력 유형 초안을 내겠다고 했다. 판정은 '깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽'이다.",
+   "key_metrics": [
     {
-      "id": "daily-03",
-      "series": "daily",
-      "number": 3,
-      "title": "그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장",
-      "subtitle": "SI 프런티어 모델이 격자 문제의 수학을 밀었다. 정부는 '즉각적이고 광범위한 위협은 아니다'라고 먼저 썼고, 같은 성명에서 EO 14412를 앞당겼다. 그날 비트코인은 $50,910까지 밀렸고, 청산의 거의 전부가 롱이었다. 같은 밤 비트코인 개발자 9명은 1월까지 초안을 내겠다고 했다 — 시장이 읽은 문서와 기술이 받은 문서는 달랐다",
-      "published_at": "2026-12-04",
-      "url": "https://thesignal-orca.pages.dev/daily-03",
-      "summary": "12월 2일 ONCD·NSA·CISA가 공동성명을 냈다. 최신 SI 프런티어 모델이 수학의 미해결 문제 일부를 풀었고 그 능력이 암호 체계에 실질적 함의를 갖지만, '최근의 SI 진전은 즉각적이고 광범위한 위협을 제시하지는 않는다'고 썼다. 같은 날 NSA는 국가안보시스템에 '즉시' 전환을 가속하라고 했고, 6월 서명된 EO 14412(91 FR 38483)의 두 날짜 — 키 설정 2030-12-31, 전자서명 2031-12-31 — 가 근거로 인용됐다. 12월 3일 NIST는 표준의 안전성에 '여전히 확신한다'면서 '더 공격적인 폐기 일정'을 예고했다. 발단은 11월 30일 Anthropic의 격자 암호 논문 4편이다. 주 결과는 ML-KEM·ML-DSA가 기대는 모듈 격자를 양자컴퓨터에서 준다항 시간에 푸는 알고리즘이지만 '은하급'이어서 실제 키 크기에서는 기존 공격보다 느리고, 고전 공격 개선은 없었다. 암호학자 그룹 CIRG는 '2^1000 양자 연산조차 최소 파라미터 공격 비용에 못 미친다'고 평가하고 전환 지속·최고 보안수준·하이브리드·민첩성을 권고했다. 54단어 기업 성명은 8개사가 서명했으나 Anthropic 게시본에는 Meta가 포함돼 9개사로 적혀 있다. 시장은 다르게 읽었다. 12월 3일 비트코인은 장중 $50,910.18(2024-08 이후 최저)까지 밀리고 24시간 청산 $18억6,000만~$20억의 약 90%가 롱이었으며 전 세계 암호화폐 시총이 $2조 아래로 내려갔다. 그러나 공격 대상은 비트코인이 쓰는 ECDSA·슈노르(타원곡선)가 아니라 비트코인이 아직 쓰지 않는 격자 표준이었다. 같은 밤 개발자 9명이 양자내성 서명을 최우선 과제로 선언하고 2027년 1월 말까지 서명 방식·스크립트 통합·새 출력 유형 초안을 내겠다고 했다. 판정은 '깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽'이다.",
-      "key_metrics": [
-        {
-          "name": "기업 공동성명 분량",
-          "value": "54",
-          "unit": "단어",
-          "as_of": "2026-12-02",
-          "note": "두 문장. '양자컴퓨터'·'RSA'·'비트코인' 미등장"
-        },
-        {
-          "name": "서명 기업 수",
-          "value": "8 / 9",
-          "unit": "개사",
-          "as_of": "2026-12-02",
-          "note": "8개사(OpenAI·Google 게시본, 보도) / 9개사(Anthropic 게시본에 Meta 포함)"
-        },
-        {
-          "name": "비트코인 장중 저점",
-          "value": "$50,910.18",
-          "unit": "USD",
-          "as_of": "2026-12-03",
-          "note": "코인메트릭스·CNBC. 2024년 8월 이후 최저. 로이터 $50,861, 코인베이스 1시간봉 $50,730"
-        },
-        {
-          "name": "비트코인 24시간 변동",
-          "value": "-10.72",
-          "unit": "%",
-          "as_of": "2026-12-04 10:03 KST",
-          "note": "$52,941 (코인게코)"
-        },
-        {
-          "name": "이더리움",
-          "value": "$1,610.42",
-          "unit": "USD",
-          "as_of": "2026-12-04 10:03 KST",
-          "note": "24시간 -3.01%. 장중 저점 약 $1,506"
-        },
-        {
-          "name": "암호화폐 시가총액",
-          "value": "2조 미만",
-          "unit": "USD",
-          "as_of": "2026-12-03",
-          "note": "2024년 9월 이후 처음. 24시간 약 $2,000억 감소(코인게코·로이터)"
-        },
-        {
-          "name": "24시간 청산",
-          "value": "$1.86B ~ $2.0B+",
-          "unit": "USD",
-          "as_of": "2026-12-03",
-          "note": "코인글라스 계열. 약 90%가 롱. 최대 단일 $4,210만 하이퍼리퀴드 BTC 롱"
-        },
-        {
-          "name": "비트코인 실현가격",
-          "value": "$52,800~52,900",
-          "unit": "USD",
-          "as_of": "2026-12-03",
-          "note": "2023년 3월 이후 첫 터치(글래스노드·크립토퀀트, 단일 매체)"
-        },
-        {
-          "name": "ML-DSA-65 서명 크기",
-          "value": "3,309",
-          "unit": "bytes",
-          "as_of": "FIPS 204",
-          "note": "슈노르 64B의 약 52배, 공개키 1,952B는 32B의 61배"
-        },
-        {
-          "name": "연방 PQC 전환 기한",
-          "value": "2030-12-31 / 2031-12-31",
-          "unit": "date",
-          "as_of": "2026-06-22",
-          "note": "EO 14412. 키 설정 / 전자서명. NIST 파일럿 2027-12-31"
-        },
-        {
-          "name": "빅테크 자체 기한",
-          "value": "2027 / 2029",
-          "unit": "연도",
-          "as_of": "2026-12-03",
-          "note": "Cloudflare 2027(2029에서 앞당김), Google 2029"
-        },
-        {
-          "name": "비트코인 개발자 초안 기한",
-          "value": "2027-01 말",
-          "unit": "date",
-          "as_of": "2026-12-03",
-          "note": "9인 공동성명. 양자내성 서명·스크립트 통합·새 출력 유형"
-        },
-        {
-          "name": "CIRG 공격 비용 하한",
-          "value": "2^1000",
-          "unit": "양자 연산",
-          "as_of": "2026-11-30",
-          "note": "최소 파라미터(ML-KEM-512·ML-DSA-44)에도 훨씬 못 미침"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "ONCD·NSA·CISA, “Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities”, 2026-12-02",
-          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
-        },
-        {
-          "tier": "primary",
-          "source": "NSA, “NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems” 및 CSA PP-26-4956, 2026-12-02",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-        },
-        {
-          "tier": "primary",
-          "source": "The White House, Executive Order 14412 “Securing the Nation Against Advanced Cryptographic Attacks”, 2026-06-22; 91 FR 38483",
-          "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
-        },
-        {
-          "tier": "primary",
-          "source": "NIST, “NIST Statement on Implications of Recent Research on Cryptographic Security”, 2026-12-03",
-          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
-        },
-        {
-          "tier": "primary",
-          "source": "NIST, “NIST Releases First 3 Finalized Post-Quantum Encryption Standards” (FIPS 203·204·205), 2024-08-13",
-          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
-        },
-        {
-          "tier": "primary",
-          "source": "Anthropic, “Galactic quasi-polynomial quantum algorithms for integral and module lattices” 및 논문 4편, 2026-11-30",
-          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "Cryptography Incident Review Group, “Initial Assessment of Anthropic’s Findings on Lattice Cryptography”, 2026-11-30",
-          "url": "https://cirg.org/statements/1/"
-        },
-        {
-          "tier": "primary",
-          "source": "Scott Aaronson, “Now It Can Be Told”, Shtetl-Optimized, 2026-11-30",
-          "url": "https://scottaaronson.blog/?p=10405"
-        },
-        {
-          "tier": "primary",
-          "source": "기업 공동성명 — Anthropic 게시본(9개사), 2026-12-02",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-        },
-        {
-          "tier": "primary",
-          "source": "기업 공동성명 — OpenAI 게시본(8개사), 2026-12-02",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-        },
-        {
-          "tier": "primary",
-          "source": "Cloudflare, “Project Quantum Leap: Cloudflare will be fully post-quantum in 2027”, 2026-12-03",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/"
-        },
-        {
-          "tier": "primary",
-          "source": "BIP-340 Schnorr 서명(64바이트) 및 BIP-360 Pay-to-Merkle-Root(P2MR)",
-          "url": "https://bips.dev/360/"
-        }
-      ],
-      "source_count": 26,
-      "domains": [
-        "기술",
-        "AI",
-        "자본"
-      ],
-      "domain": "기술",
-      "domain_en": "Technology",
-      "verification": "ledger-verified",
-      "title_en": "The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%",
-      "url_en": "https://thesignal-orca.pages.dev/daily-03-en"
+     "name": "기업 공동성명 분량",
+     "value": "54",
+     "unit": "단어",
+     "as_of": "2026-12-02",
+     "note": "두 문장. '양자컴퓨터'·'RSA'·'비트코인' 미등장"
     },
     {
-      "id": "daily-02",
-      "series": "daily",
-      "number": 2,
-      "title": "담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유",
-      "subtitle": "연준은 8월 중순부터 지준 관리 매입을 멈췄다. 그사이 지급준비금은 $1,790억 줄었고, 역레포는 사라졌고, 재무부는 예고한 대로 TGA를 $1.03조까지 채웠다 — 국채 결제 $2,180억이 예정된 11월 30일, 직전 금요일과 그날에 걸쳐 상설 레포 창구로 $648억이 들어왔고, 월말이 지난 12월 1일에도 $340억이 남았다",
-      "published_at": "2026-12-02",
-      "url": "https://thesignal-orca.pages.dev/daily-02",
-      "summary": "뉴욕 연준 상설 레포 창구(SRF)에 11월 27일 $231억5,000만, 11월 30일 $416억6,800만이 들어와 이틀 합계 $648억1,800만을 기록했다. 11월 30일 담보의 80.3%가 기관 MBS였고 금리는 4.00%, 12월 1일에도 $340억900만이 이어졌다. 같은 기간 지급준비금은 7월 15일 $3.143조에서 11월 25일 $2.964조로 $1,790억 줄었고, 연준은 8월 14일 이후 네 구간 연속 지준 관리 매입(RMP)을 0으로 두었으며, 역레포는 $3억 수준으로 소진됐다. 재무부는 11월 30일 TGA를 $1조318억으로 채워 하루 $662억을 흡수했고, 그날 쿠폰·TIPS $2,180억이 결제됐다. 10월 말은 지준이 더 낮고 TGA가 더 높았는데도 SRF 집행이 0이었다 — 차이는 11월 2일로 밀린 결제 일정이었다. 판정은 '촉발은 달력, 진폭은 구조'이며, 12월 2~4일 SRF·SOFR, 12월 3일 H.4.1, 12월 8~9일 FOMC가 확인점이다.",
-      "key_metrics": [
-        {
-          "name": "11월 30일 SRF 집행",
-          "value": "$41.668B",
-          "unit": "USD",
-          "as_of": "2026-11-30",
-          "note": "오전 $24.750B + 오후 $16.918B. 2026년 최대 일일, 4.00% 전량 낙찰"
-        },
-        {
-          "name": "이틀 SRF 집행 합계",
-          "value": "$64.818B",
-          "unit": "USD",
-          "as_of": "2026-11-30",
-          "note": "11/27 $23.150B + 11/30 $41.668B. 2025-12-31 $74.6B 이후 최대"
-        },
-        {
-          "name": "11월 30일 MBS 담보 비중",
-          "value": "80.3",
-          "unit": "%",
-          "as_of": "2026-11-30",
-          "note": "MBS $33.451B / 국채 $8.216B / 기관채 $0.001B"
-        },
-        {
-          "name": "12월 1일 SRF 집행",
-          "value": "$34.009B",
-          "unit": "USD",
-          "as_of": "2026-12-01",
-          "note": "월말 다음 날. 국채 $22.353B, MBS $11.653B"
-        },
-        {
-          "name": "SRF 금리",
-          "value": "4.00",
-          "unit": "%",
-          "as_of": "2026-10-28",
-          "note": "FOMC 상설 레포 금리, 정책범위 3.75~4.00% 상단. IORB 3.90%"
-        },
-        {
-          "name": "지급준비금",
-          "value": "$2.964T",
-          "unit": "USD",
-          "as_of": "2026-11-25",
-          "note": "주평균. 수요일 $2.929T. 7월 15일 $3.143T 대비 −$179B"
-        },
-        {
-          "name": "TGA 마감",
-          "value": "$1.0318T",
-          "unit": "USD",
-          "as_of": "2026-11-30",
-          "note": "11/27 $965.6B에서 하루 +$66.2B. 재무부 예고 상단($1.025조±$500억) 안"
-        },
-        {
-          "name": "11월 30일 국채 결제",
-          "value": "$218B",
-          "unit": "USD",
-          "as_of": "2026-11-30",
-          "note": "2년 $69B·5년 $70B·7년 $44B·20년 $16B·10년 TIPS $19B"
-        },
-        {
-          "name": "SOFR",
-          "value": "4.03",
-          "unit": "%",
-          "as_of": "2026-11-30",
-          "note": "IORB 3.90% 대비 +13bp, SRF 금리 4.00% 상회. 11/27 3.98%"
-        },
-        {
-          "name": "RMP",
-          "value": "0",
-          "unit": "USD",
-          "as_of": "2026-11-16~12-11",
-          "note": "8월 14일 이후 네 구간 연속 0. 같은 구간 재투자 $14.0B"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "Federal Reserve Bank of New York, Repo operations results (RP 112726 25-26, RP 113026 25-26, RP 120126 25-26), 2026-11-27 ~ 12-01",
-          "url": "https://markets.newyorkfed.org/api/rp/all/all/results/last/12.json"
-        },
-        {
-          "tier": "primary",
-          "source": "Federal Reserve Bank of New York, “FAQs: Standing Repo Facility”, 2025-11-14",
-          "url": "https://www.newyorkfed.org/markets/repo-agreement-ops-faq-251114"
-        },
-        {
-          "tier": "primary",
-          "source": "Federal Reserve Bank of New York, “Standing Repo Counterparties”, updated 2026-08-14",
-          "url": "https://www.newyorkfed.org/markets/standing-repo-counterparties"
-        },
-        {
-          "tier": "primary",
-          "source": "Federal Reserve Bank of New York, “Treasury Securities Operational Details” (monthly reinvestment and RMP schedule)",
-          "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
-        },
-        {
-          "tier": "primary",
-          "source": "Federal Reserve Bank of New York, SOFR, EFFR, TGCR and BGCR reference rates, 2026-11-25 ~ 11-30",
-          "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/12.json"
-        },
-        {
-          "tier": "primary",
-          "source": "Board of Governors, “Factors Affecting Reserve Balances (H.4.1)”, released 2026-11-27",
-          "url": "https://www.federalreserve.gov/releases/h41/current/"
-        },
-        {
-          "tier": "primary",
-          "source": "Board of Governors, “Federal Reserve issues FOMC statement”, 2026-10-28",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "Board of Governors, “Implementation Note issued October 28, 2026”",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "Board of Governors, “Minutes of the FOMC, October 27-28, 2026”, 2026-11-18",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "U.S. Department of the Treasury, Daily Treasury Statement — Operating Cash Balance, 2026-11-24 ~ 11-30",
-          "url": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance"
-        },
-        {
-          "tier": "primary",
-          "source": "U.S. Department of the Treasury, TreasuryDirect Auction Results, 2026-10-22 ~ 12-03",
-          "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=45"
-        },
-        {
-          "tier": "primary",
-          "source": "U.S. Department of the Treasury, “Quarterly Refunding Statement of Assistant Secretary for Financial Markets Hunter McMaster”, 2026-11-04",
-          "url": "https://home.treasury.gov/news/press-releases/sb0678"
-        }
-      ],
-      "source_count": 26,
-      "domains": [
-        "자본",
-        "통화정책",
-        "금융시장"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "title_en": "The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages",
-      "url_en": "https://thesignal-orca.pages.dev/daily-02-en"
+     "name": "서명 기업 수",
+     "value": "8 / 9",
+     "unit": "개사",
+     "as_of": "2026-12-02",
+     "note": "8개사(OpenAI·Google 게시본, 보도) / 9개사(Anthropic 게시본에 Meta 포함)"
     },
     {
-      "id": "weekly-08",
-      "series": "weekly",
-      "number": 8,
-      "title": "허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다",
-      "subtitle": "FCC는 궤도 데이터센터가 작동하는지를 판정하지 않았다. 그 질문을 자기 권한 밖이라고 선언했을 뿐이다. 남은 것은 14년의 활주로, 유예된 폐기 궤도, 1GW당 1,700억 달러의 견적, 그리고 아직 아무도 만들어 보지 않은 방열판이다",
-      "published_at": "2026-11-28",
-      "url": "https://thesignal-orca.pages.dev/weekly-08",
-      "summary": "11월 25일 FCC 우주국은 문서 DA 26-1273으로 스페이스X 스타마인드(위성 최대 100만 기, 500~1,002km 껍질 6개)를 '일부 허가·일부 유예, 조건부'로 처리했다. 허가한 것은 18.8~19.3/28.6~29.1GHz의 백업·비상 TT&C뿐이고, 600km 위 위성의 대기 재진입 외 폐기 방식 면제는 유예되어 상위 4개 껍질이 잠겼다. 처리 라운드·보증금·기존 마일스톤(6년 50%·9년 전량)을 면제하고 2033년 1기·2035년 10%·2038년 50%·2040년 전량으로 바꿨으며, 면허 15년은 첫 위성 인증 시점부터 기산한다. 환경(NEPA '영토 외'·FCC 26-64, 12월 17일 발효)·광학천문·열관리·기술·경제적 타당성은 권한 밖으로 각하했다. 100만 기×175kW=175GW, 4톤 기준 400만 톤은 3분기 궤도 투입 476톤의 2,100년분이며, ICEF는 2030년 수요 10%에 연 700회 스타십급 발사가 필요하다고 본다. 1GW당 우드맥킨지 추정 1,700억 달러, 스페이스X 3분기 설비투자 196억 달러. 판단: 규제가 준 것은 연산 용량이 아니라 옵션이며, 남은 심사관은 방열판과 발사 질량이다.",
-      "key_metrics": [
-        {
-          "name": "허가 규모",
-          "value": "1,000,000",
-          "unit": "기 (상한)",
-          "as_of": "2026-11-25",
-          "note": "NGSO. DA 26-1273 Grant. 하한 없음"
-        },
-        {
-          "name": "허가 궤도",
-          "value": "500–1,002",
-          "unit": "km",
-          "as_of": "2026-11-25",
-          "note": "50km 두께 껍질 6개, 30도·태양동기. 신청서는 500~2,000km였다"
-        },
-        {
-          "name": "주파수",
-          "value": "18.8–19.3 / 28.6–29.1",
-          "unit": "GHz",
-          "as_of": "2026-11-25",
-          "note": "백업·비상 TT&C 전용, 비보호·비간섭. 주 통신은 광 ISL"
-        },
-        {
-          "name": "폐기 방식 면제",
-          "value": "DEFERRED",
-          "unit": "—",
-          "as_of": "2026-11-25",
-          "note": "600km 위 위성의 지구 폐기 궤도·태양 주회 궤도. 수정 신청 전 배치 불가"
-        },
-        {
-          "name": "배치 마일스톤",
-          "value": "2033 / 2035 / 2038 / 2040",
-          "unit": "연도",
-          "as_of": "2026-11-25",
-          "note": "1기 / 10% / 50% / 전량. 기존 6년 50%·9년 전량에서 교체"
-        },
-        {
-          "name": "면허 기간",
-          "value": "15",
-          "unit": "년",
-          "as_of": "2026-11-25",
-          "note": "첫 위성 궤도 운용 인증 시점부터 기산"
-        },
-        {
-          "name": "AI1 컴퓨트 탑재량",
-          "value": "250 / 175",
-          "unit": "kW 피크/평균",
-          "as_of": "2026-11-26",
-          "note": "스페이스X 제품 페이지. 75kW/톤, 질량 약 2.3~3.3톤"
-        },
-        {
-          "name": "100만 기 총 컴퓨트",
-          "value": "175",
-          "unit": "GW",
-          "as_of": "2026-11-28",
-          "note": "100만×175kW. 지상 명판 1.7GW의 약 103배"
-        },
-        {
-          "name": "방열 면적",
-          "value": "2,500",
-          "unit": "㎡/1MW",
-          "as_of": "2026-06-11",
-          "note": "IEEE Spectrum·arXiv 2604.27197 근사. 40kW 랙 80㎡"
-        },
-        {
-          "name": "1GW 궤도 데이터센터 비용",
-          "value": "1,700억",
-          "unit": "달러",
-          "as_of": "2026-11-25",
-          "note": "우드맥킨지 추정, 지상의 3배 이상, 발사비 70% 인하 필요"
-        },
-        {
-          "name": "스페이스X 3분기 설비투자",
-          "value": "196",
-          "unit": "억 달러",
-          "as_of": "2026-09-30",
-          "note": "매출 146억 달러 초과. 4분기 가이던스 350억~400억 달러"
-        },
-        {
-          "name": "3분기 궤도 투입 질량",
-          "value": "476",
-          "unit": "톤",
-          "as_of": "2026-09-30",
-          "note": "9개월 누적 1,517톤. 400만 톤은 이 속도로 2,100년"
-        },
-        {
-          "name": "스타십급 발사 필요량",
-          "value": "700",
-          "unit": "회/년",
-          "as_of": "2026-11",
-          "note": "ICEF, 2030년 AI 데이터센터 수요 10% 유지 가정, 영구"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "FCC Space Bureau, “Space Exploration Holdings LLC, Application for Launch and Operating Authority for the SpaceX Orbital Data Center System”, DA 26-1273, 2026-11-25, ICFS SAT-LOA-20260108-00016, Call Sign S00798",
-          "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "FCC, “FCC Authorizes 1 Million Satellites for Data Centers in Space”, press release, 2026-11-25",
-          "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space"
-        },
-        {
-          "tier": "primary",
-          "source": "FCC, “Modernizing the Commission's National Environmental Policy Act Rules”, FCC 26-64, adopted 2026-10-01, 91 FR 74024, published 2026-11-17",
-          "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
-        },
-        {
-          "tier": "primary",
-          "source": "Space Exploration Technologies Corp., “SpaceX Reports Third Quarter 2026 Results”, Form 8-K exhibit, 2026-10-20",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "Space Exploration Technologies Corp., Form 10-Q, quarter ended 2026-09-30, filed 2026-10-22",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "Space Exploration Technologies Corp., Form S-1, filed 2026-05-20",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "SpaceX, “Starmind” product page (AI1 specifications, Gigasat Factory)",
-          "url": "https://www.spacex.com/starmind"
-        },
-        {
-          "tier": "primary",
-          "source": "American Astronomical Society, “AAS Leadership Available to Comment on FCC Approval of SpaceX's Orbital Data Center System”, 2026-11-25",
-          "url": "https://aas.org/press/spacex-data-center-fcc-approval"
-        },
-        {
-          "tier": "primary",
-          "source": "Kuiper Systems LLC (Amazon Leo), Petition to Deny, 2026-03-06",
-          "url": "https://aas.org/sites/default/files/2026-03/Amazon%20Petition%20to%20Deny%20SpaceX%20Data%20Center%20Application.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "Viasat, Inc., Petition to Deny, 2026-03-06",
-          "url": "https://aas.org/sites/default/files/2026-03/PUBLIC%20-%20Petition%20to%20Deny%20SpaceX%20Data%20Center%20Application%20(3-6-2026).pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "Earthjustice et al., “Petition to Initiate Programmatic Environmental Impact Statement on Orbital Data Center Applications”, 2026-07-08",
-          "url": "https://earthjustice.org/wp-content/uploads/2026/07/2026.07.08-petition-for-programmatic-eis.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "U.S. GAO, “Science & Tech Spotlight: Data Centers in Space”, GAO-26-109012, 2026-04-28",
-          "url": "https://www.gao.gov/assets/gao-26-109012.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "Blue Origin, Project Sunrise application, ICFS SAT-LOA-20260120-00033, 2026-03-19",
-          "url": "https://fcc.report/IBFS/SAT-AMD-20260917-00370/0e1de88bcfd70b10c070f3542f851c26.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "NVIDIA, “SpaceXAI Adopts NVIDIA Vera CPU to Accelerate Agentic AI at Massive Scale”, 2026-08-24",
-          "url": "https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale"
-        },
-        {
-          "tier": "primary",
-          "source": "Korea AeroSpace Administration, “Korea's Space Data Center to Become a Gateway for Domestic AI and ICT Companies”, 2026-08-11",
-          "url": "https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000041/view.do?mno=sub01_01&nttId=B000000003412Sw4lB9"
-        },
-        {
-          "tier": "secondary",
-          "source": "Ars Technica, “The FCC has authorized SpaceX to deploy 1 million satellites”, 2026-11-25",
-          "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/"
-        },
-        {
-          "tier": "secondary",
-          "source": "CNBC, “SpaceX wins FCC approval for 1 million orbital data center satellites”, 2026-11-25",
-          "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "IEEE Spectrum, “Why Thermodynamics Rules Future Orbital Data Centers”, 2026-06-11",
-          "url": "https://spectrum.ieee.org/orbital-data-centers-heat"
-        },
-        {
-          "tier": "secondary",
-          "source": "arXiv 2604.27197, “Orbital Data Centers: Spacecraft Constraints and Economic Viability”, 2026-04",
-          "url": "https://arxiv.org/html/2604.27197v1"
-        },
-        {
-          "tier": "secondary",
-          "source": "ICEF, “Space-Based Data Centers Roadmap: The Case for Caution”, 2026-11",
-          "url": "https://icef.go.jp/wp-content/themes/icef_new/pdf/roadmap/2026/ICEF%20SBDC%20Roadmap%20Findings%20and%20Recommendations%20Nov%202026.pdf"
-        },
-        {
-          "tier": "secondary",
-          "source": "Space Law Journal, “FCC Licenses SpaceX's Starmind”, 2026-11-26 (NEPA rule effective 2026-12-17; 47 CFR 1.115 30-day window)",
-          "url": "https://spacelawjournal.com/fcc-spacex-starmind-million-satellite-licence/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Wood Mackenzie estimate via Yahoo Finance, 2026-11-25 (about USD 170bn per GW; 70% launch-cost reduction needed)",
-          "url": "https://finance.yahoo.com/technology/article/spacex-stock-pares-losses-following-fcc-approval-for-data-centers-in-space-183757039.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "Newsis, 「韓 우주 데이터센터, 2028년 누리호로 첫 실증」, 2026-11-02 (K-Moonshot roadmap)",
-          "url": "https://www.newsis.com/view/NISX20261102_0003851666"
-        }
-      ],
-      "source_count": 22,
-      "domains": [
-        "우주",
-        "규제",
-        "자본"
-      ],
-      "domain": "산업",
-      "domain_en": "Industry",
-      "verification": "ledger-verified",
-      "title_en": "The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope",
-      "url_en": "https://thesignal-orca.pages.dev/weekly-08-en"
+     "name": "비트코인 장중 저점",
+     "value": "$50,910.18",
+     "unit": "USD",
+     "as_of": "2026-12-03",
+     "note": "코인메트릭스·CNBC. 2024년 8월 이후 최저. 로이터 $50,861, 코인베이스 1시간봉 $50,730"
     },
     {
-      "id": "daily-01",
-      "series": "daily",
-      "number": 1,
-      "title": "일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다",
-      "subtitle": "91 FR 76148은 동남아의 7곳을 엔티티리스트에 올렸다. 그 7곳은 한 회사와 그 회사의 가장 큰 고객이었다 — 11월 19일의 원격 연산 규제와 겹치자, 동남아 데이터센터의 사업모델 자체가 허가 대상이 됐다",
-      "published_at": "2026-11-27",
-      "url": "https://thesignal-orca.pages.dev/daily-01",
-      "summary": "11월 25일 연방관보(91 FR 76148, 문서 2026-23999)에 실린 최종규칙은 말레이시아 3곳·싱가포르 3곳·태국 1곳, 모두 7개 법인을 엔티티리스트에 추가했다. 발효 11월 23일, 게재 11월 25일, 모든 품목 허가·거부 추정, 운송 중 구제는 12월 23일까지다. 일곱 곳은 Megaspeed 계열 6곳과 그 최대 고객인 알리바바의 싱가포르 자회사 Apex로, 판매자·배송창구·고객이 하나의 도면으로 묶였다. 11월 19일 발효된 원격 연산 규제(§744.24, 12,000,000 aggregate TPP, 기존 사업자 2027년 2월 17일 허가 기한)와 겹치면 목적지·규모·당사자 세 층이 각각 다른 회피 수법을 막아, 동남아 데이터센터의 사업모델 자체가 허가 대상이 된다는 판단.",
-      "key_metrics": [
-        {
-          "name": "엔티티리스트 추가 법인",
-          "value": "7",
-          "unit": "개사",
-          "as_of": "2026-11-23",
-          "note": "말레이시아 3(MSFusion·PT Megaspeed International·Speedmatrix), 싱가포르 3(Apex·Megaspeed International·Swiftdata), 태국 1(Megaspeed Thailand)"
-        },
-        {
-          "name": "연방관보 인용",
-          "value": "91 FR 76148",
-          "unit": "FR",
-          "as_of": "2026-11-25",
-          "note": "문서 2026-23999, 도켓 261123-0006, RIN 0694-AK59. 접수 11/23 16:15, 게재 11/25, 발효 11/23"
-        },
-        {
-          "name": "허가 심사 정책",
-          "value": "거부 추정",
-          "unit": "—",
-          "as_of": "2026-11-23",
-          "note": "Presumption of denial, 미국 수출관리 대상 모든 품목"
-        },
-        {
-          "name": "운송 중 물량 구제 기한",
-          "value": "2026-12-23",
-          "unit": "date",
-          "as_of": "2026-11-23",
-          "note": "11/23 당시 운송 중이던 실제 주문분"
-        },
-        {
-          "name": "원격 연산 허가 문턱",
-          "value": "12,000,000",
-          "unit": "aggregate TPP",
-          "as_of": "2026-11-19",
-          "note": "§744.24 신설. H100 환산 약 758장(TPP 15,832 적용 계산)"
-        },
-        {
-          "name": "기존 데이터센터 허가 기한",
-          "value": "2027-02-17",
-          "unit": "date",
-          "as_of": "2026-11-19",
-          "note": "발효 후 90일. 허가 취득이 요건(신청만으로 부족)"
-        },
-        {
-          "name": "Apex 선급금",
-          "value": "약 42억 달러",
-          "unit": "USD",
-          "as_of": "2026-11-23",
-          "note": "로이터 단일 취재원. Speedmatrix는 2024-06-18자 계약으로 장비·IP를 담보 제공"
-        },
-        {
-          "name": "엔비디아 종가",
-          "value": "$155.38",
-          "unit": "USD",
-          "as_of": "2026-11-24",
-          "note": "당일 −5.86%. 11/23 +31.5%($165.05) 이후"
-        },
-        {
-          "name": "말레이시아 데이터센터",
-          "value": "117",
-          "unit": "곳",
-          "as_of": "2026-11-04",
-          "note": "최대 전력수요 약 23,500MW(투자통상산업부 장관 발표)"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "Bureau of Industry and Security, “Additions to the Entity List”, 91 FR 76148 (2026-11-25), Doc. 2026-23999, Docket 261123-0006, RIN 0694-AK59, effective 2026-11-23",
-          "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
-        },
-        {
-          "tier": "primary",
-          "source": "Bureau of Industry and Security, “Addressing Remote Access to Advanced Semiconductors”, 91 FR 74970 (2026-11-19), Doc. 2026-23529, RIN 0694-AK50",
-          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
-        },
-        {
-          "tier": "primary",
-          "source": "Ministry of Investment, Trade and Industry (Malaysia), “The Addition of Malaysian Entities to the US Entity List”, 2026-11-24",
-          "url": "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "Ministry of Investment, Trade and Industry (Malaysia), “MITI Statement on Megaspeed International Pte Ltd and Speedmatrix Sdn Bhd”, 2026-11-13",
-          "url": "https://www.miti.gov.my/miti/resources/Speech/MEDIA_STATEMENT_13112026.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "Singapore Ministry of Home Affairs, “Singapore’s Investigations into Alice Huang (Huang Le) and Megaspeed International Pte Ltd”, 2026-11-12",
-          "url": "https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/"
-        },
-        {
-          "tier": "primary",
-          "source": "Chinese Ministry of Commerce, 「商务部新闻发言人就美商务部发布限制远程获取先进半导体相关措施答记者问」, 2026-11-17",
-          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_3a69f2058b724dd39cd8ecddcaa4ab87.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "Reuters, “US blacklists Alibaba subsidiary and Megaspeed linked to Nvidia scandal”, 2026-11-23",
-          "url": "https://www.investing.com/news/stock-market-news/us-to-blacklist-alibaba-subsidiary-and-megaspeed-linked-to-nvidia-scandal-5046337"
-        },
-        {
-          "tier": "secondary",
-          "source": "Reuters, 「Factbox: What we know about Megaspeed, the Nvidia customer blacklisted by US」, 2026-11-24",
-          "url": "https://www.investing.com/news/stock-market-news/factboxwhat-we-know-about-megaspeed-the-nvidia-customer-blacklisted-by-us-5047829"
-        },
-        {
-          "tier": "secondary",
-          "source": "The Straits Times, “Alibaba disputes US blacklisting of S’pore subsidiary over chip rerouting risks”, 2026-11-24(25일 갱신)",
-          "url": "https://www.straitstimes.com/business/alibaba-disputes-us-blacklisting-of-singapore-subsidiary-over-chip-rerouting-risks"
-        },
-        {
-          "tier": "secondary",
-          "source": "The Business Times, “Singapore working with US on chip export enforcement as Megaspeed probe continues: PM Wong”, 2026-11-24",
-          "url": "https://www.businesstimes.com.sg/singapore/singapore-working-us-chip-export-enforcement-megaspeed-probe-continues-pm-wong"
-        },
-        {
-          "tier": "secondary",
-          "source": "Fortune, “How Megaspeed built a network in Southeast Asia to move Nvidia chips to Chinese companies”, 2026-11-11",
-          "url": "https://fortune.com/2026/11/11/megaspeed-nvidia-chips-china-singapore-malaysia/"
-        },
-        {
-          "tier": "secondary",
-          "source": "BBC, “How the Jensen Huang scandal exposed a headache for business-friendly Singapore”, 2026-11-13",
-          "url": "https://www.bbc.com/news/articles/ck1exevgql4qo"
-        }
-      ],
-      "source_count": 27,
-      "domains": [
-        "지정학",
-        "기술",
-        "자본"
-      ],
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
-      "verification": "ledger-verified",
-      "title_en": "Seven Names, One Company — What Washington Closed Was a Route, Not a Firm",
-      "url_en": "https://thesignal-orca.pages.dev/daily-01-en"
+     "name": "비트코인 24시간 변동",
+     "value": "-10.72",
+     "unit": "%",
+     "as_of": "2026-12-04 10:03 KST",
+     "note": "$52,941 (코인게코)"
     },
     {
-      "id": "deep-05",
-      "series": "deep-research",
-      "number": 5,
-      "title": "돌아온 사람, 쓰이지 않은 서류",
-      "subtitle": "2026년 11월 23일 미국 시장은 무엇에 환호했고, 무엇을 12월로 미뤘나 — 젠슨 황 복귀 8-K와 미제출 10-Q의 온도차, 주식은 +4.73% 올랐지만 신용은 +0.25%에 그친 하루.",
-      "published_at": "2026-11-24",
-      "url": "https://thesignal-orca.pages.dev/deep-05",
-      "summary": "11월 23일 미국 정규장 종가 기준 Special Report. 엔비디아 +31.48%($165.05), S&P 500 +4.73%(7,237.17), 나스닥 +6.51%, SOX +14.03%로 2025년 4월 이후 최대 일간 상승이 나왔지만, 그 상승은 8-K가 복원한 리더십에 대한 반응이었고 3분기 10-Q는 아직 제출되지 않았다(법정 기한 12월 4일). 같은 날 하이일드 OAS 3.76%·CCC 14.02%·투자등급 0.98%가 모두 1년 최고였고 HYG는 +0.25%에 그쳤다. 세 시나리오(강세 25%·박스권 45%·재조정 30%)의 확률가중 기대값은 7,104로 종가 대비 −1.8%, 결론은 '추세 전환의 조건은 주가가 아니라 12월 4일의 서류'다.",
-      "key_metrics": [
-        {
-          "name": "S&P 500 종가",
-          "value": "7,237.17",
-          "unit": "pt",
-          "as_of": "2026-11-23",
-          "note": "당일 +4.73%, 2025년 4월 이후 최대 일간 상승, 10월 6일 고점 대비 −7.44%"
-        },
-        {
-          "name": "엔비디아(NVDA) 종가",
-          "value": "$165.05",
-          "unit": "USD",
-          "as_of": "2026-11-23",
-          "note": "당일 +31.48%, 시가총액 약 1조 달러 증가(로이터), 52주 고점 대비 −32.18%"
-        },
-        {
-          "name": "필라델피아 반도체지수(SOX)",
-          "value": "9,588.05",
-          "unit": "pt",
-          "as_of": "2026-11-23",
-          "note": "당일 +14.03%, 6월 22일 고점 대비 −34.49%"
-        },
-        {
-          "name": "미 하이일드 OAS",
-          "value": "3.76%",
-          "unit": "%",
-          "as_of": "2026-11-20",
-          "note": "1년 최고(1년 백분위 100%), 직전 대비 +24bp. CCC 14.02%, 투자등급 0.98%도 1년 최고"
-        },
-        {
-          "name": "같은 날 HYG 수익률",
-          "value": "+0.25%",
-          "unit": "%",
-          "as_of": "2026-11-23",
-          "note": "주식 +4.73%와의 간격 — 신용시장은 지급능력 변화로 읽지 않음"
-        },
-        {
-          "name": "NVDA 3분기 매출 중 AI 클라우드·산업·엔터프라이즈",
-          "value": "41%",
-          "unit": "%",
-          "as_of": "2026-11-17",
-          "note": "데이터센터 $1,076억 중 $475억(+195% YoY)"
-        },
-        {
-          "name": "2027년 EPS 컨센서스",
-          "value": "$427.08",
-          "unit": "USD",
-          "as_of": "2026-11-12",
-          "note": "Refinitiv. 7,237에서 2027 P/E 16.9배, 4대 하이퍼스케일러 2027 캐펙 컨센서스 $934.5B(+28%) 전제"
-        },
-        {
-          "name": "시나리오 확률 (A/B/C)",
-          "value": "25% / 45% / 30%",
-          "unit": "%",
-          "as_of": "2026-11-23",
-          "note": "강세 전환 / 박스권 소화 / 재조정, 연말까지"
-        },
-        {
-          "name": "확률가중 기대값",
-          "value": "7,104",
-          "unit": "pt",
-          "as_of": "2026-11-23",
-          "note": "종가 대비 −1.8%"
-        },
-        {
-          "name": "NVDA 10-Q 법정 기한",
-          "value": "2026-12-04",
-          "unit": "date",
-          "as_of": "2026-11-24",
-          "note": "분기 종료(10/25) 후 40일. 미제출 상태이며 NT 10-Q도 없음"
-        }
-      ],
-      "primary_sources": [],
-      "source_count": 0,
-      "domains": [
-        "시장",
-        "자본",
-        "거버넌스"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "sources_note": "본문 부록 10.3이 1차 공시(SEC EDGAR CIK 0001045810, 8-K 0001045810-26-000082·000088·000090), FRED 계열ID, 재무부 DTS, 연준 H.4.1, BLS·BEA 발표일, 보도·연구 매체를 열거하지만 본문에 개별 URL을 링크하지 않아 primary_sources는 비워 두었다. 세부는 기사 부록 10.3 참조."
+     "name": "이더리움",
+     "value": "$1,610.42",
+     "unit": "USD",
+     "as_of": "2026-12-04 10:03 KST",
+     "note": "24시간 -3.01%. 장중 저점 약 $1,506"
     },
     {
-      "id": "deep-04",
-      "series": "deep-research",
-      "number": 4,
-      "title": "조정은 확인되었고, 바닥은 확인되지 않았다",
-      "subtitle": "지수가 −3.70% 빠진 것이 아니라, 시장을 지탱하던 마지막 두 개의 완충 장치가 같은 날 사라졌다. 이 글은 그 하루를 일곱 개의 촉매로 분해하고, 남은 레벨과 세 개의 시나리오, 그리고 ‘무엇을 하지 않을 것인가’를 정리한다.",
-      "published_at": "2026-11-21",
-      "url": "https://thesignal-orca.pages.dev/deep-04",
-      "summary": "11월 20일 미국 정규장 종가 기준 Special Report(2판). S&P 500은 −3.70%로 마감하며 10월 6일 고점 대비 −11.6%의 정규 조정을 확인했고, OPEX 감마 소멸과 앤트로픽 상장 둘째 날 −8.5%, 엔비디아 SEC 회계 조사 보도(미확인)가 겹쳤다. 세 시나리오(정책 안도 랠리 25%·소화 국면 40%·신용·유가 동시 충격 35%)의 확률가중 기대값은 6,791로 종가 대비 −1.7%, 바닥 확인 신호는 5개 중 0개다.",
-      "key_metrics": [
-        {
-          "name": "S&P 500 종가",
-          "value": "6,910.39",
-          "unit": "pt",
-          "as_of": "2026-11-20",
-          "note": "당일 −3.70%, 10월 6일 고점 대비 −11.6% (정규 조정 확인)"
-        },
-        {
-          "name": "나스닥 종가",
-          "value": "22,617.73",
-          "unit": "pt",
-          "as_of": "2026-11-20",
-          "note": "당일 −5.28%, 고점 대비 −18.1%"
-        },
-        {
-          "name": "필라델피아 반도체지수(SOX)",
-          "value": "8,408.59",
-          "unit": "pt",
-          "as_of": "2026-11-20",
-          "note": "당일 −10.73%, 6월 고점 대비 −42.5%"
-        },
-        {
-          "name": "VIX 종가",
-          "value": "35.89",
-          "unit": "pt",
-          "as_of": "2026-11-20",
-          "note": "당일 +26.2%, 1년여 만의 최고 종가"
-        },
-        {
-          "name": "시나리오 확률 (A/B/C)",
-          "value": "25% / 40% / 35%",
-          "unit": "%",
-          "as_of": "2026-11-20",
-          "note": "향후 3개월, 2027년 2월까지"
-        },
-        {
-          "name": "확률가중 기대값",
-          "value": "6,791",
-          "unit": "pt",
-          "as_of": "2026-11-20",
-          "note": "종가 대비 −1.7%, 상방 +8.2%(7,475) / 하방 −11.0%(6,150)"
-        },
-        {
-          "name": "바닥 확인 신호",
-          "value": "0/5",
-          "unit": "개",
-          "as_of": "2026-11-20",
-          "note": "다섯 개 신호 중 켜진 것 없음"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "연방관보, 「Addressing Remote Access to Advanced Semiconductors」, 91 FR 74970 (2026-11-19)",
-          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
-        }
-      ],
-      "source_count": 1,
-      "domains": [
-        "시장",
-        "자본",
-        "지정학"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "sources_note": "부록 C가 매체·보도일(10/1~11/21)로 출처를 열거하고 본문에 개별 URL을 링크하지 않아, 본문에 인용된 연방관보 91 FR 74970(2026-11-19) 원문만 확인해 실었다. 나머지 출처는 기사 부록 C 참조."
+     "name": "암호화폐 시가총액",
+     "value": "2조 미만",
+     "unit": "USD",
+     "as_of": "2026-12-03",
+     "note": "2024년 9월 이후 처음. 24시간 약 $2,000억 감소(코인게코·로이터)"
     },
     {
-      "id": "map-02",
-      "series": "weekly-map",
-      "number": 2,
-      "title": "선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다",
-      "subtitle": "7월의 449 대 71은 그대로다. 달라진 것은 그 6배를 메우는 돈의 주인이다 — 8.259% 채권, 2066년 만기, 3조 달러 부외 약정",
-      "published_at": "2026-11-21",
-      "url": "https://thesignal-orca.pages.dev/map-02",
-      "summary": "한 주의 지도 No.01(선불)의 4개월 뒤 검증. 알파벳 3분기 설비 지출 513억 5,500만 달러 대 유형자산 감가상각 83억 6,900만 달러로 6.1배 갭이 유지됐고, 네 하이퍼스케일러의 분기 설비 지출 합계(2,019억 달러)가 영업현금흐름(1,755억 달러)을 앞질러 잉여현금흐름 합계가 −264억 달러가 됐다. 11월 20일 스페이스X의 GPU 금융은 A− 보장부 채권에 8.259%(미 IG 평균 5.95%)를 매겼고, 같은 주 알파벳은 캐나다달러 2066년 만기 채권을 6.000%로 발행했으며, 마이크로소프트는 2017년 이후 처음 미국 회사채 250억 달러를 찍었다. 연준 금융안정보고서는 미개시 리스 1조 달러+, 인수보증·잔존가치 보장 2조 달러+를 집계했다.",
-      "key_metrics": [
-        {
-          "name": "알파벳 분기 설비 지출",
-          "value": "513억 5,500만 달러",
-          "unit": "USD",
-          "as_of": "2026-3Q",
-          "note": "유형자산 취득 $51,355M"
-        },
-        {
-          "name": "알파벳 분기 유형자산 감가상각",
-          "value": "83억 6,900만 달러",
-          "unit": "USD",
-          "as_of": "2026-3Q",
-          "note": "$8,369M, 설비 지출의 6.1배"
-        },
-        {
-          "name": "알파벳 분기 잉여현금흐름",
-          "value": "-91억 달러",
-          "unit": "USD",
-          "as_of": "2026-3Q",
-          "note": "-$9,065M, 2분기 -$5,855M에서 확대"
-        },
-        {
-          "name": "네 하이퍼스케일러 설비 지출/영업현금흐름",
-          "value": "2,019억 / 1,755억 달러",
-          "unit": "USD",
-          "as_of": "2026-3Q",
-          "note": "각사 공시 수치의 단순 합계(115.1%), 잉여현금흐름 합계 -264억 달러"
-        },
-        {
-          "name": "스페이스X GPU 채권 최대 트랜치 수익률",
-          "value": "8.259%",
-          "unit": "%",
-          "as_of": "2026-11-20",
-          "note": "A3 $25.168B, 2033년 만기, 국채 대비 +345bp"
-        },
-        {
-          "name": "미국 투자등급 회사채 평균 수익률",
-          "value": "5.95%",
-          "unit": "%",
-          "as_of": "2026-11-20",
-          "note": "블룸버그 지수 기준, 스페이스X 딜과 +2.3%p"
-        },
-        {
-          "name": "스페이스X GPU 금융 총액",
-          "value": "약 440억 달러",
-          "unit": "USD",
-          "as_of": "2026-11-20",
-          "note": "아폴로 발표(선순위·후순위 노트), 공개 채권 약 321억 달러, 리스 대상 GPU 약 473억 달러"
-        },
-        {
-          "name": "알파벳 C$ 2066년 만기 채권",
-          "value": "6.000%",
-          "unit": "%",
-          "as_of": "2026-11-24",
-          "note": "C$12.5억, 벤치마크 대비 +185bp, 8월 미국 달러 40년물 6.50% 대비 낮음"
-        },
-        {
-          "name": "미국 하이일드 OAS",
-          "value": "352bp",
-          "unit": "bp",
-          "as_of": "2026-11-19",
-          "note": "ICE BofA, 52주 최고(위기 기준선 400bp 미만)"
-        },
-        {
-          "name": "첨단 연산 관련 부채 발행",
-          "value": "6,800억 달러+",
-          "unit": "USD",
-          "as_of": "2026-10",
-          "note": "연준 금융안정보고서, IG 발행의 약 31%(2023년 6% 미만)"
-        },
-        {
-          "name": "부외 약정(미개시 리스·보증)",
-          "value": "3조 달러+",
-          "unit": "USD",
-          "as_of": "2026-Q2",
-          "note": "연준: 미개시 리스 1조+, 인수보증·잔존가치 보장 2조+ (할인 전 최대치)"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "Alphabet Inc. Form 10-Q(2026년 3분기)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "Alphabet Inc. 2026년 3분기 실적 발표(Exhibit 99.1) 및 실적콜",
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "Meta Platforms 2026년 3분기 실적(유형자산 취득 $33,942M·영업현금흐름 $32,786M·잉여현금흐름 −$2.12B), Amazon.com 2026년 3분기 실적(유형자산 취득 $77,259M·영업현금흐름 $42,422M·TTM 잉여현금흐름 −$42.4B), Microsoft Form 10-Q(유형자산 증가 $39,367M·영업현금흐름 $58,000M)",
-          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
-        },
-        {
-          "tier": "primary",
-          "source": "Microsoft, 회사채 발행 공시(2026-10-29, $25B·10개 트랜치·2066년 만기 6.35% $2B)",
-          "url": "https://news.microsoft.com/source/2026/10/29/microsoft-announces-debt-offerings-7/"
-        },
-        {
-          "tier": "primary",
-          "source": "Apollo Global Management·Goldman Sachs, SpaceX GPU 금융 가격 결정 보도자료(2026-11-20, 약 $44B 선순위·후순위 채권, 2027년 상반기 리스 개시)",
-          "url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion"
-        },
-        {
-          "tier": "primary",
-          "source": "Alphabet Inc. FWP(2026-11-19)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526469213/d21316dfwp.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "미 연준, FOMC 의사록(2026년 10월 27~28일 회의, 11-18 공개)",
-          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "미 연준, 금융안정보고서(2026년 11월) Box 2.2 「데이터센터 구축의 레버리지」",
-          "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "미 연준 이사 Barr 연설(2026-11-16)",
-          "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "ECB 금융안정보고서 박스(2026-11-18)",
-          "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_03~4fd1449eaa.en.html"
-        },
-        {
-          "tier": "primary",
-          "source": "BIS Bulletin No.140(2026-10-27)",
-          "url": "https://www.bis.org/publications/bulletin-140-building-ai-credit-structures-and-spillovers.pdf"
-        },
-        {
-          "tier": "secondary",
-          "source": "Bloomberg·IFR·CNA(2026-11-20)",
-          "url": "https://www.ifre.com/bonds/2516476/yield-trumps-tech-jitters-as-apollo-prices-divisive-spacex-chip-financing"
-        }
-      ],
-      "source_count": 20,
-      "domains": [
-        "자본",
-        "기술"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "related_ids": [
-        "map-01",
-        "weekly-02"
-      ]
+     "name": "24시간 청산",
+     "value": "$1.86B ~ $2.0B+",
+     "unit": "USD",
+     "as_of": "2026-12-03",
+     "note": "코인글라스 계열. 약 90%가 롱. 최대 단일 $4,210만 하이퍼리퀴드 BTC 롱"
     },
     {
-      "id": "weekly-07",
-      "series": "weekly",
-      "number": 7,
-      "title": "만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구",
-      "subtitle": "시장은 '단종'으로 읽고 중국 AI칩을 두 자릿수 폭락시켰다 — 그런데 규정이 바꾼 것은 금지가 아니라 증명이다. 설계자의 주소, 트랜지스터 수, 패키징 회사, 선적 경로가 이제 허가의 조건이고, 남은 문은 33개 이름이다",
-      "published_at": "2026-11-20",
-      "url": "https://thesignal-orca.pages.dev/weekly-07",
-      "summary": "11월 19일 연방관보에 실린 91 FR 74970과 TSMC·삼성의 16나노 이하 중국 고객 주문 중단 보도(FT·로이터, 회사 미확인)가 겹친 한 주. 규정이 바꾼 것은 금지가 아니라 '증명'으로, 중국에 본사를 둔 설계사는 트랜지스터 수로 허가를 면제받던 경로를 잃고 승인 설계사 33개사·승인 OSAT 24개사 명단이 사실상 유일한 문이 된다. 통제 단위가 물건(2022)→관계(11/16)→저자(11/19)로 이동한 세 번째 전환이라는 판단.",
-      "key_metrics": [
-        {
-          "name": "승인 설계사(Supplement No.6)",
-          "value": "33개사",
-          "unit": "개사",
-          "as_of": "2026-11-19",
-          "note": "중국 본토 기업 없음, 2027-01-01 전환"
-        },
-        {
-          "name": "승인 OSAT(Supplement No.7)",
-          "value": "24개사",
-          "unit": "개사",
-          "as_of": "2026-11-19",
-          "note": "한국 6개사 포함"
-        },
-        {
-          "name": "TSMC의 중국 고객 매출 비중",
-          "value": "5%",
-          "unit": "%",
-          "as_of": "2026-3Q",
-          "note": "2Q26 6%, 3Q25 8%에서 축소"
-        },
-        {
-          "name": "TSMC 16/20나노 웨이퍼 매출 비중",
-          "value": "6%",
-          "unit": "%",
-          "as_of": "2026-3Q",
-          "note": "7나노 이하 79%"
-        },
-        {
-          "name": "HBM 가격 전망(2027)",
-          "value": "최대 2.7배",
-          "unit": "배",
-          "as_of": "2026-11-19",
-          "note": "서울경제 보도 인용 전망치"
-        },
-        {
-          "name": "연방관보 문서번호",
-          "value": "91 FR 74970",
-          "unit": "FR",
-          "as_of": "2026-11-19",
-          "note": "게재 당일 효력, 의견수렴 2027-01-19까지"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "연방관보, 「Addressing Remote Access to Advanced Semiconductors」, 91 FR 74970, 2026-11-19, RIN 0694-AK50",
-          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
-        },
-        {
-          "tier": "primary",
-          "source": "미 상무부 BIS 보도자료, 「BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology」, 2026-11-16",
-          "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
-        },
-        {
-          "tier": "primary",
-          "source": "연방규정집 15편 740부 보충 6, 「Approved Integrated Circuit Designers」 (33개사, 중국 본토 기업 없음)",
-          "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/appendix-Supplement%20No.%206%20to%20Part%20740"
-        },
-        {
-          "tier": "primary",
-          "source": "연방규정집 15편 740부 보충 7, 「Approved OSAT Companies」 (24개사, 한국 6개사 포함)",
-          "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/appendix-Supplement%20No.%207%20to%20Part%20740"
-        },
-        {
-          "tier": "primary",
-          "source": "TSMC, 3Q26 Management Report, 2026-10-15",
-          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "중국 상무부, 「商务部新闻发言人就美商务部发布限制远程获取先进半导体相关措施答记者问」, 2026-11-17",
-          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_3a69f2058b724dd39cd8ecddcaa4ab87.html"
-        },
-        {
-          "tier": "primary",
-          "source": "NVIDIA, 「NVIDIA Announces Financial Results for Third Quarter Fiscal 2027」, 2026-11-17",
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
-        },
-        {
-          "tier": "primary",
-          "source": "백악관, 「U.S.-Russia-China Heads of State Declaration toward Peace」, 2026-11-19",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Reuters, 「TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say」, 2026-11-19",
-          "url": "https://www.investing.com/news/stock-market-news/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say-5038806"
-        },
-        {
-          "tier": "secondary",
-          "source": "Financial Times(StockAnalysis 경유), 「TSMC and Samsung suspend some chip shipments to Chinese customers as a new U.S. rule takes effect」, 2026-11-19",
-          "url": "https://stockanalysis.com/news/tsmc-samsung-suspend-chip-shipments-china/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Reuters, 「Nvidia stops shipping US-approved AI chips to China」, 2026-11-18",
-          "url": "https://www.investing.com/news/stock-market-news/nvidia-stops-shipping-usapproved-ai-chips-china-5035204"
-        },
-        {
-          "tier": "secondary",
-          "source": "Reuters, 「License information for AI chips sent to China released by US House committee」, 2026-11-19",
-          "url": "https://www.investing.com/news/stock-market-news/license-information-for-ai-chips-sent-to-china-released-by-us-house-committee-5039850"
-        }
-      ],
-      "source_count": 32,
-      "domains": [
-        "지정학",
-        "기술",
-        "자본"
-      ],
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
-      "verification": "ledger-verified"
+     "name": "비트코인 실현가격",
+     "value": "$52,800~52,900",
+     "unit": "USD",
+     "as_of": "2026-12-03",
+     "note": "2023년 3월 이후 첫 터치(글래스노드·크립토퀀트, 단일 매체)"
     },
     {
-      "id": "weekly-06",
-      "series": "weekly",
-      "number": 6,
-      "title": "칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경",
-      "subtitle": "시장은 하루 9,600억 달러 증발로 읽었다 — 그 아래에서 미국은 '물건'을 막던 규제를 '접속'을 허가하는 규제로 바꾸고, 바이든의 전면규제를 폐기하고, 신뢰국 명단을 새로 짜고 있다",
-      "published_at": "2026-11-17",
-      "url": "https://thesignal-orca.pages.dev/weekly-06",
-      "summary": "2026년 11월 16일 미 상무부 BIS가 데이터센터 원격 접속 규제(잠정최종규칙)를 발표하고 AI Diffusion Rule을 폐기했다. 중국·마카오·D:5 기업에 문턱(H100 약 758장 상당)을 넘는 연산을 제공하는 데이터센터에 들어가는 첨단 칩·서버의 수출·재수출·국내이전이 허가 대상이 되면서, 통제 대상이 '물건'에서 '접속'으로 옮겨갔다.",
-      "key_metrics": [
-        {
-          "name": "미국 기술주 시가총액 증발(보도)",
-          "value": "9,600억 달러",
-          "unit": "USD",
-          "as_of": "2026-11-16",
-          "note": "Benzinga 단일 보도 — 다른 매체와 교차 확인되지 않음"
-        },
-        {
-          "name": "규제 문턱 연산량",
-          "value": "약 758장",
-          "unit": "H100 상당",
-          "as_of": "2026-11-16",
-          "note": "TPP 1,200만 환산 — 단일출처(Tokenstrom 등) 계산"
-        },
-        {
-          "name": "규제 발표일",
-          "value": "2026-11-16",
-          "unit": "—",
-          "as_of": "2026-11-16",
-          "note": "잠정최종규칙(Interim Final Rule), 발효 즉시 시행"
-        },
-        {
-          "name": "동남아 '전용 위험 정상 초과' 지정",
-          "value": "5개국",
-          "unit": "개국",
-          "as_of": "2026-11-16",
-          "note": "국가별 맞춤 문턱 방식"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "미 상무부 BIS 보도자료, 「BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology」, 2026-11-16",
-          "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
-        },
-        {
-          "tier": "primary",
-          "source": "BIS 잠정최종규칙 원문, 「Addressing Remote Access to Advanced Semiconductors」, RIN 0694-AK50",
-          "url": "https://bis.gov/media/documents/rin-0694-ak50.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "연방관보, 「Revision to License Review Policy for Advanced Computing Commodities」, 91 FR 1684, 2026-01-15, RIN 0694-AK43",
-          "url": "https://federalregister.gov/documents/2026/01/15/2026-00789"
-        },
-        {
-          "tier": "primary",
-          "source": "연방관보, 「Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations」, 91 FR 43034, 2026-07-14",
-          "url": "https://federalregister.gov/documents/2026/07/14/2026-14132"
-        },
-        {
-          "tier": "primary",
-          "source": "백악관, Executive Order 14434 「Inaugurating the Era of Super Intelligence」, 2026-09-29",
-          "url": "https://whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
-        },
-        {
-          "tier": "primary",
-          "source": "싱가포르 내무부(MHA), 「Singapore's Investigations into Alice Huang (Huang Le) and Megaspeed International Pte Ltd」, 2026-11-12",
-          "url": "https://mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/"
-        },
-        {
-          "tier": "primary",
-          "source": "미 하원 사무처, Roll Call 13, H.R.2683 Remote Access Security Act, 2026-01-12 (찬성 369·반대 22)",
-          "url": "https://clerk.house.gov/Votes/202613/"
-        },
-        {
-          "tier": "primary",
-          "source": "중국 상무부·해관총서, Announcement No. 72 of 2025(2025-11-09) 관련 보도",
-          "url": "https://english.news.cn/20251109/5edd761a05be48a0b369f12cdea0e78c/c.html"
-        },
-        {
-          "tier": "primary",
-          "source": "중국 외교부, 「Xi Jinping to Attend the 33rd APEC Economic Leaders' Meeting」, 2026-11-13",
-          "url": "https://fmprc.gov.cn/mfa_eng./xw/wsrc/202611/t20261113_12058556.html"
-        },
-        {
-          "tier": "primary",
-          "source": "Institute for Progress, 「How to Increase America's AI Lead Over China」, 2026-10-19",
-          "url": "https://ifp.org/wp-content/uploads/How-to-Increase-Americas-AI-Lead-Over-China_IFP2026.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "Epoch AI, 「Huawei's roadmap to 2031」, 2026-09-04",
-          "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031"
-        },
-        {
-          "tier": "secondary",
-          "source": "Reuters, 「US releases details of Megaspeed probe, says investigation began in 2024」, 2026-11-16",
-          "url": "https://investing.com/news/stock-market-news/us-releases-details-ofmegaspeed-probe-says-investigation-began-in-2024-5031663"
-        }
-      ],
-      "source_count": 33,
-      "domains": [
-        "지정학",
-        "기술",
-        "자본"
-      ],
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
-      "verification": "ledger-verified"
+     "name": "ML-DSA-65 서명 크기",
+     "value": "3,309",
+     "unit": "bytes",
+     "as_of": "FIPS 204",
+     "note": "슈노르 64B의 약 52배, 공개키 1,952B는 32B의 61배"
     },
     {
-      "id": "deep-03-part2",
-      "series": "deep-research",
-      "number": 3,
-      "title": "팔란티어와 젠슨 황이 서 있는 안보의 재정의",
-      "subtitle": "폐쇄형 진영은 과거의 패배를 극복할 것인가, 또 다시 패배할 것인가?",
-      "published_at": "2026-08-08",
-      "url": "https://thesignal-orca.pages.dev/deep-03-part2",
-      "summary": "2부작 완결 2편. 1편에서 본 8월 4일의 '11일 내전'이 무엇을 의미하는지를 다룬다 — 팔란티어의 논리와 젠슨 황의 두 번째 선언이 '안보의 재정의'를 어디로 끌고 가는지, 폐쇄형 진영이 과거의 패배를 다시 극복할 수 있는지를 묻는다.",
-      "key_metrics": [],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "출처팔란티어 AIP Security and Privacy 공식 문서",
-          "url": "https://www.palantir.com/docs/foundry/aip/aip-security"
-        },
-        {
-          "tier": "primary",
-          "source": "출처팔란티어 Supported LLMs 공식 문서",
-          "url": "https://www.palantir.com/docs/foundry/aip/supported-llms"
-        },
-        {
-          "tier": "primary",
-          "source": "출처AWS re:Post, DeepSeek Bedrock 격리 아키텍처",
-          "url": "https://repost.aws/articles/AROjoxvT7dR-aPBCuLBpVclg/implementing-deepseek-ai-model-restrictions-across-your-aws-organization"
-        },
-        {
-          "tier": "primary",
-          "source": "출처X @JensenHuang, 2026-07-27 두 번째 게시물",
-          "url": "https://x.com/JensenHuang"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처Bloomberg, Palantir CTO Sankar 발언, 2026-07-15",
-          "url": "https://www.bloomberg.com/news/articles/2026-07-15/palantir-s-cto-sees-chinese-ai-models-posing-economic-risk-to-us"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처Reuters (Yahoo Finance 경유), Palantir CRO Taylor 발언, 2025-02-03",
-          "url": "https://finance.yahoo.com/news/palantir-forecasts-2025-revenue-above-210636709.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처France24, 팔란티어 창립 배경",
-          "url": "https://www.france24.com/en/live-news/20260618-palantir-wants-to-defend-the-west-but-the-west-is-wary"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처Business Insider (CNBC 브리핑), Altman 오픈웨이트 발언, 2025-08-05 전후",
-          "url": "https://www.aol.com/sam-altman-says-big-reason-043217528.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처The Defense News, Maven Smart System 이란 작전 보도",
-          "url": "https://www.thedefensenews.com/news-details/Pentagon-Used-Anthropics-Claude-AI-and-Palantir-Maven-to-Identify-1000-Targets-in-Iran-Strikes/"
-        }
-      ],
-      "source_count": 9,
-      "domains": [
-        "AI",
-        "지정학",
-        "산업"
-      ],
-      "domain": "AI",
-      "domain_en": "AI",
-      "verification": "ledger-verified",
-      "related_ids": [
-        "deep-03"
-      ]
+     "name": "연방 PQC 전환 기한",
+     "value": "2030-12-31 / 2031-12-31",
+     "unit": "date",
+     "as_of": "2026-06-22",
+     "note": "EO 14412. 키 설정 / 전자서명. NIST 파일럿 2027-12-31"
     },
     {
-      "id": "deep-03",
-      "series": "deep-research",
-      "number": 3,
-      "title": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 시작되었다",
-      "subtitle": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다",
-      "published_at": "2026-08-08",
-      "url": "https://thesignal-orca.pages.dev/deep-03",
-      "summary": "2026년 8월 4일, 백악관이 오픈웨이트 모델을 연방 AI 안전검증 프레임워크의 심사 대상에서 제외한다고 발표한 같은 날 팔란티어가 AIP에 중국 오픈웨이트 모델(DeepSeek V3.2·GLM 5·Kimi 2.5)을 등록했다. 1983년 스톨먼의 프린터에서 시작한 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다는 판단. 2부작 1편.",
-      "key_metrics": [
-        {
-          "name": "팔란티어 AIP 등록 중국 모델",
-          "value": "3종",
-          "unit": "모델",
-          "as_of": "2026-08-04",
-          "note": "DeepSeek V3.2 · GLM 5(Z.ai) · Kimi 2.5(Moonshot AI), AWS Bedrock 경유"
-        },
-        {
-          "name": "7월 24일 서한 최초 서명 기업",
-          "value": "25개사",
-          "unit": "개사",
-          "as_of": "2026-07-24",
-          "note": "팔란티어 포함, 서한에서 정책 전환까지 11일"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "출처팔란티어 Foundry Announcements, 2026-08-04",
-          "url": "https://www.palantir.com/docs/foundry/announcements/2026-08/"
-        },
-        {
-          "tier": "primary",
-          "source": "출처NVIDIA PDF, \"Open Weights and American AI Leadership\", 2026-07-24",
-          "url": "https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "출처X @JensenHuang, 2026-07-24 게시물 · 프로필 \"Joined June 2026\"",
-          "url": "https://x.com/JensenHuang"
-        },
-        {
-          "tier": "primary",
-          "source": "출처Reuters (US News 경유), 팔란티어 Q2 2026 실적",
-          "url": "https://money.usnews.com/investing/news/articles/2026-08-03/palantir-raises-annual-revenue-forecast-on-strong-demand-from-us-government-commercial-customers"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처Axios, 백악관 AI 프레임워크 오픈웨이트 제외, 2026-08-04",
-          "url": "https://www.axios.com/2026/08/04/trump-ai-framework-open-models"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처NYT/Techmeme, OpenAI·Anthropic 비공개 로비, 2026-07-25",
-          "url": "https://www.techmeme.com/260725/p13"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처AI Weekly, OpenAI 뒤늦은 서명",
-          "url": "https://aiweekly.co/alerts/openai-anthropic-skip-25-firm-open-weights-ai-coalition-letter"
-        },
-        {
-          "tier": "secondary",
-          "source": "출처CNBC, David Sacks \"규제 포획\" X 포스트 인용",
-          "url": "https://www.cnbc.com/2025/10/19/anthropic-tries-to-keep-pace-with-openai-faces-off-with-david-sacks.html"
-        }
-      ],
-      "source_count": 8,
-      "domains": [
-        "AI",
-        "지정학",
-        "산업"
-      ],
-      "domain": "AI",
-      "domain_en": "AI",
-      "verification": "ledger-verified",
-      "related_ids": [
-        "deep-03-part2"
-      ]
+     "name": "빅테크 자체 기한",
+     "value": "2027 / 2029",
+     "unit": "연도",
+     "as_of": "2026-12-03",
+     "note": "Cloudflare 2027(2029에서 앞당김), Google 2029"
     },
     {
-      "id": "deep-02",
-      "series": "deep-research",
-      "number": 2,
-      "title": "\"LOL, 아직 접속되네\"",
-      "subtitle": "애플이 오픈AI를 영업비밀 절도로 고소했다. 41쪽 소장에는 웃자고 보낸 메시지, 몰래 들고 나온 부품, 퇴사 절차를 빠져나가는 요령이 빼곡하다. 그런데 이 소송은 이기려고 낸 것이 아닐 수 있다.",
-      "published_at": "2026-08-02",
-      "url": "https://thesignal-orca.pages.dev/deep-02",
-      "summary": "애플이 2026년 7월 10일 북부 캘리포니아 연방지방법원에 오픈AI·io Products와 전직 임원·엔지니어 2명을 영업비밀 절도로 고소했다. 41쪽 소장의 주장은 아직 법원이 인정한 사실이 아니며, 이 소송이 이기기 위한 것이 아닐 수 있다는 독법으로 소장의 설계를 읽는다. 2부작 1편.",
-      "key_metrics": [
-        {
-          "name": "소장 분량",
-          "value": "41쪽",
-          "unit": "쪽",
-          "as_of": "2026-07-10",
-          "note": "Case 5:26-cv-07078, 웨일 갓셜 작성"
-        },
-        {
-          "name": "오픈AI로 옮긴 애플 출신 인력(소장 주장)",
-          "value": "400명 이상",
-          "unit": "명",
-          "as_of": "2026-07-10",
-          "note": "소장 주장이며 법원 인정 사실 아님"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "소장 원문(¶5 각주·¶57-58)",
-          "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/Apple-Inc.-v.-Liu-et-al.pdf"
-        },
-        {
-          "tier": "secondary",
-          "source": "Bloomberg(Mark Gurman)",
-          "url": "https://www.bloomberg.com/news/articles/2026-07-10/apple-sues-openai-for-trade-secret-theft-in-blockbuster-case"
-        },
-        {
-          "tier": "secondary",
-          "source": "iClarified(Bloomberg 인용)",
-          "url": "https://www.iclarified.com/101440/apple-lawsuit-reveals-how-former-engineer-exploited-authentication-bug-to-access-secret-files"
-        },
-        {
-          "tier": "secondary",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/tech/tech-news/apple-sues-openai-two-former-employees-trade-secrets-theft-rcna385916"
-        },
-        {
-          "tier": "secondary",
-          "source": "Bloomberg(Ed Ludlow 인용, TechCrunch 재인용)",
-          "url": "https://techcrunch.com/2026/07/14/openai-pushes-back-on-apple-trade-secret-lawsuit/"
-        },
-        {
-          "tier": "secondary",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/"
-        },
-        {
-          "tier": "secondary",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/tech/apple/apple-openai-lawsuit-suit-trade-product-hardware-email-sam-altman-rcna587376"
-        },
-        {
-          "tier": "secondary",
-          "source": "9to5Mac(NBC News 인용)",
-          "url": "https://9to5mac.com/2026/07/15/report-how-an-email-mistake-derailed-talks-between-apple-and-openai-ahead-of-the-lawsuit/"
-        },
-        {
-          "tier": "secondary",
-          "source": "9to5Mac(Bloomberg 인용)",
-          "url": "https://9to5mac.com/2026/05/14/openai-preparing-legal-action-against-apple-over-siri-partnership-report/"
-        },
-        {
-          "tier": "secondary",
-          "source": "MacRumors(Bloomberg 인용)",
-          "url": "https://www.macrumors.com/2026/05/14/openai-considering-legal-action-against-apple/"
-        },
-        {
-          "tier": "secondary",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/07/10/apple-openai-lawsuit-trade-secrets.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "Courthouse News Service",
-          "url": "https://www.courthousenews.com/judge-tosses-xai-claims-that-openai-stole-trade-secrets/"
-        }
-      ],
-      "source_count": 26,
-      "domains": [
-        "자본",
-        "기술",
-        "산업"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "related_ids": [
-        "deep-03"
-      ]
+     "name": "비트코인 개발자 초안 기한",
+     "value": "2027-01 말",
+     "unit": "date",
+     "as_of": "2026-12-03",
+     "note": "9인 공동성명. 양자내성 서명·스크립트 통합·새 출력 유형"
     },
     {
-      "id": "weekly-05",
-      "series": "weekly",
-      "number": 5,
-      "title": "버핏이 옳았다, 그런데 그가 본 것은 아니다",
-      "subtitle": "시장은 capex 논쟁을 아마존 실적으로 덮었다 — 그 아래서 메모리는 이미 되돌릴 수 없이 재배치되고 있다",
-      "published_at": "2026-08-01",
-      "url": "https://thesignal-orca.pages.dev/weekly-05",
-      "summary": "아마존이 2026년 현금 capex 전망을 $200B에서 $220B로 상향하고 그 원인으로 메모리 원가 상승을 직접 지목했다. 시장이 capex 논쟁에 집중하는 사이 메모리는 되돌릴 수 없이 재배치되고 있다는 것이 이 글의 신호다.",
-      "key_metrics": [
-        {
-          "name": "아마존 2026년 현금 capex 전망",
-          "value": "220B",
-          "unit": "USD",
-          "as_of": "2026-07-31",
-          "note": "$200B에서 상향, 원인으로 메모리 원가 지목"
-        },
-        {
-          "name": "아마존 계약 잔고(RPO)",
-          "value": "496B",
-          "unit": "USD",
-          "as_of": "2026-2Q",
-          "note": "한 분기에 $132B 늘어 496B 도달, AWS 매출 +37%"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "Amazon Q2 2026 실적콜 트랜스크립트",
-          "url": "https://stockanalysis.com/stocks/amzn/transcripts/657334-q2-2026/"
-        },
-        {
-          "tier": "primary",
-          "source": "Amazon Q2 2026 실적콜 Q&A",
-          "url": "https://ca.investing.com/news/company-news/amazoncom-inc-amzn-q2-2026-earnings-call-highlights-record-revenue-and-aws-acceleration--4766786"
-        },
-        {
-          "tier": "primary",
-          "source": "CNBC, 버핏 인터뷰(2026-07-15)",
-          "url": "https://www.cnbc.com/2026/07/15/warren-buffett-tells-cnbc-he-initiated-berkshire-hathaways-investment-in-alphabet.html"
-        },
-        {
-          "tier": "primary",
-          "source": "CNBC, 버핏 인터뷰 원문 발췌(Excerpts, 2026-07-15)",
-          "url": "https://www.cnbc.com/2026/07/15/cnbc-exclusive-excerpts-berkshire-hathaway-chairman-warren-buffett-speaks-with-cnbcs-becky-quick-on-cnbcs-squawk-box-today.html"
-        },
-        {
-          "tier": "primary",
-          "source": "Apple Q3 2026 실적콜",
-          "url": "https://finance.biggo.com/quote/AAPL/earnings-call/US_AAPL_2026-07-30"
-        },
-        {
-          "tier": "primary",
-          "source": "Micron 공식 보도자료(GlobeNewswire, 2025-12-03)",
-          "url": "https://www.globenewswire.com/news-release/2025/12/03/3199169/14450/en/Micron-Announces-Exit-from-Crucial-Consumer-Business.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "TechTimes",
-          "url": "https://www.techtimes.com/articles/322572/20260731/aws-backlog-hits-496b-amazon-raises-ai-spend-220b-capacity-runs-short.htm"
-        },
-        {
-          "tier": "secondary",
-          "source": "Fortune",
-          "url": "https://fortune.com/2026/07/16/warren-buffett-google-berkshire-ai-race/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/samsung-and-sk-hynix-warn-ai-driven-memory-shortages-could-last-until-2027-and-beyond"
-        },
-        {
-          "tier": "secondary",
-          "source": "GuruFocus(RBC 인용)",
-          "url": "https://www.gurufocus.com/news/8995060/amazon-earnings-reset-ai-spending-debate"
-        },
-        {
-          "tier": "single-source",
-          "source": "Tech Insider(93% 수치)",
-          "url": "https://tech-insider.org/memory-chip-shortage-2026-ai-consumer-electronics/"
-        }
-      ],
-      "source_count": 11,
-      "domains": [
-        "자본",
-        "산업"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified"
-    },
-    {
-      "id": "weekly-04",
-      "series": "weekly",
-      "number": 4,
-      "title": "워시가 말을 멈추자, 표를 던진 건 세 총재였다",
-      "subtitle": "9-3 표결 — 무게중심은 매파 쪽으로 쏠렸지만, 시장은 아직 확신을 주지 않았다",
-      "published_at": "2026-08-01",
-      "url": "https://thesignal-orca.pages.dev/weekly-04",
-      "summary": "7월 29일 FOMC이 9-3 표결로 기준금리를 3.50~3.75%로 동결했다. 인상 쪽 반대 3인(해맥·카시카리·로건)이 같은 방향으로 뭉친 것은 2016년 9월 이후 처음이며, 이 글은 금리 수준보다 연준의 커뮤니케이션 방식 변화를 신호로 읽는다.",
-      "key_metrics": [
-        {
-          "name": "FOMC 표결",
-          "value": "9-3",
-          "unit": "표",
-          "as_of": "2026-07-29",
-          "note": "인상 반대 3인, 2016년 9월 이후 첫 동일방향 3인 반대"
-        },
-        {
-          "name": "기준금리",
-          "value": "3.50~3.75%",
-          "unit": "%",
-          "as_of": "2026-07-29",
-          "note": "5회 연속 동결"
-        }
-      ],
-      "primary_sources": [],
-      "source_count": 0,
-      "domains": [
-        "자본"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "sources_note": "출처 목록이 매체·문서명·일자로만 열거되어 있고 본문에 개별 URL 링크가 없어 primary_sources를 비웠다. 모두발언 전문·번역·주석은 부록(weekly-04-appendix)에 있다."
-    },
-    {
-      "id": "weekly-04-appendix",
-      "series": "weekly",
-      "number": 4,
-      "title": "워시의 말, 전문 — 그리고 그 사이사이",
-      "subtitle": "7월 29일 기자회견 모두발언 전문을 문단 순서 그대로, 생략 없이 원문·번역으로 나란히 놓았다.",
-      "published_at": "2026-08-01",
-      "url": "https://thesignal-orca.pages.dev/weekly-04-appendix",
-      "summary": "Weekly No.04가 인용한 워시 의장 기자회견 모두발언의 전문(원문·번역·주석). 원문은 미 연방정부 저작물이라 전문 인용이 가능하며, 문단 순서를 그대로 두고 저자가 덧붙일 문단에만 회색 주석 박스를 달았다.",
-      "key_metrics": [],
-      "primary_sources": [],
-      "source_count": 0,
-      "domains": [
-        "자본"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "kind": "appendix",
-      "parent_id": "weekly-04"
-    },
-    {
-      "id": "weekly-03",
-      "series": "weekly",
-      "number": 3,
-      "title": "확신이 담보로 바뀌는 순간",
-      "subtitle": "아셴브레너의 439% 헤지펀드가 시타델에 넘어간 하루 — 레버리지는 테제를 묻지 않는다",
-      "published_at": "2026-07-31",
-      "url": "https://thesignal-orca.pages.dev/weekly-03",
-      "summary": "2026년 상반기 439% 수익을 낸 아셴브레너의 AI 헤지펀드 시추에이셔널 어웨어니스가 7월 30일 공개주식 포트폴리오 대부분을 시타델에 넘겼다. 매각 사유는 매체마다 엇갈리며(마진콜 여부 미확인), 레버리지는 테제가 맞았는지를 묻지 않고 얼마나 많은 빚을 얹었는지만 묻는다는 것이 이 글의 논지다.",
-      "key_metrics": [
-        {
-          "name": "시추에이셔널 어웨어니스 상반기 수익률",
-          "value": "439%",
-          "unit": "%",
-          "as_of": "2026-06-30",
-          "note": "2026년 상반기"
-        },
-        {
-          "name": "레버리지",
-          "value": "4배",
-          "unit": "배",
-          "as_of": "2026-07-30",
-          "note": "Tech Times 보도 인용"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "secondary",
-          "source": "Reuters (Anirban Sen, Manya Saini), \"Citadel buys most of Situational's stock holdings after AI share rout, sources say\"",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/citadel-buys-most-situationals-stock-180422112.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "Tech Times (Ryan Cook), \"Citadel Buys Situational Awareness Portfolio as 4x Leverage Ends AI Fund's 1,000% Run\"",
-          "url": "https://www.techtimes.com/articles/322285/20260730/citadel-buys-situational-awareness-portfolio-4x-leverage-ends-ai-funds-1000-run.htm"
-        },
-        {
-          "tier": "secondary",
-          "source": "BeInCrypto, \"Up 439%, Then Margin-Called: Did Leopold Aschenbrenner's Situational Awareness Actually Blow Up?\"",
-          "url": "https://beincrypto.com/situational-awareness-citadel-bitcoin-miners-explained/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Disruption Banking, \"Did Citadel Buy the Dip in Situational Awareness's Leveraged AI Unwind?\"",
-          "url": "https://www.disruptionbanking.com/2026/07/30/did-citadel-buy-the-dip-in-situational-awarenesss-leveraged-ai-unwind/"
-        },
-        {
-          "tier": "secondary",
-          "source": "TheNextWeb, \"Aschenbrenner's Situational Awareness fund sells out to Citadel\"",
-          "url": "https://thenextweb.com/news/situational-awareness-aschenbrenner-citadel-ai-losses"
-        },
-        {
-          "tier": "secondary",
-          "source": "Benzinga, \"Citadel Deal For AI Fund Situational Awareness Draws Focus To Surprise Rate Hike Call\"",
-          "url": "https://www.benzinga.com/markets/hedge-funds/26/07/60828689/citadel-deal-for-ai-fund-situational-awareness-draws-focus-to-surprise-rate-hike-call"
-        },
-        {
-          "tier": "secondary",
-          "source": "Tech Times, \"Iran Ends Ceasefire and Three Fed Hawks Dissent, Driving Dow to Worst Session Since April\"",
-          "url": "https://www.techtimes.com/articles/322147/20260729/iran-ends-ceasefire-three-fed-hawks-dissent-driving-dow-worst-session-since-april.htm"
-        },
-        {
-          "tier": "secondary",
-          "source": "Tech Times, \"Three Fed Dissenters Signal September Hike Is Live After Most Hawkish FOMC Vote in Nearly Ten Years\"",
-          "url": "https://www.techtimes.com/articles/322145/20260729/three-fed-dissenters-signal-september-hike-live-after-most-hawkish-fomc-vote-nearly-ten-years.htm"
-        },
-        {
-          "tier": "secondary",
-          "source": "CNBC, \"Leopold Aschenbrenner's hedge fund is facing steep AI losses\"",
-          "url": "https://www.cnbc.com/2026/07/30/leopold-aschenbrenners-hedge-fund-is-facing-steep-ai-losses.html"
-        }
-      ],
-      "source_count": 9,
-      "domains": [
-        "자본",
-        "AI"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified"
-    },
-    {
-      "id": "map-01",
-      "series": "weekly-map",
-      "number": 1,
-      "title": "빚을 낸 게 아니라, 도착할 비용을 선불한 것이다",
-      "subtitle": "하이퍼스케일러 감가상각 벽 — 지은 것과 비용으로 인식한 것 사이의 갭이 손익계산서로 오는 시점",
-      "published_at": "2026-07-27",
-      "url": "https://thesignal-orca.pages.dev/map-01",
-      "summary": "알파벳이 한 분기에 설비로 449억 달러를 썼는데 같은 분기 현금흐름표에 감가상각으로 잡힌 금액은 71억 달러였다. 지은 것과 비용으로 인식한 것 사이의 갭이 언제, 어떤 모습으로 손익계산서에 도착하는지를 다룬 하이퍼스케일러 감가상각 벽. Weekly No.02의 후속 종합.",
-      "key_metrics": [
-        {
-          "name": "알파벳 분기 자본지출",
-          "value": "449억 달러",
-          "unit": "USD",
-          "as_of": "2026-2Q",
-          "note": "설비 취득"
-        },
-        {
-          "name": "알파벳 분기 유형자산 감가상각(현금흐름표 조정치)",
-          "value": "71억 달러",
-          "unit": "USD",
-          "as_of": "2026-2Q",
-          "note": "본문 표기 '지은 것이 비용으로 잡힌 것의 6배가 넘는다'(449억/71억)"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "Alphabet Inc. Form 8-K, Exhibit 99.1 (2026년 2분기 실적)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm"
-        }
-      ],
-      "source_count": 1,
-      "domains": [
-        "자본",
-        "기술"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified",
-      "related_ids": [
-        "weekly-02"
-      ]
-    },
-    {
-      "id": "weekly-02",
-      "series": "weekly",
-      "number": 2,
-      "title": "적자가 아니라, 빚으로 갈아탄 것이다",
-      "subtitle": "시장은 무엇을 걱정하는가 — 알파벳 첫 현금 적자가 드러낸 조달 구조의 전환",
-      "published_at": "2026-07-23",
-      "url": "https://thesignal-orca.pages.dev/weekly-02",
-      "summary": "알파벳 2분기 매출은 1,198억 달러(+24%), 영업이익은 408억 달러(+30%)였지만 잉여현금흐름은 −59억 달러로 상장 이래 처음 마이너스가 됐다. 벌어서 짓던 회사가 빌려서 짓는 회사로 바뀌는 조달 구조의 전환을 다룬다.",
-      "key_metrics": [
-        {
-          "name": "알파벳 2분기 매출",
-          "value": "1,198억 달러",
-          "unit": "USD",
-          "as_of": "2026-2Q",
-          "note": "+24% YoY"
-        },
-        {
-          "name": "알파벳 2분기 영업이익",
-          "value": "408억 달러",
-          "unit": "USD",
-          "as_of": "2026-2Q",
-          "note": "+30% YoY"
-        },
-        {
-          "name": "알파벳 잉여현금흐름",
-          "value": "-59억 달러",
-          "unit": "USD",
-          "as_of": "2026-2Q",
-          "note": "상장 이래 첫 마이너스"
-        },
-        {
-          "name": "알파벳 2분기 자본지출",
-          "value": "449억 달러",
-          "unit": "USD",
-          "as_of": "2026-2Q",
-          "note": "영업현금흐름 391억 달러 초과"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "Alphabet Q2 2026 Earnings",
-          "url": "https://mlq.ai/news/alphabet-beats-q2-revenue-estimates-but-stock-drops-5-on-205b-capex-outlook/"
-        },
-        {
-          "tier": "primary",
-          "source": "소재지Alphabet Q2 2026 실적 콜",
-          "url": "https://quartr.com/events/alphabet-inc-goog-q2-2026_3ebmqZlg"
-        },
-        {
-          "tier": "primary",
-          "source": "(SEC)Tesla Form 8-K, Exhibit 99.1",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049213/exhibit991.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "소재지Tesla Q2 2026 Update",
-          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "美 상원 은행위, FSOC 조사 촉구 서한(2026-01-22)",
-          "url": "https://www.banking.senate.gov/newsroom/minority/warren-colleagues-press-fsoc-to-launch-probe-into-financial-stability-risks-of-ai-debt-bubble"
-        },
-        {
-          "tier": "secondary",
-          "source": "AI debt bigger risk than valuations, IMF says",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-debt-bigger-risk-stability-154000944.html"
-        },
-        {
-          "tier": "secondary",
-          "source": "Morgan Stanley: AI debt nearing $570B in 2026",
-          "url": "https://www.techtimes.com/articles/318171/20260610/morgan-stanley-sees-ai-debt-nearly-doubling-570-billion-2026-bonds-now-fund-buildout.htm"
-        },
-        {
-          "tier": "secondary",
-          "source": "Bond Investors Push Back As AI Debt Heads Toward $570 Billion",
-          "url": "https://www.forbes.com/sites/robertszczerba/2026/07/17/bond-investors-push-back-as-ai-debt-heads-toward-570-billion/"
-        },
-        {
-          "tier": "secondary",
-          "source": "JPMorgan 데이터센터 착공 지연 분석(60%·7%)",
-          "url": "https://x.com/GlobalMktObserv/status/2063627541538124095"
-        }
-      ],
-      "source_count": 9,
-      "domains": [
-        "자본",
-        "기술",
-        "산업"
-      ],
-      "domain": "자본",
-      "domain_en": "Capital",
-      "verification": "ledger-verified"
-    },
-    {
-      "id": "deep-01",
-      "series": "deep-research",
-      "number": 1,
-      "title": "관할권이라는 초크포인트",
-      "subtitle": "2026년, 희토류 통제는 물질에서 '누구의 법이 국경 밖까지 미치는가'로 옮겨갔다 — 그리고 그 무기는, 미국이 먼저 벼린 것이었다.",
-      "published_at": "2026-07-20",
-      "url": "https://thesignal-orca.pages.dev/deep-01",
-      "summary": "2026년 희토류 통제가 '물질'에서 '관할권'으로 옮겨갔다. 중국의 가치 기준 0.1% 함량·기술 계보 기준과 미국의 해외직접생산품규칙(FDPR)·Entity List·계열사 규칙을 나란히 놓고, 미국이 먼저 벼린 무기를 중국이 거울처럼 되비췄다는 구조를 1차 출처 원장 전체와 함께 공개한다.",
-      "key_metrics": [
-        {
-          "name": "중국 역외 수출통제 기준",
-          "value": "가치 기준 0.1%",
-          "unit": "%",
-          "as_of": "2025",
-          "note": "중국 상무부 공고 2025년 제61호 — 함량 또는 중국 공정 기술 사용 시 라이선스 요구"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "중국 국무원, 「산업·공급망 안보 규정(국무원령 제834호)」 관보",
-          "url": "https://www.gov.cn/zhengce/content/202604/content_7064837.htm"
-        },
-        {
-          "tier": "primary",
-          "source": "중국 상무부, 「공고 2025년 제61호」(희토류 역외 수출통제)",
-          "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_7fc9bff0fb4546ecb02f66ee77d0e5f6.html"
-        },
-        {
-          "tier": "primary",
-          "source": "MP Materials, 「국방부 공공·민간 파트너십」 보도자료",
-          "url": "https://mpmaterials.com/news/mp-materials-announces-transformational-public-private-partnership-with-the-department-of-defense-to-accelerate-u-s-rare-earth-magnet-independence/"
-        },
-        {
-          "tier": "primary",
-          "source": "美 하원 자연자원위(민주당), 「광물 지분 딜 오버사이트 서한」",
-          "url": "https://democrats-naturalresources.house.gov/imo/media/doc/2026-02-02_moc_to_defense_commerce_energy_interior_re_mineral_equity_deals_oversight.pdf"
-        },
-        {
-          "tier": "primary",
-          "source": "美 연방관보, 「Entity List 관련 수출통제 규정」",
-          "url": "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor"
-        },
-        {
-          "tier": "primary",
-          "source": "美 연방관보, 「해외직접생산품규칙(FDPR, EAR §734.9)」",
-          "url": "https://www.federalregister.gov/documents/2022/02/03/2022-02302/foreign-direct-product-rules-organization-clarification-and-correction"
-        },
-        {
-          "tier": "primary",
-          "source": "美 연방관보, 「Affiliates 규칙」(90 FR 47201)",
-          "url": "https://www.federalregister.gov/documents/2025/09/30/2025-19001/expansion-of-end-user-controls-to-cover-affiliates-of-certain-listed-entities"
-        },
-        {
-          "tier": "primary",
-          "source": "WTO, 「분쟁 DS431 중국—희토류·텅스텐·몰리브덴 수출조치」",
-          "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds431_e.htm"
-        },
-        {
-          "tier": "secondary",
-          "source": "Andersen Institute, 「China's Export-Control Architecture」",
-          "url": "https://anderseninstitute.org/chinas-export-control-architecture-and-its-use-of-critical-minerals-as-strategic-pressure-points/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Rhodium Group, 「Critical Mineral Chokepoints」",
-          "url": "https://rhg.com/research/critical-mineral-chokepoints-extend-far-beyond-mining-and-refining/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Rare Earth Exchanges, 「China's Next Chokepoint: the Chemicals」",
-          "url": "https://rareearthexchanges.com/news/chinas-next-rare-earth-chokepoint-the-chemicals-nobody-talked-about/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Rare Earth Mining, 「Noveon Magnetics」",
-          "url": "https://rare-earth-mining.com/noveon-magnetics/"
-        }
-      ],
-      "source_count": 15,
-      "domains": [
-        "지정학",
-        "산업",
-        "자본"
-      ],
-      "domain": "지정학",
-      "domain_en": "Geopolitics",
-      "verification": "ledger-verified"
-    },
-    {
-      "id": "weekly-01",
-      "series": "weekly",
-      "number": 1,
-      "title": "아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다",
-      "subtitle": "중국 Kimi K3는 성능으로 이긴 게 아니다 — \"열겠다\"는 약속 하나로 폐쇄 AI의 해자를 흔들었다",
-      "published_at": "2026-07-18",
-      "url": "https://thesignal-orca.pages.dev/weekly-01",
-      "summary": "7월 16일 Moonshot AI가 2.8조 파라미터 Kimi K3를 내고 7월 27일까지 전체 가중치를 공개하겠다고 밝혔다. 아직 아무도 내려받을 수 없는 모델이 화제가 된 이유는 성능이 아니라 '열겠다'는 약속 하나가 폐쇄 AI의 해자를 흔들었기 때문이다.",
-      "key_metrics": [
-        {
-          "name": "Kimi K3 파라미터",
-          "value": "2.8조",
-          "unit": "개",
-          "as_of": "2026-07-16",
-          "note": "Moonshot AI 자체 표기 '세계 최초의 오픈 3조급'"
-        }
-      ],
-      "primary_sources": [
-        {
-          "tier": "primary",
-          "source": "Moonshot AI, \"Kimi K3: Open Frontier Intelligence\" 공식 블로그",
-          "url": "https://www.kimi.com/blog/kimi-k3"
-        },
-        {
-          "tier": "primary",
-          "source": "Artificial Analysis, Kimi K3 모델 페이지",
-          "url": "https://artificialanalysis.ai/models/kimi-k3"
-        },
-        {
-          "tier": "secondary",
-          "source": "\"Kimi K3 Open Weights: When They Drop and How to Run It\", aireiter.com",
-          "url": "https://aireiter.com/blog/kimi-k3-open-weights"
-        },
-        {
-          "tier": "secondary",
-          "source": "\"Kimi K3: Architecture, Benchmarks, Pricing, and Open Weights\", Graphify",
-          "url": "https://graphify.net/ai-coding/llms/kimi-k3/"
-        },
-        {
-          "tier": "secondary",
-          "source": "\"Kimi K3 launches with 2.8 trillion parameters, open weights dropping July 27\", Crypto Briefing",
-          "url": "https://cryptobriefing.com/kimi-k3-open-weights-july-27/"
-        },
-        {
-          "tier": "secondary",
-          "source": "Simon Willison 블로그 · Digital Applied (DeepSeek V4 직전 최대 오픈 모델 확인)",
-          "url": "https://simonwillison.net/2026/Jul/16/kimi-k3/"
-        }
-      ],
-      "source_count": 6,
-      "domains": [
-        "기술",
-        "AI",
-        "지정학"
-      ],
-      "domain": "AI",
-      "domain_en": "AI",
-      "verification": "ledger-verified"
+     "name": "CIRG 공격 비용 하한",
+     "value": "2^1000",
+     "unit": "양자 연산",
+     "as_of": "2026-11-30",
+     "note": "최소 파라미터(ML-KEM-512·ML-DSA-44)에도 훨씬 못 미침"
     }
-  ],
-  "legacy_index": [
+   ],
+   "primary_sources": [
     {
-      "id": "legacy-w09",
-      "series": "legacy-weekly",
-      "number": 9,
-      "title": "모든 진실을 합치면 진실이 아니다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w09",
-      "summary": "TSMC는 순이익 77% 급증으로 사상 최대 분기를 냈고 주가는 4% 빠졌다 — 자본지출 640억 달러와 애리조나 1,000억 달러 앞에서 웨이 회장이 던진 한 문장 안에 시장이 무서워한 것이 전부 들어 있다",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "ONCD·NSA·CISA, “Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities”, 2026-12-02",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
     },
     {
-      "id": "legacy-w08",
-      "series": "legacy-weekly",
-      "number": 8,
-      "title": "통행세는 하루를 못 넘겼다 — 철회가 아니라, 낼 사람이 바뀐 것이다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w08",
-      "summary": "트럼프의 호르무즈 20% 통행세를 하루도 안 돼 접게 만든 것은 IMO의 위법 판정이 아니라 이란 외무장관 아락치의 한 문장이었다 — 그 자리는 걸프 국가들의 '투자 약속'이 채웠다",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "NSA, “NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems” 및 CSA PP-26-4956, 2026-12-02",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
     },
     {
-      "id": "legacy-w07",
-      "series": "legacy-weekly",
-      "number": 7,
-      "title": "애플이 오픈AI를 고소했다 — 협업이 아니라 산업 스파이 소송이었다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w07",
-      "summary": "2024년 아이폰에 챗GPT를 심었던 두 회사가 2026년엔 41쪽짜리 소장으로 마주 섰다 — 애플 출신 400명 이상이 오픈AI로 옮겨간 결과다",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "The White House, Executive Order 14412 “Securing the Nation Against Advanced Cryptographic Attacks”, 2026-06-22; 91 FR 38483",
+     "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
     },
     {
-      "id": "legacy-w06",
-      "series": "legacy-weekly",
-      "number": 6,
-      "title": "봉쇄가 아니라 압력테스트였다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w06",
-      "summary": "이란은 '봉쇄'를, 미국은 '20% 통행세'를 선언했다 — 같은 충격에 코스피는 무너졌고 S&P500은 버텼다, 그 차이가 진짜 신호다",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "NIST, “NIST Statement on Implications of Recent Research on Cryptographic Security”, 2026-12-03",
+     "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
     },
     {
-      "id": "legacy-w05",
-      "series": "legacy-weekly",
-      "number": 5,
-      "title": "희토류가 아니라 자석이었다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w05",
-      "summary": "중국의 수출통제 '제도화'가 드러낸 진짜 병목, 그리고 돈이 향하는 곳",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "NIST, “NIST Releases First 3 Finalized Post-Quantum Encryption Standards” (FIPS 203·204·205), 2024-08-13",
+     "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
     },
     {
-      "id": "legacy-w04",
-      "series": "legacy-weekly",
-      "number": 4,
-      "title": "발표에서 배송으로 — 유럽이 무기를 실제로 만들기 시작했다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w04",
-      "summary": "나토 앙카라 정상회담이 드러낸 방위산업의 진짜 승부처",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "Anthropic, “Galactic quasi-polynomial quantum algorithms for integral and module lattices” 및 논문 4편, 2026-11-30",
+     "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
     },
     {
-      "id": "legacy-w03",
-      "series": "legacy-weekly",
-      "number": 3,
-      "title": "한국이 1.3조 달러를 메모리에 걸었다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w03",
-      "summary": "AI의 병목이 연산에서 메모리로 옮겨간 순간, 그 돈은 어디로 흐르는가",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "Cryptography Incident Review Group, “Initial Assessment of Anthropic’s Findings on Lattice Cryptography”, 2026-11-30",
+     "url": "https://cirg.org/statements/1/"
     },
     {
-      "id": "legacy-w02",
-      "series": "legacy-weekly",
-      "number": 2,
-      "title": "엔비디아 없이, 중국이 AI를 훈련했다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w02",
-      "summary": "수출통제의 벽에 생긴 금, 그리고 돈이 다시 고이는 길목",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "Scott Aaronson, “Now It Can Be Told”, Shtetl-Optimized, 2026-11-30",
+     "url": "https://scottaaronson.blog/?p=10405"
     },
     {
-      "id": "legacy-w01",
-      "series": "legacy-weekly",
-      "number": 1,
-      "title": "미국이 오픈AI의 '주주'가 되려 한다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-w01",
-      "summary": "정부가 AI 지분을 갖는다는 신호, 그 돈은 어디로 흐르는가",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "기업 공동성명 — Anthropic 게시본(9개사), 2026-12-02",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
     },
     {
-      "id": "legacy-dr03",
-      "series": "legacy-deep-research",
-      "number": 3,
-      "title": "이건 소송이 아니라, 5년 늦게 도착한 청구서였다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-dr03",
-      "summary": "2021년 메타, 2026년 오픈AI — 플랫폼에 세 들어 살던 두 회사가 똑같은 방식으로 대가를 치르고, 똑같은 방식으로 반격했다",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "기업 공동성명 — OpenAI 게시본(8개사), 2026-12-02",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
     },
     {
-      "id": "legacy-dr02",
-      "series": "legacy-deep-research",
-      "number": 2,
-      "title": "국가안보가 아니라, 전화 한 통이었다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-dr02",
-      "summary": "1996년 PGP, 2015년 바세나르, 그리고 2026년 Fable 5·Mythos 5 — 90분 만에 걸린 빗장이 19일 만에 풀린 이유",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "Cloudflare, “Project Quantum Leap: Cloudflare will be fully post-quantum in 2027”, 2026-12-03",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/"
     },
     {
-      "id": "legacy-dr01",
-      "series": "legacy-deep-research",
-      "number": 1,
-      "title": "심리가 아니라 배관이었다",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-dr01",
-      "summary": "1987년, 2018년, 2020년, 그리고 삼전닉스 — 실적 서프라이즈에도 주가가 무너지는 현상의 진짜 정체",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
-    },
-    {
-      "id": "legacy-m02",
-      "series": "legacy-weekly-map",
-      "number": 2,
-      "title": "무기와 자석이 부딪힌 한 주",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-m02",
-      "summary": "나토는 재무장을 배송 일정으로 증명했고, 중국은 같은 시기 그 무기의 심장을 만드는 공정을 제도로 잠갔다",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
-    },
-    {
-      "id": "legacy-m01",
-      "series": "legacy-weekly-map",
-      "number": 1,
-      "title": "중심이 흔들린 한 주",
-      "published_at": "2026-07",
-      "date_precision": "month",
-      "url": "https://thesignal-orca.pages.dev/legacy-m01",
-      "summary": "세 개의 신호가 같은 길목을 가리켰다 — No.01~03을 하나로 잇다",
-      "primary_sources": [],
-      "verification": "legacy-unverified",
-      "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+     "tier": "primary",
+     "source": "BIP-340 Schnorr 서명(64바이트) 및 BIP-360 Pay-to-Merkle-Root(P2MR)",
+     "url": "https://bips.dev/360/"
     }
-  ],
-  "books": [
+   ],
+   "source_count": 26,
+   "domains": [
+    "기술",
+    "AI",
+    "자본"
+   ],
+   "domain": "기술",
+   "domain_en": "Technology",
+   "verification": "ledger-verified",
+   "title_en": "The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%",
+   "url_en": "https://thesignal-orca.pages.dev/daily-03-en"
+  },
+  {
+   "id": "daily-02",
+   "series": "daily",
+   "number": 2,
+   "title": "담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유",
+   "subtitle": "연준은 8월 중순부터 지준 관리 매입을 멈췄다. 그사이 지급준비금은 $1,790억 줄었고, 역레포는 사라졌고, 재무부는 예고한 대로 TGA를 $1.03조까지 채웠다 — 국채 결제 $2,180억이 예정된 11월 30일, 직전 금요일과 그날에 걸쳐 상설 레포 창구로 $648억이 들어왔고, 월말이 지난 12월 1일에도 $340억이 남았다",
+   "published_at": "2026-12-02",
+   "url": "https://thesignal-orca.pages.dev/daily-02",
+   "summary": "뉴욕 연준 상설 레포 창구(SRF)에 11월 27일 $231억5,000만, 11월 30일 $416억6,800만이 들어와 이틀 합계 $648억1,800만을 기록했다. 11월 30일 담보의 80.3%가 기관 MBS였고 금리는 4.00%, 12월 1일에도 $340억900만이 이어졌다. 같은 기간 지급준비금은 7월 15일 $3.143조에서 11월 25일 $2.964조로 $1,790억 줄었고, 연준은 8월 14일 이후 네 구간 연속 지준 관리 매입(RMP)을 0으로 두었으며, 역레포는 $3억 수준으로 소진됐다. 재무부는 11월 30일 TGA를 $1조318억으로 채워 하루 $662억을 흡수했고, 그날 쿠폰·TIPS $2,180억이 결제됐다. 10월 말은 지준이 더 낮고 TGA가 더 높았는데도 SRF 집행이 0이었다 — 차이는 11월 2일로 밀린 결제 일정이었다. 판정은 '촉발은 달력, 진폭은 구조'이며, 12월 2~4일 SRF·SOFR, 12월 3일 H.4.1, 12월 8~9일 FOMC가 확인점이다.",
+   "key_metrics": [
     {
-      "id": "book-1",
-      "title": "패권 전쟁에 투자하라",
-      "subtitle": "기업·자본편 — 상장 패권 기업에서 비상장 차세대 방산까지",
-      "status": "forthcoming",
-      "working_title": true,
-      "url": "https://thesignal-orca.pages.dev/archive/book1-hegemony-investing.md",
-      "outline_spec": "1부 10장 · 2부 12장 · 에필로그 / 본문 102,768자(공백 제외)",
-      "full_text_published": false,
-      "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
+     "name": "11월 30일 SRF 집행",
+     "value": "$41.668B",
+     "unit": "USD",
+     "as_of": "2026-11-30",
+     "note": "오전 $24.750B + 오후 $16.918B. 2026년 최대 일일, 4.00% 전량 낙찰"
     },
     {
-      "id": "book-2",
-      "title": "세계는 연결되어 있지 않다",
-      "subtitle": "미래는 선포되지 않는다",
-      "status": "forthcoming",
-      "working_title": true,
-      "url": "https://thesignal-orca.pages.dev/archive/book2-unconnected-world.md",
-      "outline_spec": "서문 · 3부 22장 · 에필로그 / 본문 약 74,837자",
-      "full_text_published": false,
-      "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
+     "name": "이틀 SRF 집행 합계",
+     "value": "$64.818B",
+     "unit": "USD",
+     "as_of": "2026-11-30",
+     "note": "11/27 $23.150B + 11/30 $41.668B. 2025-12-31 $74.6B 이후 최대"
     },
     {
-      "id": "book-3",
-      "title": "보유하는 마음",
-      "subtitle": "오래 투자하는 사람이 마주하는 감정과 생각",
-      "status": "forthcoming",
-      "working_title": true,
-      "url": "https://thesignal-orca.pages.dev/archive/book3-mind-of-holding.md",
-      "outline_spec": "서문 · 12장 · 에필로그 / 본문 40,461자 · 참고자료 16건",
-      "full_text_published": false,
-      "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
+     "name": "11월 30일 MBS 담보 비중",
+     "value": "80.3",
+     "unit": "%",
+     "as_of": "2026-11-30",
+     "note": "MBS $33.451B / 국채 $8.216B / 기관채 $0.001B"
+    },
+    {
+     "name": "12월 1일 SRF 집행",
+     "value": "$34.009B",
+     "unit": "USD",
+     "as_of": "2026-12-01",
+     "note": "월말 다음 날. 국채 $22.353B, MBS $11.653B"
+    },
+    {
+     "name": "SRF 금리",
+     "value": "4.00",
+     "unit": "%",
+     "as_of": "2026-10-28",
+     "note": "FOMC 상설 레포 금리, 정책범위 3.75~4.00% 상단. IORB 3.90%"
+    },
+    {
+     "name": "지급준비금",
+     "value": "$2.964T",
+     "unit": "USD",
+     "as_of": "2026-11-25",
+     "note": "주평균. 수요일 $2.929T. 7월 15일 $3.143T 대비 −$179B"
+    },
+    {
+     "name": "TGA 마감",
+     "value": "$1.0318T",
+     "unit": "USD",
+     "as_of": "2026-11-30",
+     "note": "11/27 $965.6B에서 하루 +$66.2B. 재무부 예고 상단($1.025조±$500억) 안"
+    },
+    {
+     "name": "11월 30일 국채 결제",
+     "value": "$218B",
+     "unit": "USD",
+     "as_of": "2026-11-30",
+     "note": "2년 $69B·5년 $70B·7년 $44B·20년 $16B·10년 TIPS $19B"
+    },
+    {
+     "name": "SOFR",
+     "value": "4.03",
+     "unit": "%",
+     "as_of": "2026-11-30",
+     "note": "IORB 3.90% 대비 +13bp, SRF 금리 4.00% 상회. 11/27 3.98%"
+    },
+    {
+     "name": "RMP",
+     "value": "0",
+     "unit": "USD",
+     "as_of": "2026-11-16~12-11",
+     "note": "8월 14일 이후 네 구간 연속 0. 같은 구간 재투자 $14.0B"
     }
-  ]
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, Repo operations results (RP 112726 25-26, RP 113026 25-26, RP 120126 25-26), 2026-11-27 ~ 12-01",
+     "url": "https://markets.newyorkfed.org/api/rp/all/all/results/last/12.json"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, “FAQs: Standing Repo Facility”, 2025-11-14",
+     "url": "https://www.newyorkfed.org/markets/repo-agreement-ops-faq-251114"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, “Standing Repo Counterparties”, updated 2026-08-14",
+     "url": "https://www.newyorkfed.org/markets/standing-repo-counterparties"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, “Treasury Securities Operational Details” (monthly reinvestment and RMP schedule)",
+     "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, SOFR, EFFR, TGCR and BGCR reference rates, 2026-11-25 ~ 11-30",
+     "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/12.json"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, “Factors Affecting Reserve Balances (H.4.1)”, released 2026-11-27",
+     "url": "https://www.federalreserve.gov/releases/h41/current/"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, “Federal Reserve issues FOMC statement”, 2026-10-28",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, “Implementation Note issued October 28, 2026”",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, “Minutes of the FOMC, October 27-28, 2026”, 2026-11-18",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Department of the Treasury, Daily Treasury Statement — Operating Cash Balance, 2026-11-24 ~ 11-30",
+     "url": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/operating-cash-balance"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Department of the Treasury, TreasuryDirect Auction Results, 2026-10-22 ~ 12-03",
+     "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=45"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Department of the Treasury, “Quarterly Refunding Statement of Assistant Secretary for Financial Markets Hunter McMaster”, 2026-11-04",
+     "url": "https://home.treasury.gov/news/press-releases/sb0678"
+    }
+   ],
+   "source_count": 26,
+   "domains": [
+    "자본",
+    "통화정책",
+    "금융시장"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages",
+   "url_en": "https://thesignal-orca.pages.dev/daily-02-en"
+  },
+  {
+   "id": "weekly-08",
+   "series": "weekly",
+   "number": 8,
+   "title": "허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다",
+   "subtitle": "FCC는 궤도 데이터센터가 작동하는지를 판정하지 않았다. 그 질문을 자기 권한 밖이라고 선언했을 뿐이다. 남은 것은 14년의 활주로, 유예된 폐기 궤도, 1GW당 1,700억 달러의 견적, 그리고 아직 아무도 만들어 보지 않은 방열판이다",
+   "published_at": "2026-11-28",
+   "url": "https://thesignal-orca.pages.dev/weekly-08",
+   "summary": "11월 25일 FCC 우주국은 문서 DA 26-1273으로 스페이스X 스타마인드(위성 최대 100만 기, 500~1,002km 껍질 6개)를 '일부 허가·일부 유예, 조건부'로 처리했다. 허가한 것은 18.8~19.3/28.6~29.1GHz의 백업·비상 TT&C뿐이고, 600km 위 위성의 대기 재진입 외 폐기 방식 면제는 유예되어 상위 4개 껍질이 잠겼다. 처리 라운드·보증금·기존 마일스톤(6년 50%·9년 전량)을 면제하고 2033년 1기·2035년 10%·2038년 50%·2040년 전량으로 바꿨으며, 면허 15년은 첫 위성 인증 시점부터 기산한다. 환경(NEPA '영토 외'·FCC 26-64, 12월 17일 발효)·광학천문·열관리·기술·경제적 타당성은 권한 밖으로 각하했다. 100만 기×175kW=175GW, 4톤 기준 400만 톤은 3분기 궤도 투입 476톤의 2,100년분이며, ICEF는 2030년 수요 10%에 연 700회 스타십급 발사가 필요하다고 본다. 1GW당 우드맥킨지 추정 1,700억 달러, 스페이스X 3분기 설비투자 196억 달러. 판단: 규제가 준 것은 연산 용량이 아니라 옵션이며, 남은 심사관은 방열판과 발사 질량이다.",
+   "key_metrics": [
+    {
+     "name": "허가 규모",
+     "value": "1,000,000",
+     "unit": "기 (상한)",
+     "as_of": "2026-11-25",
+     "note": "NGSO. DA 26-1273 Grant. 하한 없음"
+    },
+    {
+     "name": "허가 궤도",
+     "value": "500–1,002",
+     "unit": "km",
+     "as_of": "2026-11-25",
+     "note": "50km 두께 껍질 6개, 30도·태양동기. 신청서는 500~2,000km였다"
+    },
+    {
+     "name": "주파수",
+     "value": "18.8–19.3 / 28.6–29.1",
+     "unit": "GHz",
+     "as_of": "2026-11-25",
+     "note": "백업·비상 TT&C 전용, 비보호·비간섭. 주 통신은 광 ISL"
+    },
+    {
+     "name": "폐기 방식 면제",
+     "value": "DEFERRED",
+     "unit": "—",
+     "as_of": "2026-11-25",
+     "note": "600km 위 위성의 지구 폐기 궤도·태양 주회 궤도. 수정 신청 전 배치 불가"
+    },
+    {
+     "name": "배치 마일스톤",
+     "value": "2033 / 2035 / 2038 / 2040",
+     "unit": "연도",
+     "as_of": "2026-11-25",
+     "note": "1기 / 10% / 50% / 전량. 기존 6년 50%·9년 전량에서 교체"
+    },
+    {
+     "name": "면허 기간",
+     "value": "15",
+     "unit": "년",
+     "as_of": "2026-11-25",
+     "note": "첫 위성 궤도 운용 인증 시점부터 기산"
+    },
+    {
+     "name": "AI1 컴퓨트 탑재량",
+     "value": "250 / 175",
+     "unit": "kW 피크/평균",
+     "as_of": "2026-11-26",
+     "note": "스페이스X 제품 페이지. 75kW/톤, 질량 약 2.3~3.3톤"
+    },
+    {
+     "name": "100만 기 총 컴퓨트",
+     "value": "175",
+     "unit": "GW",
+     "as_of": "2026-11-28",
+     "note": "100만×175kW. 지상 명판 1.7GW의 약 103배"
+    },
+    {
+     "name": "방열 면적",
+     "value": "2,500",
+     "unit": "㎡/1MW",
+     "as_of": "2026-06-11",
+     "note": "IEEE Spectrum·arXiv 2604.27197 근사. 40kW 랙 80㎡"
+    },
+    {
+     "name": "1GW 궤도 데이터센터 비용",
+     "value": "1,700억",
+     "unit": "달러",
+     "as_of": "2026-11-25",
+     "note": "우드맥킨지 추정, 지상의 3배 이상, 발사비 70% 인하 필요"
+    },
+    {
+     "name": "스페이스X 3분기 설비투자",
+     "value": "196",
+     "unit": "억 달러",
+     "as_of": "2026-09-30",
+     "note": "매출 146억 달러 초과. 4분기 가이던스 350억~400억 달러"
+    },
+    {
+     "name": "3분기 궤도 투입 질량",
+     "value": "476",
+     "unit": "톤",
+     "as_of": "2026-09-30",
+     "note": "9개월 누적 1,517톤. 400만 톤은 이 속도로 2,100년"
+    },
+    {
+     "name": "스타십급 발사 필요량",
+     "value": "700",
+     "unit": "회/년",
+     "as_of": "2026-11",
+     "note": "ICEF, 2030년 AI 데이터센터 수요 10% 유지 가정, 영구"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "FCC Space Bureau, “Space Exploration Holdings LLC, Application for Launch and Operating Authority for the SpaceX Orbital Data Center System”, DA 26-1273, 2026-11-25, ICFS SAT-LOA-20260108-00016, Call Sign S00798",
+     "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "FCC, “FCC Authorizes 1 Million Satellites for Data Centers in Space”, press release, 2026-11-25",
+     "url": "https://www.fcc.gov/document/fcc-authorizes-1-million-satellites-data-centers-space"
+    },
+    {
+     "tier": "primary",
+     "source": "FCC, “Modernizing the Commission's National Environmental Policy Act Rules”, FCC 26-64, adopted 2026-10-01, 91 FR 74024, published 2026-11-17",
+     "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+    },
+    {
+     "tier": "primary",
+     "source": "Space Exploration Technologies Corp., “SpaceX Reports Third Quarter 2026 Results”, Form 8-K exhibit, 2026-10-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Space Exploration Technologies Corp., Form 10-Q, quarter ended 2026-09-30, filed 2026-10-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Space Exploration Technologies Corp., Form S-1, filed 2026-05-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "SpaceX, “Starmind” product page (AI1 specifications, Gigasat Factory)",
+     "url": "https://www.spacex.com/starmind"
+    },
+    {
+     "tier": "primary",
+     "source": "American Astronomical Society, “AAS Leadership Available to Comment on FCC Approval of SpaceX's Orbital Data Center System”, 2026-11-25",
+     "url": "https://aas.org/press/spacex-data-center-fcc-approval"
+    },
+    {
+     "tier": "primary",
+     "source": "Kuiper Systems LLC (Amazon Leo), Petition to Deny, 2026-03-06",
+     "url": "https://aas.org/sites/default/files/2026-03/Amazon%20Petition%20to%20Deny%20SpaceX%20Data%20Center%20Application.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Viasat, Inc., Petition to Deny, 2026-03-06",
+     "url": "https://aas.org/sites/default/files/2026-03/PUBLIC%20-%20Petition%20to%20Deny%20SpaceX%20Data%20Center%20Application%20(3-6-2026).pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Earthjustice et al., “Petition to Initiate Programmatic Environmental Impact Statement on Orbital Data Center Applications”, 2026-07-08",
+     "url": "https://earthjustice.org/wp-content/uploads/2026/07/2026.07.08-petition-for-programmatic-eis.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. GAO, “Science & Tech Spotlight: Data Centers in Space”, GAO-26-109012, 2026-04-28",
+     "url": "https://www.gao.gov/assets/gao-26-109012.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Blue Origin, Project Sunrise application, ICFS SAT-LOA-20260120-00033, 2026-03-19",
+     "url": "https://fcc.report/IBFS/SAT-AMD-20260917-00370/0e1de88bcfd70b10c070f3542f851c26.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "NVIDIA, “SpaceXAI Adopts NVIDIA Vera CPU to Accelerate Agentic AI at Massive Scale”, 2026-08-24",
+     "url": "https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale"
+    },
+    {
+     "tier": "primary",
+     "source": "Korea AeroSpace Administration, “Korea's Space Data Center to Become a Gateway for Domestic AI and ICT Companies”, 2026-08-11",
+     "url": "https://www.kasa.go.kr/prog/bbsArticle/BBSMSTR_000000000041/view.do?mno=sub01_01&nttId=B000000003412Sw4lB9"
+    },
+    {
+     "tier": "secondary",
+     "source": "Ars Technica, “The FCC has authorized SpaceX to deploy 1 million satellites”, 2026-11-25",
+     "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/"
+    },
+    {
+     "tier": "secondary",
+     "source": "CNBC, “SpaceX wins FCC approval for 1 million orbital data center satellites”, 2026-11-25",
+     "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "IEEE Spectrum, “Why Thermodynamics Rules Future Orbital Data Centers”, 2026-06-11",
+     "url": "https://spectrum.ieee.org/orbital-data-centers-heat"
+    },
+    {
+     "tier": "secondary",
+     "source": "arXiv 2604.27197, “Orbital Data Centers: Spacecraft Constraints and Economic Viability”, 2026-04",
+     "url": "https://arxiv.org/html/2604.27197v1"
+    },
+    {
+     "tier": "secondary",
+     "source": "ICEF, “Space-Based Data Centers Roadmap: The Case for Caution”, 2026-11",
+     "url": "https://icef.go.jp/wp-content/themes/icef_new/pdf/roadmap/2026/ICEF%20SBDC%20Roadmap%20Findings%20and%20Recommendations%20Nov%202026.pdf"
+    },
+    {
+     "tier": "secondary",
+     "source": "Space Law Journal, “FCC Licenses SpaceX's Starmind”, 2026-11-26 (NEPA rule effective 2026-12-17; 47 CFR 1.115 30-day window)",
+     "url": "https://spacelawjournal.com/fcc-spacex-starmind-million-satellite-licence/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Wood Mackenzie estimate via Yahoo Finance, 2026-11-25 (about USD 170bn per GW; 70% launch-cost reduction needed)",
+     "url": "https://finance.yahoo.com/technology/article/spacex-stock-pares-losses-following-fcc-approval-for-data-centers-in-space-183757039.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Newsis, 「韓 우주 데이터센터, 2028년 누리호로 첫 실증」, 2026-11-02 (K-Moonshot roadmap)",
+     "url": "https://www.newsis.com/view/NISX20261102_0003851666"
+    }
+   ],
+   "source_count": 22,
+   "domains": [
+    "우주",
+    "규제",
+    "자본"
+   ],
+   "domain": "산업",
+   "domain_en": "Industry",
+   "verification": "ledger-verified",
+   "title_en": "The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope",
+   "url_en": "https://thesignal-orca.pages.dev/weekly-08-en"
+  },
+  {
+   "id": "daily-01",
+   "series": "daily",
+   "number": 1,
+   "title": "일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다",
+   "subtitle": "91 FR 76148은 동남아의 7곳을 엔티티리스트에 올렸다. 그 7곳은 한 회사와 그 회사의 가장 큰 고객이었다 — 11월 19일의 원격 연산 규제와 겹치자, 동남아 데이터센터의 사업모델 자체가 허가 대상이 됐다",
+   "published_at": "2026-11-27",
+   "url": "https://thesignal-orca.pages.dev/daily-01",
+   "summary": "11월 25일 연방관보(91 FR 76148, 문서 2026-23999)에 실린 최종규칙은 말레이시아 3곳·싱가포르 3곳·태국 1곳, 모두 7개 법인을 엔티티리스트에 추가했다. 발효 11월 23일, 게재 11월 25일, 모든 품목 허가·거부 추정, 운송 중 구제는 12월 23일까지다. 일곱 곳은 Megaspeed 계열 6곳과 그 최대 고객인 알리바바의 싱가포르 자회사 Apex로, 판매자·배송창구·고객이 하나의 도면으로 묶였다. 11월 19일 발효된 원격 연산 규제(§744.24, 12,000,000 aggregate TPP, 기존 사업자 2027년 2월 17일 허가 기한)와 겹치면 목적지·규모·당사자 세 층이 각각 다른 회피 수법을 막아, 동남아 데이터센터의 사업모델 자체가 허가 대상이 된다는 판단.",
+   "key_metrics": [
+    {
+     "name": "엔티티리스트 추가 법인",
+     "value": "7",
+     "unit": "개사",
+     "as_of": "2026-11-23",
+     "note": "말레이시아 3(MSFusion·PT Megaspeed International·Speedmatrix), 싱가포르 3(Apex·Megaspeed International·Swiftdata), 태국 1(Megaspeed Thailand)"
+    },
+    {
+     "name": "연방관보 인용",
+     "value": "91 FR 76148",
+     "unit": "FR",
+     "as_of": "2026-11-25",
+     "note": "문서 2026-23999, 도켓 261123-0006, RIN 0694-AK59. 접수 11/23 16:15, 게재 11/25, 발효 11/23"
+    },
+    {
+     "name": "허가 심사 정책",
+     "value": "거부 추정",
+     "unit": "—",
+     "as_of": "2026-11-23",
+     "note": "Presumption of denial, 미국 수출관리 대상 모든 품목"
+    },
+    {
+     "name": "운송 중 물량 구제 기한",
+     "value": "2026-12-23",
+     "unit": "date",
+     "as_of": "2026-11-23",
+     "note": "11/23 당시 운송 중이던 실제 주문분"
+    },
+    {
+     "name": "원격 연산 허가 문턱",
+     "value": "12,000,000",
+     "unit": "aggregate TPP",
+     "as_of": "2026-11-19",
+     "note": "§744.24 신설. H100 환산 약 758장(TPP 15,832 적용 계산)"
+    },
+    {
+     "name": "기존 데이터센터 허가 기한",
+     "value": "2027-02-17",
+     "unit": "date",
+     "as_of": "2026-11-19",
+     "note": "발효 후 90일. 허가 취득이 요건(신청만으로 부족)"
+    },
+    {
+     "name": "Apex 선급금",
+     "value": "약 42억 달러",
+     "unit": "USD",
+     "as_of": "2026-11-23",
+     "note": "로이터 단일 취재원. Speedmatrix는 2024-06-18자 계약으로 장비·IP를 담보 제공"
+    },
+    {
+     "name": "엔비디아 종가",
+     "value": "$155.38",
+     "unit": "USD",
+     "as_of": "2026-11-24",
+     "note": "당일 −5.86%. 11/23 +31.5%($165.05) 이후"
+    },
+    {
+     "name": "말레이시아 데이터센터",
+     "value": "117",
+     "unit": "곳",
+     "as_of": "2026-11-04",
+     "note": "최대 전력수요 약 23,500MW(투자통상산업부 장관 발표)"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, “Additions to the Entity List”, 91 FR 76148 (2026-11-25), Doc. 2026-23999, Docket 261123-0006, RIN 0694-AK59, effective 2026-11-23",
+     "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
+    },
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, “Addressing Remote Access to Advanced Semiconductors”, 91 FR 74970 (2026-11-19), Doc. 2026-23529, RIN 0694-AK50",
+     "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    },
+    {
+     "tier": "primary",
+     "source": "Ministry of Investment, Trade and Industry (Malaysia), “The Addition of Malaysian Entities to the US Entity List”, 2026-11-24",
+     "url": "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Ministry of Investment, Trade and Industry (Malaysia), “MITI Statement on Megaspeed International Pte Ltd and Speedmatrix Sdn Bhd”, 2026-11-13",
+     "url": "https://www.miti.gov.my/miti/resources/Speech/MEDIA_STATEMENT_13112026.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Singapore Ministry of Home Affairs, “Singapore’s Investigations into Alice Huang (Huang Le) and Megaspeed International Pte Ltd”, 2026-11-12",
+     "url": "https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/"
+    },
+    {
+     "tier": "primary",
+     "source": "Chinese Ministry of Commerce, 「商务部新闻发言人就美商务部发布限制远程获取先进半导体相关措施答记者问」, 2026-11-17",
+     "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_3a69f2058b724dd39cd8ecddcaa4ab87.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, “US blacklists Alibaba subsidiary and Megaspeed linked to Nvidia scandal”, 2026-11-23",
+     "url": "https://www.investing.com/news/stock-market-news/us-to-blacklist-alibaba-subsidiary-and-megaspeed-linked-to-nvidia-scandal-5046337"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, 「Factbox: What we know about Megaspeed, the Nvidia customer blacklisted by US」, 2026-11-24",
+     "url": "https://www.investing.com/news/stock-market-news/factboxwhat-we-know-about-megaspeed-the-nvidia-customer-blacklisted-by-us-5047829"
+    },
+    {
+     "tier": "secondary",
+     "source": "The Straits Times, “Alibaba disputes US blacklisting of S’pore subsidiary over chip rerouting risks”, 2026-11-24(25일 갱신)",
+     "url": "https://www.straitstimes.com/business/alibaba-disputes-us-blacklisting-of-singapore-subsidiary-over-chip-rerouting-risks"
+    },
+    {
+     "tier": "secondary",
+     "source": "The Business Times, “Singapore working with US on chip export enforcement as Megaspeed probe continues: PM Wong”, 2026-11-24",
+     "url": "https://www.businesstimes.com.sg/singapore/singapore-working-us-chip-export-enforcement-megaspeed-probe-continues-pm-wong"
+    },
+    {
+     "tier": "secondary",
+     "source": "Fortune, “How Megaspeed built a network in Southeast Asia to move Nvidia chips to Chinese companies”, 2026-11-11",
+     "url": "https://fortune.com/2026/11/11/megaspeed-nvidia-chips-china-singapore-malaysia/"
+    },
+    {
+     "tier": "secondary",
+     "source": "BBC, “How the Jensen Huang scandal exposed a headache for business-friendly Singapore”, 2026-11-13",
+     "url": "https://www.bbc.com/news/articles/ck1exevgql4qo"
+    }
+   ],
+   "source_count": 27,
+   "domains": [
+    "지정학",
+    "기술",
+    "자본"
+   ],
+   "domain": "지정학",
+   "domain_en": "Geopolitics",
+   "verification": "ledger-verified",
+   "title_en": "Seven Names, One Company — What Washington Closed Was a Route, Not a Firm",
+   "url_en": "https://thesignal-orca.pages.dev/daily-01-en"
+  },
+  {
+   "id": "deep-05",
+   "series": "deep-research",
+   "number": 5,
+   "title": "돌아온 사람, 쓰이지 않은 서류",
+   "subtitle": "2026년 11월 23일 미국 시장은 무엇에 환호했고, 무엇을 12월로 미뤘나 — 젠슨 황 복귀 8-K와 미제출 10-Q의 온도차, 주식은 +4.73% 올랐지만 신용은 +0.25%에 그친 하루.",
+   "published_at": "2026-11-24",
+   "url": "https://thesignal-orca.pages.dev/deep-05",
+   "summary": "11월 23일 미국 정규장 종가 기준 Special Report. 엔비디아 +31.48%($165.05), S&P 500 +4.73%(7,237.17), 나스닥 +6.51%, SOX +14.03%로 2025년 4월 이후 최대 일간 상승이 나왔지만, 그 상승은 8-K가 복원한 리더십에 대한 반응이었고 3분기 10-Q는 아직 제출되지 않았다(법정 기한 12월 4일). 같은 날 하이일드 OAS 3.76%·CCC 14.02%·투자등급 0.98%가 모두 1년 최고였고 HYG는 +0.25%에 그쳤다. 세 시나리오(강세 25%·박스권 45%·재조정 30%)의 확률가중 기대값은 7,104로 종가 대비 −1.8%, 결론은 '추세 전환의 조건은 주가가 아니라 12월 4일의 서류'다.",
+   "key_metrics": [
+    {
+     "name": "S&P 500 종가",
+     "value": "7,237.17",
+     "unit": "pt",
+     "as_of": "2026-11-23",
+     "note": "당일 +4.73%, 2025년 4월 이후 최대 일간 상승, 10월 6일 고점 대비 −7.44%"
+    },
+    {
+     "name": "엔비디아(NVDA) 종가",
+     "value": "$165.05",
+     "unit": "USD",
+     "as_of": "2026-11-23",
+     "note": "당일 +31.48%, 시가총액 약 1조 달러 증가(로이터), 52주 고점 대비 −32.18%"
+    },
+    {
+     "name": "필라델피아 반도체지수(SOX)",
+     "value": "9,588.05",
+     "unit": "pt",
+     "as_of": "2026-11-23",
+     "note": "당일 +14.03%, 6월 22일 고점 대비 −34.49%"
+    },
+    {
+     "name": "미 하이일드 OAS",
+     "value": "3.76%",
+     "unit": "%",
+     "as_of": "2026-11-20",
+     "note": "1년 최고(1년 백분위 100%), 직전 대비 +24bp. CCC 14.02%, 투자등급 0.98%도 1년 최고"
+    },
+    {
+     "name": "같은 날 HYG 수익률",
+     "value": "+0.25%",
+     "unit": "%",
+     "as_of": "2026-11-23",
+     "note": "주식 +4.73%와의 간격 — 신용시장은 지급능력 변화로 읽지 않음"
+    },
+    {
+     "name": "NVDA 3분기 매출 중 AI 클라우드·산업·엔터프라이즈",
+     "value": "41%",
+     "unit": "%",
+     "as_of": "2026-11-17",
+     "note": "데이터센터 $1,076억 중 $475억(+195% YoY)"
+    },
+    {
+     "name": "2027년 EPS 컨센서스",
+     "value": "$427.08",
+     "unit": "USD",
+     "as_of": "2026-11-12",
+     "note": "Refinitiv. 7,237에서 2027 P/E 16.9배, 4대 하이퍼스케일러 2027 캐펙 컨센서스 $934.5B(+28%) 전제"
+    },
+    {
+     "name": "시나리오 확률 (A/B/C)",
+     "value": "25% / 45% / 30%",
+     "unit": "%",
+     "as_of": "2026-11-23",
+     "note": "강세 전환 / 박스권 소화 / 재조정, 연말까지"
+    },
+    {
+     "name": "확률가중 기대값",
+     "value": "7,104",
+     "unit": "pt",
+     "as_of": "2026-11-23",
+     "note": "종가 대비 −1.8%"
+    },
+    {
+     "name": "NVDA 10-Q 법정 기한",
+     "value": "2026-12-04",
+     "unit": "date",
+     "as_of": "2026-11-24",
+     "note": "분기 종료(10/25) 후 40일. 미제출 상태이며 NT 10-Q도 없음"
+    }
+   ],
+   "primary_sources": [],
+   "source_count": 0,
+   "domains": [
+    "시장",
+    "자본",
+    "거버넌스"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "sources_note": "본문 부록 10.3이 1차 공시(SEC EDGAR CIK 0001045810, 8-K 0001045810-26-000082·000088·000090), FRED 계열ID, 재무부 DTS, 연준 H.4.1, BLS·BEA 발표일, 보도·연구 매체를 열거하지만 본문에 개별 URL을 링크하지 않아 primary_sources는 비워 두었다. 세부는 기사 부록 10.3 참조."
+  },
+  {
+   "id": "deep-04",
+   "series": "deep-research",
+   "number": 4,
+   "title": "조정은 확인되었고, 바닥은 확인되지 않았다",
+   "subtitle": "지수가 −3.70% 빠진 것이 아니라, 시장을 지탱하던 마지막 두 개의 완충 장치가 같은 날 사라졌다. 이 글은 그 하루를 일곱 개의 촉매로 분해하고, 남은 레벨과 세 개의 시나리오, 그리고 ‘무엇을 하지 않을 것인가’를 정리한다.",
+   "published_at": "2026-11-21",
+   "url": "https://thesignal-orca.pages.dev/deep-04",
+   "summary": "11월 20일 미국 정규장 종가 기준 Special Report(2판). S&P 500은 −3.70%로 마감하며 10월 6일 고점 대비 −11.6%의 정규 조정을 확인했고, OPEX 감마 소멸과 앤트로픽 상장 둘째 날 −8.5%, 엔비디아 SEC 회계 조사 보도(미확인)가 겹쳤다. 세 시나리오(정책 안도 랠리 25%·소화 국면 40%·신용·유가 동시 충격 35%)의 확률가중 기대값은 6,791로 종가 대비 −1.7%, 바닥 확인 신호는 5개 중 0개다.",
+   "key_metrics": [
+    {
+     "name": "S&P 500 종가",
+     "value": "6,910.39",
+     "unit": "pt",
+     "as_of": "2026-11-20",
+     "note": "당일 −3.70%, 10월 6일 고점 대비 −11.6% (정규 조정 확인)"
+    },
+    {
+     "name": "나스닥 종가",
+     "value": "22,617.73",
+     "unit": "pt",
+     "as_of": "2026-11-20",
+     "note": "당일 −5.28%, 고점 대비 −18.1%"
+    },
+    {
+     "name": "필라델피아 반도체지수(SOX)",
+     "value": "8,408.59",
+     "unit": "pt",
+     "as_of": "2026-11-20",
+     "note": "당일 −10.73%, 6월 고점 대비 −42.5%"
+    },
+    {
+     "name": "VIX 종가",
+     "value": "35.89",
+     "unit": "pt",
+     "as_of": "2026-11-20",
+     "note": "당일 +26.2%, 1년여 만의 최고 종가"
+    },
+    {
+     "name": "시나리오 확률 (A/B/C)",
+     "value": "25% / 40% / 35%",
+     "unit": "%",
+     "as_of": "2026-11-20",
+     "note": "향후 3개월, 2027년 2월까지"
+    },
+    {
+     "name": "확률가중 기대값",
+     "value": "6,791",
+     "unit": "pt",
+     "as_of": "2026-11-20",
+     "note": "종가 대비 −1.7%, 상방 +8.2%(7,475) / 하방 −11.0%(6,150)"
+    },
+    {
+     "name": "바닥 확인 신호",
+     "value": "0/5",
+     "unit": "개",
+     "as_of": "2026-11-20",
+     "note": "다섯 개 신호 중 켜진 것 없음"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "연방관보, 「Addressing Remote Access to Advanced Semiconductors」, 91 FR 74970 (2026-11-19)",
+     "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    }
+   ],
+   "source_count": 1,
+   "domains": [
+    "시장",
+    "자본",
+    "지정학"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "sources_note": "부록 C가 매체·보도일(10/1~11/21)로 출처를 열거하고 본문에 개별 URL을 링크하지 않아, 본문에 인용된 연방관보 91 FR 74970(2026-11-19) 원문만 확인해 실었다. 나머지 출처는 기사 부록 C 참조."
+  },
+  {
+   "id": "map-02",
+   "series": "weekly-map",
+   "number": 2,
+   "title": "선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다",
+   "subtitle": "7월의 449 대 71은 그대로다. 달라진 것은 그 6배를 메우는 돈의 주인이다 — 8.259% 채권, 2066년 만기, 3조 달러 부외 약정",
+   "published_at": "2026-11-21",
+   "url": "https://thesignal-orca.pages.dev/map-02",
+   "summary": "한 주의 지도 No.01(선불)의 4개월 뒤 검증. 알파벳 3분기 설비 지출 513억 5,500만 달러 대 유형자산 감가상각 83억 6,900만 달러로 6.1배 갭이 유지됐고, 네 하이퍼스케일러의 분기 설비 지출 합계(2,019억 달러)가 영업현금흐름(1,755억 달러)을 앞질러 잉여현금흐름 합계가 −264억 달러가 됐다. 11월 20일 스페이스X의 GPU 금융은 A− 보장부 채권에 8.259%(미 IG 평균 5.95%)를 매겼고, 같은 주 알파벳은 캐나다달러 2066년 만기 채권을 6.000%로 발행했으며, 마이크로소프트는 2017년 이후 처음 미국 회사채 250억 달러를 찍었다. 연준 금융안정보고서는 미개시 리스 1조 달러+, 인수보증·잔존가치 보장 2조 달러+를 집계했다.",
+   "key_metrics": [
+    {
+     "name": "알파벳 분기 설비 지출",
+     "value": "513억 5,500만 달러",
+     "unit": "USD",
+     "as_of": "2026-3Q",
+     "note": "유형자산 취득 $51,355M"
+    },
+    {
+     "name": "알파벳 분기 유형자산 감가상각",
+     "value": "83억 6,900만 달러",
+     "unit": "USD",
+     "as_of": "2026-3Q",
+     "note": "$8,369M, 설비 지출의 6.1배"
+    },
+    {
+     "name": "알파벳 분기 잉여현금흐름",
+     "value": "-91억 달러",
+     "unit": "USD",
+     "as_of": "2026-3Q",
+     "note": "-$9,065M, 2분기 -$5,855M에서 확대"
+    },
+    {
+     "name": "네 하이퍼스케일러 설비 지출/영업현금흐름",
+     "value": "2,019억 / 1,755억 달러",
+     "unit": "USD",
+     "as_of": "2026-3Q",
+     "note": "각사 공시 수치의 단순 합계(115.1%), 잉여현금흐름 합계 -264억 달러"
+    },
+    {
+     "name": "스페이스X GPU 채권 최대 트랜치 수익률",
+     "value": "8.259%",
+     "unit": "%",
+     "as_of": "2026-11-20",
+     "note": "A3 $25.168B, 2033년 만기, 국채 대비 +345bp"
+    },
+    {
+     "name": "미국 투자등급 회사채 평균 수익률",
+     "value": "5.95%",
+     "unit": "%",
+     "as_of": "2026-11-20",
+     "note": "블룸버그 지수 기준, 스페이스X 딜과 +2.3%p"
+    },
+    {
+     "name": "스페이스X GPU 금융 총액",
+     "value": "약 440억 달러",
+     "unit": "USD",
+     "as_of": "2026-11-20",
+     "note": "아폴로 발표(선순위·후순위 노트), 공개 채권 약 321억 달러, 리스 대상 GPU 약 473억 달러"
+    },
+    {
+     "name": "알파벳 C$ 2066년 만기 채권",
+     "value": "6.000%",
+     "unit": "%",
+     "as_of": "2026-11-24",
+     "note": "C$12.5억, 벤치마크 대비 +185bp, 8월 미국 달러 40년물 6.50% 대비 낮음"
+    },
+    {
+     "name": "미국 하이일드 OAS",
+     "value": "352bp",
+     "unit": "bp",
+     "as_of": "2026-11-19",
+     "note": "ICE BofA, 52주 최고(위기 기준선 400bp 미만)"
+    },
+    {
+     "name": "첨단 연산 관련 부채 발행",
+     "value": "6,800억 달러+",
+     "unit": "USD",
+     "as_of": "2026-10",
+     "note": "연준 금융안정보고서, IG 발행의 약 31%(2023년 6% 미만)"
+    },
+    {
+     "name": "부외 약정(미개시 리스·보증)",
+     "value": "3조 달러+",
+     "unit": "USD",
+     "as_of": "2026-Q2",
+     "note": "연준: 미개시 리스 1조+, 인수보증·잔존가치 보장 2조+ (할인 전 최대치)"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Alphabet Inc. Form 10-Q(2026년 3분기)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Alphabet Inc. 2026년 3분기 실적 발표(Exhibit 99.1) 및 실적콜",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Meta Platforms 2026년 3분기 실적(유형자산 취득 $33,942M·영업현금흐름 $32,786M·잉여현금흐름 −$2.12B), Amazon.com 2026년 3분기 실적(유형자산 취득 $77,259M·영업현금흐름 $42,422M·TTM 잉여현금흐름 −$42.4B), Microsoft Form 10-Q(유형자산 증가 $39,367M·영업현금흐름 $58,000M)",
+     "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+    },
+    {
+     "tier": "primary",
+     "source": "Microsoft, 회사채 발행 공시(2026-10-29, $25B·10개 트랜치·2066년 만기 6.35% $2B)",
+     "url": "https://news.microsoft.com/source/2026/10/29/microsoft-announces-debt-offerings-7/"
+    },
+    {
+     "tier": "primary",
+     "source": "Apollo Global Management·Goldman Sachs, SpaceX GPU 금융 가격 결정 보도자료(2026-11-20, 약 $44B 선순위·후순위 채권, 2027년 상반기 리스 개시)",
+     "url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion"
+    },
+    {
+     "tier": "primary",
+     "source": "Alphabet Inc. FWP(2026-11-19)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526469213/d21316dfwp.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "미 연준, FOMC 의사록(2026년 10월 27~28일 회의, 11-18 공개)",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "미 연준, 금융안정보고서(2026년 11월) Box 2.2 「데이터센터 구축의 레버리지」",
+     "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "미 연준 이사 Barr 연설(2026-11-16)",
+     "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "ECB 금융안정보고서 박스(2026-11-18)",
+     "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_03~4fd1449eaa.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "BIS Bulletin No.140(2026-10-27)",
+     "url": "https://www.bis.org/publications/bulletin-140-building-ai-credit-structures-and-spillovers.pdf"
+    },
+    {
+     "tier": "secondary",
+     "source": "Bloomberg·IFR·CNA(2026-11-20)",
+     "url": "https://www.ifre.com/bonds/2516476/yield-trumps-tech-jitters-as-apollo-prices-divisive-spacex-chip-financing"
+    }
+   ],
+   "source_count": 20,
+   "domains": [
+    "자본",
+    "기술"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "related_ids": [
+    "map-01",
+    "weekly-02"
+   ]
+  },
+  {
+   "id": "weekly-07",
+   "series": "weekly",
+   "number": 7,
+   "title": "만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구",
+   "subtitle": "시장은 '단종'으로 읽고 중국 AI칩을 두 자릿수 폭락시켰다 — 그런데 규정이 바꾼 것은 금지가 아니라 증명이다. 설계자의 주소, 트랜지스터 수, 패키징 회사, 선적 경로가 이제 허가의 조건이고, 남은 문은 33개 이름이다",
+   "published_at": "2026-11-20",
+   "url": "https://thesignal-orca.pages.dev/weekly-07",
+   "summary": "11월 19일 연방관보에 실린 91 FR 74970과 TSMC·삼성의 16나노 이하 중국 고객 주문 중단 보도(FT·로이터, 회사 미확인)가 겹친 한 주. 규정이 바꾼 것은 금지가 아니라 '증명'으로, 중국에 본사를 둔 설계사는 트랜지스터 수로 허가를 면제받던 경로를 잃고 승인 설계사 33개사·승인 OSAT 24개사 명단이 사실상 유일한 문이 된다. 통제 단위가 물건(2022)→관계(11/16)→저자(11/19)로 이동한 세 번째 전환이라는 판단.",
+   "key_metrics": [
+    {
+     "name": "승인 설계사(Supplement No.6)",
+     "value": "33개사",
+     "unit": "개사",
+     "as_of": "2026-11-19",
+     "note": "중국 본토 기업 없음, 2027-01-01 전환"
+    },
+    {
+     "name": "승인 OSAT(Supplement No.7)",
+     "value": "24개사",
+     "unit": "개사",
+     "as_of": "2026-11-19",
+     "note": "한국 6개사 포함"
+    },
+    {
+     "name": "TSMC의 중국 고객 매출 비중",
+     "value": "5%",
+     "unit": "%",
+     "as_of": "2026-3Q",
+     "note": "2Q26 6%, 3Q25 8%에서 축소"
+    },
+    {
+     "name": "TSMC 16/20나노 웨이퍼 매출 비중",
+     "value": "6%",
+     "unit": "%",
+     "as_of": "2026-3Q",
+     "note": "7나노 이하 79%"
+    },
+    {
+     "name": "HBM 가격 전망(2027)",
+     "value": "최대 2.7배",
+     "unit": "배",
+     "as_of": "2026-11-19",
+     "note": "서울경제 보도 인용 전망치"
+    },
+    {
+     "name": "연방관보 문서번호",
+     "value": "91 FR 74970",
+     "unit": "FR",
+     "as_of": "2026-11-19",
+     "note": "게재 당일 효력, 의견수렴 2027-01-19까지"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "연방관보, 「Addressing Remote Access to Advanced Semiconductors」, 91 FR 74970, 2026-11-19, RIN 0694-AK50",
+     "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    },
+    {
+     "tier": "primary",
+     "source": "미 상무부 BIS 보도자료, 「BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology」, 2026-11-16",
+     "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+    },
+    {
+     "tier": "primary",
+     "source": "연방규정집 15편 740부 보충 6, 「Approved Integrated Circuit Designers」 (33개사, 중국 본토 기업 없음)",
+     "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/appendix-Supplement%20No.%206%20to%20Part%20740"
+    },
+    {
+     "tier": "primary",
+     "source": "연방규정집 15편 740부 보충 7, 「Approved OSAT Companies」 (24개사, 한국 6개사 포함)",
+     "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/appendix-Supplement%20No.%207%20to%20Part%20740"
+    },
+    {
+     "tier": "primary",
+     "source": "TSMC, 3Q26 Management Report, 2026-10-15",
+     "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "중국 상무부, 「商务部新闻发言人就美商务部发布限制远程获取先进半导体相关措施答记者问」, 2026-11-17",
+     "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_3a69f2058b724dd39cd8ecddcaa4ab87.html"
+    },
+    {
+     "tier": "primary",
+     "source": "NVIDIA, 「NVIDIA Announces Financial Results for Third Quarter Fiscal 2027」, 2026-11-17",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    },
+    {
+     "tier": "primary",
+     "source": "백악관, 「U.S.-Russia-China Heads of State Declaration toward Peace」, 2026-11-19",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, 「TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say」, 2026-11-19",
+     "url": "https://www.investing.com/news/stock-market-news/tsmc-tightens-china-ai-chip-curbs-as-new-us-rules-close-manufacturing-loophole-sources-say-5038806"
+    },
+    {
+     "tier": "secondary",
+     "source": "Financial Times(StockAnalysis 경유), 「TSMC and Samsung suspend some chip shipments to Chinese customers as a new U.S. rule takes effect」, 2026-11-19",
+     "url": "https://stockanalysis.com/news/tsmc-samsung-suspend-chip-shipments-china/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, 「Nvidia stops shipping US-approved AI chips to China」, 2026-11-18",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-stops-shipping-usapproved-ai-chips-china-5035204"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, 「License information for AI chips sent to China released by US House committee」, 2026-11-19",
+     "url": "https://www.investing.com/news/stock-market-news/license-information-for-ai-chips-sent-to-china-released-by-us-house-committee-5039850"
+    }
+   ],
+   "source_count": 32,
+   "domains": [
+    "지정학",
+    "기술",
+    "자본"
+   ],
+   "domain": "지정학",
+   "domain_en": "Geopolitics",
+   "verification": "ledger-verified"
+  },
+  {
+   "id": "weekly-06",
+   "series": "weekly",
+   "number": 6,
+   "title": "칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경",
+   "subtitle": "시장은 하루 9,600억 달러 증발로 읽었다 — 그 아래에서 미국은 '물건'을 막던 규제를 '접속'을 허가하는 규제로 바꾸고, 바이든의 전면규제를 폐기하고, 신뢰국 명단을 새로 짜고 있다",
+   "published_at": "2026-11-17",
+   "url": "https://thesignal-orca.pages.dev/weekly-06",
+   "summary": "2026년 11월 16일 미 상무부 BIS가 데이터센터 원격 접속 규제(잠정최종규칙)를 발표하고 AI Diffusion Rule을 폐기했다. 중국·마카오·D:5 기업에 문턱(H100 약 758장 상당)을 넘는 연산을 제공하는 데이터센터에 들어가는 첨단 칩·서버의 수출·재수출·국내이전이 허가 대상이 되면서, 통제 대상이 '물건'에서 '접속'으로 옮겨갔다.",
+   "key_metrics": [
+    {
+     "name": "미국 기술주 시가총액 증발(보도)",
+     "value": "9,600억 달러",
+     "unit": "USD",
+     "as_of": "2026-11-16",
+     "note": "Benzinga 단일 보도 — 다른 매체와 교차 확인되지 않음"
+    },
+    {
+     "name": "규제 문턱 연산량",
+     "value": "약 758장",
+     "unit": "H100 상당",
+     "as_of": "2026-11-16",
+     "note": "TPP 1,200만 환산 — 단일출처(Tokenstrom 등) 계산"
+    },
+    {
+     "name": "규제 발표일",
+     "value": "2026-11-16",
+     "unit": "—",
+     "as_of": "2026-11-16",
+     "note": "잠정최종규칙(Interim Final Rule), 발효 즉시 시행"
+    },
+    {
+     "name": "동남아 '전용 위험 정상 초과' 지정",
+     "value": "5개국",
+     "unit": "개국",
+     "as_of": "2026-11-16",
+     "note": "국가별 맞춤 문턱 방식"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "미 상무부 BIS 보도자료, 「BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology」, 2026-11-16",
+     "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+    },
+    {
+     "tier": "primary",
+     "source": "BIS 잠정최종규칙 원문, 「Addressing Remote Access to Advanced Semiconductors」, RIN 0694-AK50",
+     "url": "https://bis.gov/media/documents/rin-0694-ak50.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "연방관보, 「Revision to License Review Policy for Advanced Computing Commodities」, 91 FR 1684, 2026-01-15, RIN 0694-AK43",
+     "url": "https://federalregister.gov/documents/2026/01/15/2026-00789"
+    },
+    {
+     "tier": "primary",
+     "source": "연방관보, 「Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations」, 91 FR 43034, 2026-07-14",
+     "url": "https://federalregister.gov/documents/2026/07/14/2026-14132"
+    },
+    {
+     "tier": "primary",
+     "source": "백악관, Executive Order 14434 「Inaugurating the Era of Super Intelligence」, 2026-09-29",
+     "url": "https://whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/"
+    },
+    {
+     "tier": "primary",
+     "source": "싱가포르 내무부(MHA), 「Singapore's Investigations into Alice Huang (Huang Le) and Megaspeed International Pte Ltd」, 2026-11-12",
+     "url": "https://mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/"
+    },
+    {
+     "tier": "primary",
+     "source": "미 하원 사무처, Roll Call 13, H.R.2683 Remote Access Security Act, 2026-01-12 (찬성 369·반대 22)",
+     "url": "https://clerk.house.gov/Votes/202613/"
+    },
+    {
+     "tier": "primary",
+     "source": "중국 상무부·해관총서, Announcement No. 72 of 2025(2025-11-09) 관련 보도",
+     "url": "https://english.news.cn/20251109/5edd761a05be48a0b369f12cdea0e78c/c.html"
+    },
+    {
+     "tier": "primary",
+     "source": "중국 외교부, 「Xi Jinping to Attend the 33rd APEC Economic Leaders' Meeting」, 2026-11-13",
+     "url": "https://fmprc.gov.cn/mfa_eng./xw/wsrc/202611/t20261113_12058556.html"
+    },
+    {
+     "tier": "primary",
+     "source": "Institute for Progress, 「How to Increase America's AI Lead Over China」, 2026-10-19",
+     "url": "https://ifp.org/wp-content/uploads/How-to-Increase-Americas-AI-Lead-Over-China_IFP2026.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Epoch AI, 「Huawei's roadmap to 2031」, 2026-09-04",
+     "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, 「US releases details of Megaspeed probe, says investigation began in 2024」, 2026-11-16",
+     "url": "https://investing.com/news/stock-market-news/us-releases-details-ofmegaspeed-probe-says-investigation-began-in-2024-5031663"
+    }
+   ],
+   "source_count": 33,
+   "domains": [
+    "지정학",
+    "기술",
+    "자본"
+   ],
+   "domain": "지정학",
+   "domain_en": "Geopolitics",
+   "verification": "ledger-verified"
+  },
+  {
+   "id": "deep-03-part2",
+   "series": "deep-research",
+   "number": 3,
+   "title": "팔란티어와 젠슨 황이 서 있는 안보의 재정의",
+   "subtitle": "폐쇄형 진영은 과거의 패배를 극복할 것인가, 또 다시 패배할 것인가?",
+   "published_at": "2026-08-08",
+   "url": "https://thesignal-orca.pages.dev/deep-03-part2",
+   "summary": "2부작 완결 2편. 1편에서 본 8월 4일의 '11일 내전'이 무엇을 의미하는지를 다룬다 — 팔란티어의 논리와 젠슨 황의 두 번째 선언이 '안보의 재정의'를 어디로 끌고 가는지, 폐쇄형 진영이 과거의 패배를 다시 극복할 수 있는지를 묻는다.",
+   "key_metrics": [],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "출처팔란티어 AIP Security and Privacy 공식 문서",
+     "url": "https://www.palantir.com/docs/foundry/aip/aip-security"
+    },
+    {
+     "tier": "primary",
+     "source": "출처팔란티어 Supported LLMs 공식 문서",
+     "url": "https://www.palantir.com/docs/foundry/aip/supported-llms"
+    },
+    {
+     "tier": "primary",
+     "source": "출처AWS re:Post, DeepSeek Bedrock 격리 아키텍처",
+     "url": "https://repost.aws/articles/AROjoxvT7dR-aPBCuLBpVclg/implementing-deepseek-ai-model-restrictions-across-your-aws-organization"
+    },
+    {
+     "tier": "primary",
+     "source": "출처X @JensenHuang, 2026-07-27 두 번째 게시물",
+     "url": "https://x.com/JensenHuang"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처Bloomberg, Palantir CTO Sankar 발언, 2026-07-15",
+     "url": "https://www.bloomberg.com/news/articles/2026-07-15/palantir-s-cto-sees-chinese-ai-models-posing-economic-risk-to-us"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처Reuters (Yahoo Finance 경유), Palantir CRO Taylor 발언, 2025-02-03",
+     "url": "https://finance.yahoo.com/news/palantir-forecasts-2025-revenue-above-210636709.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처France24, 팔란티어 창립 배경",
+     "url": "https://www.france24.com/en/live-news/20260618-palantir-wants-to-defend-the-west-but-the-west-is-wary"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처Business Insider (CNBC 브리핑), Altman 오픈웨이트 발언, 2025-08-05 전후",
+     "url": "https://www.aol.com/sam-altman-says-big-reason-043217528.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처The Defense News, Maven Smart System 이란 작전 보도",
+     "url": "https://www.thedefensenews.com/news-details/Pentagon-Used-Anthropics-Claude-AI-and-Palantir-Maven-to-Identify-1000-Targets-in-Iran-Strikes/"
+    }
+   ],
+   "source_count": 9,
+   "domains": [
+    "AI",
+    "지정학",
+    "산업"
+   ],
+   "domain": "AI",
+   "domain_en": "AI",
+   "verification": "ledger-verified",
+   "related_ids": [
+    "deep-03"
+   ]
+  },
+  {
+   "id": "deep-03",
+   "series": "deep-research",
+   "number": 3,
+   "title": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 시작되었다",
+   "subtitle": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다",
+   "published_at": "2026-08-08",
+   "url": "https://thesignal-orca.pages.dev/deep-03",
+   "summary": "2026년 8월 4일, 백악관이 오픈웨이트 모델을 연방 AI 안전검증 프레임워크의 심사 대상에서 제외한다고 발표한 같은 날 팔란티어가 AIP에 중국 오픈웨이트 모델(DeepSeek V3.2·GLM 5·Kimi 2.5)을 등록했다. 1983년 스톨먼의 프린터에서 시작한 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다는 판단. 2부작 1편.",
+   "key_metrics": [
+    {
+     "name": "팔란티어 AIP 등록 중국 모델",
+     "value": "3종",
+     "unit": "모델",
+     "as_of": "2026-08-04",
+     "note": "DeepSeek V3.2 · GLM 5(Z.ai) · Kimi 2.5(Moonshot AI), AWS Bedrock 경유"
+    },
+    {
+     "name": "7월 24일 서한 최초 서명 기업",
+     "value": "25개사",
+     "unit": "개사",
+     "as_of": "2026-07-24",
+     "note": "팔란티어 포함, 서한에서 정책 전환까지 11일"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "출처팔란티어 Foundry Announcements, 2026-08-04",
+     "url": "https://www.palantir.com/docs/foundry/announcements/2026-08/"
+    },
+    {
+     "tier": "primary",
+     "source": "출처NVIDIA PDF, \"Open Weights and American AI Leadership\", 2026-07-24",
+     "url": "https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "출처X @JensenHuang, 2026-07-24 게시물 · 프로필 \"Joined June 2026\"",
+     "url": "https://x.com/JensenHuang"
+    },
+    {
+     "tier": "primary",
+     "source": "출처Reuters (US News 경유), 팔란티어 Q2 2026 실적",
+     "url": "https://money.usnews.com/investing/news/articles/2026-08-03/palantir-raises-annual-revenue-forecast-on-strong-demand-from-us-government-commercial-customers"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처Axios, 백악관 AI 프레임워크 오픈웨이트 제외, 2026-08-04",
+     "url": "https://www.axios.com/2026/08/04/trump-ai-framework-open-models"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처NYT/Techmeme, OpenAI·Anthropic 비공개 로비, 2026-07-25",
+     "url": "https://www.techmeme.com/260725/p13"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처AI Weekly, OpenAI 뒤늦은 서명",
+     "url": "https://aiweekly.co/alerts/openai-anthropic-skip-25-firm-open-weights-ai-coalition-letter"
+    },
+    {
+     "tier": "secondary",
+     "source": "출처CNBC, David Sacks \"규제 포획\" X 포스트 인용",
+     "url": "https://www.cnbc.com/2025/10/19/anthropic-tries-to-keep-pace-with-openai-faces-off-with-david-sacks.html"
+    }
+   ],
+   "source_count": 8,
+   "domains": [
+    "AI",
+    "지정학",
+    "산업"
+   ],
+   "domain": "AI",
+   "domain_en": "AI",
+   "verification": "ledger-verified",
+   "related_ids": [
+    "deep-03-part2"
+   ]
+  },
+  {
+   "id": "deep-02",
+   "series": "deep-research",
+   "number": 2,
+   "title": "\"LOL, 아직 접속되네\"",
+   "subtitle": "애플이 오픈AI를 영업비밀 절도로 고소했다. 41쪽 소장에는 웃자고 보낸 메시지, 몰래 들고 나온 부품, 퇴사 절차를 빠져나가는 요령이 빼곡하다. 그런데 이 소송은 이기려고 낸 것이 아닐 수 있다.",
+   "published_at": "2026-08-02",
+   "url": "https://thesignal-orca.pages.dev/deep-02",
+   "summary": "애플이 2026년 7월 10일 북부 캘리포니아 연방지방법원에 오픈AI·io Products와 전직 임원·엔지니어 2명을 영업비밀 절도로 고소했다. 41쪽 소장의 주장은 아직 법원이 인정한 사실이 아니며, 이 소송이 이기기 위한 것이 아닐 수 있다는 독법으로 소장의 설계를 읽는다. 2부작 1편.",
+   "key_metrics": [
+    {
+     "name": "소장 분량",
+     "value": "41쪽",
+     "unit": "쪽",
+     "as_of": "2026-07-10",
+     "note": "Case 5:26-cv-07078, 웨일 갓셜 작성"
+    },
+    {
+     "name": "오픈AI로 옮긴 애플 출신 인력(소장 주장)",
+     "value": "400명 이상",
+     "unit": "명",
+     "as_of": "2026-07-10",
+     "note": "소장 주장이며 법원 인정 사실 아님"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "소장 원문(¶5 각주·¶57-58)",
+     "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/Apple-Inc.-v.-Liu-et-al.pdf"
+    },
+    {
+     "tier": "secondary",
+     "source": "Bloomberg(Mark Gurman)",
+     "url": "https://www.bloomberg.com/news/articles/2026-07-10/apple-sues-openai-for-trade-secret-theft-in-blockbuster-case"
+    },
+    {
+     "tier": "secondary",
+     "source": "iClarified(Bloomberg 인용)",
+     "url": "https://www.iclarified.com/101440/apple-lawsuit-reveals-how-former-engineer-exploited-authentication-bug-to-access-secret-files"
+    },
+    {
+     "tier": "secondary",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/tech/tech-news/apple-sues-openai-two-former-employees-trade-secrets-theft-rcna385916"
+    },
+    {
+     "tier": "secondary",
+     "source": "Bloomberg(Ed Ludlow 인용, TechCrunch 재인용)",
+     "url": "https://techcrunch.com/2026/07/14/openai-pushes-back-on-apple-trade-secret-lawsuit/"
+    },
+    {
+     "tier": "secondary",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/"
+    },
+    {
+     "tier": "secondary",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/tech/apple/apple-openai-lawsuit-suit-trade-product-hardware-email-sam-altman-rcna587376"
+    },
+    {
+     "tier": "secondary",
+     "source": "9to5Mac(NBC News 인용)",
+     "url": "https://9to5mac.com/2026/07/15/report-how-an-email-mistake-derailed-talks-between-apple-and-openai-ahead-of-the-lawsuit/"
+    },
+    {
+     "tier": "secondary",
+     "source": "9to5Mac(Bloomberg 인용)",
+     "url": "https://9to5mac.com/2026/05/14/openai-preparing-legal-action-against-apple-over-siri-partnership-report/"
+    },
+    {
+     "tier": "secondary",
+     "source": "MacRumors(Bloomberg 인용)",
+     "url": "https://www.macrumors.com/2026/05/14/openai-considering-legal-action-against-apple/"
+    },
+    {
+     "tier": "secondary",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/07/10/apple-openai-lawsuit-trade-secrets.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Courthouse News Service",
+     "url": "https://www.courthousenews.com/judge-tosses-xai-claims-that-openai-stole-trade-secrets/"
+    }
+   ],
+   "source_count": 26,
+   "domains": [
+    "자본",
+    "기술",
+    "산업"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "related_ids": [
+    "deep-03"
+   ]
+  },
+  {
+   "id": "weekly-05",
+   "series": "weekly",
+   "number": 5,
+   "title": "버핏이 옳았다, 그런데 그가 본 것은 아니다",
+   "subtitle": "시장은 capex 논쟁을 아마존 실적으로 덮었다 — 그 아래서 메모리는 이미 되돌릴 수 없이 재배치되고 있다",
+   "published_at": "2026-08-01",
+   "url": "https://thesignal-orca.pages.dev/weekly-05",
+   "summary": "아마존이 2026년 현금 capex 전망을 $200B에서 $220B로 상향하고 그 원인으로 메모리 원가 상승을 직접 지목했다. 시장이 capex 논쟁에 집중하는 사이 메모리는 되돌릴 수 없이 재배치되고 있다는 것이 이 글의 신호다.",
+   "key_metrics": [
+    {
+     "name": "아마존 2026년 현금 capex 전망",
+     "value": "220B",
+     "unit": "USD",
+     "as_of": "2026-07-31",
+     "note": "$200B에서 상향, 원인으로 메모리 원가 지목"
+    },
+    {
+     "name": "아마존 계약 잔고(RPO)",
+     "value": "496B",
+     "unit": "USD",
+     "as_of": "2026-2Q",
+     "note": "한 분기에 $132B 늘어 496B 도달, AWS 매출 +37%"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Amazon Q2 2026 실적콜 트랜스크립트",
+     "url": "https://stockanalysis.com/stocks/amzn/transcripts/657334-q2-2026/"
+    },
+    {
+     "tier": "primary",
+     "source": "Amazon Q2 2026 실적콜 Q&A",
+     "url": "https://ca.investing.com/news/company-news/amazoncom-inc-amzn-q2-2026-earnings-call-highlights-record-revenue-and-aws-acceleration--4766786"
+    },
+    {
+     "tier": "primary",
+     "source": "CNBC, 버핏 인터뷰(2026-07-15)",
+     "url": "https://www.cnbc.com/2026/07/15/warren-buffett-tells-cnbc-he-initiated-berkshire-hathaways-investment-in-alphabet.html"
+    },
+    {
+     "tier": "primary",
+     "source": "CNBC, 버핏 인터뷰 원문 발췌(Excerpts, 2026-07-15)",
+     "url": "https://www.cnbc.com/2026/07/15/cnbc-exclusive-excerpts-berkshire-hathaway-chairman-warren-buffett-speaks-with-cnbcs-becky-quick-on-cnbcs-squawk-box-today.html"
+    },
+    {
+     "tier": "primary",
+     "source": "Apple Q3 2026 실적콜",
+     "url": "https://finance.biggo.com/quote/AAPL/earnings-call/US_AAPL_2026-07-30"
+    },
+    {
+     "tier": "primary",
+     "source": "Micron 공식 보도자료(GlobeNewswire, 2025-12-03)",
+     "url": "https://www.globenewswire.com/news-release/2025/12/03/3199169/14450/en/Micron-Announces-Exit-from-Crucial-Consumer-Business.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "TechTimes",
+     "url": "https://www.techtimes.com/articles/322572/20260731/aws-backlog-hits-496b-amazon-raises-ai-spend-220b-capacity-runs-short.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "Fortune",
+     "url": "https://fortune.com/2026/07/16/warren-buffett-google-berkshire-ai-race/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/samsung-and-sk-hynix-warn-ai-driven-memory-shortages-could-last-until-2027-and-beyond"
+    },
+    {
+     "tier": "secondary",
+     "source": "GuruFocus(RBC 인용)",
+     "url": "https://www.gurufocus.com/news/8995060/amazon-earnings-reset-ai-spending-debate"
+    },
+    {
+     "tier": "single-source",
+     "source": "Tech Insider(93% 수치)",
+     "url": "https://tech-insider.org/memory-chip-shortage-2026-ai-consumer-electronics/"
+    }
+   ],
+   "source_count": 11,
+   "domains": [
+    "자본",
+    "산업"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified"
+  },
+  {
+   "id": "weekly-04",
+   "series": "weekly",
+   "number": 4,
+   "title": "워시가 말을 멈추자, 표를 던진 건 세 총재였다",
+   "subtitle": "9-3 표결 — 무게중심은 매파 쪽으로 쏠렸지만, 시장은 아직 확신을 주지 않았다",
+   "published_at": "2026-08-01",
+   "url": "https://thesignal-orca.pages.dev/weekly-04",
+   "summary": "7월 29일 FOMC이 9-3 표결로 기준금리를 3.50~3.75%로 동결했다. 인상 쪽 반대 3인(해맥·카시카리·로건)이 같은 방향으로 뭉친 것은 2016년 9월 이후 처음이며, 이 글은 금리 수준보다 연준의 커뮤니케이션 방식 변화를 신호로 읽는다.",
+   "key_metrics": [
+    {
+     "name": "FOMC 표결",
+     "value": "9-3",
+     "unit": "표",
+     "as_of": "2026-07-29",
+     "note": "인상 반대 3인, 2016년 9월 이후 첫 동일방향 3인 반대"
+    },
+    {
+     "name": "기준금리",
+     "value": "3.50~3.75%",
+     "unit": "%",
+     "as_of": "2026-07-29",
+     "note": "5회 연속 동결"
+    }
+   ],
+   "primary_sources": [],
+   "source_count": 0,
+   "domains": [
+    "자본"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "sources_note": "출처 목록이 매체·문서명·일자로만 열거되어 있고 본문에 개별 URL 링크가 없어 primary_sources를 비웠다. 모두발언 전문·번역·주석은 부록(weekly-04-appendix)에 있다."
+  },
+  {
+   "id": "weekly-04-appendix",
+   "series": "weekly",
+   "number": 4,
+   "title": "워시의 말, 전문 — 그리고 그 사이사이",
+   "subtitle": "7월 29일 기자회견 모두발언 전문을 문단 순서 그대로, 생략 없이 원문·번역으로 나란히 놓았다.",
+   "published_at": "2026-08-01",
+   "url": "https://thesignal-orca.pages.dev/weekly-04-appendix",
+   "summary": "Weekly No.04가 인용한 워시 의장 기자회견 모두발언의 전문(원문·번역·주석). 원문은 미 연방정부 저작물이라 전문 인용이 가능하며, 문단 순서를 그대로 두고 저자가 덧붙일 문단에만 회색 주석 박스를 달았다.",
+   "key_metrics": [],
+   "primary_sources": [],
+   "source_count": 0,
+   "domains": [
+    "자본"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "kind": "appendix",
+   "parent_id": "weekly-04"
+  },
+  {
+   "id": "weekly-03",
+   "series": "weekly",
+   "number": 3,
+   "title": "확신이 담보로 바뀌는 순간",
+   "subtitle": "아셴브레너의 439% 헤지펀드가 시타델에 넘어간 하루 — 레버리지는 테제를 묻지 않는다",
+   "published_at": "2026-07-31",
+   "url": "https://thesignal-orca.pages.dev/weekly-03",
+   "summary": "2026년 상반기 439% 수익을 낸 아셴브레너의 AI 헤지펀드 시추에이셔널 어웨어니스가 7월 30일 공개주식 포트폴리오 대부분을 시타델에 넘겼다. 매각 사유는 매체마다 엇갈리며(마진콜 여부 미확인), 레버리지는 테제가 맞았는지를 묻지 않고 얼마나 많은 빚을 얹었는지만 묻는다는 것이 이 글의 논지다.",
+   "key_metrics": [
+    {
+     "name": "시추에이셔널 어웨어니스 상반기 수익률",
+     "value": "439%",
+     "unit": "%",
+     "as_of": "2026-06-30",
+     "note": "2026년 상반기"
+    },
+    {
+     "name": "레버리지",
+     "value": "4배",
+     "unit": "배",
+     "as_of": "2026-07-30",
+     "note": "Tech Times 보도 인용"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "secondary",
+     "source": "Reuters (Anirban Sen, Manya Saini), \"Citadel buys most of Situational's stock holdings after AI share rout, sources say\"",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/citadel-buys-most-situationals-stock-180422112.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Tech Times (Ryan Cook), \"Citadel Buys Situational Awareness Portfolio as 4x Leverage Ends AI Fund's 1,000% Run\"",
+     "url": "https://www.techtimes.com/articles/322285/20260730/citadel-buys-situational-awareness-portfolio-4x-leverage-ends-ai-funds-1000-run.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "BeInCrypto, \"Up 439%, Then Margin-Called: Did Leopold Aschenbrenner's Situational Awareness Actually Blow Up?\"",
+     "url": "https://beincrypto.com/situational-awareness-citadel-bitcoin-miners-explained/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Disruption Banking, \"Did Citadel Buy the Dip in Situational Awareness's Leveraged AI Unwind?\"",
+     "url": "https://www.disruptionbanking.com/2026/07/30/did-citadel-buy-the-dip-in-situational-awarenesss-leveraged-ai-unwind/"
+    },
+    {
+     "tier": "secondary",
+     "source": "TheNextWeb, \"Aschenbrenner's Situational Awareness fund sells out to Citadel\"",
+     "url": "https://thenextweb.com/news/situational-awareness-aschenbrenner-citadel-ai-losses"
+    },
+    {
+     "tier": "secondary",
+     "source": "Benzinga, \"Citadel Deal For AI Fund Situational Awareness Draws Focus To Surprise Rate Hike Call\"",
+     "url": "https://www.benzinga.com/markets/hedge-funds/26/07/60828689/citadel-deal-for-ai-fund-situational-awareness-draws-focus-to-surprise-rate-hike-call"
+    },
+    {
+     "tier": "secondary",
+     "source": "Tech Times, \"Iran Ends Ceasefire and Three Fed Hawks Dissent, Driving Dow to Worst Session Since April\"",
+     "url": "https://www.techtimes.com/articles/322147/20260729/iran-ends-ceasefire-three-fed-hawks-dissent-driving-dow-worst-session-since-april.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "Tech Times, \"Three Fed Dissenters Signal September Hike Is Live After Most Hawkish FOMC Vote in Nearly Ten Years\"",
+     "url": "https://www.techtimes.com/articles/322145/20260729/three-fed-dissenters-signal-september-hike-live-after-most-hawkish-fomc-vote-nearly-ten-years.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "CNBC, \"Leopold Aschenbrenner's hedge fund is facing steep AI losses\"",
+     "url": "https://www.cnbc.com/2026/07/30/leopold-aschenbrenners-hedge-fund-is-facing-steep-ai-losses.html"
+    }
+   ],
+   "source_count": 9,
+   "domains": [
+    "자본",
+    "AI"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified"
+  },
+  {
+   "id": "map-01",
+   "series": "weekly-map",
+   "number": 1,
+   "title": "빚을 낸 게 아니라, 도착할 비용을 선불한 것이다",
+   "subtitle": "하이퍼스케일러 감가상각 벽 — 지은 것과 비용으로 인식한 것 사이의 갭이 손익계산서로 오는 시점",
+   "published_at": "2026-07-27",
+   "url": "https://thesignal-orca.pages.dev/map-01",
+   "summary": "알파벳이 한 분기에 설비로 449억 달러를 썼는데 같은 분기 현금흐름표에 감가상각으로 잡힌 금액은 71억 달러였다. 지은 것과 비용으로 인식한 것 사이의 갭이 언제, 어떤 모습으로 손익계산서에 도착하는지를 다룬 하이퍼스케일러 감가상각 벽. Weekly No.02의 후속 종합.",
+   "key_metrics": [
+    {
+     "name": "알파벳 분기 자본지출",
+     "value": "449억 달러",
+     "unit": "USD",
+     "as_of": "2026-2Q",
+     "note": "설비 취득"
+    },
+    {
+     "name": "알파벳 분기 유형자산 감가상각(현금흐름표 조정치)",
+     "value": "71억 달러",
+     "unit": "USD",
+     "as_of": "2026-2Q",
+     "note": "본문 표기 '지은 것이 비용으로 잡힌 것의 6배가 넘는다'(449억/71억)"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Alphabet Inc. Form 8-K, Exhibit 99.1 (2026년 2분기 실적)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm"
+    }
+   ],
+   "source_count": 1,
+   "domains": [
+    "자본",
+    "기술"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "related_ids": [
+    "weekly-02"
+   ]
+  },
+  {
+   "id": "weekly-02",
+   "series": "weekly",
+   "number": 2,
+   "title": "적자가 아니라, 빚으로 갈아탄 것이다",
+   "subtitle": "시장은 무엇을 걱정하는가 — 알파벳 첫 현금 적자가 드러낸 조달 구조의 전환",
+   "published_at": "2026-07-23",
+   "url": "https://thesignal-orca.pages.dev/weekly-02",
+   "summary": "알파벳 2분기 매출은 1,198억 달러(+24%), 영업이익은 408억 달러(+30%)였지만 잉여현금흐름은 −59억 달러로 상장 이래 처음 마이너스가 됐다. 벌어서 짓던 회사가 빌려서 짓는 회사로 바뀌는 조달 구조의 전환을 다룬다.",
+   "key_metrics": [
+    {
+     "name": "알파벳 2분기 매출",
+     "value": "1,198억 달러",
+     "unit": "USD",
+     "as_of": "2026-2Q",
+     "note": "+24% YoY"
+    },
+    {
+     "name": "알파벳 2분기 영업이익",
+     "value": "408억 달러",
+     "unit": "USD",
+     "as_of": "2026-2Q",
+     "note": "+30% YoY"
+    },
+    {
+     "name": "알파벳 잉여현금흐름",
+     "value": "-59억 달러",
+     "unit": "USD",
+     "as_of": "2026-2Q",
+     "note": "상장 이래 첫 마이너스"
+    },
+    {
+     "name": "알파벳 2분기 자본지출",
+     "value": "449억 달러",
+     "unit": "USD",
+     "as_of": "2026-2Q",
+     "note": "영업현금흐름 391억 달러 초과"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Alphabet Q2 2026 Earnings",
+     "url": "https://mlq.ai/news/alphabet-beats-q2-revenue-estimates-but-stock-drops-5-on-205b-capex-outlook/"
+    },
+    {
+     "tier": "primary",
+     "source": "소재지Alphabet Q2 2026 실적 콜",
+     "url": "https://quartr.com/events/alphabet-inc-goog-q2-2026_3ebmqZlg"
+    },
+    {
+     "tier": "primary",
+     "source": "(SEC)Tesla Form 8-K, Exhibit 99.1",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049213/exhibit991.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "소재지Tesla Q2 2026 Update",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "美 상원 은행위, FSOC 조사 촉구 서한(2026-01-22)",
+     "url": "https://www.banking.senate.gov/newsroom/minority/warren-colleagues-press-fsoc-to-launch-probe-into-financial-stability-risks-of-ai-debt-bubble"
+    },
+    {
+     "tier": "secondary",
+     "source": "AI debt bigger risk than valuations, IMF says",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ai-debt-bigger-risk-stability-154000944.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Morgan Stanley: AI debt nearing $570B in 2026",
+     "url": "https://www.techtimes.com/articles/318171/20260610/morgan-stanley-sees-ai-debt-nearly-doubling-570-billion-2026-bonds-now-fund-buildout.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "Bond Investors Push Back As AI Debt Heads Toward $570 Billion",
+     "url": "https://www.forbes.com/sites/robertszczerba/2026/07/17/bond-investors-push-back-as-ai-debt-heads-toward-570-billion/"
+    },
+    {
+     "tier": "secondary",
+     "source": "JPMorgan 데이터센터 착공 지연 분석(60%·7%)",
+     "url": "https://x.com/GlobalMktObserv/status/2063627541538124095"
+    }
+   ],
+   "source_count": 9,
+   "domains": [
+    "자본",
+    "기술",
+    "산업"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified"
+  },
+  {
+   "id": "deep-01",
+   "series": "deep-research",
+   "number": 1,
+   "title": "관할권이라는 초크포인트",
+   "subtitle": "2026년, 희토류 통제는 물질에서 '누구의 법이 국경 밖까지 미치는가'로 옮겨갔다 — 그리고 그 무기는, 미국이 먼저 벼린 것이었다.",
+   "published_at": "2026-07-20",
+   "url": "https://thesignal-orca.pages.dev/deep-01",
+   "summary": "2026년 희토류 통제가 '물질'에서 '관할권'으로 옮겨갔다. 중국의 가치 기준 0.1% 함량·기술 계보 기준과 미국의 해외직접생산품규칙(FDPR)·Entity List·계열사 규칙을 나란히 놓고, 미국이 먼저 벼린 무기를 중국이 거울처럼 되비췄다는 구조를 1차 출처 원장 전체와 함께 공개한다.",
+   "key_metrics": [
+    {
+     "name": "중국 역외 수출통제 기준",
+     "value": "가치 기준 0.1%",
+     "unit": "%",
+     "as_of": "2025",
+     "note": "중국 상무부 공고 2025년 제61호 — 함량 또는 중국 공정 기술 사용 시 라이선스 요구"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "중국 국무원, 「산업·공급망 안보 규정(국무원령 제834호)」 관보",
+     "url": "https://www.gov.cn/zhengce/content/202604/content_7064837.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "중국 상무부, 「공고 2025년 제61호」(희토류 역외 수출통제)",
+     "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_7fc9bff0fb4546ecb02f66ee77d0e5f6.html"
+    },
+    {
+     "tier": "primary",
+     "source": "MP Materials, 「국방부 공공·민간 파트너십」 보도자료",
+     "url": "https://mpmaterials.com/news/mp-materials-announces-transformational-public-private-partnership-with-the-department-of-defense-to-accelerate-u-s-rare-earth-magnet-independence/"
+    },
+    {
+     "tier": "primary",
+     "source": "美 하원 자연자원위(민주당), 「광물 지분 딜 오버사이트 서한」",
+     "url": "https://democrats-naturalresources.house.gov/imo/media/doc/2026-02-02_moc_to_defense_commerce_energy_interior_re_mineral_equity_deals_oversight.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "美 연방관보, 「Entity List 관련 수출통제 규정」",
+     "url": "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor"
+    },
+    {
+     "tier": "primary",
+     "source": "美 연방관보, 「해외직접생산품규칙(FDPR, EAR §734.9)」",
+     "url": "https://www.federalregister.gov/documents/2022/02/03/2022-02302/foreign-direct-product-rules-organization-clarification-and-correction"
+    },
+    {
+     "tier": "primary",
+     "source": "美 연방관보, 「Affiliates 규칙」(90 FR 47201)",
+     "url": "https://www.federalregister.gov/documents/2025/09/30/2025-19001/expansion-of-end-user-controls-to-cover-affiliates-of-certain-listed-entities"
+    },
+    {
+     "tier": "primary",
+     "source": "WTO, 「분쟁 DS431 중국—희토류·텅스텐·몰리브덴 수출조치」",
+     "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds431_e.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "Andersen Institute, 「China's Export-Control Architecture」",
+     "url": "https://anderseninstitute.org/chinas-export-control-architecture-and-its-use-of-critical-minerals-as-strategic-pressure-points/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Rhodium Group, 「Critical Mineral Chokepoints」",
+     "url": "https://rhg.com/research/critical-mineral-chokepoints-extend-far-beyond-mining-and-refining/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Rare Earth Exchanges, 「China's Next Chokepoint: the Chemicals」",
+     "url": "https://rareearthexchanges.com/news/chinas-next-rare-earth-chokepoint-the-chemicals-nobody-talked-about/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Rare Earth Mining, 「Noveon Magnetics」",
+     "url": "https://rare-earth-mining.com/noveon-magnetics/"
+    }
+   ],
+   "source_count": 15,
+   "domains": [
+    "지정학",
+    "산업",
+    "자본"
+   ],
+   "domain": "지정학",
+   "domain_en": "Geopolitics",
+   "verification": "ledger-verified"
+  },
+  {
+   "id": "weekly-01",
+   "series": "weekly",
+   "number": 1,
+   "title": "아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다",
+   "subtitle": "중국 Kimi K3는 성능으로 이긴 게 아니다 — \"열겠다\"는 약속 하나로 폐쇄 AI의 해자를 흔들었다",
+   "published_at": "2026-07-18",
+   "url": "https://thesignal-orca.pages.dev/weekly-01",
+   "summary": "7월 16일 Moonshot AI가 2.8조 파라미터 Kimi K3를 내고 7월 27일까지 전체 가중치를 공개하겠다고 밝혔다. 아직 아무도 내려받을 수 없는 모델이 화제가 된 이유는 성능이 아니라 '열겠다'는 약속 하나가 폐쇄 AI의 해자를 흔들었기 때문이다.",
+   "key_metrics": [
+    {
+     "name": "Kimi K3 파라미터",
+     "value": "2.8조",
+     "unit": "개",
+     "as_of": "2026-07-16",
+     "note": "Moonshot AI 자체 표기 '세계 최초의 오픈 3조급'"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Moonshot AI, \"Kimi K3: Open Frontier Intelligence\" 공식 블로그",
+     "url": "https://www.kimi.com/blog/kimi-k3"
+    },
+    {
+     "tier": "primary",
+     "source": "Artificial Analysis, Kimi K3 모델 페이지",
+     "url": "https://artificialanalysis.ai/models/kimi-k3"
+    },
+    {
+     "tier": "secondary",
+     "source": "\"Kimi K3 Open Weights: When They Drop and How to Run It\", aireiter.com",
+     "url": "https://aireiter.com/blog/kimi-k3-open-weights"
+    },
+    {
+     "tier": "secondary",
+     "source": "\"Kimi K3: Architecture, Benchmarks, Pricing, and Open Weights\", Graphify",
+     "url": "https://graphify.net/ai-coding/llms/kimi-k3/"
+    },
+    {
+     "tier": "secondary",
+     "source": "\"Kimi K3 launches with 2.8 trillion parameters, open weights dropping July 27\", Crypto Briefing",
+     "url": "https://cryptobriefing.com/kimi-k3-open-weights-july-27/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Simon Willison 블로그 · Digital Applied (DeepSeek V4 직전 최대 오픈 모델 확인)",
+     "url": "https://simonwillison.net/2026/Jul/16/kimi-k3/"
+    }
+   ],
+   "source_count": 6,
+   "domains": [
+    "기술",
+    "AI",
+    "지정학"
+   ],
+   "domain": "AI",
+   "domain_en": "AI",
+   "verification": "ledger-verified"
+  }
+ ],
+ "legacy_index": [
+  {
+   "id": "legacy-w09",
+   "series": "legacy-weekly",
+   "number": 9,
+   "title": "모든 진실을 합치면 진실이 아니다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w09",
+   "summary": "TSMC는 순이익 77% 급증으로 사상 최대 분기를 냈고 주가는 4% 빠졌다 — 자본지출 640억 달러와 애리조나 1,000억 달러 앞에서 웨이 회장이 던진 한 문장 안에 시장이 무서워한 것이 전부 들어 있다",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w08",
+   "series": "legacy-weekly",
+   "number": 8,
+   "title": "통행세는 하루를 못 넘겼다 — 철회가 아니라, 낼 사람이 바뀐 것이다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w08",
+   "summary": "트럼프의 호르무즈 20% 통행세를 하루도 안 돼 접게 만든 것은 IMO의 위법 판정이 아니라 이란 외무장관 아락치의 한 문장이었다 — 그 자리는 걸프 국가들의 '투자 약속'이 채웠다",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w07",
+   "series": "legacy-weekly",
+   "number": 7,
+   "title": "애플이 오픈AI를 고소했다 — 협업이 아니라 산업 스파이 소송이었다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w07",
+   "summary": "2024년 아이폰에 챗GPT를 심었던 두 회사가 2026년엔 41쪽짜리 소장으로 마주 섰다 — 애플 출신 400명 이상이 오픈AI로 옮겨간 결과다",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w06",
+   "series": "legacy-weekly",
+   "number": 6,
+   "title": "봉쇄가 아니라 압력테스트였다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w06",
+   "summary": "이란은 '봉쇄'를, 미국은 '20% 통행세'를 선언했다 — 같은 충격에 코스피는 무너졌고 S&P500은 버텼다, 그 차이가 진짜 신호다",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w05",
+   "series": "legacy-weekly",
+   "number": 5,
+   "title": "희토류가 아니라 자석이었다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w05",
+   "summary": "중국의 수출통제 '제도화'가 드러낸 진짜 병목, 그리고 돈이 향하는 곳",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w04",
+   "series": "legacy-weekly",
+   "number": 4,
+   "title": "발표에서 배송으로 — 유럽이 무기를 실제로 만들기 시작했다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w04",
+   "summary": "나토 앙카라 정상회담이 드러낸 방위산업의 진짜 승부처",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w03",
+   "series": "legacy-weekly",
+   "number": 3,
+   "title": "한국이 1.3조 달러를 메모리에 걸었다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w03",
+   "summary": "AI의 병목이 연산에서 메모리로 옮겨간 순간, 그 돈은 어디로 흐르는가",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w02",
+   "series": "legacy-weekly",
+   "number": 2,
+   "title": "엔비디아 없이, 중국이 AI를 훈련했다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w02",
+   "summary": "수출통제의 벽에 생긴 금, 그리고 돈이 다시 고이는 길목",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-w01",
+   "series": "legacy-weekly",
+   "number": 1,
+   "title": "미국이 오픈AI의 '주주'가 되려 한다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-w01",
+   "summary": "정부가 AI 지분을 갖는다는 신호, 그 돈은 어디로 흐르는가",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-dr03",
+   "series": "legacy-deep-research",
+   "number": 3,
+   "title": "이건 소송이 아니라, 5년 늦게 도착한 청구서였다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-dr03",
+   "summary": "2021년 메타, 2026년 오픈AI — 플랫폼에 세 들어 살던 두 회사가 똑같은 방식으로 대가를 치르고, 똑같은 방식으로 반격했다",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-dr02",
+   "series": "legacy-deep-research",
+   "number": 2,
+   "title": "국가안보가 아니라, 전화 한 통이었다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-dr02",
+   "summary": "1996년 PGP, 2015년 바세나르, 그리고 2026년 Fable 5·Mythos 5 — 90분 만에 걸린 빗장이 19일 만에 풀린 이유",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-dr01",
+   "series": "legacy-deep-research",
+   "number": 1,
+   "title": "심리가 아니라 배관이었다",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-dr01",
+   "summary": "1987년, 2018년, 2020년, 그리고 삼전닉스 — 실적 서프라이즈에도 주가가 무너지는 현상의 진짜 정체",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-m02",
+   "series": "legacy-weekly-map",
+   "number": 2,
+   "title": "무기와 자석이 부딪힌 한 주",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-m02",
+   "summary": "나토는 재무장을 배송 일정으로 증명했고, 중국은 같은 시기 그 무기의 심장을 만드는 공정을 제도로 잠갔다",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  },
+  {
+   "id": "legacy-m01",
+   "series": "legacy-weekly-map",
+   "number": 1,
+   "title": "중심이 흔들린 한 주",
+   "published_at": "2026-07",
+   "date_precision": "month",
+   "url": "https://thesignal-orca.pages.dev/legacy-m01",
+   "summary": "세 개의 신호가 같은 길목을 가리켰다 — No.01~03을 하나로 잇다",
+   "primary_sources": [],
+   "verification": "legacy-unverified",
+   "note": "검증 시스템(원장 기반 사전 검증) 도입 이전 글. 원고에 개별 출처 링크 없음."
+  }
+ ],
+ "books": [
+  {
+   "id": "book-1",
+   "title": "패권 전쟁에 투자하라",
+   "subtitle": "기업·자본편 — 상장 패권 기업에서 비상장 차세대 방산까지",
+   "status": "forthcoming",
+   "working_title": true,
+   "url": "https://thesignal-orca.pages.dev/archive/book1-hegemony-investing.md",
+   "outline_spec": "1부 10장 · 2부 12장 · 에필로그 / 본문 102,768자(공백 제외)",
+   "full_text_published": false,
+   "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
+  },
+  {
+   "id": "book-2",
+   "title": "세계는 연결되어 있지 않다",
+   "subtitle": "미래는 선포되지 않는다",
+   "status": "forthcoming",
+   "working_title": true,
+   "url": "https://thesignal-orca.pages.dev/archive/book2-unconnected-world.md",
+   "outline_spec": "서문 · 3부 22장 · 에필로그 / 본문 약 74,837자",
+   "full_text_published": false,
+   "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
+  },
+  {
+   "id": "book-3",
+   "title": "보유하는 마음",
+   "subtitle": "오래 투자하는 사람이 마주하는 감정과 생각",
+   "status": "forthcoming",
+   "working_title": true,
+   "url": "https://thesignal-orca.pages.dev/archive/book3-mind-of-holding.md",
+   "outline_spec": "서문 · 12장 · 에필로그 / 본문 40,461자 · 참고자료 16건",
+   "full_text_published": false,
+   "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
+  }
+ ]
 }

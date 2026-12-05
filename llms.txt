@@ -58,6 +58,9 @@ https://thesignal-orca.pages.dev/verify 에 있습니다.
 
 ### The Signal : Weekly (주간 신호)
 
+- No.09 (2026-12-05) 「숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유」 — 12/4 엔비디아가 3분기 10-Q(기한 12/4, 유예 시 12/9) 대신 Form 12b-25(NT 10-Q)를 제출. 11/8 시작된 이사회 독립조사(메가스피드 전 임원과의 관계, 직원들과의 관계, 전 부사장 아제이 퓨리와 슈퍼마이크로 전 영업책임자, 수출통제 위반 여부)와 함께 ICFR 중대 취약점을 인정 — '고위 경영진이 적절한 tone at the top을 세우지 못했고, 정책이 요구하는 대로 관계를 보고하지 않았다', 관계 정보가 재무·공시위원회에 전달되지 않았고, 내부 제보(Speak Up Hotline) 상향 절차가 작동하지 않았다. 12/3 이사회는 FY2026 10-K의 경영진 ICFR 결론·PwC의 ICFR 의견·FY2026 10-K과 FY2027 1·2분기 공시통제 결론을 '더는 신뢰할 수 없다'로 철회했으나, 기발표 재무제표의 오류는 없다고 밝힘. 대만 통제 품목 선적의 규정 준수·회계 영향을 재평가 중. 실적은 11/17 발표 그대로 — 매출 $115.8B(+103%), 데이터센터 $107.6B(+110%), 4분기 전망 $130.0B(중국 컴퓨트 제외). 12/4 NVDA −7.81% $138.81, 나스닥 −2.37%. 12/1 하원 외교위·중국특위 비공개 진술(약 12시간), 12/3 상원 은행위 청문회, 12/3 러트닉 소환장 가결, 12/17 공개 청문회 예정. 하단 '이번 주 월가 시선'에 BlackRock 2027 전망·J.P. Morgan 11월 리뷰 요약. https://thesignal-orca.pages.dev/weekly-09
+  - English edition: The Numbers Stand. The Assurance Doesn't. — Why Nvidia's 10-Q Was Late. https://thesignal-orca.pages.dev/weekly-09-en
+
 - No.08 (2026-11-28) 「허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다」 — FCC 우주국이 DA 26-1273으로 스페이스X 스타마인드(위성 최대 100만 기, 500~1,002km)를 '일부 허가·일부 유예'로 처리. 600km 위 폐기 방식 면제는 유예되어 상위 4개 껍질이 잠겼고, 처리 라운드·보증금·기존 마일스톤은 면제되어 2033/2035/2038/2040 일정으로 교체. 환경·광학천문·열관리·타당성은 권한 밖으로 각하. 175GW·400만 톤·1GW당 1,700억 달러의 물리·경제 병목 분석. https://thesignal-orca.pages.dev/weekly-08
   - English edition: The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope. https://thesignal-orca.pages.dev/weekly-08-en
 
@@ -71,6 +74,9 @@ https://thesignal-orca.pages.dev/verify 에 있습니다.
 - No.01 (2026-07-18) 「아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다」 — Kimi K3와 폐쇄 AI의 해자. https://thesignal-orca.pages.dev/weekly-01
 
 ### The Signal : 한 주의 지도 (Weekly Map)
+
+- No.03 (2026-12-05) 「세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제」 — 세 축을 하나의 질문('무엇이 이 약속을 보증하는가')으로 연결. ① 담보: 11/27·11/30 SRF 이틀 $64.8B, 11/30 집행 $41.7B 중 MBS $33.5B(80.3%), SRF 금리 4.00% vs SOFR 4.03%. ② 암호: 12/2 ONCD·NSA·CISA 성명, 54단어 기업 성명, 12/3 비트코인 −12%, 12/2→12/4 −23.5%($58,868→$45,039), 개발자 9명 2027-01 초안 예고. ③ 내부통제: 12/4 엔비디아 NT 10-Q, ICFR 중대 취약점, PwC 의견 소급 철회, 11/23 복귀의 '정부 고위층 입력'. 네 번째 축으로 '허가'(12/1 하원·12/3 상원 청문회, 12/17 러트닉)를 제시. 이번 주 수치: VIX 21.67(+17.4%), 미 10년 5.022%, S&P −1.47%, 나스닥 −2.37%, NVDA −7.81%. https://thesignal-orca.pages.dev/map-03
+  - English edition: Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control. https://thesignal-orca.pages.dev/map-03-en
 
 - No.02 (2026-11-21) 「선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다」 — 알파벳 3분기 513억 대 84억(6.1배), 네 하이퍼스케일러 분기 설비 지출 2,019억 달러 > 영업현금흐름 1,755억 달러, 스페이스X GPU 채권 A3 8.259%(미 IG 평균 5.95%), 알파벳 C$ 2066년물 6.000%, 연준 금융안정보고서 부외 약정 3조 달러+. https://thesignal-orca.pages.dev/map-02
 - No.01 (2026-07-27) 「빚을 낸 게 아니라, 도착할 비용을 선불한 것이다」 — 하이퍼스케일러 감가상각 벽. https://thesignal-orca.pages.dev/map-01
@@ -197,6 +203,10 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 - [Daily No.02 · English](https://thesignal-orca.pages.dev/daily-02-en): The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages
 - [Daily No.01](https://thesignal-orca.pages.dev/daily-01): 일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다
 - [Daily No.01 · English](https://thesignal-orca.pages.dev/daily-01-en): Seven Names, One Company — What Washington Closed Was a Route, Not a Firm
+- [Weekly No.09](https://thesignal-orca.pages.dev/weekly-09): 숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유
+- [Weekly No.09 · English](https://thesignal-orca.pages.dev/weekly-09-en): The Numbers Stand. The Assurance Doesn't. — Why Nvidia's 10-Q Was Late
+- [한 주의 지도 No.03](https://thesignal-orca.pages.dev/map-03): 세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제
+- [한 주의 지도 No.03 · English](https://thesignal-orca.pages.dev/map-03-en): Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control
 - [Weekly No.08](https://thesignal-orca.pages.dev/weekly-08): 허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다
 - [Weekly No.08 · English](https://thesignal-orca.pages.dev/weekly-08-en): The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope
 - [Weekly No.07](https://thesignal-orca.pages.dev/weekly-07): 만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구

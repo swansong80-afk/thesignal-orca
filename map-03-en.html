@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control — The Signal</title>
+<meta name="description" content="The Fed's overnight window lent $64.8 billion in two days, bitcoin fell 12% in a day on a cryptography warning, and the most valuable company in the world withdrew a year of assurance about its internal controls. Three news stories apart; one direction together. The Week's Map No.03.">
+<link rel="canonical" href="https://thesignal-orca.pages.dev/map-03-en">
+<link rel="alternate" hreflang="ko" href="https://thesignal-orca.pages.dev/map-03">
+<link rel="alternate" hreflang="en" href="https://thesignal-orca.pages.dev/map-03-en">
+<link rel="alternate" hreflang="x-default" href="https://thesignal-orca.pages.dev/map-03">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads the change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control">
+<meta property="og:description" content="Three news stories apart; one direction together — what is guaranteeing this promise?">
+<meta property="og:url" content="https://thesignal-orca.pages.dev/map-03-en">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff; --page:#f3f4f6; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc; --main:720px;
+    --dom:#124a3c; --dom-line:rgba(255,255,255,.10); --dom-label:#b9c2d6; --gold:#d9a842;
+    --slab:"Roboto Slab",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0; background:var(--page); color:var(--ink); font-family:var(--sans);
+       font-size:17px; line-height:1.82; -webkit-font-smoothing:antialiased; overflow-wrap:break-word;}
+  .wrap{max-width:var(--main); margin:0 auto; background:var(--paper);
+        padding:60px 40px 80px; box-shadow:0 1px 40px -18px rgba(20,24,28,.18);}
+  .masthead{font-family:var(--slab); font-size:1.02rem; letter-spacing:.14em; text-transform:uppercase;
+            color:var(--accent); font-weight:700; margin:0; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;}
+  .langsw{font-family:var(--sans); font-size:12px; font-weight:600; letter-spacing:.06em; color:var(--muted); white-space:nowrap;}
+  .langsw a{color:var(--muted); text-decoration:none; font-weight:700; padding:2px 5px; border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff; background:var(--accent);}
+  .langsw span{margin:0 4px; color:#c3c9cf;}
+  .mhrule{border:0; border-top:1px solid var(--rule); margin:15px 0 28px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft); font-weight:600;}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 14px; font-weight:800;}
+  h2.sub{font-size:1.08rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 26px;}
+  .lead{font-size:1.04rem; margin:0 0 4px;}
+  hr{border:0; border-top:1px solid var(--rule); margin:34px 0;}
+  .sigcard{background:var(--dom); border-radius:10px; padding:24px 24px 20px; margin:30px 0 40px;
+           color:#fff; box-shadow:0 22px 46px -28px rgba(16,28,48,.6);}
+  .sigcard .t{font-family:var(--slab); font-size:.8rem; letter-spacing:.26em; text-transform:uppercase;
+              color:var(--gold); margin:0 0 16px; display:flex; justify-content:space-between;}
+  .sigcard .t .rt{color:var(--dom-label); letter-spacing:.18em; font-weight:600;}
+  .sigrow{display:flex; justify-content:space-between; align-items:baseline; gap:18px;
+          padding:10px 0; border-bottom:1px solid var(--dom-line);}
+  .sigrow .k{font-size:13px; color:var(--dom-label); white-space:nowrap;}
+  .sigrow .v{font-size:14.5px; color:#fff; font-weight:500; text-align:right;}
+  .sigrow .star{color:var(--gold); letter-spacing:3px;}
+  .sigweak{margin-top:16px; padding-top:15px; border-top:1px solid var(--dom-line);}
+  .sigweak .k{font-family:var(--slab); font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin:0 0 7px;}
+  .sigweak p{font-size:13.5px; line-height:1.65; color:#e2e6ee; margin:0;}
+  .cap-note{font-size:12px; color:var(--dom-label); margin:14px 0 0; padding-top:12px; border-top:1px solid var(--dom-line); line-height:1.65;}
+  .part{font-family:var(--slab); font-size:.82rem; letter-spacing:.16em; text-transform:uppercase;
+        color:var(--accent); font-weight:700; margin:46px 0 4px;}
+  h3.head{font-size:1.38rem; line-height:1.35; letter-spacing:-.01em; font-weight:700; margin:0 0 20px; color:var(--ink);}
+  p{margin:0 0 20px;}
+  strong,b{font-weight:700;}
+  .box{background:var(--box); border:1px solid var(--boxline); border-radius:10px; padding:18px 20px; margin:0 0 26px;}
+  table{width:100%; border-collapse:collapse; margin:0; font-size:14px; line-height:1.6;}
+  caption{caption-side:top; text-align:left; font-size:12.5px; color:var(--muted); padding-bottom:8px;}
+  th,td{border-bottom:1px solid var(--rule); padding:9px 8px; vertical-align:top; text-align:left;}
+  th{font-family:var(--slab); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--cap); border-bottom:1.5px solid var(--cap);}
+  td.r,th.r{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap;}
+  tr.total td{font-weight:700; border-top:1.5px solid var(--cap); border-bottom:0;}
+  .tiny{font-size:12px; color:var(--muted);}
+  .tblscroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 24px;}
+  .weak{margin:38px 0 0; padding:18px 20px; background:var(--box); border:1px dashed var(--accent); border-radius:8px; font-size:14px; line-height:1.75; color:var(--ink-soft);}
+  .weak b{color:var(--cap);}
+  .sources{margin-top:48px; padding-top:22px; border-top:2px solid var(--cap); font-size:.89rem; color:var(--ink-soft); line-height:1.65;}
+  .sources .h{font-family:var(--slab); font-weight:700; color:var(--cap); font-size:1.02rem; margin-bottom:14px;}
+  .sources ol{margin:0; padding-left:22px;} .sources li{margin-bottom:10px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .tier{font-size:.72rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:7px; vertical-align:1px;}
+  .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+  .disc{margin-top:38px; padding:16px 20px; border:1px solid var(--boxline); border-radius:6px; background:#f0f1f3; font-size:13px; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:6px; color:var(--ink-soft);}
+  .signoff{margin-top:44px; padding-top:38px; border-top:2.5px solid var(--cap); text-align:center;}
+  .ss-brand{font-family:var(--slab); font-size:2.3rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1; margin-bottom:10px;}
+  .ss-line{font-size:1.02rem; color:var(--accent); font-weight:500; letter-spacing:.04em;}
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .xlink{color:var(--accent); font-weight:600; text-decoration:none; border-bottom:1px solid var(--boxline);}
+  @media(max-width:600px){ .wrap{padding:40px 20px 64px;} body{font-size:16px;} .sigrow{flex-direction:column; gap:2px; align-items:flex-start;} .sigrow .v{text-align:left;}
+    table{font-size:12.5px; min-width:460px;} th,td{padding:7px 5px;} td.r,th.r{white-space:normal;} }
+  @media print{
+    body{background:#fff;}
+    .wrap{box-shadow:none; max-width:100%; padding:28px 34px;}
+    .sigcard, .box, .sources, .disc, .signoff, table{ break-inside:avoid; page-break-inside:avoid; }
+    h1, h2, h3{ break-after:avoid; page-break-after:avoid; }
+    a{ color:inherit !important; text-decoration:underline; }
+  }
+</style>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+</head>
+<body>
+<div class="wrap">
+<article>
+
+  <div class="masthead">The Signal · The Week’s Map
+    <span class="langsw"><a href="/map-03">KO</a><span>|</span><a class="on" href="/map-03-en">EN</a></span>
+  </div>
+  <hr class="mhrule">
+  <div class="dombadge">Capital</div>
+  <div class="meta">
+    <b>Published</b> · The Week’s Map No.03 · December 5, 2026<br>
+    <b>Domain</b> · Capital × Geopolitics × Technology<br>
+    <b>Freshness</b> · US close of December 4 · crypto prices on the morning of December 5 · Senate hearing and SEC filing of December 3 · Fed SRF operations of December 2<br>
+    <b>Synthesis</b> · Daily No.02 (collateral) · Daily No.03 (cryptography) · Weekly No.09 (internal control)
+  </div>
+
+  <h1>Three Safety Nets, One Week</h1>
+  <h2 class="sub">The Fed’s overnight window lent $64.8 billion in two days; bitcoin fell 12% in a day on a cryptography warning; and the most valuable company in the world withdrew a year of assurance about its internal controls. Three news stories apart — one direction together</h2>
+
+  <p class="lead">Markets always run on <b>safety nets</b>. Collateral pledged against a loan, cryptography that proves a message is genuine, internal controls that make a set of accounts believable. Most of the time these are invisible, because when they work they look like background. This week all three were repriced, in three different markets, inside <b>five days</b>.</p>
+
+  <p>Monday’s story was banking. US banks borrowed <b>$64.8 billion in two days</b> from the Fed’s Standing Repo Facility (the overnight window where cash is lent against securities), and <b>80%</b> of Monday’s collateral was mortgage-backed securities. Thursday’s story was cryptography. On the day a 54-word US government statement said the threat was “not immediate and widespread,” bitcoin fell <b>12%</b>. Friday’s story was accounting. Nvidia told the SEC it could not file its quarterly report on time, and in doing so <b>withdrew a year’s worth of assurance that its internal controls worked</b>.</p>
+
+  <p>Different markets, different people — bankers, cryptographers, accountants. Yet all three moved the same way. <b>What had been treated as given turned out to be conditional.</b> This map lays the three scenes on one page.</p>
+
+  <hr>
+
+  <section class="sigcard" aria-label="Signal Card">
+    <div class="t"><span>Signal Card</span><span class="rt">Capital × Geopolitics</span></div>
+    <div class="sigrow"><span class="k">Signal strength</span><span class="v"><span class="star">★★★★</span>☆</span></div>
+    <div class="sigrow"><span class="k">Signal type</span><span class="v">Repricing of assurance · three markets at once</span></div>
+    <div class="sigrow"><span class="k">Domain</span><span class="v">Capital (crossing: geopolitics, technology, accounting)</span></div>
+    <div class="sigrow"><span class="k">Confidence</span><span class="v">Facts high / the link between them medium</span></div>
+    <div class="sigrow"><span class="k">Clock</span><span class="v">FOMC Dec 8–9 → Nvidia 10-Q by Dec 9 → Lutnick hearing Dec 17</span></div>
+    <div class="sigrow"><span class="k">Mechanism</span><span class="v">The supplier of assurance moves from markets and auditors to central banks, governments and politics</span></div>
+    <div class="sigweak">
+      <div class="k">Weak link</div>
+      <p>That three events coincided is a <b>fact</b>. That they share <b>one cause</b> is our interpretation. Bitcoin’s fall also reflected the OpenAI revenue report and 5% long-end yields; Nvidia’s fall cannot be explained by the late filing alone. This map claims only that <b>the same question recurred across markets</b>, not that one event caused another.</p>
+    </div>
+    <p class="cap-note">This rating assesses structural clarity and the strength of the evidence. It is not investment advice or a view on any security.</p>
+  </section>
+
+  <p class="part">The three signals this map connects</p>
+
+  <h3 class="head">① Collateral — the banks chose the window</h3>
+  <p>A repo is <b>a loan against securities, usually for one day</b>. Banks run on this market daily. Month-end is the hard part, because settlement and regulatory calculations bunch up. November 30 was both month-end and a Treasury settlement day.</p>
+
+  <p>That day, banks went to the <b>Fed’s window</b> rather than the private market. The Fed’s rate was 4.00%; the market’s overnight rate (SOFR) was 4.03%. Three basis points. The reason to move was not price but <b>certainty</b>: in the private market you negotiate counterparty and collateral each time; at the window, eligible collateral is accepted at a set rate immediately.</p>
+
+  <p>Then look at what they pledged. Of Monday’s $41.7 billion, <b>$33.5 billion — 80.3% — was mortgage-backed</b>. Treasuries were only 20%. MBS are less liquid than Treasuries, harder to price and more awkward under regulation. It means <b>“we needed cash and pledged the asset that is hardest to sell.”</b></p>
+
+  <p>What the scene says about assurance is this: <b>the value of collateral is not set by what it is worth alone.</b> It is also set by <b>who will take it immediately when you are in a hurry</b>. This week the banks found that answer at the central bank, not in the market.</p>
+  <p class="tiny">→ In detail: <a class="xlink" href="/daily-02">Daily No.02, “The Collateral Chose the Window”</a> (Korean)</p>
+
+  <h3 class="head">② Cryptography — the market filled what the statement left empty</h3>
+  <p>On December 2 the White House cyber office (ONCD), the NSA and CISA issued a joint statement. The language was careful: <b>“recent SI advances do not present an immediate and widespread threat to that cryptography.”</b> It did not say which cryptography was affected. The next day, a joint statement from major technology companies ran to <b>54 words</b>, with no date, no obligation and no technical claim — only “accelerate the migration.”</p>
+
+  <p>The market read those 54 words differently. On December 3 bitcoin fell 12% intraday; by December 4 it had lost <b>23.5%</b> over two days ($58,868 to $45,039). Ether fell 13.9% over the same span.</p>
+
+  <p>What matters is not the size of the fall but <b>its material</b>. The government said the threat was not yet here; companies said hurry. Neither said <b>“this cryptography is safe.”</b> The empty space was not a sentence but <b>an assurance</b>, and the market filled it with a price. Then the people who own the protocol stepped in to fill it themselves: nine Bitcoin developers said they would draft <b>post-quantum signature proposals by the end of January 2027</b>.</p>
+  <p class="tiny">→ In detail: <a class="xlink" href="/daily-03">Daily No.03, “The Attack Was on Cryptography Bitcoin Doesn’t Use”</a> (Korean)</p>
+
+  <h3 class="head">③ Internal control — where the auditor’s assurance came down</h3>
+  <p>On December 4 Nvidia filed a late-filing notice (NT 10-Q). The reason was not an accounting error. <b>Management did not report relationships; that information did not reach finance; hotline reports were not escalated.</b> The company called these holes a “material weakness” — an audit diagnosis meaning that a material misstatement could go undetected or unprevented. The problem sat in internal control over financial reporting (ICFR), not in the arithmetic.</p>
+
+  <p>On December 3 the company therefore determined that last year’s conclusion that internal controls were effective, the auditor PwC’s opinion on that subject, and this year’s first- and second-quarter disclosure-control conclusions <b>should no longer be relied upon</b>. Third-quarter revenue of <b>$115.8 billion (+103%)</b> is unchanged — but the <b>assurance that protected the number</b> came down for a full year.</p>
+
+  <p>Into that space came another kind of assurance. On November 23 the board reinstated Huang and wrote that it had <b>“received input from senior levels of the United States government”</b> and was therefore confident his return posed no national security risk. Where the auditor’s signature had been, there was now <b>a statement of power</b>. In the same week, the company itself wrote that senior management “failed to set an appropriate tone at the top,” and the state vouched for that same management.</p>
+  <p class="tiny">→ In detail: <a class="xlink" href="/weekly-09">Weekly No.09, “The Numbers Stand. The Assurance Doesn’t.”</a></p>
+
+  <p class="part">Laying them together</p>
+
+  <h3 class="head">Three assurances, one question</h3>
+  <p>Put the three side by side and a table appears. The left column is what the net guarantees; the right is where that guarantee went this week.</p>
+
+  <div class="tblscroll"><table>
+    <caption>December 1–5, 2026. The factual basis for each cell is in the body and the sealed ledgers.</caption>
+    <thead>
+      <tr><th style="width:14%">Axis</th><th style="width:22%">What it assures</th><th>What this week revealed</th><th style="width:22%">New supplier of assurance</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><b>Collateral</b></td><td>That an overnight loan will be repaid</td><td>Banks used the Fed window rather than the market; 80% of Monday’s collateral was MBS — the hardest asset to sell</td><td>The central bank</td></tr>
+      <tr><td><b>Cryptography</b></td><td>That a signature and a message are genuine</td><td>Government: “not an immediate threat.” Companies: “hurry.” Nobody: “it is safe.” The market: −23.5% in two days</td><td>Developers (drafts by Jan 2027) · government guidance</td></tr>
+      <tr><td><b>Internal control</b></td><td>That the accounts can be trusted</td><td>Auditor’s internal-control opinion withdrawn retroactively for a year; the cause was failed relationship reporting, not an accounting error</td><td>The board · “input” from senior levels of government</td></tr>
+      <tr class="total"><td>Common</td><td colspan="3">“What is protecting this promise?” — three markets, three different answers</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>Read the third column: in every case, <b>the supplier of assurance changed</b>. Work markets used to do was taken up by a central bank; work auditors did was taken up by politics; work government did was taken up by developers. Whether that substitution is good or bad is not this map’s judgment. What is certain is that <b>when the supplier changes, the price is reset</b>.</p>
+
+  <h3 class="head">A fourth assurance — permission</h3>
+  <p>Follow the three axes far enough and a fourth appears: <b>permission</b>. In the cryptography axis, government appears as the body issuing guidance. In the internal-control axis it appears differently — as the arbiter of <b>who may be sold a chip</b>.</p>
+
+  <p>On December 1 Jensen Huang explained export licensing to the House; on December 3, to the Senate. The same day, the Senate Banking Committee voted to authorise a subpoena for the Commerce Secretary, who agreed to appear publicly on December 17. In one week, both ledgers — the company’s and the state’s — turned out to rest on the judgment of the same person.</p>
+
+  <p>That is close to this map’s conclusion. <b>The risk at the end of 2026 comes less from the price of assets than from the price of assurance.</b> Assets can keep moving. But if they stand on unverified claims — that a trade was permitted, that a relationship was reported, that collateral will be accepted at once, that the cryptography still holds — then the amplitude of the movement becomes <b>a function of trust, not of value</b>.</p>
+
+  <h3 class="head">The week in numbers</h3>
+  <div class="tblscroll"><table>
+    <caption>Equities and indices at the December 4 close; crypto around 09:30 KST on December 5. “Week” for crypto compares with the December 2 close.</caption>
+    <thead><tr><th>Measure</th><th class="r">Level</th><th class="r">Change</th><th>What it measures</th></tr></thead>
+    <tbody>
+      <tr><td>VIX</td><td class="r">21.67</td><td class="r">+17.4%</td><td>The price of future turbulence</td></tr>
+      <tr><td>US 10-year yield</td><td class="r">5.022%</td><td class="r">−5bp</td><td>The long-term price of money</td></tr>
+      <tr><td>S&amp;P 500</td><td class="r">7,297.07</td><td class="r">−1.47%</td><td>US large caps</td></tr>
+      <tr><td>Nasdaq Composite</td><td class="r">24,186.78</td><td class="r">−2.37%</td><td>Technology</td></tr>
+      <tr><td>Nvidia</td><td class="r">$138.81</td><td class="r">−7.81%</td><td>The flagship of AI infrastructure</td></tr>
+      <tr><td>Bitcoin</td><td class="r">$45,039</td><td class="r">−23.5%</td><td>Trust in algorithmic money</td></tr>
+      <tr><td>Ether</td><td class="r">$1,417</td><td class="r">−13.9%</td><td>The same trust, differently expressed</td></tr>
+      <tr><td>SRF, two days</td><td class="r">$64.8B</td><td class="r">—</td><td>What banks borrowed at the window</td></tr>
+    </tbody>
+  </table></div>
+  <p class="tiny">Sources: Yahoo Finance (indices, equities, crypto); New York Fed SRF results. Percentages calculated here. The −5bp on the 10-year is against the December 3 close (5.076%).</p>
+
+  <h3 class="head">What to watch</h3>
+  <p><b>① December 8–9, FOMC.</b> The decision plus the Summary of Economic Projections. Watch whether the dot plot reflects any case for a December hike, and whether the language on “ample” reserves survives.</p>
+  <p><b>② December 9, Nvidia’s 10-Q.</b> The last day of the extension. Watch whether it is filed; related-party disclosure; any note or reserve on the Taiwan shipments; and a remediation plan with dates.</p>
+  <p><b>③ December 17, the Lutnick hearing.</b> Banking alone or joint with Commerce; why Megaspeed was listed so late; the criteria for H200 licences to China.</p>
+  <p><b>④ Year-end liquidity.</b> December 15 is a corporate estimated-tax date and year-end settlement bunches up. Watch whether SRF usage rises again and whether reserves fall further below $3 trillion.</p>
+  <p><b>⑤ Bitcoin in January.</b> Whether the developers’ post-quantum signature drafts actually appear. If they do, it is the first physical sign that the supplier of assurance on the crypto axis has moved from government to developers.</p>
+
+  <h3 class="head">One line</h3>
+  <p>What markets lost this week was not assets but assurance. Three checks — that collateral is accepted at once, that cryptography still holds, that the books can be trusted — each turned out to be conditional within five days. What filled the space was central banks, governments and politics. The next gates are the ledger on December 9 and the permission on December 17.</p>
+
+  <div class="weak">
+    <b>Weak links, named first</b>
+    <div style="margin-top:10px">① <b>Coincidence is fact; a single cause is interpretation.</b> The map claims only that the same question recurred.</div>
+    <div style="margin-top:10px">② <b>Bitcoin’s fall cannot be attributed to quantum fears alone.</b> The OpenAI revenue report, 5% long yields and FOMC caution all coincided. The map does not decompose it.</div>
+    <div style="margin-top:10px">③ <b>The names and reasons of the banks using the SRF are not public.</b> “Month-end pressure” is market interpretation, not disclosed data.</div>
+    <div style="margin-top:10px">④ <b>80% MBS was not treated as proof of a liquidity crisis.</b> The composition is disclosed; the reason for it is not.</div>
+    <div style="margin-top:10px">⑤ <b>Nvidia’s 7.81% is not attributed solely to the late filing</b>; the Nasdaq fell 2.37% the same day.</div>
+    <div style="margin-top:10px">⑥ <b>The content and channel of the “input from senior levels of government” are unknown.</b> Only the board’s own wording is quoted.</div>
+    <div style="margin-top:10px">⑦ <b>The FOMC outcome of December 8–9 was unknown at publication.</b></div>
+    <div style="margin-top:10px">⑧ <b>Crypto trades around the clock</b>, so a “close” means something different from equities; figures use UTC daily bars.</div>
+  </div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — central banks and government</div>
+    <ol>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, repo operation results (SRF), November 27 and 30, 2026 — <a href="https://markets.newyorkfed.org/api/rp/all/all/results/last/12.json">markets.newyorkfed.org</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, H.4.1, November 27, 2026 — <a href="https://www.federalreserve.gov/releases/h41/current/">federalreserve.gov</a> · FRED <a href="https://fred.stlouisfed.org/series/WRESBAL">WRESBAL</a></li>
+      <li><span class="tier">Primary</span>FRBNY, SOFR and EFFR — <a href="https://markets.newyorkfed.org/api/rates/secured/sofr/last/12.json">markets.newyorkfed.org</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, FOMC calendar (December 8–9) — <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>ONCD, NSA and CISA, joint statement, December 2, 2026 — <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">cisa.gov</a></li>
+      <li><span class="tier">Primary</span>Corporate joint statement, December 2, 2026 — <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">openai.com</a> · <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">anthropic.com</a></li>
+      <li><span class="tier">Primary</span>Nine Bitcoin developers, joint statement, December 3, 2026 — <a href="https://news.bitcoin.com/technology/9-bitcoin-developers-make-joint-statement-prioritizing-quantum-defense/">news.bitcoin.com</a></li>
+      <li><span class="tier">Primary</span>NVIDIA, Form 12b-25 (NT 10-Q), December 4, 2026 — <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">sec.gov</a></li>
+      <li><span class="tier">Primary</span>NVIDIA, results release (November 17) and reinstatement release (November 23), 2026 — <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">11-17</a> · <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm">11-23</a></li>
+      <li><span class="tier">Primary</span>U.S. Senate Banking Committee, hearing “Protecting America’s AI Advantage,” December 3, 2026 — <a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls">banking.senate.gov</a></li>
+      <li><span class="tier">Primary</span>Sen. Cantwell, letter requesting a joint hearing, December 3, 2026 — <a href="https://www.commerce.senate.gov/press/dem/release/cantwell-requests-senate-banking-commerce-committees-jointly-convene-public-hearing-with-commerce-secretary-lutnick-on-december-17/">commerce.senate.gov</a></li>
+    </ol>
+    <div class="grp">Secondary — reporting and market data</div>
+    <ol>
+      <li><span class="tier">Secondary</span>CNBC, bitcoin and quantum security, December 3, 2026 — <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">cnbc.com</a></li>
+      <li><span class="tier">Secondary</span>CNBC, Lutnick hearing (December 2) and OpenAI revenue (December 4), 2026 — <a href="https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html">cnbc.com</a></li>
+      <li><span class="tier">Secondary</span>Reuters (via The Straits Times), Megaspeed records, December 1, 2026 — <a href="https://www.straitstimes.com/business/megaspeed-records-reveal-us13-billion-in-nvidia-deals-with-alibaba-unit-inspur-linked-supplier">straitstimes.com</a></li>
+      <li><span class="tier">Secondary</span>Yahoo Finance: <a href="https://finance.yahoo.com/quote/BTC-USD/">BTC-USD</a> · <a href="https://finance.yahoo.com/quote/ETH-USD/">ETH-USD</a> · <a href="https://finance.yahoo.com/quote/%5EGSPC/">S&amp;P 500</a> · <a href="https://finance.yahoo.com/quote/NVDA/">NVDA</a></li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This piece is informational and analytical, based on public primary documents and reporting. It does not recommend buying or selling any security, nor offer price targets or timing. Figures are as published through 09:30 KST on December 5, 2026. The FOMC of December 8–9, Nvidia’s 10-Q of December 9 and the December 17 hearing were unresolved at publication. The connection between the three events is the editor’s interpretation; no causal claim is made. Investment decisions remain the reader’s.
+  </div>
+
+  <div class="signoff">
+    <div class="ss-brand">The Signal</div>
+    <div class="ss-line">Research that reads the change first</div>
+  </div>
+
+</article>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
