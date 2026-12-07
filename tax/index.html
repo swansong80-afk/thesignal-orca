@@ -33,10 +33,10 @@
 
   /* ---------- head ---------- */
   .head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
-  .brand{font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--navy)}
+  .brand{font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--navy);white-space:nowrap}
   .brand span{color:#9AA3AE;font-weight:600;margin:0 4px}
   .head-r{display:flex;align-items:center;gap:7px}
-  .back{font-size:11.5px;font-weight:700;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:#fff}
+  .back{font-size:11.5px;font-weight:700;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:#fff;white-space:nowrap}
   .back:hover{color:var(--ink)}
   .year{font-size:11.5px;font-weight:700;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;white-space:nowrap}
   h1{font-size:23px;font-weight:800;letter-spacing:-.035em;line-height:1.25}
@@ -186,6 +186,9 @@
     .hero-num b{font-size:50px}
     .adv{margin-top:18px}
   }
+  @media (max-width:520px){
+    .back{display:none}
+  }
   @media (max-width:359px){
     .stats b{font-size:11.5px}
     .chips .chip{padding:5px 8px}
@@ -303,7 +306,7 @@
 
   <footer>
     <div class="f1">ORCA Research · 글쓰는 범고래</div>
-    <div>The Signal — thesignal-orca.pages.dev</div>
+    <div><a href="/">The Signal</a> — thesignal-orca.pages.dev</div>
     <div>참고용 계산기입니다. 세무 신고 대행·투자 자문이 아닙니다.</div>
   </footer>
 
