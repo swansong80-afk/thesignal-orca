@@ -44,6 +44,7 @@ books.html                 3권의 책 (목차·요약·용어집·인용 가이
 books.css                  books.html 전용 스타일
 archive/book1…,book2…,book3….md   AI 크롤러용 요약본
 llms.txt / robots.txt / sitemap.xml
+_headers                   보안 응답 헤더(HSTS·CSP·X-Frame-Options·nosniff·Referrer-Policy)
 signals.json               구조화 피드 — 발행 글 전체의 제목·요약·핵심 수치·출처 (AI·기계 판독용)
 favicon-32.png / apple-touch-icon.png
 ```
@@ -53,11 +54,12 @@ favicon-32.png / apple-touch-icon.png
 
 ## 배포
 
-- GitHub `main` 푸시 → Cloudflare Pages 프로젝트 `thesignal-orca-dcs` 자동 배포
-  (확인 주소: `https://thesignal-orca-dcs.pages.dev`).
-- 최종 주소는 `https://thesignal-orca.pages.dev`입니다. 그 프로젝트는 Direct Upload 방식이므로
-  전환은 대시보드에서 별도로 결정합니다(이 저장소는 전환 후에도 같은 산출물을 배포합니다).
-- 빌드 스텝 없음. 정적 파일 그대로 배포합니다.
+- GitHub `main` 푸시 → Cloudflare Pages 프로젝트 `thesignal-orca` 자동 배포(`production`)
+  (최종 주소: `https://thesignal-orca.pages.dev`).
+- 빌드 스텝 없음. 정적 파일 그대로 배포합니다. `_headers`는 Cloudflare Pages가 사이트 전체 응답에 적용합니다.
+- 권한: `default-src 'self'` + 인라인 스타일·스크립트, Google Fonts(`fonts.googleapis.com`·`fonts.gstatic.com`),
+  Cloudflare Web Analytics(`static.cloudflareinsights.com`·`cloudflareinsights.com`)만 허용.
+  페이지에 새 외부 스크립트·폰트·API를 붙이면 `_headers`의 CSP도 함께 열어야 합니다(안 열면 브라우저가 막습니다).
 
 ## 새 호를 추가할 때
 
