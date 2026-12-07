@@ -1,0 +1,9 @@
+# The Signal — 보안 응답 헤더 (Cloudflare Pages)
+# 정적 사이트 전체에 적용한다. 인라인 스타일/스크립트, Google Fonts,
+# Cloudflare Web Analytics(beacon)만 허용하고 나머지는 자기 출처로 제한한다.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
