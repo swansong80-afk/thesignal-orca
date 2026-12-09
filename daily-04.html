@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .status{background:var(--cap); color:#fff; padding:12px 20px; border-radius:6px; font-size:13px; margin-bottom:20px; letter-spacing:.02em;}
+  .status b{color:#ffd7d2;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .masthead .tag{color:var(--l3); font-family:-apple-system,sans-serif; letter-spacing:0; font-size:.8rem; margin-left:10px;}
+
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.8rem; font-weight:500; color:var(--muted); letter-spacing:.01em;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://thesignal-orca.pages.dev/daily-04">
+<link rel="alternate" hreflang="ko" href="https://thesignal-orca.pages.dev/daily-04">
+<link rel="alternate" hreflang="en" href="https://thesignal-orca.pages.dev/daily-04-en">
+<link rel="alternate" hreflang="x-default" href="https://thesignal-orca.pages.dev/daily-04">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버">
+<meta property="og:description" content="25bp 인상은 94%대 확률로 값에 들어갔다. 남은 변수는 2027년 점도표다. 그런데 11월 30일 하룻밤 담보부 금리는 연준 목표범위 상단을 넘어 4.03%에 고정됐고, 역레포는 4억8,000만 달러, 준비금은 연중 최저에서 116억 달러 위다. 금리를 건드리지 않고 준비금을 늘리는 두 번째 레버의 재개 여부가 12월 11일에 나온다.">
+<meta property="og:url" content="https://thesignal-orca.pages.dev/daily-04">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a class="on" href="/daily-04">KO</a><span>|</span><a href="/daily-04-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">자본<span class="en">Capital</span></div>
+  <div class="meta">
+    <b>발행</b> · Daily No.04 · 2026년 12월 9일<br>
+    <b>도메인</b> · 자본 × 금리 × 유동성<br>
+    <b>신선도</b> · 2026년 12월 9일 10시(한국시간)까지. 미 동부 12월 8일 저녁, FOMC 첫날 회의가 끝난 시점이다. 성명·점도표·기자회견은 아직 나오지 않았다(한국시간 12월 10일 오전 4시·5시 30분). 11월 30일~12월 8일의 단기 자금 지표와 12월 4일 고용·11월 25일 물가가 마지막 확인치다
+  </div>
+
+  <h1>연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버</h1>
+  <h2 class="sub">25bp 인상은 94%대 확률로 값에 들어갔다. 남은 변수는 2027년 점도표다. 그런데 열흘 전, 연준이 아무것도 하지 않은 날에 하룻밤 담보부 자금값이 연준의 천장을 넘었다. 역레포는 비었고 준비금은 연중 최저 근처다. 금리를 건드리지 않고 준비금을 늘리는 두 번째 레버가 12월 11일에 나온다 — 두 레버가 엇갈릴 때 무엇이 먼저 막히는가</h2>
+
+  <p class="lead">한국시간 <strong>12월 10일 오전 4시</strong>, 연준은 2026년 마지막 결정을 내놓는다. 시장은 이미 답을 정해 두었다. 12월 8일 시카고상품거래소(CME)의 금리선물 집계 <strong>페드워치</strong>(FedWatch, 연방기금금리선물 가격으로 회의별 확률을 계산하는 도구)는 25bp(0.25%포인트) 인상 확률을 <strong>94.6%</strong>, 50bp 인상 확률을 5.4%, 동결 확률을 <strong>0.0%</strong>로 표시했다. 인상되면 목표 범위는 3.75~4.00%에서 <strong>4.00~4.25%</strong>가 된다.</p>
+
+  <p>그런데 이 글의 주인공은 그 숫자가 아니다. 열흘 전인 <strong>11월 30일</strong>, 연준이 아무것도 하지 않은 날에 하룻밤 담보부 자금값이 스스로 움직였다. <strong>SOFR</strong>(담보부 익일물 금리, Secured Overnight Financing Rate — 국채를 담보로 하룻밤 빌리는 현금의 금리)은 <strong>4.03%</strong>에 고정됐다. 연준이 정한 목표 범위의 <em>상단</em>이 4.00%다. 천장을 3bp 넘었다. 연준이 은행에 지급준비금에 대해 주는 이자(<strong>IORB</strong>, Interest on Reserve Balances) 3.90%와 비교하면 <strong>13bp</strong> 높다.</p>
+
+  <p>이 13bp는 작다. 그러나 이 글에서 중요한 것은 크기가 아니라 <strong>누가 정했는가</strong>다. 금리는 연준이 정한다. 그런데 11월 30일의 13bp는 연준이 정하지 않았다. 시장이, 정확히는 담보를 가진 쪽이 정했다. 연준은 그 값과 싸우지 않고, 하루짜리 창구를 열어 <strong>416억 달러</strong>를 빌려주며 압력을 흡수했다. 그리고 12월 11일, 연준은 금리와 무관한 두 번째 레버를 꺼낼지 결정한다.</p>
+
+  <blockquote>
+    <p>이번 주 시장이 값을 매긴 것은 "금리를 올리는가"가 아니라 "올린 뒤에 준비금을 채우는가"다. 앞의 답은 이미 94%대이고, 뒤의 답은 아직 없다.</p>
+  </blockquote>
+
+  <p>왜 이 둘이 한 회의에서 갈라지는가. 그것을 보려면 연준이 쓰는 도구 네 개를 나란히 놓아야 한다. 금리를 정하는 도구 하나, 자금값의 위아래를 막는 도구 둘, 그리고 준비금의 양을 직접 바꾸는 도구 하나다. 이 글은 그 네 개가 11월 말에 어떻게 어긋났고, 12월에 어떻게 다시 맞춰질 수 있는지를 순서대로 본다.</p>
+
+  <h3>결정은 이미 값에 들어 있다 — 남은 것은 점도표와 입</h3>
+  <p>12월 회의의 배경은 단순하다. 물가가 목표의 두 배 가까이에서 내려오지 않고, 고용은 식고 있다. 11월 25일 나온 10월 <strong>PCE</strong>(개인소비지출 물가지수, Personal Consumption Expenditures — 연준이 기준으로 삼는 물가 지표)는 전년 대비 <strong>3.8%</strong>, 식품·에너지를 뺀 근원은 <strong>3.3%</strong>였다. 반면 12월 4일 나온 11월 고용은 <strong>−6,000명</strong>으로 사실상 제자리였고(직전 12개월 월평균 +67,000명), 실업률은 <strong>4.0%</strong>로 거의 움직이지 않았다. 물가는 내려오지 않고, 일자리는 늘지 않고, 실업률은 낮은 채로 굳어 있다. 세 문장이 서로 다른 처방을 요구한다.</p>
+
+  <p>연준은 9월에 25bp를 올렸고(3.50~3.75% → 3.75~4.00%, 표결 12 대 0), 10월에는 동결했다(10 대 2). 10월 반대표 두 장은 <em>인상</em>을 원한 것이었다. 리사 쿡과 베스 해맥이 그랬다. 표결에 드러난 불만은 "덜 조인다"가 아니라 "더 조인다" 쪽이었다. 10월 성명은 그 상태를 이렇게 적었다. "물가는 여전히 높다. 더 많은 정보의 축적이 … 적절한 정책 기조를 결정하는 데 도움이 될 것이다. 위원회는 물가 안정을 이룰 것이다."</p>
+
+  <p>그래서 12월 인상은 서프라이즈가 아니다. 로이터가 11월 30일~12월 2일 경제학자 93명에게 물었더니 <strong>93명 전원</strong>이 인상을 예상했다. 시장기대조사(뉴욕 연은이 회의 전 딜러·투자자에게 확률을 묻는 설문)의 10월판도 인상 확률 평균을 81%, 가장 확률 높은 범위를 4.01~4.25%(61%)로 잡았다. 결정은 이미 값에 들어 있다.</p>
+
+  <p>남은 것은 두 개다. <strong>점도표</strong>(dot plot, 위원 18명이 각자 "연말에 금리가 여기 있어야 한다"고 점을 찍은 그림의 중위값)와 <strong>기자회견</strong>이다. 이 둘이 이번 주의 실제 사건이다.</p>
+
+  <p>그리고 하나 더, 시장 일부가 노리는 꼬리 시나리오가 있다. 50bp 인상이다. 12월 8일 페드워치에서 5.4%가 잡혔다. 크리스토퍼 월러 이사가 50bp를 언급했다는 보도가 있었고, 시장은 대체로 반영하지 않았다. 11월 고용이 −6,000명이었던 것이 그 이유 중 하나다.</p>
+
+  <h3>점도표 — 2027년에 한 번 더인가, 세 번 더인가</h3>
+  <p>9월 점도표의 중위값은 이랬다. 2026년 말 <strong>4.1%</strong>, 2027년 말 <strong>4.1%</strong>, 2028년 말 3.9%, 2029년 말 3.6%, 장기 3.2%. 4.1%는 범위 4.00~4.25%의 중간값 4.125%를 뜻한다. 그러니까 9월의 연준은 <em>"12월에 한 번 더 올리고, 2027년에는 순변화 없음"</em>이라고 적어 둔 셈이다.</p>
+
+  <p>시장은 그보다 매섭다. 12월 8일 페드워치 기준 1월 26~27일 회의에서 한 번 더 올릴 확률이 <strong>64.8%</strong>, 동결 확률이 31.6%다. 3월 16~17일 회의까지 가면 4.50~4.75% 확률이 <strong>48.7%</strong>로, 가능한 범위 중 가장 높다. 금리선물에서 역산한 경로는 집계에 따라 2027년 9월 무렵 4.71% 근처까지 간다. 로이터 설문에서도 93명 중 52명이 12월 이후 한 번 더 인상을 봤고, 대부분 3월까지였다.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:34%">무엇을 보는가</th><th style="width:26%">값</th><th>뜻</th></tr></thead>
+    <tbody>
+      <tr><td>12월 인상 확률</td><td><strong>94.6~94.9%</strong></td><td>결정은 값에 들어갔다. 50bp는 5%대, 동결은 0%</td></tr>
+      <tr><td>1월 인상 확률</td><td>64.8%</td><td>시장은 2027년에도 한 번 더 본다</td></tr>
+      <tr><td>3월 4.50~4.75%</td><td>48.7%</td><td>가장 확률 높은 단일 범위</td></tr>
+      <tr><td>9월 점도표 2027년 말</td><td><strong>4.1%</strong></td><td>2027년 순변화 없음. 시장보다 2~3회 적다</td></tr>
+      <tr><td>시장기대조사(10월)</td><td>3월 4.38%</td><td>딜러·투자자의 중위 경로. 12월 4.13%</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: CME 페드워치(12월 8일), 연준 SEP(경제전망요약, 9월 16일), 뉴욕 연은 시장기대조사(10월판). 확률은 집계 도구에 따라 소수점이 갈린다.</p>
+
+  <p>여기에 이번 회의만의 변수가 있다. <strong>의장은 점을 찍지 않는다.</strong> 워시 의장은 10월 기자회견에서 이렇게 말했다. "나는 점을 내지 않는다. 낼 계획도 없다. 18명이 낸다." 위원 18명의 점이 전부이고, 의장의 입은 그 점들 위에 따로 얹히는 해석이다. 그래서 14시의 점도표와 14시 30분의 기자회견이 서로 다른 말을 할 수 있다.</p>
+
+  <p>그는 또 이렇게도 말했다. "물가 안정에 대한 물렁한 목표란 없다. 암묵적 목표도 없다. 목표는 물가 안정이고, PCE로 잰 2%다." 그리고 금융여건에 대해서는, "전반적으로 금융여건이 더 조여졌지만, 나는 그것을 '타이트'라고 부르기를 꺼리고 또 부를 수 없다"고 했다. 이 두 문장이 이번 회의의 성격을 만든다. 물가는 양보하지 않겠지만, 조여진 것을 조였다고 부르지는 않겠다는 것. 시장은 이 간격을 읽으려 할 것이다.</p>
+
+  <p>한 가지 더 주목할 만한 변화가 있다. 워시 의장은 10월에 회의 일정 자체를 바꿨다고 발표했다. "내년 가을부터, 2027년에는 한 회의가 광범위한 통화정책 전략에만 집중한다. 금리 표결도, 정책 성명도 예상하지 않는다. 2028년에는 두 회의가 전략, 여섯 회의가 정책 결정이다." 금리 결정을 내리지 않는 회의를 만든 것이다. 연준이 말을 줄이는 방향으로 스스로를 바꾸고 있는 셈이고, 그만큼 시장이 기댈 문장은 줄어든다.</p>
+
+  <h3>두 번째 레버 — 11월 30일에 실제로 일어난 일</h3>
+  <p>이제 배관(plumbing)이다. 배관은 연준의 결정이 실제 시장 금리로 흘러가는 통로를 가리키는 말이다. 금리를 정하는 것은 수도꼭지 하나이고, 그 물이 어디로 얼마나 흐르는지는 관이 정한다. 11월 말에 그 관에서 새는 소리가 났다.</p>
+
+  <p>순서는 이렇다. 11월 27일(금), 하룻밤 자금값이 3.98%까지 올랐다. 연준의 <strong>상설 레포 창구</strong>(SRF, Standing Repo Facility — 은행과 딜러가 국채·기관채·기관 MBS를 담보로 연준에서 하룻밤 현금을 빌리는 창구. 금리는 목표 범위의 상단인 4.00%)에 <strong>231억5,000만 달러</strong>가 들어왔다. 월요일인 11월 30일에는 <strong>416억6,800만 달러</strong>가 들어왔다. 2026년 하루 집행으로는 최대이고, 그 이전 최대는 2025년 12월 31일의 746억 달러였다. 이틀 합계 <strong>648억 달러</strong>, 사흘(12월 1일 340억 달러 포함) 합계 <strong>988억 달러</strong>.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:22%">날짜</th><th style="width:26%">SOFR (IORB 대비)</th><th style="width:26%">SRF 집행</th><th>재무부 계정(TGA)</th></tr></thead>
+    <tbody>
+      <tr><td>11/25 (수)</td><td>3.95% (+5bp)</td><td>$0</td><td>$923.6B</td></tr>
+      <tr><td>11/27 (금)</td><td>3.98% (+8bp)</td><td>$23.15B</td><td>$965.6B</td></tr>
+      <tr><td><strong>11/30 (월)</strong></td><td><strong>4.03% (+13bp)</strong></td><td><strong>$41.67B</strong></td><td><strong>$1,031.8B</strong></td></tr>
+      <tr><td>12/1 (화)</td><td>4.02% (+12bp)</td><td>$34.01B</td><td>$942.1B</td></tr>
+      <tr><td>12/2 (수)</td><td>3.99% (+9bp)</td><td>$2.60B</td><td>$944.7B</td></tr>
+      <tr><td>12/4 (금)</td><td>3.91% (+1bp)</td><td>$0</td><td>$871.7B</td></tr>
+      <tr><td>12/7 (월)</td><td>3.91% (+1bp)</td><td>$0</td><td>$885.7B</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: 뉴욕 연은 기준금리·레포 집행 결과, 재무부 일일국채잔고, H.4.1(연준 주간 대차대조표 발표). IORB는 3.90%로 고정. SRF는 오전·오후 두 차례 집행의 합계.</p>
+
+  <p>세 가지가 눈에 띈다.</p>
+
+  <p><strong>첫째, 압력이 담보 쪽에만 있었다.</strong> 같은 날 <strong>EFFR</strong>(무담보 익일물 금리, Effective Federal Funds Rate — 은행끼리 담보 없이 하룻밤 빌리는 금리)은 3.89%에 붙어 있었다. 11월 30일도, 12월 1일도, 12월 4일도 3.89%다. IORB(3.90%)보다 1bp 낮다. 무담보 시장은 조금도 흔들리지 않았다. 흔들린 것은 국채를 담보로 잡는 시장뿐이다. "<strong>달러가 없다</strong>"가 아니라 "<strong>담보를 실을 대차대조표가 없다</strong>"는 신호다.</p>
+
+  <p><strong>둘째, 담보가 뒤집혔다.</strong> 11월 27일 SRF 집행의 98.3%는 국채였다(227억5,000만 달러). 11월 30일에는 반대로 <strong>80.3%가 기관 MBS</strong>(334억5,100만 달러)였고 국채는 82억1,600만 달러였다. 그날 무엇을 냈든 받아주는 창구에, 가진 것을 닥치는 대로 냈다는 뜻으로 읽힌다. 창구는 상대방의 이름을 공개하지 않는다. 누가 냈는지는 알 수 없다.</p>
+
+  <p><strong>셋째, 하루 만에 걷혔다.</strong> 12월 1일 340억 달러까지 갔던 집행은 12월 2일 26억 달러, 12월 4일 0으로 떨어졌다. SOFR도 12월 4일 3.91%, 12월 7일 3.91%로 IORB 위 1bp까지 내려왔다. 창구는 설계대로 작동했다. 이것은 위기가 아니라 <em>가격이 먼저 움직이고, 창구가 받아내고, 다음 날 사라진</em> 하루였다.</p>
+
+  <p>규모를 정직하게 놓자. 2025년 10월 31일 SOFR는 4.22%로 당시 IORB보다 32bp 높았고 SRF에는 503억5,000만 달러가 들어왔다. 2025년 12월 31일은 +22bp에 746억 달러였다. 이번 11월 30일은 +13bp에 417억 달러다. 작년의 두 사건보다 작다. 이 글은 11월 30일을 '위기'라고 부르지 않는다. 대신 이렇게 읽는다. <strong>천장이 열렸다는 사실 자체가, 그 천장을 떠받치던 것이 사라졌다는 뜻이다.</strong></p>
+
+  <h3>왜 이번에는 흡수할 것이 없다</h3>
+  <p>2023년까지 이 시스템에는 커다란 완충 장치가 하나 있었다. <strong>역레포</strong>(ON RRP, Overnight Reverse Repurchase Agreement — 머니마켓펀드가 하룻밤 현금을 연준에 맡기고 국채를 받아 두는 창구. 제시금리는 목표 범위의 하단인 3.75%)다. 자금이 남으면 이 창구로 들어가고, 자금이 모자라면 여기서 나온다. 2022년 12월 30일 이 잔액은 <strong>2조5,537억 달러</strong>였다.</p>
+
+  <p>지금은 <strong>4억8,000만 달러</strong>다. 12월 8일 0.48B, 12월 7일 0.686B. 사실상 0이다. 완충 장치가 없어졌다는 뜻이 아니라, 완충 장치가 <em>이미 다 쓰였다</em>는 뜻이다. 그래서 이제 남은 것은 두 개뿐이다. 재무부의 계정과 은행의 준비금. 둘 다 정치와 달력이 결정한다.</p>
+
+  <div class="box">
+    <div class="h">지금의 배관 — 숫자로</div>
+    <div class="l"><b>역레포 잔액</b> $0.48B (12월 8일) · 최대 $2,553.7B(2022-12-30)</div>
+    <div class="l"><b>지급준비금</b> $2,905.4B (12월 2일 주 평균) · 2026년 최저 $2,893.8B보다 $11.6B 위, 7월 고점 $3,142.7B보다 $237.3B 아래</div>
+    <div class="l"><b>재무부 일반계정(TGA)</b> $885.7B (12월 7일) · 11월 30일 $1,031.8B에서 나흘 만에 $160.1B 감소</div>
+    <div class="l"><b>준비금 관리 매입(RMP)</b> 11월 16일~12월 11일 기간 <b>$0</b> (재투자 매입 $14.0B만)</div>
+    <div class="l"><b>정책 금리</b> 목표 3.75~4.00% · IORB 3.90% · SRF 4.00% · ON RRP 3.75%</div>
+  </div>
+
+  <p>준비금이 얼마면 충분한지 연준은 숫자로 밝히지 않는다. 대신 시장은 <em>가격</em>으로 안다. 준비금이 넉넉하면 은행은 남는 준비금을 레포로 빌려주고, 그때 SOFR은 IORB 아래에 머문다. 준비금이 빠듯해지면 그 차익거래가 사라지고 SOFR이 IORB 위로 올라온다. 11월 30일이 그랬다. 그리고 그날 EFFR은 움직이지 않았다. 준비금의 <em>총량</em>이 모자란 것이 아니라, 담보를 실어 나를 <em>여유</em>가 모자랐다는 뜻이다.</p>
+
+  <p>연준의 대차대조표를 보면 왜 이런 일이 생기는지 짐작할 수 있다. 12월 2일 주 기준으로 연준이 보유한 국채는 4조5,937억 달러, 그중 단기 국채(T-bill)가 <strong>5,864억 달러</strong>로 1년 전보다 <strong>3,909억 달러</strong> 늘었다. 반대로 MBS는 1조8,696억 달러로 1년 전보다 1,841억 달러 줄었다. 만기가 오는 MBS를 T-bill로 갈아탄 결과다. 연준의 자산 구성이 <strong>단기물 중심</strong>으로 바뀌었다는 뜻이고, 이것은 다음 절의 주제와 직접 연결된다.</p>
+
+  <h3>12월 11일 — 금리를 건드리지 않고 준비금을 늘리는 방법</h3>
+  <p>연준에는 금리와 별개로 준비금의 양을 바꾸는 도구가 있다. <strong>준비금 관리 매입</strong>(RMP, Reserve Management Purchases)이다. 이름은 어렵지만 하는 일은 간단하다. 뉴욕 연은의 거래 데스크가 시장에서 <strong>T-bill을 사들인다</strong>. 그러면 딜러의 계좌에 현금이 들어오고, 그 현금이 은행 예금으로 가면 준비금이 늘어난다. 정책 금리는 그대로다. IORB도, SRF도, 목표 범위도 바뀌지 않는다.</p>
+
+  <p>이 프로그램은 2025년 12월에 시작됐다. 당시 FOMC는 준비금이 '풍부(abundant)'에서 '충분(ample)'으로 넘어갔다고 판단하고, 월 <strong>400억 달러</strong> 규모로 매입을 지시했다. 목적은 2026년 4월 세수로 재무부 계정이 차오를 때 준비금이 급감하는 것을 <em>미리</em> 메우는 것이었다. 4월이 지나자 규모를 줄였고, 6월부터는 매입이 재량이라는 단서가 이행지침에 붙었고, 매입은 7월까지 월 100억 달러로 줄인 뒤 8월 중순부터 멈췄다. 뉴욕 연은 표에 따르면 <strong>8월 14일~9월 14일, 9월 15일~10월 14일, 10월 15일~11월 13일, 11월 16일~12월 11일</strong> 네 기간 연속으로 준비금 관리 매입은 <strong>0</strong>이다. 재투자 매입만 기간별 146억~156억 달러 있었다.</p>
+
+  <p>다음 일정은 <strong>12월 11일</strong>에 나온다. 데스크는 매달 9번째 영업일 무렵 다음 달 매입 계획을 발표한다. 12월의 9번째 영업일이 11일이다. 시장의 전망은 0에서 250억 달러까지 벌어져 있다.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:34%">누가</th><th>12월 전망</th></tr></thead>
+    <tbody>
+      <tr><td>현재 일정 (11/16~12/11)</td><td><strong>$0</strong> — 재투자 매입 $14.0B만</td></tr>
+      <tr><td>뉴욕 연은 시장기대조사 (10월)</td><td>중위 <strong>$10B</strong> (25~75백분위 $0~15B)</td></tr>
+      <tr><td>바클레이스</td><td>12월 $10B → 2027년 1월 $20B</td></tr>
+      <tr><td>웰스파고</td><td>최소 <strong>$15B</strong></td></tr>
+      <tr><td>SMBC</td><td>12월 중순~1월 중순 약 <strong>$25B</strong></td></tr>
+      <tr><td>골드만삭스</td><td>월 $10B로 재개, 이후 $25B까지</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: 뉴욕 연은 매입 일정표, 시장기대조사, 각 기관 전망(보도 경유). 발표 금액은 12월 11일에 확인된다.</p>
+
+  <p>이 도구가 왜 지금 중요한가. 세 가지 이유다.</p>
+
+  <p><strong>첫째, 금리 인상과 방향이 반대다.</strong> 금리를 올리면 자금 조달 비용이 오른다. 준비금을 늘리면 하룻밤 자금값이 내려간다. 같은 회의에서 두 가지를 동시에 할 수 있다. 실제로 9월 인상 이후에도 매입은 없었고, 준비금은 2조9,481억 달러(9월 30일 주)에서 2조9,054억 달러(12월 2일 주)로 줄었다. 12월에는 그 반대를 할 수 있다는 것이 이 도구의 요점이다. 문제는 <em>얼마나</em>다. 250억 달러면 연말 압력을 눌러줄 수 있고, 0이면 연말은 11월 30일의 재판이 된다.</p>
+
+  <p><strong>둘째, 총액보다 타이밍이 중요하다.</strong> RMP는 원래 4월 세수 폭을 대비해 <em>미리</em> 채우는 장치다. 그런데 12월 중순에 발표하면 부수 효과가 하나 생긴다. 발표 자체가 연말 심리를 눌러준다는 것이다. SMBC는 "매입이 준비금을 미리 공급하려는 것이지만, 발표만으로도 연말 전에 레포 금리를 낮출 수 있다"고 적었다. 발표는 돈이 아니라 신호로도 작동한다.</p>
+
+  <p><strong>셋째, 그러나 이것은 금리 인하가 아니다.</strong> RMP는 T-bill을 사서 준비금을 늘리는 조작이다. 정책 금리는 그대로 두고 담보 시장의 여유만 복구한다. 시장 일부는 이것을 '작은 양적완화'로 부르고 싶어 한다. 그러나 규모가 자산 가격을 밀어 올리려는 것이 아니라 준비금 수요에 맞춰 정해지고, 사는 것이 만기 1년 이하 단기물이며, 목표가 물가도 경기도 아니고 '충분한 준비금'이라는 점에서 다르다. 이 구분이 흐려지면 12월 11일의 발표를 시장이 잘못 읽는다.</p>
+
+  <p>한 가지 주의할 점이 있다. 이행지침의 매입 조항에는 "<strong>적절할 때</strong>(when appropriate)"라는 단서가 붙어 있다. 이 단서는 1월·3월 지침에는 없었고 <strong>6월 지침부터</strong> 생겼다. 즉 6월 이후 연준은 "매입은 의무가 아니라 재량"이라는 문구를 들고 있다. 12월 11일에 0이 나와도 규칙 위반은 아니다. 오히려 시장이 물어야 할 것은 "왜 지금은 적절하지 않은가"다.</p>
+
+  <h3>세 개의 날짜 — 12월 15일, 12월 31일, 2027년 2월</h3>
+  <p>결정이 나온 뒤에도 배관은 계속 시험받는다. 날짜는 이미 정해져 있다.</p>
+
+  <p><strong>12월 15일.</strong> 이날 <strong>1,190억 달러</strong>의 쿠폰 결제가 몰린다. 12월 7일 입찰한 3년물 580억 달러, 12월 8일 10년물 390억 달러, 12월 10일 30년물 220억 달러가 모두 이날 결제된다. 그 전인 12월 10일에는 3·6개월물과 6주물 입찰이 결제된다. 이 가운데 <em>순신규</em> 조달분만큼 재무부 계정이 차오르고, 그만큼 은행 준비금이 빠진다. 역레포가 비어 있으니 이번에는 그 돈이 준비금에서 곧바로 나간다.</p>
+
+  <p><strong>12월 31일.</strong> 연말이다. 은행들은 이날 대차대조표를 만든다. 작년 이날 SOFR는 3.87%로 IORB(당시 3.65%)보다 22bp 높았고, SRF에는 746억 달러가 들어왔다. 올해는 출발점이 더 나쁘다. 역레포는 0이고, 준비금은 연중 최저에서 116억 달러 위다. SMBC는 "연말에 레포 금리가 IORB를 15bp 넘지는 않을 것"으로 봤다. 반대로 말하면 15bp까지는 정상 범위로 본다는 뜻이다.</p>
+
+  <p><strong>2027년 2월.</strong> 골드만삭스는 부채한도가 걸리는 시점을 2027년 2월로 가장 유력하게 본다. 한도가 걸리면 재무부는 계정을 비우고, 그 돈이 준비금으로 흘러들어와 단기 자금이 일시적으로 풀린다. 골드만은 계정이 4,000억 달러 줄면 SOFR이 4bp가량 낮아질 수 있다고 계산했다. 그리고 한도가 풀리면 다시 채워야 한다. 그 재축적과 4월 세수가 겹치는 순간이 2027년의 진짜 시험이다. 뉴욕 연은 조사에서도 내년 4월까지 준비금 관리 매입 전망이 기간별 100억 달러씩 잡혀 있다.</p>
+
+  <blockquote>
+    <p>금리를 올리는 회의와 준비금을 채우는 결정은 같은 날 나올 수 있지만, 시장에 도착하는 시점은 다르다. 금리는 즉시 반영되고, 준비금은 결제일에 반영된다.</p>
+  </blockquote>
+
+  <h3>인상이 떨어지는 자리 — 이미 조여진 신용</h3>
+  <p>12월 인상은 텅 빈 방에 떨어지지 않는다. 금융여건은 이미 상당히 조여져 있다. 골드만삭스의 금융여건지수는 연초 이후 약 <strong>80bp</strong> 긴축됐고, 그 대부분이 9월 이후에, 그중 약 40bp가 11월 둘째 주 AI 둔화 우려로 주가가 급락했을 때 일어났다. 달러 강세, 10년물 금리 상승, 주가 하락이 겹친 결과다.</p>
+
+  <p>국제결제은행(BIS)의 12월 분기보고서는 이 조임의 모양을 숫자로 보여준다. 미국 AI 관련 주식은 10월 초 고점에서 <strong>14% 이상</strong> 빠졌다. 같은 보고서에서 9월 4일~11월 27일 나스닥100은 10%, S&amp;P500은 5% 하락했다. 신용 쪽에서는 6월 1일~10월 21일 5년 <strong>CDS</strong>(신용부도스와프, Credit Default Swap — 채무불이행에 대비해 사는 보험의 가격) 중위 스프레드가 하이퍼스케일러 <strong>+36bp</strong>, 그 외 AI 기업(주로 반도체) <strong>+64bp</strong> 벌어졌다. 같은 기간 비AI 기술은 +8bp, 기타 기업은 +3bp였다.</p>
+
+  <p>로이터가 2029~2033년 만기 채권 110개를 분석한 결과는 더 선명하다. 3개월 동안 데이터센터 프로젝트 채권 스프레드는 중위 <strong>+118bp</strong>, 하이퍼스케일러는 +18bp, 반도체는 +30bp 벌어졌다. 오라클은 <strong>+178bp</strong>로, 알파벳·아마존·메타·마이크로소프트의 중위 +15bp와 대비됐다. 2026년 AI 관련 채권 발행은 5,000억 달러를 넘었고, 하이퍼스케일러만 2,790억 달러로 2025년 전체의 2.5배가 넘는다.</p>
+
+  <p>여기서 역설이 하나 나온다. 지수 전체의 신용 스프레드는 오히려 좁아졌다는 관측이 있다. 문제는 개별 이름, 특히 프로젝트 파이낸싱과 신생 AI 클라우드에 몰려 있다. 즉 <em>시장 전체의 위험</em>은 안정적인데, <em>자금을 가장 많이 필요로 하는 곳</em>의 조달 비용만 오르고 있다. 금리 인상은 바로 그곳에 먼저 닿는다. 웰스파고의 토드 포르첼리는 이렇게 말했다. "연준이 통제할 수 없는 인플레를 길들일수록, 너무 많이 해서 경기 둔화를 앞당길 위험이 커진다."</p>
+
+  <p>워시 의장은 10월에 이 긴장을 알고 있다고 말했다. "시장 참가자들이 자본 배분에서 조금씩 더 까다로워지고 있다. 전반적으로 금융여건이 더 조여졌지만, 나는 그것을 '타이트'라고 부르기를 꺼리고 또 부를 수 없다." 이 문장은 두 방향으로 읽힌다. 하나는 "아직 더 조일 여지가 있다", 다른 하나는 "조여진 것은 인정하되 정책 실패로 부르지는 않겠다". 12월 기자회견에서 이 문장이 어떻게 바뀌는지가 2027년의 톤을 정할 것이다.</p>
+
+  <h3>판정 — 이번 주의 사건은 25bp가 아니라 두 레버의 정합성이다</h3>
+  <p>지금 손에 있는 자료로 가장 방어적인 문장은 이렇다. <strong>연준은 12월에 금리를 25bp 올릴 것이고, 그 결정은 이미 값에 들어가 있다. 그러나 그 결정이 시장에서 작동하는 가격은 결정문이 아니라 배관이 정한다.</strong> 그리고 그 배관은 열흘 전에 한 번 스스로 움직였다. 연준이 아무것도 하지 않은 날에, 하룻밤 자금값이 연준의 천장을 넘었다. 연준은 창구를 열어 417억 달러를 빌려주는 것으로 그 하루를 넘겼다.</p>
+
+  <p>그래서 이번 회의에서 봐야 할 것은 세 가지의 조합이다. ① 점도표가 2027년을 어떻게 그리는가. ② 기자회견이 '충분한 준비금'을 어떻게 말하는가. ③ 12월 11일의 매입 금액이 얼마인가. 이 셋이 같은 방향을 가리키면 이번 인상은 연착륙의 마지막 조각이 된다. 엇갈리면 금리를 올린 회의가 유동성을 조인 회의로 기억된다.</p>
+
+  <p>세 갈래로 나눠 본다. A는 <strong>인상이 마지막</strong>인 경로다. 점도표가 2027년 중위값을 4.1%로 유지하고, 12월 11일 매입이 150억 달러 이상 나오고, 연말 SOFR이 IORB 위 15bp 안에서 끝난다. B는 <strong>한 번 더</strong>인 경로다. 점도표가 4.4%로 올라가고, 1월 인상 확률이 70%를 넘고, 매입은 100억 달러 이하로 작다. C는 <strong>배관이 먼저 막히는</strong> 경로다. 점도표는 매섭고, 매입은 0이고, 12월 31일 SOFR이 인상 후 IORB(4.15%)를 넘고 SRF 집행이 500억 달러를 넘는다.</p>
+
+  <div class="box">
+    <div class="h">판정을 뒤집을 증거</div>
+    <div class="l"><b>A가 맞다면</b> — ① 12월 점도표 2027년 중위값이 4.1%로 유지된다 ② 12월 11일 매입이 $15B 이상 ③ 12월 31일 SOFR가 IORB+15bp 이내 ④ 1월 인상 확률이 50% 아래로 내려온다</div>
+    <div class="l"><b>B가 맞다면</b> — ① 점도표가 4.4%로 올라간다 ② 1월 인상 확률 70% 이상 ③ 기자회견이 "추가 조치"를 명시한다 ④ 10년물이 5.2%를 넘고 달러가 더 강해진다</div>
+    <div class="l"><b>C가 맞다면</b> — ① 12월 11일 매입이 0 또는 $10B 미만 ② 12월 15일 결제 뒤 SOFR이 다시 IORB+10bp를 넘는다 ③ 12월 31일 SRF가 $50B를 넘는다 ④ 연준이 임시 공개시장 조작이나 창구 조정을 논의한다</div>
+  </div>
+
+  <p>세 경로의 확률을 숫자로 쓰지 않는다. 이 글에는 그 근거가 없다. 다만 하나는 분명히 말할 수 있다. <strong>이번 주에 가장 정보량이 많은 숫자는 25bp가 아니라 12월 11일의 매입 금액이다.</strong> 25bp는 이미 94%가 값에 넣은 결정이고, 매입 금액은 아무도 모르는 결정이다. 금리는 모두가 아는 방식으로 움직이고, 배관은 아무도 발표하지 않는 방식으로 움직인다. 11월 30일이 그 증거다.</p>
+
+  <h3>지켜볼 시각</h3>
+  <p><strong>12월 10일 04:00 (KST)</strong> — FOMC 성명·점도표·경제전망. 04:00에 성명과 SEP(경제전망요약)가 동시에 나오고, <strong>05:30</strong>에 워시 의장 기자회견. 이 글의 기준 시점에는 아직 나오지 않았다.</p>
+  <p><strong>12월 11일</strong> — 뉴욕 연은의 12월 중순~1월 중순 매입 일정. 준비금 관리 매입이 0에서 얼마로 바뀌는지. 이 글에서 가장 중요한 날짜다.</p>
+  <p><strong>12월 15일</strong> — 1,190억 달러 쿠폰 결제. 결제 뒤 사흘의 SOFR이 12월 31일의 예고편이다.</p>
+  <p><strong>12월 23일</strong> — 11월 PCE. 인상 뒤 첫 물가 확인.</p>
+  <p><strong>12월 30일</strong> — 12월 회의 의사록. 표결 배분과 '충분한 준비금' 논의가 드러난다.</p>
+  <p><strong>12월 31일</strong> — 연말 턴. 작년은 SOFR +22bp, SRF 746억 달러였다.</p>
+  <p><strong>2027년 1월 26~27일</strong> — 다음 회의. 시장은 64.8%로 한 번 더를 본다.</p>
+  <p><strong>2027년 2월</strong> — 부채한도. 골드만삭스가 가장 유력하게 보는 시점. 계정이 비면 단기 자금은 일시적으로 풀리고, 한도가 풀리면 다시 조인다.</p>
+
+  <div class="weak">
+    <b>약한 고리 — 확인하지 못한 것</b><br>
+    ① <b>12월 9일 결정 자체가 나오지 않았다.</b> 이 글의 기준 시점은 미 동부 12월 8일 저녁이고, 성명·점도표·기자회견은 그 뒤에 나온다. 본문의 모든 결정 관련 서술은 "값에 반영됐다"는 뜻이며, 인상 사실을 보도하는 것이 아니다. ② 12월 점도표의 2027년 중위값은 알 수 없다. 9월 값(4.1%)만 확인했다. ③ 12월 11일 매입 금액은 전망이 0~250억 달러로 갈린다. 본문은 범위와 출처를 함께 적었다. ④ 12월 인상 확률은 집계 도구에 따라 94.6~94.9%로 다르다. ⑤ SRF를 이용한 기관의 이름은 공개되지 않는다. 담보 구성이 뒤집힌 이유도 추정이다. ⑥ 11월 30일 약 820억 달러의 국채 결제가 있었다는 설명은 보도 1곳에만 있으며, 재무부 결제 통계로 직접 대조하지 않았다. ⑦ 최근 두 달 T-bill 발행이 4,730억 달러 늘었다는 수치도 보도 기준이며 재무부 통계로 확인하지 않았다. ⑧ 골드만삭스의 부채한도·계정 전망은 한 매체의 요약만 확인했고 원문은 보지 못했다. ⑨ 지수 신용 스프레드가 좁아졌다는 관측은 개인 분석 뉴스레터 기준이며, 본문은 수치 없이 방향만 썼다. ⑩ 연준이 25bp 인상과 함께 IORB·SRF·ON RRP를 같은 폭으로 조정하는지는 12월 지침이 나와야 확인된다. 본문의 4.15%·4.00%·4.25%는 9월 지침의 간격을 그대로 적용한 계산이다. ⑪ 워시 의장의 "포워드 가이던스를 믿지 않는다"는 발언은 10월 28일 기자회견 전문 14쪽에 있다. 본문은 직접 인용하지 않고 태도만 썼다. ⑫ 12월 31일 연말 턴의 실제 값은 알 수 없다. ⑬ 한국 단기자금·원화에 대한 영향은 이 글에서 확인하지 않았으므로 수치를 쓰지 않았다.
+  </div>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 연준·정부 기관</div>
+    <ol>
+      <li><span class="tier">1차</span>Board of Governors, 「Federal Reserve issues FOMC statement」, 2026-10-28 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, 「Implementation Note」, 2026-10-28 (IORB 3.90%·SRF 4.00%·ON RRP 3.75%) — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm">federalreserve.gov</a> / 2026-09-16 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a1.htm">federalreserve.gov</a> / 2026-06-17 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a1.htm">federalreserve.gov</a> / 2026-01-28 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a1.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, 「FOMC statement」, 2026-09-16 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, 「Summary of Economic Projections」, 2026-09-16 — <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, 「Transcript of Chairman Warsh's Press Conference」, 2026-10-28 — <a href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf">federalreserve.gov (PDF)</a></li>
+      <li><span class="tier">1차</span>Board of Governors, 「Kevin Warsh takes oath of office as chairman」, 2026-05-22 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Board of Governors, 「H.4.1 — Factors Affecting Reserve Balances」, 2026-12-03 — <a href="https://www.federalreserve.gov/releases/h41/current/">federalreserve.gov</a></li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, 「Statement Regarding Reserve Management Purchases Operations」, 2025-12-10 — <a href="https://www.newyorkfed.org/markets/opolicy/operating_policy_251210a">newyorkfed.org</a></li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, 「Treasury Securities Operational Details」(월별 매입 일정) — <a href="https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details">newyorkfed.org</a></li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, 「Survey of Market Expectations」, 2026년 10월판 — <a href="https://www.newyorkfed.org/markets/market-intelligence/survey-of-market-expectations">newyorkfed.org</a></li>
+      <li><span class="tier">1차</span>Federal Reserve Bank of New York, 「The Implementation of Reserve Management Purchases to Maintain Ample Reserves」, 2026-03-31 — <a href="https://tellerwindow.newyorkfed.org/2026/03/31/the-implementation-of-reserve-management-purchases-to-maintain-ample-reserves/">tellerwindow.newyorkfed.org</a></li>
+      <li><span class="tier">1차</span>U.S. Treasury, 「Tentative Auction Schedule」 (12월 3·10·30년물, 12월 15일 결제) — <a href="https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf">treasury.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Bureau of Labor Statistics, 「The Employment Situation — November 2026」, 2026-12-04 — <a href="https://www.bls.gov/news.release/empsit.nr0.htm">bls.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Bureau of Economic Analysis, 「Personal Income and Outlays, October 2026」, 2026-11-25 — <a href="https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026">bea.gov</a></li>
+    </ol>
+    <div class="grp">1차 — 시장 데이터 (뉴욕 연은·FRED 계열 재게시 포함)</div>
+    <ol>
+      <li><span class="tier">1차</span>뉴욕 연은 기준금리(SOFR) 및 레포 집행 결과 — <a href="https://www.newyorkfed.org/markets/reference-rates">newyorkfed.org</a> / 일별 값 재게시 <a href="https://flashfinanceusa.com/data/fed/sofr-rate/">flashfinanceusa.com</a> · <a href="https://dollarliquidity.com/en/indicators/srf">dollarliquidity.com/srf</a></li>
+      <li><span class="tier">1차</span>FRED·뉴욕 연은 금리 계열(EFFR 3.89%, 2년 4.79%, 10년 5.01%, SOFR−IORB +1bp) — <a href="https://dollarliquidity.com/en/interest-rates">dollarliquidity.com/interest-rates</a></li>
+      <li><span class="tier">1차</span>지급준비금 주평균(WRESBAL) — <a href="https://dollarliquidity.com/en/indicators/bank-reserves">dollarliquidity.com/bank-reserves</a></li>
+      <li><span class="tier">1차</span>역레포 잔액(RRPONTSYD) — <a href="https://dollarliquidity.com/en/indicators/onrrp">dollarliquidity.com/onrrp</a></li>
+      <li><span class="tier">1차</span>재무부 일반계정 일일잔고 — <a href="https://dollarliquidity.com/en/indicators/tga">dollarliquidity.com/tga</a> / <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/">fiscaldata.treasury.gov</a></li>
+    </ol>
+    <div class="grp">2차 — 보도·분석</div>
+    <ol>
+      <li><span class="tier">2차</span>아주프레스, 「U.S. Interest Rate Hike Imminent Amid Global Tightening」(페드워치 94.6%·1월 64.8%), 2026-12-08 — <a href="https://www.ajupress.com/view/20261208103270943">ajupress.com</a></li>
+      <li><span class="tier">2차</span>FXBrokerTrust(Saxo 프리뷰), 「Fed Preview: Hike Priced In, Focus on January and Dots」, 2026-12-08 — <a href="https://www.fxbrokertrust.com/insights/fed-preview-hike-priced-in-focus-on-january-and-dots">fxbrokertrust.com</a></li>
+      <li><span class="tier">2차</span>ETF.net, 「Fed expected to raise rates to 4%-4.25% Wednesday」(9월 점도표 분포·선물 경로), 2026-12-08 — <a href="https://etf.net/news/fed-expected-to-raise-rates-2026-12-08">etf.net</a></li>
+      <li><span class="tier">2차</span>Investopedia, 「Federal Reserve FOMC December 2026 Meeting Preview」, 2026-12-07 — <a href="https://www.investopedia.com/federal-reserve-fed-interest-rates-fomc-december-2026-meeting-preview-12352967">investopedia.com</a></li>
+      <li><span class="tier">2차</span>Narrowit, 「Banks Drew $99 Billion From Fed Repo Facility as Funding Tightened」, 2026-12-03 — <a href="https://www.narrowit.com/news/banks-draw-99-billion-fed-repo-facility-funding-squeeze-2026-12-03">narrowit.com</a></li>
+      <li><span class="tier">2차</span>Fat Tail, 「Standing Repo Facility Hits $41.7 Billion, Largest of 2026」, 2026-12-01 — <a href="https://fattail.ai/standing-repo-facility-417bn-largest-2026/">fattail.ai</a></li>
+      <li><span class="tier">2차</span>DC Forecasts, 「Repo Market Rates Topped the Fed's 4% Ceiling for the First Time in 11 Months」, 2026-12-03 — <a href="https://www.dcforecasts.com/analysis/repo-market-sofr-fed-ceiling-standing-repo-facility/">dcforecasts.com</a></li>
+      <li><span class="tier">2차</span>MacroTape, 「Overnight Money Fixed 1 Basis Point Over the Rate the Fed Pays」, 2026-12-08 — <a href="https://macrotape.io/posts/2026-12-08-plumbing.html">macrotape.io</a></li>
+      <li><span class="tier">2차</span>SMBC Americas, 「US Rates Strategy Weekly」(RMP 250억 달러 전망·연말 +15bp 상한), 2026-12-04 — <a href="https://www.smbcgroup.com/americas/getmedia/4c98246b-9e55-4711-9c39-88b6c08d10db/US%20Rates%20Weekly%2020261204.pdf">smbcgroup.com (PDF)</a></li>
+      <li><span class="tier">2차</span>Tiger Brokers / ChainCatcher, 「Fed May Restart Treasury Bill Purchases After Four-Month Pause」(웰스파고·바클레이스 전망, T-bill +$473B), 2026-12-02 — <a href="https://www.itiger.com/news/1146372191">itiger.com</a> · <a href="https://www.chaincatcher.com/en/article/2309393">chaincatcher.com</a></li>
+      <li><span class="tier">2차</span>Reuters(야후 파이낸스), 「'The AI bubble topped': a Toronto trader warns the Fed could be hiking rates right into a recession」, 2026-12-07 — <a href="https://finance.yahoo.com/economy/policy/articles/ai-bubble-topped-toronto-trader-214000613.html">finance.yahoo.com</a></li>
+      <li><span class="tier">2차</span>Reuters(Investing.com), 「Fed interest rate outlook set to test US stocks' fragile rebound」, 2026-12-04 — <a href="https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645">investing.com</a></li>
+      <li><span class="tier">2차</span>Reuters(Investing.com), 「AI debt selloff exposes growing divide in financing its growth」, 2026-12-02 — <a href="https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354">investing.com</a></li>
+      <li><span class="tier">2차</span>Anadolu Agency, 「US AI stocks fall over 14% from October peak as financing costs rise: BIS」, 2026-12-07 — <a href="https://aa.com.tr/en/economy/us-ai-stocks-fall-over-14-from-october-peak-as-financing-costs-rise-bis/4150663">aa.com.tr</a></li>
+      <li><span class="tier">2차</span>Newsquawk, 「US Treasury to sell $58bn 3-year, $39bn 10-year, $22bn 30-year; all settling December 15th」, 2026-12-03 — <a href="https://www.newsquawk.com/headlines/us-treasury-to-sell-usd-58bln-of-3-year-notes-on-december-7th-usd-39bln-of-10-year-notes-on-december-8th-and-usd-22bln-of-30-year-bonds-on-december-10th-all-settling-december-15th">newsquawk.com</a></li>
+      <li><span class="tier">2차</span>Moneycontrol, 「US Fed FOMC meeting December 2026」, 2026-12-08 — <a href="https://www.moneycontrol.com/world/us-fed-fomc-meeting-december-2026-will-kevin-warsh-hike-interest-rates-again-check-date-time-and-policy-outlook-article-14099008.html">moneycontrol.com</a></li>
+    </ol>
+    <div class="grp">단일출처·추정치로 취급한 항목</div>
+    <ol>
+      <li><span class="tier">단일출처</span>11월 30일 약 $82B 국채 결제와 월말 보고일 효과는 Narrowit 단일 보도입니다. 재무부 결제 통계로 대조하지 않았습니다.</li>
+      <li><span class="tier">단일출처</span>T-bill 발행 +$473B는 블룸버그를 인용한 것으로 보이는 매체 2곳에서 나왔으나 1차 통계로 확인하지 않았습니다.</li>
+      <li><span class="tier">단일출처</span>9월 점도표에서 2027년 점을 4.4%로 찍은 위원 8명은 ETF.net 집계 기준입니다.</li>
+      <li><span class="tier">단일출처</span>개별 CDS(오라클 등)와 지수 신용 스프레드는 개인 분석 뉴스레터 기준이며, 본문은 방향만 썼습니다.</li>
+      <li><span class="tier">단일출처</span>골드만삭스 전망(월 $25B, 부채한도 2027년 2월, TGA $400B 감소 시 SOFR −4bp)은 한 매체의 요약입니다.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 인용된 수치는 2026년 12월 9일 10시(한국시간)까지 공개된 값입니다. <b>12월 FOMC의 결정·점도표·기자회견은 이 글의 기준 시점에 아직 발표되지 않았으며, 본문의 결정 관련 서술은 시장 가격에 반영된 기대를 정리한 것이지 결정 내용을 보도하는 것이 아닙니다.</b> 12월 11일 준비금 관리 매입 금액, 12월 점도표의 2027년 값, 연말 단기 자금값은 발표·확인 전입니다. IORB·SRF·ON RRP의 인상 후 값(4.15%·4.25%·4.00%)은 9월 지침의 간격을 적용한 계산이며 확정치가 아닙니다. SRF 이용 기관은 공개되지 않으며, 담보 구성 변화의 원인은 추정입니다. 집계기관에 따라 확률·수치가 다를 수 있습니다. 투자 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-04-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -47,6 +47,9 @@ https://thesignal-orca.pages.dev/verify 에 있습니다.
 
 ### The Signal : Daily (일간 신호)
 
+- No.04 (2026-12-09) 「연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버」 — 12/8 페드워치 25bp 94.6%·50bp 5.4%·동결 0%. 남은 변수는 12/9 SEP(경제전망요약)의 2027 점도표(9월 중위 4.1% = 2027년 순변화 없음)와 워시 의장 기자회견(의장은 점을 내지 않음). 그런데 11/30 SOFR가 목표범위 상단 4.00%를 넘어 4.03%(IORB 3.90% 대비 +13bp)에 고정됐고 EFFR은 3.89%로 무변동 — 압력은 담보 쪽에만 있었다. SRF는 11/27 $231.5억·11/30 $416.7억(이틀 $648.2억, 사흘 $988.3억)을 4.00%에 전액 배정, 11/30 담보의 80.3%가 MBS. 역레포는 12/8 $0.48B로 소진, 지준 $2,905.4B(연중 최저 +$116억), RMP는 8월 중순 이후 네 기간 연속 0. 두 번째 레버는 12/11 발표(전망 $0~250억). 판정: 이번 주의 사건은 25bp가 아니라 두 레버의 정합성이고, 가장 정보량이 많은 숫자는 12/11의 매입 금액. https://thesignal-orca.pages.dev/daily-04
+  - English edition: The Fed Will Raise Rates 25 Basis Points. The Plumbing Already Raised 13. — December FOMC, an Empty Reverse Repo, and the Second Lever on December 11. https://thesignal-orca.pages.dev/daily-04-en
+
 - No.03 (2026-12-04) 「그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장」 — 12/2 ONCD·NSA·CISA 공동성명: SI 프런티어 모델의 수학 진전이 암호에 실질적 함의를 갖지만 '즉각적이고 광범위한 위협은 아니다'. 근거는 6월 EO 14412(키 설정 2030-12-31, 전자서명 2031-12-31). 발단은 11/30 Anthropic 격자 논문 4편 — ML-KEM·ML-DSA 기대 모듈 격자를 준다항 시간에 푸는 양자 알고리즘이지만 '은하급'으로 실제 키에서는 기존 공격보다 느리고, CIRG는 2^1000 양자 연산으로도 부족하다고 평가. 54단어 기업 성명은 8개사(Anthropic 게시본만 9개사, Meta 확인 안 됨). 시장은 다르게 읽어 12/3 비트코인이 $50,910(2024-08 이후 최저)까지 밀리고 청산의 약 90%가 롱 — 그러나 공격 대상은 비트코인이 쓰지 않는 격자 표준. 같은 밤 개발자 9명이 양자내성 서명을 최우선으로 2027-01 말까지 초안. 판정: 깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽. https://thesignal-orca.pages.dev/daily-03
   - English edition: The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%. https://thesignal-orca.pages.dev/daily-03-en
 

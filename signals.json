@@ -4,7 +4,7 @@
  "author": "글 쓰는 범고래 (ORCA)",
  "canonical_site": "https://thesignal-orca.pages.dev",
  "feed_url": "https://thesignal-orca.pages.dev/signals.json",
- "updated_at": "2026-12-05",
+ "updated_at": "2026-12-09",
  "language": "ko",
  "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
  "archive_url": "https://thesignal-orca.pages.dev/archive",
@@ -12,11 +12,11 @@
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 22,
+  "items": 23,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
-   "daily": 3,
+   "daily": 4,
    "weekly": 10,
    "weekly-map": 3,
    "deep-research": 6
@@ -34,6 +34,152 @@
   "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
  },
  "items": [
+  {
+   "id": "daily-04",
+   "series": "daily",
+   "number": 4,
+   "title": "연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버",
+   "subtitle": "25bp 인상은 94%대 확률로 값에 들어갔다. 남은 변수는 2027 점도표다. 그런데 11월 30일 하룻밤 담보부 금리(SOFR)는 연준 목표 상단을 넘어 4.03%에 고정됐고, 역레포는 4억8,000만 달러, 준비금은 연중 최저에서 116억 달러 위다. 연준이 금리를 건드리지 않고 준비금을 늘리는 두 번째 레버(준비금 관리 매입)는 12월 11일에 재개 여부가 나온다",
+   "published_at": "2026-12-09",
+   "url": "https://thesignal-orca.pages.dev/daily-04",
+   "summary": "12월 9일(미 동부 8일 저녁) 기준으로 12월 FOMC의 25bp 인상은 이미 값에 들어 있다 — CME 페드워치 25bp 94.6%, 50bp 5.4%, 동결 0.0%. 이 글의 주인공은 그 결정이 아니라 두 레버가 어긋난 자리다. 11월 30일, 연준이 아무것도 하지 않은 날 SOFR가 4.03%로 목표범위 상단 4.00%를 3bp 넘고 IORB 3.90% 대비 +13bp에 고정됐다. 같은 날 EFFR은 3.89%로 움직이지 않아 압력은 담보 쪽에만 있었다. SRF는 11/27 $231.5억·11/30 $416.7억(이틀 $648.2억, 사흘 $988.3억)을 4.00%에 전액 배정했고, 11/30 담보의 80.3%가 기관 MBS로 뒤집혔다. 완충 장치는 이미 소진됐다 — ON RRP는 12/8 $0.48B, 준비금은 12/2 주 $2,905.4B로 2026년 최저($2,893.8B)에서 $11.6B 위이고, 준비금 관리 매입은 8월 중순 이후 네 기간 연속 0이다. 뉴욕 연은이 12월 11일 내놓는 다음 매입 일정이 두 번째 레버이며 전망은 $0~250억으로 갈린다. 남은 변수는 12월 점도표의 2027년 중위값(9월 4.1% = 2027년 순변화 없음)과 워시 의장 기자회견(의장은 점을 내지 않는다)이다. 판정: 이번 주 가장 정보량이 많은 숫자는 25bp가 아니라 12월 11일의 매입 금액이다.",
+   "key_metrics": [
+    {
+     "name": "12월 25bp 인상 확률",
+     "value": "94%대",
+     "unit": "%",
+     "as_of": "2026-12-08",
+     "note": "CME 페드워치 94.6~94.9%. 50bp 5.1~5.4%, 동결 0.0%"
+    },
+    {
+     "name": "11/30 SOFR",
+     "value": "4.03%",
+     "unit": "%",
+     "as_of": "2026-11-30",
+     "note": "IORB 3.90% 대비 +13bp, 목표범위 상단 4.00% 대비 +3bp. 2026년 최고"
+    },
+    {
+     "name": "월말 SRF 이틀 집행",
+     "value": "$64.8B",
+     "unit": "USD",
+     "as_of": "2026-11-27·11-30",
+     "note": "$23.150B + $41.668B. 사흘 합계는 $98.8B"
+    },
+    {
+     "name": "역레포 잔액",
+     "value": "$0.48B",
+     "unit": "USD",
+     "as_of": "2026-12-08",
+     "note": "2022-12-30 최대 $2,553.7B"
+    },
+    {
+     "name": "지급준비금",
+     "value": "$2,905.4B",
+     "unit": "USD",
+     "as_of": "2026-12-02",
+     "note": "주평균. 2026년 최저 $2,893.8B 대비 +$11.6B"
+    },
+    {
+     "name": "12월 11일 RMP 전망",
+     "value": "$0~25B",
+     "unit": "USD",
+     "as_of": "2026-12-08",
+     "note": "웰스파고 ≥$15B, 바클레이스 $10B, SMBC ~$25B, 뉴욕 연은 조사 중위 $10B"
+    },
+    {
+     "name": "12월 15일 쿠폰 결제",
+     "value": "$119B",
+     "unit": "USD",
+     "as_of": "2026-12-15",
+     "note": "3년 $58B + 10년 $39B + 30년 $22B"
+    },
+    {
+     "name": "10월 PCE",
+     "value": "3.8%",
+     "unit": "%",
+     "as_of": "2026-10",
+     "note": "y/y. 근원 3.3%"
+    }
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"FOMC statement,\" 2026-10-28",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Implementation Note,\" 2026-10-28",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"FOMC Projections,\" 2026-09-16",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Transcript of Chairman Warsh's Press Conference,\" 2026-10-28",
+     "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"H.4.1 — Factors Affecting Reserve Balances,\" 2026-12-03",
+     "url": "https://www.federalreserve.gov/releases/h41/current/"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, \"Treasury Securities Operational Details\" (RMP schedule)",
+     "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, \"Survey of Market Expectations,\" October 2026",
+     "url": "https://www.newyorkfed.org/markets/market-intelligence/survey-of-market-expectations"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Treasury, \"Tentative Auction Schedule\"",
+     "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "BLS, \"The Employment Situation — November 2026,\" 2026-12-04",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "BEA, \"Personal Income and Outlays, October 2026,\" 2026-11-25",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, \"Fed interest rate outlook set to test US stocks' fragile rebound,\" 2026-12-04",
+     "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, \"AI debt selloff exposes growing divide in financing its growth,\" 2026-12-02",
+     "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+    }
+   ],
+   "source_count": 40,
+   "domains": [
+    "자본",
+    "기술",
+    "산업"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "The Fed Will Raise Rates 25 Basis Points. The Plumbing Already Raised 13. — December FOMC, an Empty Reverse Repo, and the Second Lever on December 11",
+   "url_en": "https://thesignal-orca.pages.dev/daily-04-en",
+   "related_ids": [
+    "daily-02",
+    "weekly-09",
+    "map-03"
+   ]
+  },
   {
    "id": "weekly-09",
    "series": "weekly",
