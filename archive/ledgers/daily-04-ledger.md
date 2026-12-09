@@ -427,4 +427,23 @@
 
 - HTML 무결성 검사(로컬): 태그 균형·h1 1개·닫히지 않은 태그 이상 없음. KO 54.6KB·EN 51.5KB.
 - `signals.json`·`sitemap.xml`·`llms.txt`·`archive.html`·홈 목록은 **반영하지 않았다.** 초안만 §K에 있다.
-- git add·commit·push·Cloudflare 배포 **하지 않았다.**
+- git add·commit·push·Cloudflare 배포 **하지 않았다.** (아래 §M에서 완료)
+
+## M. 독립 검증 반영 · 배포 기록 (2026-12-09)
+
+독립 검증 판정: **CONDITIONAL — 필수 수정 2건 + 권고 4건.** 아래를 반영해 봉인(10:41 KST) 뒤 발행했다.
+
+| # | 대상 | 반영 내용 |
+|---|---|---|
+| 필수 1 | KO 약한 고리 ⑪ / EN ⑪ | "포워드 가이던스를 믿지 않는다"는 발언을 **10월 28일 기자회견 전문 14쪽**으로 확인. 문장을 "해당 발언은 10월 28일 기자회견 전문 14쪽에 있다. 본문은 직접 인용하지 않고 태도만 썼다"로 교체. F-10 tier를 primary로, U-02를 해소로 정정 |
+| 필수 2 | KO 본문 / EN 본문 | 9월 30일 주 준비금 **2조9,481억 달러 / $2,948 billion** (종전 2조9,500억 / $2,950B). F-26에 9/30 주 $2,948.1B 근거 추가 |
+| 권고 1 | KO·EN·박스·og:description·signals.json | ON RRP 12/8 **$0.48B** (종전 $0.5B). F-25도 $0.48B로 정정 |
+| 권고 2 | KO·EN 본문 | "4월이 지나자 규모를 줄였고 … 그 뒤 매입은 멈췄다" → "7월까지 월 $10B로 줄인 뒤 8월 중순부터 멈췄다". "9월 인상 뒤 석 달 동안" → "9월 인상 이후에도 매입은 없었고" |
+| 권고 3 | KO·EN 첫 등장 | SEP(경제전망요약) / SEP(Summary of Economic Projections), H.4.1(연준 주간 대차대조표 발표) / H.4.1(the Fed's weekly balance-sheet release) 풀이 추가 |
+| 권고 4 | 원장 | 봉인 10:41 KST, F-18(2026 Q4 중위 준비금 $3,060B·ON RRP $1B·TGA $950B로 열 정정), F-35(8/14~9/14 포함 **네 기간**으로 정정) |
+| 추가 | KO·EN 본문 | F-35가 네 기간으로 정정된 만큼 본문도 "8월 14일~9월 14일 … 네 기간 연속 0"으로 맞추고, 보도에만 의존하던 "한 보도는 넉 달째라고 센다" 문장 삭제(Daily No.02·llms.txt의 '8/14 이후 네 구간 연속 0'과 일치) |
+
+- 재검증: HTML 태그 균형·h1 1개 정상, 실명 0건, 내부 약어 0건, signals.json 파싱 정상, sitemap XML 정상.
+- 배포: `signals.json`(items 23·daily 4, updated_at 2026-12-09)·`sitemap.xml`·`llms.txt`·`archive.html`·`index.html`에 daily-04 반영 → git commit `52879db` → GitHub main push → Cloudflare Pages 자동 배포.
+- 라이브 확인(2026-12-09 10:5x KST): `/daily-04` 200, `/daily-04-en` 200. 두 페이지 모두 수정된 수치가 실제 응답에 있고, KO의 `EN` 링크·EN의 `한국어판` 링크가 서로를 정상 호출한다.
+
