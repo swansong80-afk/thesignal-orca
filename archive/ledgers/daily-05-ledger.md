@@ -394,3 +394,37 @@ Daily No.05 요약(1문단 + English edition 줄). `-dcs` 구 주소는 **저장
 - HTML 무결성: 태그 균형·h1 1개·KO/EN 상호 링크 확인(작성 후 검사). Python HTMLParser로 검사: KO 34.7KB·EN 46.3KB, 양쪽 h1 1개, 닫히지 않은 태그 0, 오류 0. archive.html·index.html도 태그 균형 정상.
 - `signals.json` 파싱 정상(items 24, daily 5, updated_at 2026-12-11), `sitemap.xml` XML 파싱 정상(56개 url, /·/archive·daily-05·daily-05-en lastmod 2026-12-11).
 - `signals.json`·`sitemap.xml`·`llms.txt`·`archive.html`·`index.html`은 **로컬 반영**, git add·commit·push·Cloudflare 배포 **하지 않았다.**
+
+---
+
+## M. 독립 검증 반영 · 배포 기록 (2026-12-11, 배포 전 원장)
+
+독립 검증(무맥락 L2·L1·L3) 판정: **PASS — 사소한 수정 2건 반영 후 발행.** 중대한 결함(수치·인용·날짜 오기, 근거 없는 사실 단정, 형식 위반) 없음.
+
+| # | 대상 | 반영 내용 |
+|---|---|---|
+| 수정 1 | KO·EN 본문 표(12/7 행) | SRF 집행 **$0 → $0.008B**. 뉴욕 연은 레포 집행 결과 API 재조회: 12/7 오전 $0, 오후 $8M(국채 $3M·기관채 $2M·MBS $3M), 하루 합계 $8M. 표의 다른 행($0.106B·$0.009B·$0.003B)과 같은 정밀도로 맞춤 |
+| 수정 2 | EN 본문 | 문법 오류 2건 — "A 8.6% monthly drop" → "An 8.6% …", "read directly from the APIs. the SRF" → "… APIs. The SRF" |
+
+**원장 자체 오류 3건(본문에는 영향 없음, 다음 호 표기 기준으로 남김)**
+- F-08의 장기(longer run) 점 분포 합계가 21명으로 적혀 있다. SEP 표(점 개수표) 기준 정확값은 **4.000 1명·3.875 2명·3.625 3명·3.500 3명·3.375 3명·3.250 2명·3.125 1명·3.000 3명 = 18명**. 본문은 장기 중위값(3.2→3.4)만 써서 영향 없음.
+- G표의 "12/10 다우 낙폭 = 50,740.08 − 49,148.59 ≈ 1,586.58"은 산술이 맞지 않는다(차액 1,591.49). 보도된 −1,586.58%·−3.13%는 **전일 종가 50,735.17**(Reuters·The Stock Check) 기준과 일치한다.
+- 표지의 "봉인 시각 10:4x KST"는 실제 파일 작성 시각(10:14~10:17 KST)과 다르다. **10:1x KST**가 맞다.
+
+**검증 근거(2026-12-11 10:2x KST 직접 조회)**
+- FOMC 성명(12/9): "12-0 vote", "4 to 4-1/4 percent" 원문 일치. 이행지침: IORB 4.15%·SRF 4.25%·ON RRP 4.0%·재할인율 4.25%(12/10 발효), 11개 지역 연은 승인 명단 일치.
+- SEP(12/9): 중위 2027 4.6, 2026 4.1, 2028 4.1, 2029 3.6, 장기 3.4. 점 분포 2026 전원 4.125 / 2027 4.625 9명·4.875 8명·3.625 1명. 성장·실업·PCE·근원 PCE 9월 대조행 일치.
+- 기자회견 전문(PDF): "I did not submit a dot of my own", "4.6 percent", "removed a second dose of accommodation", "seven, seven half weeks", "Fifty-two percent… 32 percent", "basically flat", "trade-weighted", "Independent does not mean isolated", "I did not receive one of those emails", "hard-pressed… tight" 모두 원문 일치.
+- H.4.1(12/10): 준비금 2,992,295(+86,873)·12/9 값 3,042,910, TGA 867,519(−95,181)·12/9 값 823,025, RRP Others 557·281, 외국공관 331,771, repo 163·12. 2026 최저 2,893,770(10/28 주)·7월 고점 3,142,721(7/15 주)도 각 주 H.4.1로 재확인.
+- 뉴욕 연은 API: SOFR 12/2 3.99·12/3 3.93·12/4 3.91·12/7 3.91·12/8 3.91·12/9 3.91(물량 $3,255B), 11/30 4.03. EFFR 12/3~12/9 3.89(목표 3.75~4.00, $100B). SRF 12/2 $2.604B·12/7 $8M·12/8 $106M·12/9 $9M·12/10 $3M. ON RRP 12/7 $686M(13곳)·12/8 $481M(8곳)·12/9 $281M(4곳)·12/10 $2.645B(16곳).
+- 뉴욕 연은 국채 조작 표·CSV: 현재 주기 11/16~12/11 재투자 $14.0B·RMP 없음, 조작 5회 합계 1.756+3.511+3.512+1.756+3.511 = $14.046B, Results 전부 "To be released", 다음 일정 발표 칸 공란. FAQ의 "on or around the ninth business day" 원문 확인.
+- BLS CPI(11월, 12/10 08:30 ET): −0.1% m/m·+3.7% y/y, 근원 +0.2%·+2.9%, 에너지 −4.6%/+13.9%, 휘발유 −8.6%/+22.2%, 주거비 +0.4%/+3.7%, 식품 +0.5%/+3.4%. BEA 일정: 12/23 08:30 Personal Income and Outlays(November)·GDP 3차 추정.
+- 재무부: Tentative Auction Schedule상 3·10·30년물 **12/15 결제**, TreasuryDirect 입찰 결과 **$58B/$39B/$22B = $119B**, 30년물 5.300%·응찰배율 2.57·간접 70.78%·꼬리 1.4bp.
+- 시장(2차 대조): Dow 49,148.59(−1,586.58, −3.13%, 11/5 이후 최악), S&P 7,046.57(−2.91%), Nasdaq 23,334.34(−3.03%), Russell 2,657.96(−2.81%), VIX 25.84(+24.65%, 전일 20.73), 11개 업종 전부 하락(소재 −3.93·기술 −3.82·산업 −3.63), 상승 42/하락 458, 10년 4.92%·2년 4.77~4.78%. 1월 인상 확률 74.1%→80.4%(CME, Barron's 경유), LSEG 76%. Danske 인용문 원문 일치. 12/9 마감 S&P 7,258.07(+0.01%)·Nasdaq 24,063.38(+0.16%)·Dow 50,735.17(−0.01%)·Russell 2,734.85.
+
+**형식 검사**: 실명·이메일·계정 핸들 0건, 화면 이모지 0건(원문자 ①②·화살표 →·마이너스 −만), h1 1개씩, 태그 균형 정상, 자본 테마 `#1C6E5A` 적용, KO↔EN 상호 링크 정상. 약어 첫 등장 풀이(FOMC·RMP·SOFR·IORB·SRF·ON RRP·EFFR·TGA·SEP·SOMA·CPI·VIX·2s10s) 확인. PCE는 SEP 표에서 먼저 쓰이고 풀이가 '지켜볼 시각'에 있어 순서가 뒤집혀 있다(권고, 미수정).
+
+**논리(L3)**: 직전 호 채점의 자기 비판(빗나감·부분 반박) 유지, 확률·목표가·매매 권유 없음, 12/11 RMP 미발표를 확정처럼 쓰지 않음. 다만 판정부의 "둘째 덕분에 단기 자금은 조용했다"는 12/10 EFFR·SOFR이 발표되지 않은 상태의 인과 표현이라 다소 단정적이다(같은 글의 약한 고리 ①과 긴장). 다음 호 기준으로 남김.
+
+**배포**: `signals.json` daily-05 verification `ledger-sealed`→`ledger-verified`(전 24건 verified), `archive.html` No.05 줄에 `현행 검증 완료`. git commit `b5d287c` → main push(`3e9d819..b5d287c`) → Cloudflare Pages 자동 배포.
+**라이브 확인(2026-12-11 10:2x KST)**: `/daily-05` 200(50,317 bytes, KO 제목·KO/EN 전환·자본 배지·수정된 $0.008B 반영), `/daily-05-en` 200(46,919 bytes, EN 제목·EN 전환 반영), `/signals.json` 200(items 24, first `daily-05`, `ledger-verified`, updated_at 2026-12-11), `/archive` 200("No.05 · 2026.12.11 · 현행 검증 완료 · KO / EN"), `/llms.txt` Last updated 2026-12-11.
