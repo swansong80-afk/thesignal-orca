@@ -19,6 +19,11 @@
 - **검증 규칙 유지**: 기사 본문은 「The Signal 검증 시스템」 규칙(사실/귀속/해석 분리, 1차 출처 원장,
   약한 고리 표기, 면책)을 그대로 따릅니다. 기존 글의 문구는 임의로 고치지 않습니다.
   검증 규칙 전문(`verify.html`)과 한 장 요약(`verify-system.html`)은 2026-11-29 제작 에이전트·독립 검증 에이전트·편집자(ORCA)의 분업 구조로 개정되었습니다.
+- **원장 비공개(2026-12-11 결정)**: 봉인 원장 마크다운(`archive/ledgers/*.md`)은 웹에서 공개하지 않습니다.
+  기존 커밋은 그대로 두되 `functions/_middleware.js`가 `/archive/ledgers/*` 요청을 `404`로 끊습니다
+  (`_redirects`는 404 상태 코드를 지원하지 않아 Pages Functions로 처리). 새 호의 원장 원문은 이 저장소에
+  올리지 않고 내부 비공개 저장소 `work/thesignal-api-data/`(`ledgers-src/`)에만 적재합니다.
+  공개 웹에는 기사 본문·출처 요약·`signals.json`·`llms.txt`만 올립니다.
 - **5영역 테마**: 모든 글은 주 영역 하나를 갖고, 그 색으로 박스·강조를 칠합니다(홈 `index.html` 정의).
   지정학 `#B23A2E` · 자본 `#1C6E5A` · 산업 `#5A6675` · 기술 `#2A5CA8` · AI `#6B4E9E`.
   각 기사의 `:root`에서 `--accent`(영역색) · `--cap`(진한 헤더) · `--box`(연한 박스) · `--boxline`(테두리)을 해당 영역 값으로 두고,
@@ -38,6 +43,7 @@ deep-01 … deep-05.html      Deep Research No.01~05
 legacy-w01~w09             Weekly Legacy
 legacy-dr01~dr03           Deep Research Legacy
 legacy-m01~m02             한 주의 지도 Legacy
+functions/_middleware.js   공개 경계 — /archive/ledgers/* 를 404로 차단
 verify.html                검증 규칙(제작 규칙 전문)
 verify-system.html         검증 시스템 한 장 요약
 books.html                 3권의 책 (목차·요약·용어집·인용 가이드, JSON-LD 포함)
@@ -57,6 +63,9 @@ favicon-32.png / apple-touch-icon.png
 - GitHub `main` 푸시 → Cloudflare Pages 프로젝트 `thesignal-orca` 자동 배포(`production`)
   (최종 주소: `https://thesignal-orca.pages.dev`).
 - 빌드 스텝 없음. 정적 파일 그대로 배포합니다. `_headers`는 Cloudflare Pages가 사이트 전체 응답에 적용합니다.
+- `functions/`가 있으므로 Pages Functions가 함께 배포됩니다. 루트 `functions/_middleware.js`가 모든 요청을
+  한 번 거르며, `/archive/ledgers/*`(인코딩·중복 슬래시·대소문자 변형 포함)만 `404`를 돌려줍니다.
+  이 미들웨어를 지우면 원장 원문이 다시 공개됩니다 — 경계를 유지하려면 반드시 남겨 둡니다.
 - 권한: `default-src 'self'` + 인라인 스타일·스크립트, Google Fonts(`fonts.googleapis.com`·`fonts.gstatic.com`),
   Cloudflare Web Analytics(`static.cloudflareinsights.com`·`cloudflareinsights.com`)만 허용.
   페이지에 새 외부 스크립트·폰트·API를 붙이면 `_headers`의 CSP도 함께 열어야 합니다(안 열면 브라우저가 막습니다).
