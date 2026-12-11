@@ -4,7 +4,7 @@
  "author": "글 쓰는 범고래 (ORCA)",
  "canonical_site": "https://thesignal-orca.pages.dev",
  "feed_url": "https://thesignal-orca.pages.dev/signals.json",
- "updated_at": "2026-12-09",
+ "updated_at": "2026-12-11",
  "language": "ko",
  "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
  "archive_url": "https://thesignal-orca.pages.dev/archive",
@@ -12,11 +12,11 @@
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 23,
+  "items": 24,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
-   "daily": 4,
+   "daily": 5,
    "weekly": 10,
    "weekly-map": 3,
    "deep-research": 6
@@ -34,6 +34,159 @@
   "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
  },
  "items": [
+  {
+   "id": "daily-05",
+   "series": "daily",
+   "number": 5,
+   "title": "연준은 2027년에 두 번 더 올린다고 적었다. 배관은 반대로 움직였다 — 12월 FOMC 채점, 4.6%의 점도표와 12월 11일의 두 번째 레버",
+   "subtitle": "25bp 인상은 12 대 0으로 나왔다. 사건은 점도표였다 — 2027년 중위값이 4.1%에서 4.6%로, 두 번 더. 그런데 같은 주에 배관은 반대로 갔다. 지급준비금은 한 주에 869억 달러 늘고 재무부 계정은 952억 달러 줄었으며, 상설 레포 집행은 416억 달러에서 900만 달러가 됐다. 금리를 건드리지 않고 준비금을 늘리는 두 번째 레버는 12월 11일에 나온다",
+   "published_at": "2026-12-11",
+   "url": "https://thesignal-orca.pages.dev/daily-05",
+   "summary": "12월 9일 FOMC는 25bp 인상(4.00~4.25%)을 12 대 0으로 결정했다. 직전 호가 예고한 대로였고, IORB 4.15%·SRF 4.25%·ON RRP 4.00%·재할인율 4.25%가 12월 10일부터 적용됐다. 사건은 점도표다. 2027년 말 중위값이 9월 4.1%에서 4.6%로 올랐고(새 중간값 4.125%에서 +50bp=두 번), 17/18이 중간값 위, 9명이 4.625%(두 번)·8명이 4.875%(세 번)에 점을 찍었다. 2026 성장 전망은 2.3%→2.9%, 2027 근원 PCE는 2.5%→2.7%로 상향됐다. 워시 의장은 '만장일치로 두 번째 완화의 몫을 걷어냈다', '나는 점을 내지 않는다', '금융여건은 더 조여졌지만 tight라고 부르지는 않겠다'고 말했고, 다음 회의는 1월 26~27일이다. 시장은 결정 당일 보합(S&P500 7,258.07 +0.01%, 2s10s 16bp·장중 13bp로 2년래 최평탄)이었으나, 12월 10일 11월 CPI 3.7%와 엔스케일 데이터센터 공사 중단(약 450억 달러 앤트로픽 계약)이 겹쳐 다우 −3.13%·S&P500 −2.91%·나스닥 −3.03%, VIX 25.84를 기록했고 1월 인상 확률은 74.1%→80.4%로 올랐다. 배관은 반대로 갔다. 12월 9일 주 지급준비금 $2,992.3B(+$86.9B), 재무부 계정 $867.5B(−$95.2B, 12/9 $823.0B), SOFR 3.91%(IORB +1bp), SRF 11/30 $41.668B→12/9 $9M, ON RRP는 12/9 $0.281B에서 새 하단 4.00% 첫날인 12/10 $2.645B·16곳(9.4배)이 됐다. 12/11 RMP 일정은 미발표이며 이번 주기 RMP는 0, 이번 주기 매입은 12/7 조작으로 계획 $14.046B 소진 후 조작이 없다. 판정: 연준은 금리로 조이고 대차대조표로는 조이지 않는다 — 2027년의 조임은 연준이 의도한 곳이 아니라 AI 프로젝트 자금 조달에서 먼저 나타난다. 직전 호 자체 채점: ①25bp 12-0 적중 ②담보 압력 현상 적중·'완충 소진' 진단 수정 ③2027 점도표 빗나감(B 4.4%보다 매섭다) ④12/11 RMP 미결.",
+   "key_metrics": [
+    {
+     "name": "12월 FOMC 결정",
+     "value": "25bp·12 대 0",
+     "unit": "—",
+     "as_of": "2026-12-09",
+     "note": "목표범위 4.00~4.25%. IORB 4.15%·SRF 4.25%·ON RRP 4.00%·재할인율 4.25%, 12/10 발효"
+    },
+    {
+     "name": "2027년 말 점도표 중위값",
+     "value": "4.6%",
+     "unit": "%",
+     "as_of": "2026-12-09",
+     "note": "9월 4.1%에서 +50bp = 두 번 더. 새 중간값 4.125% 기준"
+    },
+    {
+     "name": "2027년 점 분포",
+     "value": "9 / 8 / 1",
+     "unit": "명",
+     "as_of": "2026-12-09",
+     "note": "4.625%(두 번) 9명, 4.875%(세 번) 8명, 3.625%(인하) 1명. 17/18이 중간값 위"
+    },
+    {
+     "name": "지급준비금",
+     "value": "$2,992.3B",
+     "unit": "USD",
+     "as_of": "2026-12-09",
+     "note": "12/9 주 평균. 직전 주 대비 +$86.9B, 2026년 최저 대비 +$98.5B"
+    },
+    {
+     "name": "재무부 일반계정(TGA)",
+     "value": "$867.5B",
+     "unit": "USD",
+     "as_of": "2026-12-09",
+     "note": "주 평균, 직전 주 대비 −$95.2B. 12/9 하루 값 $823.0B"
+    },
+    {
+     "name": "상설 레포(SRF) 집행",
+     "value": "$9M",
+     "unit": "USD",
+     "as_of": "2026-12-09",
+     "note": "11/30 $41.668B → 12/9 $9M. 12/10(4.25% 첫날) $3M"
+    },
+    {
+     "name": "역레포(ON RRP)",
+     "value": "$2.645B",
+     "unit": "USD",
+     "as_of": "2026-12-10",
+     "note": "새 하단 4.00% 첫날 16곳. 전일(3.75%) $0.281B·4곳의 9.4배"
+    },
+    {
+     "name": "1월 인상 확률",
+     "value": "80.4%",
+     "unit": "%",
+     "as_of": "2026-12-10",
+     "note": "CME 집계(보도 경유). 12월 CPI 발표 전 74.1%. LSEG는 76%"
+    },
+    {
+     "name": "12/10 미국 증시",
+     "value": "−3.13%",
+     "unit": "%",
+     "as_of": "2026-12-10",
+     "note": "다우 49,148.59. S&P500 −2.91%, 나스닥 −3.03%, VIX 25.84"
+    }
+   ],
+   "source_count": 30,
+   "domains": [
+    "자본",
+    "기술",
+    "산업"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "The Fed Wrote Down Two More Hikes for 2027. The Plumbing Went the Other Way — Grading December FOMC: a 4.6% Dot Plot and the Second Lever on December 11",
+   "url_en": "https://thesignal-orca.pages.dev/daily-05-en",
+   "related_ids": [
+    "daily-04",
+    "weekly-09",
+    "map-03"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Federal Reserve issues FOMC statement,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Implementation Note,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Summary of Economic Projections,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Transcript of Chairman Warsh's Press Conference,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Meeting calendars and information\" (2026–2027)",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"H.4.1 — Factors Affecting Reserve Balances,\" 2026-12-10",
+     "url": "https://www.federalreserve.gov/releases/h41/current/"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, reference rates (EFFR, SOFR)",
+     "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/6.json"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, repo and reverse repo operation results",
+     "url": "https://markets.newyorkfed.org/api/rp/repo/all/results/last/6.json"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, \"Treasury Securities Operational Details\" (RMP schedule)",
+     "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, \"FAQs: Reserve Management Purchases and Reinvestment Purchases\"",
+     "url": "https://www.newyorkfed.org/markets/reserve-management-reinvestment-purchases-faq"
+    },
+    {
+     "tier": "primary",
+     "source": "BLS, \"Consumer Price Index — November 2026,\" 2026-12-10",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "CNBC, \"Dow drops 1,500 points for worst day since early November,\" 2026-12-10",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    }
+   ]
+  },
   {
    "id": "daily-04",
    "series": "daily",

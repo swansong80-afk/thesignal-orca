@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fed Wrote Down Two More Hikes for 2027. The Plumbing Went the Other Way — Grading December FOMC: a 4.6% Dot Plot and the Second Lever on December 11 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* domain theme — Capital #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://thesignal-orca.pages.dev/daily-05-en">
+<link rel="alternate" hreflang="ko" href="https://thesignal-orca.pages.dev/daily-05">
+<link rel="alternate" hreflang="en" href="https://thesignal-orca.pages.dev/daily-05-en">
+<link rel="alternate" hreflang="x-default" href="https://thesignal-orca.pages.dev/daily-05">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="The Fed Wrote Down Two More Hikes for 2027. The Plumbing Went the Other Way.">
+<meta property="og:description" content="The 25 basis points came in 12–0, exactly as priced. The news was the dot plot: the 2027 median jumped to 4.6% from 4.1%, which is two more hikes. Yet the plumbing moved the other way that same week. Reserves rose $86.9 billion; standing repo take-up fell from $41.7 billion to $9 million. The second lever has not been pulled, and it is due on December 11.">
+<meta property="og:url" content="https://thesignal-orca.pages.dev/daily-05-en">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a href="/daily-05">KO</a><span>|</span><a class="on" href="/daily-05-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Capital<span class="en">자본</span></div>
+  <div class="meta">
+    <b>Published</b> · Daily No.05 · 11 December 2026<br>
+    <b>Domain</b> · Capital × Rates × Liquidity<br>
+    <b>Freshness</b> · Through 10:00 KST, 11 December 2026 — 8pm on 10 December in New York, after the first full session following the decision. The latest confirmed inputs are the 9 December policy rates and weekly reserve data, and the 10 December inflation report, equity close and 30-year auction. The 10 December overnight fixings (EFFR and SOFR) and the New York Fed's 11 December purchase schedule have not been released
+  </div>
+
+  <h1>The Fed Wrote Down Two More Hikes for 2027. The Plumbing Went the Other Way — Grading December FOMC: a 4.6% Dot Plot and the Second Lever on December 11</h1>
+  <h2 class="sub">The quarter-point hike came in 12–0, exactly where the price had put it. The event was not the statement but the dots: the 2027 median at 4.1% became 4.6%, two more hikes. And in the same week the plumbing moved the other way. Reserves rose $86.9 billion; standing repo take-up fell from $41.7 billion to $9 million. The second lever has not been pulled yet</h2>
+
+  <p class="lead">At <strong>04:00 KST on 10 December</strong> — 2pm on 9 December in Washington — the Federal Open Market Committee (<strong>FOMC</strong>) delivered the Federal Reserve's last decision of 2026. A <strong>25 basis point hike</strong> to a target range of <strong>4.00–4.25%</strong>, on a <strong>12–0 vote</strong>. That is exactly what the previous issue said was already in the price at 94%. No one dissented in favour of 50 basis points. In October two members had dissented in favour of <em>more</em> tightening; this time both were on the winning side.</p>
+
+  <p>Which means the decision itself is not the story. What was priced happened as priced. The event is the <strong>dot plot</strong> released at the same moment. The median of the 18 participants' year-end rate for <strong>2027 is now 4.6%</strong>, against 4.1% in September. From the new midpoint of 4.125%, 4.6% means <strong>50 basis points more — two more hikes</strong>. The previous issue set "one more" (4.4%) as its middle path. The answer was two dots harsher.</p>
+
+  <p>And in the same week, a number pointing the opposite way. Separately from the policy rate, the Fed has a window that adjusts the <em>quantity</em> of reserves — <strong>reserve management purchases</strong> (RMPs). It is still at zero. Yet reserves rose anyway. In the week to 9 December, bank reserves at the Fed were <strong>$2,992.3 billion</strong>, up <strong>$86.9 billion</strong> in a week, while the Treasury's cash account fell <strong>$95.2 billion</strong>. Rates went up; the plumbing loosened.</p>
+
+  <blockquote>
+    <p>The Fed pulled one lever this week: the rate. The plumbing moved the other way without being pulled. The second lever comes on 11 December — today.</p>
+  </blockquote>
+
+  <p>This piece does three things. First, it grades the four questions the previous issue posed against what actually happened, in public. Second, it opens up where 4.6% comes from, down to the individual dots. Third, it sets the week's plumbing numbers against the second lever due today, and says what that lever would settle. Where we were wrong, we say so first.</p>
+
+  <h3>The grade — what we got right, what we got wrong, what is still open</h3>
+  <p>Daily No.04 (9 December) forecast four things. ① A 25 basis point hike in December. ② Pressure was entirely in secured funding and the window absorbed it, but the buffer was already spent. ③ The open question was the 2027 dots: 4.1% would mean the last hike (path A), 4.4% one more (path B), and hawkish dots with blocked plumbing meant C. ④ <strong>The most informative number would be the purchase amount on 11 December.</strong></p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:28%">The question</th><th style="width:42%">What the record shows</th><th>Grade</th></tr></thead>
+    <tbody>
+      <tr><td>① 25bp hike</td><td>25bp, <strong>12–0</strong>, 4.00–4.25%</td><td><strong>Hit.</strong> Unanimous, down to the vote</td></tr>
+      <tr><td>② Pressure and the buffer</td><td>The window did absorb it. But reserves rose <strong>$86.9B</strong> in a week and SRF take-up fell from $41.7B to <strong>$9M</strong></td><td><strong>Phenomenon right, diagnosis wrong.</strong> "Buffer spent" reversed within a week</td></tr>
+      <tr><td>③ The 2027 dots</td><td>Median <strong>4.6%</strong>. 17 of 18 above the midpoint; nine at two hikes, eight at three</td><td><strong>Missed.</strong> Two dots beyond path B (4.4%)</td></tr>
+      <tr><td>④ The 11 December RMP</td><td>Still <strong>unreleased</strong>. Zero for the current period</td><td><strong>Open.</strong> Due today</td></tr>
+      <tr><td>"Most informative number"</td><td>What moved the market was the 9 December dot plot (10 December −3%)</td><td><strong>Partly refuted.</strong> 4.6%, not the purchase amount, set the price</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Graded against the previous issue's own text and this issue's primary-source ledger. The "diagnosis" correction rests on the 9 December H.4.1 (the Fed's weekly balance-sheet release) and New York Fed repo results.</p>
+
+  <p>Be precise about ②. The previous issue wrote that "the window worked as designed," and that was right: take-up of $41.67 billion on 30 November became <strong>$9 million</strong> on 9 December. The problem was the next sentence — that the buffer had already been spent. That buffer was refilling from somewhere else. When the Treasury spends down its account, the cash lands in the banking system as reserves. Late November ran the other way: coupon settlements refilled the Treasury's account and drained reserves. The first ten days of December ran exactly in reverse.</p>
+
+  <p>One lesson. <strong>The total quantity of reserves is set by the calendar before it is set by the Fed's discretion.</strong> That is why RMPs are not decided by "are reserves short now" but by "is a shortfall visible ahead." It is also why not restarting them this week breaks no rule.</p>
+
+  <h3>Where 4.6% comes from — growth marked up, inflation not marked down</h3>
+  <p>The December <strong>SEP</strong> (Summary of Economic Projections, the table where each of the 18 participants writes down growth, unemployment, inflation and a rate path) moved in two places: growth and rates.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:34%">Median</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>Longer run</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Fed funds (December)</strong></td><td>4.1</td><td><strong>4.6</strong></td><td>4.1</td><td>3.6</td><td>3.4</td></tr>
+      <tr><td>Fed funds (September)</td><td>4.1</td><td>4.1</td><td>3.9</td><td>3.6</td><td>3.2</td></tr>
+      <tr><td>Real GDP (Dec / Sep)</td><td>2.9 / 2.3</td><td>2.5 / 2.4</td><td>2.2 / 2.2</td><td>2.3 / 2.1</td><td>2.2 / 2.0</td></tr>
+      <tr><td>Unemployment (Dec / Sep)</td><td>4.1 / 4.1</td><td>4.2 / 4.1</td><td>4.2 / 4.1</td><td>4.2 / 4.1</td><td>4.2 / 4.2</td></tr>
+      <tr><td>PCE inflation (Dec / Sep)</td><td>3.7 / 3.7</td><td>2.4 / 2.3</td><td>2.2 / 2.1</td><td>2.0 / 2.0</td><td>2.0 / 2.0</td></tr>
+      <tr><td>Core PCE (Dec / Sep)</td><td>3.3 / 3.4</td><td>2.7 / 2.5</td><td>2.3 / 2.2</td><td>2.0 / 2.0</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Sources: Federal Reserve SEP, 9 December 2026 and 16 September 2026. Rates are year-end midpoints; others percent.</p>
+
+  <p>Read it in this order. Growth for 2026 was marked up <strong>from 2.3% to 2.9%</strong>, consistent with the chair's line that fourth-quarter growth "appears to be quite strong" after a third quarter above 4%. But inflation was not marked down. Core PCE for 2027 rose <strong>from 2.5% to 2.7%</strong>. More growth with stickier inflation requires a higher rate to reach the same 2% target. The jump in the 2027 median from 4.1% to 4.6% follows arithmetically.</p>
+
+  <p>The distribution shows how little cushion there is under that median. Of the 18 dots for end-2027, <strong>nine sit at 4.625%</strong> (two hikes), <strong>eight at 4.875%</strong> (three) and one at 3.625% (cuts). All 18 for 2026 sit on 4.125%. The committee is together through December and splits after it — and <strong>eight of 18 already see three hikes</strong>. The median says two hikes, but <strong>the eight who wrote down three</strong> show how thin that median is: the 2027 path sits between two and three.</p>
+
+  <p>Further out, the path bends down: 4.625% for 2027, 4.125% for 2028 and 3.625% for 2029 — 50 basis points of cuts in each of the following two years. The longer-run rate rose from 3.2% to <strong>3.4%</strong>. A higher neutral rate is the root that lifted the whole profile.</p>
+
+  <h3>The press conference — "we removed a second dose of accommodation"</h3>
+  <p>Chair Warsh read the number out himself: "The median participant projects the appropriate federal funds rate to rise to <strong>4.6 percent</strong> at the end of next year." Then he restated his own practice: "<strong>I did not submit a dot of my own</strong>, but I pledged to my colleagues six months ago that I will dutifully report on their dot plot until we've determined a different practice, something I anticipate in the new year."</p>
+
+  <p>The sentence that characterises the policy is this one: "<strong>by unanimous vote just earlier today, we removed a second dose of accommodation.</strong>" Accommodation means holding the policy rate below what inflation and employment would otherwise call for. One dose came out in September; the second came out in December. The next meeting, he said, is "seven, seven half weeks from now" — 26–27 January 2027.</p>
+
+  <p>On financial conditions he was careful. "Since our policy action in September, it's clear that financial conditions have tightened for some businesses and households. While 10-year yields are basically flat since then, spreads on the lowest-rated corporate bonds have increased rather considerably." And then: "<strong>financial conditions are tighter… I would be hard-pressed to characterize overall financial conditions as tight.</strong>" Hiking while declining to call the result tight leaves room for more, and the market read it that way.</p>
+
+  <p>His view of inflation's breadth is worth keeping. "If I were to look at the 199 individual components of PCE price measures over the past 12 months… <strong>Fifty-two percent</strong> of those goods and services showed price increases above 3 percent. That is still well above the <strong>32 percent</strong> level in the two decades that preceded the pandemic." That is why the Fed's own projections do not bring PCE inflation to 2% until 2029.</p>
+
+  <p>Politics came up twice. Asked about the president's weekend email to the governors, he said, "I did not receive one of those emails." Asked what a second hike says to a president demanding cuts, he said: "<strong>Independent does not mean isolated.</strong>" The next day the president called the Fed's policy "INSANE" in a social post. This piece gives that one sentence. What set the price was 4.6%, not the post.</p>
+
+  <h3>The market — flat on the day, down 3% the next</h3>
+  <p>On 9 December the market flinched and then recovered. The S&amp;P 500 fell as much as <strong>1.4%</strong> intraday after the statement; the dollar rose and yields ticked up. The press conference gave it back. The close was <strong>S&amp;P 500 7,258.07 (+0.01%)</strong>, <strong>Nasdaq Composite 24,063.38 (+0.16%)</strong>, Russell 2000 +0.68%, Nasdaq 100 +0.60%, and the Dow essentially flat.</p>
+
+  <p>Bonds actually steadied. Two-year <strong>4.8006%</strong> (−2bp), 10-year <strong>4.9613%</strong> (−5bp; some tallies show 4.93%, −8bp), 30-year 5.3316% (−4bp). The interesting number is the slope: <strong>2s10s</strong>, the gap between 2- and 10-year yields, narrowed to <strong>16 basis points</strong> and touched <strong>13</strong> intraday, the flattest in about two years. The short end hears more hikes; the long end prices slower growth.</p>
+
+  <p>The next morning brought a different input. November <strong>CPI</strong> came in at <strong>−0.1%</strong> month on month and <strong>+3.7%</strong> year on year — exactly as expected — with the core at +0.2% and <strong>+2.9%</strong>. An 8.6% monthly drop in gasoline did the work at the headline; energy is still up 13.9% over the year, and shelter rose 0.4% on the month and 3.7% on the year.</p>
+
+  <p>The same day, a crack opened in AI finance. <strong>Nscale</strong> halted construction at its West Virginia data-centre campus, tied to a roughly <strong>$45 billion</strong> contract with Anthropic, saying it needed to secure funding. Caterpillar fell 7.8%, CoreWeave 6.4%, Nebius 9.9%, GE Vernova 6.7%; the chip index dropped 4.7% and Nvidia more than 5%. Reports also said Nvidia's delayed quarterly filing, submitted after Wednesday's close, flagged data-centre partners struggling to secure financing, land and power.</p>
+
+  <p>The result: <strong>Dow −1,586.58 points (−3.13%)</strong>, <strong>S&amp;P 500 −2.91% to 7,046.57</strong>, <strong>Nasdaq −3.03% to 23,334.34</strong> — the Dow's worst day since 5 November. All 11 S&amp;P sectors closed lower; 42 stocks rose against 458 falling. The <strong>VIX</strong> jumped to 25.84, up nearly 25%. And yet the 10-year sat near <strong>4.92%</strong> and the 2-year at 4.77–4.78%. Rates were not the reason equities fell.</p>
+
+  <p>Where the rate market did move was January. The probability of a hike at the 26–27 January meeting went from 74.1% before the inflation report to <strong>80.4%</strong> after it (CME, via press reports; LSEG showed 76%). The 30-year auction that day sold <strong>$22 billion</strong> at <strong>5.300%</strong>, down from 5.441% in November, with a bid-to-cover of <strong>2.57</strong> (2.36 prior, 2.45 average over the previous ten) and indirect bidders at 70.8%. It cleared. It also tailed 1.2–1.4bp to the when-issued yield, so outlets split between "above average demand" and "softer demand."</p>
+
+  <h3>The plumbing — rates up, reserves up</h3>
+  <p>Here is the core of this piece. In the week the Fed raised rates, the numbers that describe the <em>quantity</em> of overnight money moved the other way — and what set the direction was the Treasury's account, not the Fed's discretion.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:24%">Date</th><th style="width:26%">SOFR (vs IORB)</th><th style="width:24%">SRF take-up</th><th>ON RRP</th></tr></thead>
+    <tbody>
+      <tr><td>2 Dec (Wed)</td><td>3.99% (+9bp)</td><td>$2.60B</td><td>—</td></tr>
+      <tr><td>7 Dec (Mon)</td><td>3.91% (+1bp)</td><td>$0.008B</td><td>$0.686B</td></tr>
+      <tr><td>8 Dec (Tue)</td><td>3.91% (+1bp)</td><td>$0.106B</td><td>$0.481B</td></tr>
+      <tr><td><strong>9 Dec (Wed)</strong></td><td><strong>3.91% (+1bp)</strong></td><td><strong>$0.009B</strong></td><td><strong>$0.281B</strong></td></tr>
+      <tr><td><strong>10 Dec (Thu)</strong></td><td>not yet published</td><td><strong>$0.003B</strong> (4.25%)</td><td><strong>$2.645B</strong> (4.00%)</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Sources: New York Fed reference rates and repo/reverse repo results, read directly from the APIs. The SRF (standing repo facility) and ON RRP (overnight reverse repo) figures are morning plus afternoon operations; rates are that day's offering rates. The 10 December SOFR and EFFR publish on the evening of 11 December KST.</p>
+
+  <p>Four readings.</p>
+
+  <p><strong>One: the pressure is gone.</strong> <strong>SOFR</strong> — the Secured Overnight Financing Rate, what it costs to borrow cash overnight against Treasuries — printed 4.03% on 30 November and <strong>3.91%</strong> on 9 December. That is <strong>1bp over</strong> the old <strong>IORB</strong> — the interest on reserve balances, what the Fed pays banks for deposits held with it — of 3.90%, and <strong>24bp under</strong> the new IORB of 4.15%. The unsecured side, <strong>EFFR</strong> (the Effective Federal Funds Rate), sat at 3.89% for five straight sessions. Late November's "secured only" squeeze has cleared.</p>
+
+  <p><strong>Two: the window is empty.</strong> The <strong>SRF</strong> — the Standing Repo Facility, where banks and dealers pledge Treasuries, agency debt or agency MBS for overnight cash — took $41.67 billion on 30 November. On 9 December it took <strong>$9 million</strong>; on 10 December, <strong>$3 million</strong>. The 9th was the last day at the old ceiling of 4.00%; the 10th was the first at 4.25%. The ceiling rose 25 basis points and use fell.</p>
+
+  <p><strong>Three: the Treasury's account did the work.</strong> In the H.4.1 release for the week to 9 December, reserves were <strong>$2,992.3 billion</strong>, up <strong>$86.9 billion</strong> on the week. The Treasury General Account (<strong>TGA</strong>) — the government's cash at the Fed — fell <strong>$95.2 billion</strong> to $867.5 billion on average, and stood at <strong>$823.0 billion</strong> on 9 December itself. When the Treasury spends, that cash becomes bank deposits and then reserves. The Fed bought nothing and reserves rose anyway.</p>
+
+  <p><strong>Four: reverse repo moved again.</strong> <strong>ON RRP</strong> — the overnight reverse repo facility where money market funds park cash at the Fed — took <strong>$281 million</strong> from four counterparties on 9 December. On 10 December, the first day of the new 4.00% floor, it took <strong>$2.645 billion</strong> from <strong>16</strong> counterparties: 9.4 times as much in a day. The natural reading is that the new floor is the old ceiling — 4.00% — so cash came back to the bottom of the corridor. One day is not a trend, but the direction is real.</p>
+
+  <p>Then there is 15 December. $58 billion of 3-year notes, $39 billion of 10-year notes and $22 billion of 30-year bonds settle that day: <strong>$119 billion</strong>. The net new money refills the Treasury's account and drains reserves by the same amount. Since the Treasury's account is what filled reserves this week, the next test comes from the same place.</p>
+
+  <h3>December 11 — the lever that has not been pulled</h3>
+  <p>The Fed has a tool that changes the quantity of reserves independently of the rate: <strong>RMPs</strong>. The Open Market Desk at the New York Fed buys Treasury bills in the secondary market. The seller's dealer gets cash, the cash becomes a bank deposit, and reserves rise. The policy rate, the target range and the corridor are untouched. The account it buys into is <strong>SOMA</strong>, the System Open Market Account.</p>
+
+  <p>The programme began in December 2025 at $40 billion a month, sized to pre-fund the April 2026 tax drain. It was cut to <strong>$10 billion a month through July</strong> and <strong>stopped in mid-August</strong>. According to the Desk's schedule there have been <strong>four straight periods with zero RMPs</strong> — 14 August–14 September, 15 September–14 October, 15 October–13 November, and the current 16 November–11 December. Only reinvestment purchases ran, $14–17 billion per period.</p>
+
+  <p>Here is exactly where things stand. In the current period, reinvestment purchases on 18 and 24 November and 1, 3 and 7 December used the planned <strong>$14.046 billion</strong> in full. Which means <strong>8 to 11 December are four days with no Desk operations at all.</strong> Nothing happens until the next period's schedule is published.</p>
+
+  <p>That schedule is due today. The New York Fed says it publishes "the monthly amount of secondary market Treasury purchases <strong>on or around the ninth business day of that month</strong>." December's business days are 1, 2, 3, 4, 7, 8, 9, 10 and 11, so the ninth is <strong>11 December</strong>. That is US Eastern time, so in Korea it lands late tonight or early tomorrow. At this piece's cutoff the Desk's table still shows 16 November–11 December as the current period, with the next release date blank.</p>
+
+  <div class="box">
+    <div class="h">In front of the second lever — the numbers as of the morning of 11 December</div>
+    <div class="l"><b>Current period RMP</b> $0 (16 Nov–11 Dec) · only $14.0B of reinvestment buying</div>
+    <div class="l"><b>This period's operations</b> five operations from 18 Nov to 7 Dec, $14.046B planned · <b>none since 7 Dec</b></div>
+    <div class="l"><b>Bank reserves</b> $2,992.3B (week to 9 Dec) · $98.5B above the 2026 low, $150.4B below the July high</div>
+    <div class="l"><b>Treasury account</b> $867.5B (week to 9 Dec average) · $823.0B on 9 Dec</div>
+    <div class="l"><b>Policy settings</b> target 4.00–4.25% · IORB 4.15% · SRF 4.25% · ON RRP 4.00% (effective 10 Dec)</div>
+    <div class="l"><b>Forecasts</b> $0–25B (New York Fed October survey: median $10B, 25th–75th percentile $0–15B)</div>
+  </div>
+
+  <p>Put those side by side and the first conclusion is that <strong>a zero today would not be surprising</strong>. Reserves rose $86.9 billion in a week, SOFR is 1bp over IORB and the window took $9 million. The Desk has no evidence this week that reserves are tight. Bloomberg read the November decision to extend the pause as "an indication that policymakers remain comfortable with the level of bank reserves," and the October minutes had the Desk judging reserves sufficient.</p>
+
+  <p>But one inconsistency remains. <strong>The Fed has written down two more hikes for 2027 while doing nothing to its balance sheet.</strong> Rate hikes reduce the quantity of money, and demand for reserves grows a little each month with currency in circulation and Treasury issuance. As long as the Fed runs only reinvestment, that demand accumulates. Which is why the RMP question keeps being deferred to "year-end" and "April".</p>
+
+  <p>The directive is built for that deferral. The purchase clause in the 9 December implementation note still says "when appropriate, increase the System Open Market Account holdings" — the same discretionary wording in force since June. <strong>Zero breaks no rule; $25 billion breaks no rule either.</strong> The question the market should ask is not the amount but the reason: why is it not appropriate now, or why has it become appropriate.</p>
+
+  <blockquote>
+    <p>The rate decision was finished this morning. What remains is not "how much will they buy" but "is buying appropriate now." If the answer is zero, the Fed is publicly signing off on leaving year-end funding to the market.</p>
+  </blockquote>
+
+  <h3>Verdict — the dots moved this week; the plumbing has not</h3>
+  <p>To sum up. There were two events this week and they pointed opposite ways. <strong>The dot plot moved toward two more hikes in 2027</strong> (4.1% to 4.6%). <strong>The plumbing moved toward more reserves</strong> (+$86.9 billion). One was decided by the Fed; the other by the Treasury. The market reacted to the first by falling 3% the next day, and the second kept overnight funding quiet.</p>
+
+  <p>So the verdict: <strong>the Fed is tightening with the rate and not with the balance sheet.</strong> That is the default setting for 2027. It implies two things. The good one is that the short-term funding market will not seize merely because the policy rate rises. The bad one is that <strong>the tightening shows up where the Fed does not intend it.</strong> 10 December is the example. The day after a hike, equities fell 3% and credit spreads widened for a reason that had nothing to do with the policy rate: an AI project could not get financed. The Fed declined to call financial conditions tight; the market went and made them tighter.</p>
+
+  <p>The previous issue's claim that "the most informative number is the 11 December purchase amount" was half right. What moved the market was 4.6%; the purchase amount has not been published. But the structure it pointed at — <strong>the rate and the plumbing move at different speeds, and the moment the plumbing runs dry the rate decision is reversed</strong> — is still the way to read this Fed. This week was the opposite case: the plumbing was wetting itself, not drying out.</p>
+
+  <div class="box">
+    <div class="h">What would flip the verdict</div>
+    <div class="l"><b>If year-end passes quietly</b> — ① SOFR stays within IORB+10bp after the 15 December settlement even with zero purchases ② 31 December SOFR within IORB+15bp and SRF below $50B ③ the January meeting hikes without lifting the 2027 dots further ④ reserves do not fall back below $2.95 trillion</div>
+    <div class="l"><b>If the plumbing tightens again</b> — ① SOFR above IORB+10bp after 15 December and SRF back above $10B ② ON RRP spikes above $50B at year-end (cash crowding into the floor) ③ zero purchases and reserves below $2.9 trillion by mid-December ④ the Fed discusses ad hoc operations or facility adjustments</div>
+    <div class="l"><b>If AI credit tightens first</b> — ① two or more project halts like Nscale ② data-centre and neocloud spreads widen further against the index ③ "hard-pressed to call them tight" is not repeated at the next meeting</div>
+  </div>
+
+  <p>I do not put probabilities on the three. This piece has no basis for them. One sentence can be said plainly. <strong>The risk in 2027 is not how much higher the rate goes, but where the higher rate lands first.</strong> On 10 December we got the trailer. The company that broke was not the one paying the most for overnight money; it was the one that could not raise the money at all.</p>
+
+  <h3>Dates to watch</h3>
+  <p><strong>11 December (US Eastern; late tonight or early tomorrow in Korea)</strong> — the New York Fed's purchase schedule for mid-December to mid-January. Whether RMPs move from zero, and to how much. Forecasts run $0–25 billion.</p>
+  <p><strong>15 December</strong> — $119 billion of coupon settlements. The three sessions after it are the trailer for year-end.</p>
+  <p><strong>23 December</strong> — November PCE (personal consumption expenditures prices). The first inflation read after the hike; the third estimate of third-quarter GDP lands the same morning.</p>
+  <p><strong>30 December</strong> — minutes of the December meeting: what was argued behind a 12–0 vote, and what justified the higher 2027 dots.</p>
+  <p><strong>31 December</strong> — the year-end turn. Last year SOFR printed 22bp over IORB and the SRF took $74.6 billion.</p>
+  <p><strong>26–27 January 2027</strong> — the next meeting. The market sees a hike at 80.4%; the dots have written down two.</p>
+  <p><strong>16–17 March 2027</strong> — an SEP meeting. Whether 4.6% holds or moves to 4.875% sets the tone for the year.</p>
+  <p><strong>26–27 October 2027</strong> — the meeting the Fed's own calendar now labels a "Monetary Policy Strategy Meeting." The first meeting with neither a rate vote nor a statement.</p>
+
+  <div class="weak">
+    <b>Weak links — what this piece could not confirm</b><br>
+    ① <b>The 10 December EFFR and SOFR are not published yet.</b> Overnight figures here run through 9 December; for 10 December only repo and reverse repo results exist. ② Why ON RRP rose 9.4 times on 10 December cannot be decomposed between the new 4.00% floor and year-end effects. It is one day. ③ The exact time and size of the 11 December announcement are unknown; the rule says only "on or around the ninth business day," and zero is possible. ④ The 9 December Dow close differs by outlet ($50,735.17 vs $50,740.08), so the text says "flat." ⑤ The claim that Nvidia's delayed filing "flagged data-centre partners struggling to secure financing" appears in only one outlet and is reported as such. ⑥ The 3% fall on 10 December is not decomposed between AI-financing fears and rate fears; the piece states only that both landed the same day. ⑦ Assessments of the 30-year auction split between "above average" and "softer"; figures are given with both readings. ⑧ Whether the chair is among the 18 SEP participants is not settled from the SEP's own labels. ⑨ Individual reasons for the higher 2027 dots are unavailable — the chair declined to read out others' dots. ⑩ January hike odds are 80.4% on CME as reported, against 76% on LSEG; aggregators differ. ⑪ The actual year-end fixings are unknown. ⑫ The effect on Korean short-term funding and the won was not examined, so no figures are given.
+  </div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — Federal Reserve and government</div>
+    <ol>
+      <li><span class="tier">Primary</span>Board of Governors, "Federal Reserve issues FOMC statement," 9 December 2026 (12–0, 4.00–4.25%) — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, "Implementation Note," 9 December 2026 (IORB 4.15%, SRF 4.25%, ON RRP 4.00%, discount rate 4.25%; effective 10 December) — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, "Summary of Economic Projections," 9 December 2026 (medians and dot distribution) — <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, "Transcript of Chairman Warsh's Press Conference," 9 December 2026 — <a href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf">federalreserve.gov (PDF)</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, "Meeting calendars and information" (2026 and 2027 schedules, strategy meeting) — <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, "H.4.1 — Factors Affecting Reserve Balances," 10 December 2026 (week to 9 Dec: reserves $2,992,295M, TGA $867,519M) — <a href="https://www.federalreserve.gov/releases/h41/current/">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Board of Governors, "FOMC statement," 28 October 2026 (for comparison) — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, reference rates (EFFR, SOFR) — <a href="https://markets.newyorkfed.org/api/rates/secured/sofr/last/6.json">SOFR API</a> · <a href="https://markets.newyorkfed.org/api/rates/unsecured/effr/last/5.json">EFFR API</a></li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, repo and reverse repo operation results — <a href="https://markets.newyorkfed.org/api/rp/repo/all/results/last/6.json">SRF API</a> · <a href="https://markets.newyorkfed.org/api/rp/reverserepo/all/results/last/4.json">ON RRP API</a></li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, "Treasury Securities Operational Details" and current-period operations CSV (RMP schedule; $14.046B used) — <a href="https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details">newyorkfed.org</a> · <a href="https://www.newyorkfed.org/medialibrary/media/markets/treasury-securities-schedule/current-schedule.csv">current-schedule.csv</a></li>
+      <li><span class="tier">Primary</span>Federal Reserve Bank of New York, "FAQs: Reserve Management Purchases and Reinvestment Purchases" (the ninth-business-day rule) — <a href="https://www.newyorkfed.org/markets/reserve-management-reinvestment-purchases-faq">newyorkfed.org</a></li>
+      <li><span class="tier">Primary</span>U.S. Bureau of Labor Statistics, "Consumer Price Index — November 2026," 10 December 2026 — <a href="https://www.bls.gov/news.release/cpi.nr0.htm">bls.gov</a></li>
+      <li><span class="tier">Primary</span>U.S. Bureau of Economic Analysis, "Release Schedule" (Personal Income and Outlays, November 2026 — 23 December) — <a href="https://www.bea.gov/news/schedule">bea.gov</a></li>
+      <li><span class="tier">Primary</span>U.S. Treasury, "Tentative Auction Schedule" ($119B of coupons settling 15 December) — <a href="https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf">treasury.gov</a></li>
+    </ol>
+    <div class="grp">Secondary — reporting and analysis</div>
+    <ol>
+      <li><span class="tier">Secondary</span>CNBC, "Dow drops 1,500 points for worst day since early November" (10 December close, Nscale, inflation) — <a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html">cnbc.com</a></li>
+      <li><span class="tier">Secondary</span>Reuters, "US stocks end flat, yields fall after Fed hikes" (9 December close, yields, 2s10s) — <a href="https://wealthinsights.metrobank.com.ph/news/global-markets-us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours">metrobank wealth insights</a></li>
+      <li><span class="tier">Secondary</span>investingLive, "Americas FX news wrap 9 Dec: Fed hikes, yields fall and stocks recover late" — <a href="https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/">investinglive.com</a></li>
+      <li><span class="tier">Secondary</span>investingLive, "FOMC dot plot and economic projections for December 2026" — <a href="https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/">investinglive.com</a></li>
+      <li><span class="tier">Secondary</span>The Stock Check, "Closing Briefing — 10 December 2026" — <a href="https://www.thestockcheck.com/pulse">thestockcheck.com</a></li>
+      <li><span class="tier">Secondary</span>Invested Alpha, "The Dow plunges 1,586 points… January hike bets climb" (74.1% to 80.4%) — <a href="https://investedalpha.com/news/dow-plunges-1586-points-worst-day-since-november-cpi-3-7-percent-january-hike-odds-trump-calls-fed-insane">investedalpha.com</a></li>
+      <li><span class="tier">Secondary</span>AFP, "Stocks slump, dollar jumps as inflation boosts US rate hike bets," 10 December 2026 — <a href="https://www.afp.com/en/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets">afp.com</a></li>
+      <li><span class="tier">Secondary</span>FxStreet (Danske), "Fed review: Fed hikes 25bp, signals more to come" — <a href="https://www.fxstreet.com/analysis/fed-review-fed-hikes-25bp-signals-more-to-come-202612092346">fxstreet.com</a></li>
+      <li><span class="tier">Secondary</span>investingLive, "US sells 30-year bonds at 5.300%," 10 December 2026 — <a href="https://investinglive.com/forex/us-sells-30-year-bonds-at-5-300/">investinglive.com</a></li>
+      <li><span class="tier">Secondary</span>TipRanks/TheFly, "Long bond reopening draws stronger demand at lower yield," 10 December 2026 — <a href="https://www.tipranks.com/news/the-fly-forex/long-bond-reopening-draws-stronger-demand-at-lower-yield">tipranks.com</a></li>
+      <li><span class="tier">Secondary</span>500metrics, "30-year bond auction of 10 December 2026" — <a href="https://500metrics.com/treasury/auctions/30-year-bond/2026-12-10">500metrics.com</a></li>
+      <li><span class="tier">Secondary</span>Bloomberg Law, "Fed Extends Halt to Reserve Management Purchases to Mid-December," 13 November 2026 — <a href="https://news.bloomberglaw.com/banking-law/fed-extends-halt-to-reserve-management-purchases-to-mid-december">bloomberglaw.com</a></li>
+      <li><span class="tier">Secondary</span>The Closing Print, "Warsh's Fed Hikes and Signals Two More," 9 December 2026 (intraday levels) — <a href="https://www.theclosingprint.net/2026/12/warsh-fed-hikes-signals-two-more-2027-market-reaction/">theclosingprint.net</a></li>
+    </ol>
+    <div class="grp">Treated as single-source or estimates</div>
+    <ol>
+      <li><span class="tier">Single-source</span>The claim that Nvidia's delayed filing warned of data-centre partners struggling to secure financing, land and power appears in one outlet (Your Market Edge).</li>
+      <li><span class="tier">Single-source</span>The 9 December Dow close ($50,735.17 / $50,740.08) and intraday dollar and gold levels differ by outlet or rest on one.</li>
+      <li><span class="tier">Single-source</span>Individual stock moves (Caterpillar −7.8%, CoreWeave −6.4%, Nebius −9.9%, GE Vernova −6.7%) rest on one or two outlets.</li>
+      <li><span class="tier">Single-source</span>Forecasts for the 11 December RMP ($0–25B, median $10B) come from the New York Fed's October survey and institution estimates via press reports.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This piece is information and analysis based on public primary sources and reporting. It does not recommend buying or selling any security or asset, does not set price targets and does not time trades. Figures are those available through 10:00 KST on 11 December 2026. <b>The 10 December EFFR and SOFR, and the 11 December purchase schedule and amount from the New York Fed, had not been published at this piece's cutoff.</b> The 11 December purchase amount, year-end funding fixings and any further change to the 2027 dots are unknown. The 10 December equity fall is treated as two events landing on one day — AI-financing fear and rate fear — without decomposition. The cause of the ON RRP increase is not settled from a single day. Figures and probabilities vary between aggregators. Investment decisions remain the reader's responsibility.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads change first</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past issues</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-05" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
