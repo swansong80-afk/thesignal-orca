@@ -1,338 +1,362 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 구조화 피드(JSON): https://thesignal-orca.pages.dev/signals.json — JSON은 HTML 색인 대상이 아니므로 <url> 항목에 넣지 않고 llms.txt·robots.txt·<link rel="alternate">에서 안내합니다. -->
+<!-- 구조화 피드(JSON): https://orcasignal.pages.dev/signals.json — JSON은 HTML 색인 대상이 아니므로 <url> 항목에 넣지 않고 llms.txt·robots.txt·<link rel="alternate">에서 안내합니다. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://thesignal-orca.pages.dev/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://orcasignal.pages.dev/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/archive</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://orcasignal.pages.dev/archive</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/sim</loc>
+    <loc>https://orcasignal.pages.dev/weekly-10</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://orcasignal.pages.dev/weekly-10-en</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orcasignal.pages.dev/map-04</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orcasignal.pages.dev/map-04-en</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://orcasignal.pages.dev/sim</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-05</loc>
+    <loc>https://orcasignal.pages.dev/daily-05</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-05-en</loc>
+    <loc>https://orcasignal.pages.dev/daily-05-en</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-04</loc>
+    <loc>https://orcasignal.pages.dev/daily-04</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-04-en</loc>
+    <loc>https://orcasignal.pages.dev/daily-04-en</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-03</loc>
+    <loc>https://orcasignal.pages.dev/daily-03</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-03-en</loc>
+    <loc>https://orcasignal.pages.dev/daily-03-en</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-02</loc>
+    <loc>https://orcasignal.pages.dev/daily-02</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-02-en</loc>
+    <loc>https://orcasignal.pages.dev/daily-02-en</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-01</loc>
+    <loc>https://orcasignal.pages.dev/daily-01</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/daily-01-en</loc>
+    <loc>https://orcasignal.pages.dev/daily-01-en</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-01</loc>
+    <loc>https://orcasignal.pages.dev/weekly-01</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-02</loc>
+    <loc>https://orcasignal.pages.dev/weekly-02</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-03</loc>
+    <loc>https://orcasignal.pages.dev/weekly-03</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-04</loc>
+    <loc>https://orcasignal.pages.dev/weekly-04</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-04-appendix</loc>
+    <loc>https://orcasignal.pages.dev/weekly-04-appendix</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-05</loc>
+    <loc>https://orcasignal.pages.dev/weekly-05</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-09</loc>
+    <loc>https://orcasignal.pages.dev/weekly-09</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-09-en</loc>
+    <loc>https://orcasignal.pages.dev/weekly-09-en</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-08</loc>
+    <loc>https://orcasignal.pages.dev/weekly-08</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-08-en</loc>
+    <loc>https://orcasignal.pages.dev/weekly-08-en</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-07</loc>
+    <loc>https://orcasignal.pages.dev/weekly-07</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/weekly-06</loc>
+    <loc>https://orcasignal.pages.dev/weekly-06</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/map-03</loc>
+    <loc>https://orcasignal.pages.dev/map-03</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/map-03-en</loc>
+    <loc>https://orcasignal.pages.dev/map-03-en</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/map-02</loc>
+    <loc>https://orcasignal.pages.dev/map-02</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/map-01</loc>
+    <loc>https://orcasignal.pages.dev/map-01</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/deep-05</loc>
+    <loc>https://orcasignal.pages.dev/deep-05</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/deep-04</loc>
+    <loc>https://orcasignal.pages.dev/deep-04</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/deep-01</loc>
+    <loc>https://orcasignal.pages.dev/deep-01</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/deep-02</loc>
+    <loc>https://orcasignal.pages.dev/deep-02</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/deep-03</loc>
+    <loc>https://orcasignal.pages.dev/deep-03</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/deep-03-part2</loc>
+    <loc>https://orcasignal.pages.dev/deep-03-part2</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/verify</loc>
+    <loc>https://orcasignal.pages.dev/verify</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/verify-system</loc>
+    <loc>https://orcasignal.pages.dev/verify-system</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/books</loc>
+    <loc>https://orcasignal.pages.dev/books</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w01</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w01</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w02</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w02</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w03</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w03</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w04</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w04</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w05</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w05</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w06</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w06</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w07</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w07</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w08</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w08</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-w09</loc>
+    <loc>https://orcasignal.pages.dev/legacy-w09</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-dr01</loc>
+    <loc>https://orcasignal.pages.dev/legacy-dr01</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-dr02</loc>
+    <loc>https://orcasignal.pages.dev/legacy-dr02</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-dr03</loc>
+    <loc>https://orcasignal.pages.dev/legacy-dr03</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-m01</loc>
+    <loc>https://orcasignal.pages.dev/legacy-m01</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/legacy-m02</loc>
+    <loc>https://orcasignal.pages.dev/legacy-m02</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/llms.txt</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://orcasignal.pages.dev/llms.txt</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/archive/book1-hegemony-investing.md</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thesignal-orca.pages.dev/archive/book2-unconnected-world.md</loc>
+    <loc>https://orcasignal.pages.dev/archive/book1-hegemony-investing.md</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thesignal-orca.pages.dev/archive/book3-mind-of-holding.md</loc>
+    <loc>https://orcasignal.pages.dev/archive/book2-unconnected-world.md</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://orcasignal.pages.dev/archive/book3-mind-of-holding.md</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

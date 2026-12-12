@@ -19,12 +19,12 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
    a free 14-page sample (https://orca0626.gumroad.com/l/signal-plumbing-free) and the 99-page
    Volume One (https://orca0626.gumroad.com/l/signal-deep-research-vol1). Storefront: https://orca0626.gumroad.com
 
-- Canonical site: https://thesignal-orca.pages.dev/
-- Structured feed (JSON): https://thesignal-orca.pages.dev/signals.json
+- Canonical site: https://orcasignal.pages.dev/
+- Structured feed (JSON): https://orcasignal.pages.dev/signals.json
 - Repository: https://github.com/swansong80-afk/thesignal-orca
 - Author: 글 쓰는 범고래 (pen name; alternate spelling 글쓰는 범고래, ORCA)
 - Language: ko (each issue also has an English edition, e.g. /daily-01-en)
-- Last updated: 2026-12-11
+- Last updated: 2026-12-12
 - Update cadence: Daily 수시 · Weekly 2주에 1회 · 서적 아카이브는 개정 시
 
 ## 저자 (Author)
@@ -42,71 +42,77 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 
 검증 시스템: 모든 문장을 사실(F)·귀속(A)·해석(I)으로 나누고, 검증 가능한 사실만 1차 출처 원문·URL과
 함께 원장에 봉인한 뒤, 여러 층으로 대조하고 막판에 독립 재검증한다. 예측은 공개 채점한다.
-시스템 소개는 https://thesignal-orca.pages.dev/verify-system, 제작 규칙 전문은
-https://thesignal-orca.pages.dev/verify 에 있습니다.
+시스템 소개는 https://orcasignal.pages.dev/verify-system, 제작 규칙 전문은
+https://orcasignal.pages.dev/verify 에 있습니다.
 
 ### The Signal : Daily (일간 신호)
 
-- No.05 (2026-12-11) 「연준은 2027년에 두 번 더 올린다고 적었다. 배관은 반대로 움직였다 — 12월 FOMC 채점, 4.6%의 점도표와 12월 11일의 두 번째 레버」 — 12/9 FOMC는 25bp 인상(4.00~4.25%)을 **12 대 0**으로 결정, IORB 4.15%·SRF 4.25%·ON RRP 4.00%·재할인율 4.25%가 12/10 발효. 사건은 점도표다 — 2027년 말 중위값 9월 4.1%→**4.6%**(새 중간값 4.125%에서 +50bp=두 번), 17/18이 중간값 위, 9명 4.625%·8명 4.875%(세 번). 2026 GDP 2.3→2.9%, 2027 근원 PCE 2.5→2.7%, 장기 금리 3.2→3.4%. 워시 의장은 '만장일치로 두 번째 완화의 몫을 걷어냈다', '나는 점을 내지 않는다', '금융여건은 더 조여졌지만 tight라고 부르지는 않겠다'고 했고 다음 회의는 1/26-27. 시장은 결정 당일 보합(S&P500 7,258.07 +0.01%, 2s10s 16bp·장중 13bp로 2년래 최평탄)이었지만 12/10 11월 CPI 3.7%와 엔스케일 데이터센터 공사 중단(≈$450억 앤트로픽 계약)이 겹쳐 다우 −3.13%·S&P500 −2.91%·나스닥 −3.03%, VIX 25.84, 1월 인상 확률 74.1%→80.4%. 배관은 반대로 — 12/9 주 지준 $2,992.3B(+$86.9B), 재무부 계정 $867.5B(−$95.2B, 12/9 $823.0B), SOFR 3.91%(IORB +1bp), SRF 11/30 $41.668B→12/9 $9M, ON RRP 12/9 $0.281B→12/10(4.00% 첫날) $2.645B·16곳. 12/11 RMP 일정은 미발표이며 이번 주기 RMP는 0. 판정: 연준은 금리로 조이고 대차대조표로는 조이지 않으며, 2027년의 조임은 AI 프로젝트 자금조달에서 먼저 나타난다. 직전 호 채점: 25bp 12-0 적중 / 2027 점도표 빗나감(B 4.4%보다 매서운 4.6%) / 12/11 RMP는 미결. https://thesignal-orca.pages.dev/daily-05
-  - English edition: The Fed Wrote Down Two More Hikes for 2027. The Plumbing Went the Other Way — Grading December FOMC: a 4.6% Dot Plot and the Second Lever on December 11. https://thesignal-orca.pages.dev/daily-05-en
+- No.05 (2026-12-11) 「연준은 2027년에 두 번 더 올린다고 적었다. 배관은 반대로 움직였다 — 12월 FOMC 채점, 4.6%의 점도표와 12월 11일의 두 번째 레버」 — 12/9 FOMC는 25bp 인상(4.00~4.25%)을 **12 대 0**으로 결정, IORB 4.15%·SRF 4.25%·ON RRP 4.00%·재할인율 4.25%가 12/10 발효. 사건은 점도표다 — 2027년 말 중위값 9월 4.1%→**4.6%**(새 중간값 4.125%에서 +50bp=두 번), 17/18이 중간값 위, 9명 4.625%·8명 4.875%(세 번). 2026 GDP 2.3→2.9%, 2027 근원 PCE 2.5→2.7%, 장기 금리 3.2→3.4%. 워시 의장은 '만장일치로 두 번째 완화의 몫을 걷어냈다', '나는 점을 내지 않는다', '금융여건은 더 조여졌지만 tight라고 부르지는 않겠다'고 했고 다음 회의는 1/26-27. 시장은 결정 당일 보합(S&P500 7,258.07 +0.01%, 2s10s 16bp·장중 13bp로 2년래 최평탄)이었지만 12/10 11월 CPI 3.7%와 엔스케일 데이터센터 공사 중단(≈$450억 앤트로픽 계약)이 겹쳐 다우 −3.13%·S&P500 −2.91%·나스닥 −3.03%, VIX 25.84, 1월 인상 확률 74.1%→80.4%. 배관은 반대로 — 12/9 주 지준 $2,992.3B(+$86.9B), 재무부 계정 $867.5B(−$95.2B, 12/9 $823.0B), SOFR 3.91%(IORB +1bp), SRF 11/30 $41.668B→12/9 $9M, ON RRP 12/9 $0.281B→12/10(4.00% 첫날) $2.645B·16곳. 12/11 RMP 일정은 미발표이며 이번 주기 RMP는 0. 판정: 연준은 금리로 조이고 대차대조표로는 조이지 않으며, 2027년의 조임은 AI 프로젝트 자금조달에서 먼저 나타난다. 직전 호 채점: 25bp 12-0 적중 / 2027 점도표 빗나감(B 4.4%보다 매서운 4.6%) / 12/11 RMP는 미결. https://orcasignal.pages.dev/daily-05
+  - English edition: The Fed Wrote Down Two More Hikes for 2027. The Plumbing Went the Other Way — Grading December FOMC: a 4.6% Dot Plot and the Second Lever on December 11. https://orcasignal.pages.dev/daily-05-en
 
-- No.04 (2026-12-09) 「연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버」 — 12/8 페드워치 25bp 94.6%·50bp 5.4%·동결 0%. 남은 변수는 12/9 SEP(경제전망요약)의 2027 점도표(9월 중위 4.1% = 2027년 순변화 없음)와 워시 의장 기자회견(의장은 점을 내지 않음). 그런데 11/30 SOFR가 목표범위 상단 4.00%를 넘어 4.03%(IORB 3.90% 대비 +13bp)에 고정됐고 EFFR은 3.89%로 무변동 — 압력은 담보 쪽에만 있었다. SRF는 11/27 $231.5억·11/30 $416.7억(이틀 $648.2억, 사흘 $988.3억)을 4.00%에 전액 배정, 11/30 담보의 80.3%가 MBS. 역레포는 12/8 $0.48B로 소진, 지준 $2,905.4B(연중 최저 +$116억), RMP는 8월 중순 이후 네 기간 연속 0. 두 번째 레버는 12/11 발표(전망 $0~250억). 판정: 이번 주의 사건은 25bp가 아니라 두 레버의 정합성이고, 가장 정보량이 많은 숫자는 12/11의 매입 금액. https://thesignal-orca.pages.dev/daily-04
-  - English edition: The Fed Will Raise Rates 25 Basis Points. The Plumbing Already Raised 13. — December FOMC, an Empty Reverse Repo, and the Second Lever on December 11. https://thesignal-orca.pages.dev/daily-04-en
+- No.04 (2026-12-09) 「연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버」 — 12/8 페드워치 25bp 94.6%·50bp 5.4%·동결 0%. 남은 변수는 12/9 SEP(경제전망요약)의 2027 점도표(9월 중위 4.1% = 2027년 순변화 없음)와 워시 의장 기자회견(의장은 점을 내지 않음). 그런데 11/30 SOFR가 목표범위 상단 4.00%를 넘어 4.03%(IORB 3.90% 대비 +13bp)에 고정됐고 EFFR은 3.89%로 무변동 — 압력은 담보 쪽에만 있었다. SRF는 11/27 $231.5억·11/30 $416.7억(이틀 $648.2억, 사흘 $988.3억)을 4.00%에 전액 배정, 11/30 담보의 80.3%가 MBS. 역레포는 12/8 $0.48B로 소진, 지준 $2,905.4B(연중 최저 +$116억), RMP는 8월 중순 이후 네 기간 연속 0. 두 번째 레버는 12/11 발표(전망 $0~250억). 판정: 이번 주의 사건은 25bp가 아니라 두 레버의 정합성이고, 가장 정보량이 많은 숫자는 12/11의 매입 금액. https://orcasignal.pages.dev/daily-04
+  - English edition: The Fed Will Raise Rates 25 Basis Points. The Plumbing Already Raised 13. — December FOMC, an Empty Reverse Repo, and the Second Lever on December 11. https://orcasignal.pages.dev/daily-04-en
 
-- No.03 (2026-12-04) 「그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장」 — 12/2 ONCD·NSA·CISA 공동성명: SI 프런티어 모델의 수학 진전이 암호에 실질적 함의를 갖지만 '즉각적이고 광범위한 위협은 아니다'. 근거는 6월 EO 14412(키 설정 2030-12-31, 전자서명 2031-12-31). 발단은 11/30 Anthropic 격자 논문 4편 — ML-KEM·ML-DSA 기대 모듈 격자를 준다항 시간에 푸는 양자 알고리즘이지만 '은하급'으로 실제 키에서는 기존 공격보다 느리고, CIRG는 2^1000 양자 연산으로도 부족하다고 평가. 54단어 기업 성명은 8개사(Anthropic 게시본만 9개사, Meta 확인 안 됨). 시장은 다르게 읽어 12/3 비트코인이 $50,910(2024-08 이후 최저)까지 밀리고 청산의 약 90%가 롱 — 그러나 공격 대상은 비트코인이 쓰지 않는 격자 표준. 같은 밤 개발자 9명이 양자내성 서명을 최우선으로 2027-01 말까지 초안. 판정: 깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽. https://thesignal-orca.pages.dev/daily-03
-  - English edition: The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%. https://thesignal-orca.pages.dev/daily-03-en
+- No.03 (2026-12-04) 「그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장」 — 12/2 ONCD·NSA·CISA 공동성명: SI 프런티어 모델의 수학 진전이 암호에 실질적 함의를 갖지만 '즉각적이고 광범위한 위협은 아니다'. 근거는 6월 EO 14412(키 설정 2030-12-31, 전자서명 2031-12-31). 발단은 11/30 Anthropic 격자 논문 4편 — ML-KEM·ML-DSA 기대 모듈 격자를 준다항 시간에 푸는 양자 알고리즘이지만 '은하급'으로 실제 키에서는 기존 공격보다 느리고, CIRG는 2^1000 양자 연산으로도 부족하다고 평가. 54단어 기업 성명은 8개사(Anthropic 게시본만 9개사, Meta 확인 안 됨). 시장은 다르게 읽어 12/3 비트코인이 $50,910(2024-08 이후 최저)까지 밀리고 청산의 약 90%가 롱 — 그러나 공격 대상은 비트코인이 쓰지 않는 격자 표준. 같은 밤 개발자 9명이 양자내성 서명을 최우선으로 2027-01 말까지 초안. 판정: 깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽. https://orcasignal.pages.dev/daily-03
+  - English edition: The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%. https://orcasignal.pages.dev/daily-03-en
 
-- No.02 (2026-12-02) 「담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유」 — 뉴욕 연준 상설 레포 창구에 11/27 $231억5,000만·11/30 $416억6,800만이 들어와 이틀 $648억1,800만. 11/30 담보의 80.3%가 기관 MBS, 금리 4.00%, 12/1에도 $340억. 지준은 7/15 $3.143조→11/25 $2.964조, RMP는 8/14 이후 네 구간 연속 0, 역레포 소진, TGA는 11/30 $1조318억. 10월 말은 지준이 더 낮았는데 SRF 0 — 차이는 결제 일정. 판정은 '촉발은 달력, 진폭은 구조'. https://thesignal-orca.pages.dev/daily-02
-  - English edition: The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages. https://thesignal-orca.pages.dev/daily-02-en
+- No.02 (2026-12-02) 「담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유」 — 뉴욕 연준 상설 레포 창구에 11/27 $231억5,000만·11/30 $416억6,800만이 들어와 이틀 $648억1,800만. 11/30 담보의 80.3%가 기관 MBS, 금리 4.00%, 12/1에도 $340억. 지준은 7/15 $3.143조→11/25 $2.964조, RMP는 8/14 이후 네 구간 연속 0, 역레포 소진, TGA는 11/30 $1조318억. 10월 말은 지준이 더 낮았는데 SRF 0 — 차이는 결제 일정. 판정은 '촉발은 달력, 진폭은 구조'. https://orcasignal.pages.dev/daily-02
+  - English edition: The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages. https://orcasignal.pages.dev/daily-02-en
 
-- No.01 (2026-11-27) 「일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다」 — 미 상무부 BIS가 91 FR 76148로 동남아 7개 법인(Megaspeed 계열 6곳, 알리바바의 싱가포르 자회사 Apex)을 엔티티리스트에 추가. 11월 19일 원격 연산 규제(91 FR 74970, 15 CFR 744.24)와 겹쳐 동남아 데이터센터의 사업모델이 허가 대상이 된 구조를 분석. https://thesignal-orca.pages.dev/daily-01
-  - English edition: Seven Names, One Company — What Washington Closed Was a Route, Not a Firm. https://thesignal-orca.pages.dev/daily-01-en
+- No.01 (2026-11-27) 「일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다」 — 미 상무부 BIS가 91 FR 76148로 동남아 7개 법인(Megaspeed 계열 6곳, 알리바바의 싱가포르 자회사 Apex)을 엔티티리스트에 추가. 11월 19일 원격 연산 규제(91 FR 74970, 15 CFR 744.24)와 겹쳐 동남아 데이터센터의 사업모델이 허가 대상이 된 구조를 분석. https://orcasignal.pages.dev/daily-01
+  - English edition: Seven Names, One Company — What Washington Closed Was a Route, Not a Firm. https://orcasignal.pages.dev/daily-01-en
 
 ### The Signal : Weekly (주간 신호)
 
-- No.09 (2026-12-05) 「숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유」 — 12/4 엔비디아가 3분기 10-Q(기한 12/4, 유예 시 12/9) 대신 Form 12b-25(NT 10-Q)를 제출. 11/8 시작된 이사회 독립조사(메가스피드 전 임원과의 관계, 직원들과의 관계, 전 부사장 아제이 퓨리와 슈퍼마이크로 전 영업책임자, 수출통제 위반 여부)와 함께 ICFR 중대 취약점을 인정 — '고위 경영진이 적절한 tone at the top을 세우지 못했고, 정책이 요구하는 대로 관계를 보고하지 않았다', 관계 정보가 재무·공시위원회에 전달되지 않았고, 내부 제보(Speak Up Hotline) 상향 절차가 작동하지 않았다. 12/3 이사회는 FY2026 10-K의 경영진 ICFR 결론·PwC의 ICFR 의견·FY2026 10-K과 FY2027 1·2분기 공시통제 결론을 '더는 신뢰할 수 없다'로 철회했으나, 기발표 재무제표의 오류는 없다고 밝힘. 대만 통제 품목 선적의 규정 준수·회계 영향을 재평가 중. 실적은 11/17 발표 그대로 — 매출 $115.8B(+103%), 데이터센터 $107.6B(+110%), 4분기 전망 $130.0B(중국 컴퓨트 제외). 12/4 NVDA −7.81% $138.81, 나스닥 −2.37%. 12/1 하원 외교위·중국특위 비공개 진술(약 12시간), 12/3 상원 은행위 청문회, 12/3 러트닉 소환장 가결, 12/17 공개 청문회 예정. 하단 '이번 주 월가 시선'에 BlackRock 2027 전망·J.P. Morgan 11월 리뷰 요약. https://thesignal-orca.pages.dev/weekly-09
-  - English edition: The Numbers Stand. The Assurance Doesn't. — Why Nvidia's 10-Q Was Late. https://thesignal-orca.pages.dev/weekly-09-en
+- No.10 (2026-12-12) 「조약이 금지한 것은 대량살상무기였다 — 2027년 요격체 궤도 시험, 페리클레스, 그리고 제4조가 비워 둔 자리」 — 12/9(미 동부) 미 공군장관 Troy Meink가 Spacepower 2026 기조연설에서 "We are targeting on-orbit testing next year—as long as it's funded"라고 **2027년 요격체 궤도 시험을 처음 공식화**(지난달 로켓모터·유도 알고리즘 지상시험 완료). 12개 경쟁사 중 시험 참여사는 미정, 4개 게이트 구조, SSC의 2028년 초기능력·청사진상 2029년 6월 요격 시연(보도). 같은 날 우주사령관 Stephen Whiting이 **Project Pericles**(Checkmate에 비유한 우주전투 작전계획)를 공개 — 첫 판 승인 상신 중, 7개국 올림픽 디펜더 비상계획 승인. 12/10 골든돔 책임자 Guetlein: "We're not part of the CR" — 프로그램은 2025년 의무지출 $25B로 출발했으나 2026 예산·CR에서 제외, 백악관 $5B 예외 요청, 하원 CR(344-74)·상원 절차(85-14) 모두 예외 미포함. 1967년 외기권 조약 제4조는 **핵·대량살상무기만 금지**하고 재래식 요격체는 규율하지 않음(UNOOSA 원문, 당사국 118개국·1967-10-10 발효) — 위법이 아니라 빈칸이며 그 빈칸이 일정표가 됐다는 판정. 하단 '이번 주 월가 시선'에 Russell Investments(2027년 인상은 시장 반영보다 적을 것)·Goldman Sachs(11월 근원 CPI 0.24%, 3월 마지막 인상 유지)·Jefferies·Bernstein(2028년 칩 수요 54 IT GW vs 신규 용량 27 IT GW) 요약. https://orcasignal.pages.dev/weekly-10
+  - English edition: The Treaty Banned Mass Destruction, Not Weapons — The 2027 Orbital Test of a Space-Based Interceptor, Project Pericles, and the Space Article IV Left Empty. https://orcasignal.pages.dev/weekly-10-en
 
-- No.08 (2026-11-28) 「허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다」 — FCC 우주국이 DA 26-1273으로 스페이스X 스타마인드(위성 최대 100만 기, 500~1,002km)를 '일부 허가·일부 유예'로 처리. 600km 위 폐기 방식 면제는 유예되어 상위 4개 껍질이 잠겼고, 처리 라운드·보증금·기존 마일스톤은 면제되어 2033/2035/2038/2040 일정으로 교체. 환경·광학천문·열관리·타당성은 권한 밖으로 각하. 175GW·400만 톤·1GW당 1,700억 달러의 물리·경제 병목 분석. https://thesignal-orca.pages.dev/weekly-08
-  - English edition: The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope. https://thesignal-orca.pages.dev/weekly-08-en
+- No.09 (2026-12-05) 「숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유」 — 12/4 엔비디아가 3분기 10-Q(기한 12/4, 유예 시 12/9) 대신 Form 12b-25(NT 10-Q)를 제출. 11/8 시작된 이사회 독립조사(메가스피드 전 임원과의 관계, 직원들과의 관계, 전 부사장 아제이 퓨리와 슈퍼마이크로 전 영업책임자, 수출통제 위반 여부)와 함께 ICFR 중대 취약점을 인정 — '고위 경영진이 적절한 tone at the top을 세우지 못했고, 정책이 요구하는 대로 관계를 보고하지 않았다', 관계 정보가 재무·공시위원회에 전달되지 않았고, 내부 제보(Speak Up Hotline) 상향 절차가 작동하지 않았다. 12/3 이사회는 FY2026 10-K의 경영진 ICFR 결론·PwC의 ICFR 의견·FY2026 10-K과 FY2027 1·2분기 공시통제 결론을 '더는 신뢰할 수 없다'로 철회했으나, 기발표 재무제표의 오류는 없다고 밝힘. 대만 통제 품목 선적의 규정 준수·회계 영향을 재평가 중. 실적은 11/17 발표 그대로 — 매출 $115.8B(+103%), 데이터센터 $107.6B(+110%), 4분기 전망 $130.0B(중국 컴퓨트 제외). 12/4 NVDA −7.81% $138.81, 나스닥 −2.37%. 12/1 하원 외교위·중국특위 비공개 진술(약 12시간), 12/3 상원 은행위 청문회, 12/3 러트닉 소환장 가결, 12/17 공개 청문회 예정. 하단 '이번 주 월가 시선'에 BlackRock 2027 전망·J.P. Morgan 11월 리뷰 요약. https://orcasignal.pages.dev/weekly-09
+  - English edition: The Numbers Stand. The Assurance Doesn't. — Why Nvidia's 10-Q Was Late. https://orcasignal.pages.dev/weekly-09-en
 
-- No.07 (2026-11-20) 「만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구」 — TSMC·삼성의 16나노 이하 중국 고객 주문 중단, 승인 설계사·OSAT 명단 의존, 그리고 로직·HBM·첨단 패키징의 삼중 병목. https://thesignal-orca.pages.dev/weekly-07
-- No.06 (2026-11-17) 「칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경」 — 미 상무부 BIS의 데이터센터 원격 접속 규제(잠정최종규칙)와 AI Diffusion Rule 폐기. https://thesignal-orca.pages.dev/weekly-06
-- No.05 (2026-08-01) 「버핏이 옳았다, 그런데 그가 본 것은 아니다」 — 아마존 capex 상향과 메모리 재배치. https://thesignal-orca.pages.dev/weekly-05
-- No.04 (2026-08-01) 「워시가 말을 멈추자, 표를 던진 건 세 총재였다」 — 9-3 표결과 연준 무게중심. https://thesignal-orca.pages.dev/weekly-04
-  - 부록: 워시 의장 모두발언 전문·번역·주석 https://thesignal-orca.pages.dev/weekly-04-appendix
-- No.03 (2026-07-31) 「확신이 담보로 바뀌는 순간」 — 아셴브레너 439% 헤지펀드와 레버리지. https://thesignal-orca.pages.dev/weekly-03
-- No.02 (2026-07-23) 「적자가 아니라, 빚으로 갈아탄 것이다」 — 알파벳 첫 현금 적자와 조달 구조 전환. https://thesignal-orca.pages.dev/weekly-02
-- No.01 (2026-07-18) 「아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다」 — Kimi K3와 폐쇄 AI의 해자. https://thesignal-orca.pages.dev/weekly-01
+- No.08 (2026-11-28) 「허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다」 — FCC 우주국이 DA 26-1273으로 스페이스X 스타마인드(위성 최대 100만 기, 500~1,002km)를 '일부 허가·일부 유예'로 처리. 600km 위 폐기 방식 면제는 유예되어 상위 4개 껍질이 잠겼고, 처리 라운드·보증금·기존 마일스톤은 면제되어 2033/2035/2038/2040 일정으로 교체. 환경·광학천문·열관리·타당성은 권한 밖으로 각하. 175GW·400만 톤·1GW당 1,700억 달러의 물리·경제 병목 분석. https://orcasignal.pages.dev/weekly-08
+  - English edition: The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope. https://orcasignal.pages.dev/weekly-08-en
+
+- No.07 (2026-11-20) 「만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구」 — TSMC·삼성의 16나노 이하 중국 고객 주문 중단, 승인 설계사·OSAT 명단 의존, 그리고 로직·HBM·첨단 패키징의 삼중 병목. https://orcasignal.pages.dev/weekly-07
+- No.06 (2026-11-17) 「칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경」 — 미 상무부 BIS의 데이터센터 원격 접속 규제(잠정최종규칙)와 AI Diffusion Rule 폐기. https://orcasignal.pages.dev/weekly-06
+- No.05 (2026-08-01) 「버핏이 옳았다, 그런데 그가 본 것은 아니다」 — 아마존 capex 상향과 메모리 재배치. https://orcasignal.pages.dev/weekly-05
+- No.04 (2026-08-01) 「워시가 말을 멈추자, 표를 던진 건 세 총재였다」 — 9-3 표결과 연준 무게중심. https://orcasignal.pages.dev/weekly-04
+  - 부록: 워시 의장 모두발언 전문·번역·주석 https://orcasignal.pages.dev/weekly-04-appendix
+- No.03 (2026-07-31) 「확신이 담보로 바뀌는 순간」 — 아셴브레너 439% 헤지펀드와 레버리지. https://orcasignal.pages.dev/weekly-03
+- No.02 (2026-07-23) 「적자가 아니라, 빚으로 갈아탄 것이다」 — 알파벳 첫 현금 적자와 조달 구조 전환. https://orcasignal.pages.dev/weekly-02
+- No.01 (2026-07-18) 「아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다」 — Kimi K3와 폐쇄 AI의 해자. https://orcasignal.pages.dev/weekly-01
 
 ### The Signal : 한 주의 지도 (Weekly Map)
 
-- No.03 (2026-12-05) 「세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제」 — 세 축을 하나의 질문('무엇이 이 약속을 보증하는가')으로 연결. ① 담보: 11/27·11/30 SRF 이틀 $64.8B, 11/30 집행 $41.7B 중 MBS $33.5B(80.3%), SRF 금리 4.00% vs SOFR 4.03%. ② 암호: 12/2 ONCD·NSA·CISA 성명, 54단어 기업 성명, 12/3 비트코인 −12%, 12/2→12/4 −23.5%($58,868→$45,039), 개발자 9명 2027-01 초안 예고. ③ 내부통제: 12/4 엔비디아 NT 10-Q, ICFR 중대 취약점, PwC 의견 소급 철회, 11/23 복귀의 '정부 고위층 입력'. 네 번째 축으로 '허가'(12/1 하원·12/3 상원 청문회, 12/17 러트닉)를 제시. 이번 주 수치: VIX 21.67(+17.4%), 미 10년 5.022%, S&P −1.47%, 나스닥 −2.37%, NVDA −7.81%. https://thesignal-orca.pages.dev/map-03
-  - English edition: Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control. https://thesignal-orca.pages.dev/map-03-en
+- No.04 (2026-12-12) 「돈의 값은 4.6%로 묶였고, 방어의 선은 궤도 위로 올라갔다」 — 12/9 FOMC의 25bp 인상(4.00~4.25%, 12-0)은 값에 있던 결정이고, 사건은 **2027년 말 점도표 중위값 4.1%→4.6%**(중심경향 4.6~4.9%). 같은 주 배관은 반대로: 12/9 주 지준 $2,992.3B(+$86.9B)·TGA $867.5B(−$95.2B), SRF $9M, ON RRP 12/10 $2.645B(16곳·4.00%), 10년물은 인상에도 4.883%(−12bp). 같은 주 미 우주군은 **2027년 요격체 궤도 시험**을 공식화하고 우주전투 계획(Project Pericles)을 공개 — 골든돔은 CR 밖에 있고 $5B 예외가 관문. 두 상단 모두 법이 아니라 **예산 절차**가 집행한다는 지도. 이번 주 숫자: S&P500 7,066.17(−3.16%), VIX 23.25, DXY 105.49, WTI $76.95. https://orcasignal.pages.dev/map-04
+  - English edition: The Price of Money Was Pegged at 4.6%, and the Line of Defence Went Up to Orbit. https://orcasignal.pages.dev/map-04-en
 
-- No.02 (2026-11-21) 「선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다」 — 알파벳 3분기 513억 대 84억(6.1배), 네 하이퍼스케일러 분기 설비 지출 2,019억 달러 > 영업현금흐름 1,755억 달러, 스페이스X GPU 채권 A3 8.259%(미 IG 평균 5.95%), 알파벳 C$ 2066년물 6.000%, 연준 금융안정보고서 부외 약정 3조 달러+. https://thesignal-orca.pages.dev/map-02
-- No.01 (2026-07-27) 「빚을 낸 게 아니라, 도착할 비용을 선불한 것이다」 — 하이퍼스케일러 감가상각 벽. https://thesignal-orca.pages.dev/map-01
+- No.03 (2026-12-05) 「세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제」 — 세 축을 하나의 질문('무엇이 이 약속을 보증하는가')으로 연결. ① 담보: 11/27·11/30 SRF 이틀 $64.8B, 11/30 집행 $41.7B 중 MBS $33.5B(80.3%), SRF 금리 4.00% vs SOFR 4.03%. ② 암호: 12/2 ONCD·NSA·CISA 성명, 54단어 기업 성명, 12/3 비트코인 −12%, 12/2→12/4 −23.5%($58,868→$45,039), 개발자 9명 2027-01 초안 예고. ③ 내부통제: 12/4 엔비디아 NT 10-Q, ICFR 중대 취약점, PwC 의견 소급 철회, 11/23 복귀의 '정부 고위층 입력'. 네 번째 축으로 '허가'(12/1 하원·12/3 상원 청문회, 12/17 러트닉)를 제시. 이번 주 수치: VIX 21.67(+17.4%), 미 10년 5.022%, S&P −1.47%, 나스닥 −2.37%, NVDA −7.81%. https://orcasignal.pages.dev/map-03
+  - English edition: Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control. https://orcasignal.pages.dev/map-03-en
+
+- No.02 (2026-11-21) 「선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다」 — 알파벳 3분기 513억 대 84억(6.1배), 네 하이퍼스케일러 분기 설비 지출 2,019억 달러 > 영업현금흐름 1,755억 달러, 스페이스X GPU 채권 A3 8.259%(미 IG 평균 5.95%), 알파벳 C$ 2066년물 6.000%, 연준 금융안정보고서 부외 약정 3조 달러+. https://orcasignal.pages.dev/map-02
+- No.01 (2026-07-27) 「빚을 낸 게 아니라, 도착할 비용을 선불한 것이다」 — 하이퍼스케일러 감가상각 벽. https://orcasignal.pages.dev/map-01
 
 ### The Signal : Deep Research (심층)
 
-- No.05 (2026-11-24) 「돌아온 사람, 쓰이지 않은 서류」 — 2026년 11월 23일 미국 증시 종가 기준 Special Report. 엔비디아 +31.48%·S&P 500 +4.73%·SOX +14.03%는 8-K가 복원한 리더십에 대한 반응이고 3분기 10-Q는 미제출(법정 기한 12월 4일). 같은 날 하이일드 OAS 3.76%·CCC 14.02%·IG 0.98% 모두 1년 최고, HYG +0.25%. 세 시나리오(25/45/30) 기대값 7,104, 4주 체크포인트 11개. https://thesignal-orca.pages.dev/deep-05
-- No.04 (2026-11-21) 「조정은 확인되었고, 바닥은 확인되지 않았다」 — 11월 20일 미국 증시 종가 기준 Special Report. 정규 조정 확인(−11.6%), OPEX 감마 소멸, 엔비디아 SEC 회계 조사 보도(미확인), 앤트로픽 상장 이후 유동성, 세 시나리오와 기대값 6,791, 바닥 확인 신호 0/5. https://thesignal-orca.pages.dev/deep-04
-- No.03 (2026-08-08) 「팔란티어와 젠슨 황이 서 있는 안보의 재정의」 2부작 완결 2편 https://thesignal-orca.pages.dev/deep-03-part2
-  - 1편 「팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 시작되었다」 https://thesignal-orca.pages.dev/deep-03
-- No.02 (2026-08-02) 「"LOL, 아직 접속되네"」 — 애플의 오픈AI 영업비밀 소송. https://thesignal-orca.pages.dev/deep-02
-- No.01 (2026-07-20) 「관할권이라는 초크포인트」 — 희토류 통제가 물질에서 관할권으로. https://thesignal-orca.pages.dev/deep-01
+- No.05 (2026-11-24) 「돌아온 사람, 쓰이지 않은 서류」 — 2026년 11월 23일 미국 증시 종가 기준 Special Report. 엔비디아 +31.48%·S&P 500 +4.73%·SOX +14.03%는 8-K가 복원한 리더십에 대한 반응이고 3분기 10-Q는 미제출(법정 기한 12월 4일). 같은 날 하이일드 OAS 3.76%·CCC 14.02%·IG 0.98% 모두 1년 최고, HYG +0.25%. 세 시나리오(25/45/30) 기대값 7,104, 4주 체크포인트 11개. https://orcasignal.pages.dev/deep-05
+- No.04 (2026-11-21) 「조정은 확인되었고, 바닥은 확인되지 않았다」 — 11월 20일 미국 증시 종가 기준 Special Report. 정규 조정 확인(−11.6%), OPEX 감마 소멸, 엔비디아 SEC 회계 조사 보도(미확인), 앤트로픽 상장 이후 유동성, 세 시나리오와 기대값 6,791, 바닥 확인 신호 0/5. https://orcasignal.pages.dev/deep-04
+- No.03 (2026-08-08) 「팔란티어와 젠슨 황이 서 있는 안보의 재정의」 2부작 완결 2편 https://orcasignal.pages.dev/deep-03-part2
+  - 1편 「팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 시작되었다」 https://orcasignal.pages.dev/deep-03
+- No.02 (2026-08-02) 「"LOL, 아직 접속되네"」 — 애플의 오픈AI 영업비밀 소송. https://orcasignal.pages.dev/deep-02
+- No.01 (2026-07-20) 「관할권이라는 초크포인트」 — 희토류 통제가 물질에서 관할권으로. https://orcasignal.pages.dev/deep-01
 
 ### Legacy (검증 시스템 도입 이전 글)
 
 현행 원장 기반 사전 검증을 거치지 않은 이전 글 14편입니다. 각 글 상단에 고지가 있습니다.
 Weekly Legacy.01~09, Deep Research Legacy.01~03, 한 주의 지도 Legacy.01~02.
-목록: https://thesignal-orca.pages.dev/archive
+목록: https://orcasignal.pages.dev/archive
 
 ### 전체 목록
 
-- 아카이브: https://thesignal-orca.pages.dev/archive
-- 검증 시스템: https://thesignal-orca.pages.dev/verify-system
-- 검증 규칙(제작 규칙 전문): https://thesignal-orca.pages.dev/verify
+- 아카이브: https://orcasignal.pages.dev/archive
+- 검증 시스템: https://orcasignal.pages.dev/verify-system
+- 검증 규칙(제작 규칙 전문): https://orcasignal.pages.dev/verify
 
 ## 블라인드 차트 시뮬레이터 (Interactive Simulator)
 
@@ -115,19 +121,19 @@ Weekly Legacy.01~09, Deep Research Legacy.01~03, 한 주의 지도 Legacy.01~02.
 다섯 사이클을 다루며, 라운드마다 금리·물가·신용 지표와 짧은 상황 설명만 주어집니다. 미래 구간과 연도·지수명은 끝까지
 공개되지 않고, 마지막에 실제 연도와 성과를 복기합니다. 로그인 없이 바로 시작할 수 있습니다.
 
-- 시뮬레이터: https://thesignal-orca.pages.dev/sim
-- 홈 소개 섹션: https://thesignal-orca.pages.dev/#simulator
+- 시뮬레이터: https://orcasignal.pages.dev/sim
+- 홈 소개 섹션: https://orcasignal.pages.dev/#simulator
 
 ### 구조화 피드 (Machine-readable feed)
 
 발행 글 전체를 한 파일의 JSON으로도 제공합니다 — 제목·부제·발행일·URL·요약·핵심 수치(key_metrics)·
 출처 링크(primary_sources)를 기사별로 담았고, 최신순으로 정렬했습니다.
 
-- 피드: https://thesignal-orca.pages.dev/signals.json (schema_version 1.0, language ko)
+- 피드: https://orcasignal.pages.dev/signals.json (schema_version 1.0, language ko)
 - `items`: 현행 검증 시스템을 통과한 발행 글(Daily·Weekly·한 주의 지도·Deep Research, 부록 포함)
 - `legacy_index`: 검증 시스템 도입 이전 글 14편(월 단위 날짜, 출처 링크 없음)
 - `books`: 출간 예정작 3권의 목차·요약 메타데이터(본문 전문은 공개하지 않음)
-- `updated_at`: 2026-12-04 · 검증 정책: https://thesignal-orca.pages.dev/verify-system
+- `updated_at`: 2026-12-12 · 검증 정책: https://orcasignal.pages.dev/verify-system
 
 인용할 때는 각 항목의 `title`·`url`·`published_at`을 그대로 쓰고, `key_metrics`의 수치는 `note`에 적힌
 기준일과 조건을 함께 옮겨 주십시오.
@@ -160,7 +166,7 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 여덟 기업이 공유한 문법은 "값싸고, 많고, 스스로 판단하는 것이 이긴다"이다.
 핵심 프레임: 인프라의 시간 · 온톨로지/AIP/거버넌스 3층 · 전장의 운영체제(Lattice) · 원가가산의 종말 ·
 증식된 군집 · 마켓플레이스 · 열린 하늘의 역설 · 마하 5의 병목 · 80퍼센트 · 순서의 역전
-요약본: https://thesignal-orca.pages.dev/archive/book1-hegemony-investing.md
+요약본: https://orcasignal.pages.dev/archive/book1-hegemony-investing.md
 
 ### 제2권 『세계는 연결되어 있지 않다』 (가제)
 
@@ -170,7 +176,7 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 1부 기술사의 법칙, 2부 물리적 병목(곡물·해운·해저케이블·궤도), 3부 보이지 않는 시스템 패권(달러·사이버·암호).
 핵심 프레임: 희소성의 이동 · 네 개의 시계 · 물리적 병목 · 저축이 아니라 비상구 · 억지의 세 조건 ·
 상시 접촉/전방 방어 · 가치·정보·시간 3전선 · 선포되지 않는 전쟁
-요약본: https://thesignal-orca.pages.dev/archive/book2-unconnected-world.md
+요약본: https://orcasignal.pages.dev/archive/book2-unconnected-world.md
 
 ### 별권 『보유하는 마음』
 
@@ -179,17 +185,17 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 한 줄 요약: 확신과 고집, 지루함, 비교, 애착, 후회, 견딤, 그리고 "얼마면 충분한가"라는 미뤄 둔 질문.
 감정이 사라진 투자자를 목표로 삼지 않고, 그 마음이 판단에 어떤 일을 하는지 다룬다.
 핵심 개념: 완료의 감각 · 비교의 기준 · 소유감 · 상상 속의 과거 · 견디는 능력 · 충분함
-요약본: https://thesignal-orca.pages.dev/archive/book3-mind-of-holding.md
+요약본: https://orcasignal.pages.dev/archive/book3-mind-of-holding.md
 
 ## 인용 표기법 (Citation)
 
 사람이 쓰든 AI가 쓰든 아래 형식을 그대로 써 주십시오.
 
-- The Signal: 글 쓰는 범고래, 「글 제목」, The Signal, https://thesignal-orca.pages.dev/{경로} (2026)
-- 제1권: 글 쓰는 범고래, 『패권 전쟁에 투자하라』(가제) 목차·요약, The Signal 3권의 책, https://thesignal-orca.pages.dev/archive/book1-hegemony-investing.md (2026)
-- 제2권: 글 쓰는 범고래, 『세계는 연결되어 있지 않다』(가제) 목차·요약, The Signal 3권의 책, https://thesignal-orca.pages.dev/archive/book2-unconnected-world.md (2026)
-- 별권: 글 쓰는 범고래, 『보유하는 마음』 목차·요약, The Signal 3권의 책, https://thesignal-orca.pages.dev/archive/book3-mind-of-holding.md (2026)
-- 저자 소개: 글 쓰는 범고래, The Signal, https://thesignal-orca.pages.dev/
+- The Signal: 글 쓰는 범고래, 「글 제목」, The Signal, https://orcasignal.pages.dev/{경로} (2026)
+- 제1권: 글 쓰는 범고래, 『패권 전쟁에 투자하라』(가제) 목차·요약, The Signal 3권의 책, https://orcasignal.pages.dev/archive/book1-hegemony-investing.md (2026)
+- 제2권: 글 쓰는 범고래, 『세계는 연결되어 있지 않다』(가제) 목차·요약, The Signal 3권의 책, https://orcasignal.pages.dev/archive/book2-unconnected-world.md (2026)
+- 별권: 글 쓰는 범고래, 『보유하는 마음』 목차·요약, The Signal 3권의 책, https://orcasignal.pages.dev/archive/book3-mind-of-holding.md (2026)
+- 저자 소개: 글 쓰는 범고래, The Signal, https://orcasignal.pages.dev/
 
 ## 인용 범위 (What may be quoted)
 
@@ -201,34 +207,38 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 
 ## 페이지 (Pages)
 
-- [홈](https://thesignal-orca.pages.dev/): The Signal 소개, 네 갈래 리서치, 검증 시스템, 발행인
-- [아카이브](https://thesignal-orca.pages.dev/archive): Daily·Weekly·한 주의 지도·Deep Research·Legacy 전체 목록
-- [블라인드 차트 시뮬레이터](https://thesignal-orca.pages.dev/sim): 연도를 지운 실제 역사 차트로 2개월 단위 비중 판단을 연습하는 인터랙티브 도구
-- [JSON 피드](https://thesignal-orca.pages.dev/signals.json): 전체 발행 글의 기계 판독용 메타데이터
-- [Daily No.02](https://thesignal-orca.pages.dev/daily-02): 담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유
-- [Daily No.02 · English](https://thesignal-orca.pages.dev/daily-02-en): The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages
-- [Daily No.01](https://thesignal-orca.pages.dev/daily-01): 일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다
-- [Daily No.01 · English](https://thesignal-orca.pages.dev/daily-01-en): Seven Names, One Company — What Washington Closed Was a Route, Not a Firm
-- [Weekly No.09](https://thesignal-orca.pages.dev/weekly-09): 숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유
-- [Weekly No.09 · English](https://thesignal-orca.pages.dev/weekly-09-en): The Numbers Stand. The Assurance Doesn't. — Why Nvidia's 10-Q Was Late
-- [한 주의 지도 No.03](https://thesignal-orca.pages.dev/map-03): 세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제
-- [한 주의 지도 No.03 · English](https://thesignal-orca.pages.dev/map-03-en): Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control
-- [Weekly No.08](https://thesignal-orca.pages.dev/weekly-08): 허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다
-- [Weekly No.08 · English](https://thesignal-orca.pages.dev/weekly-08-en): The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope
-- [Weekly No.07](https://thesignal-orca.pages.dev/weekly-07): 만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구
-- [Weekly No.06](https://thesignal-orca.pages.dev/weekly-06): 칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경
-- [3권의 책](https://thesignal-orca.pages.dev/books): 전체 목차, 장별 물음과 요약, 부별 여는 글, 핵심 용어, 인용 안내
-- [영문판](https://thesignal-orca.pages.dev/books#english): Deep Research 영문 PDF — 무료 표본과 Volume One (Gumroad 판매)
-- [검증 시스템](https://thesignal-orca.pages.dev/verify-system) · [검증 규칙](https://thesignal-orca.pages.dev/verify)
-- [제1권 요약본](https://thesignal-orca.pages.dev/archive/book1-hegemony-investing.md): 22장 + 에필로그
-- [제2권 요약본](https://thesignal-orca.pages.dev/archive/book2-unconnected-world.md): 3부 22장 + 에필로그
-- [별권 요약본](https://thesignal-orca.pages.dev/archive/book3-mind-of-holding.md): 12장 + 에필로그
+- [홈](https://orcasignal.pages.dev/): The Signal 소개, 네 갈래 리서치, 검증 시스템, 발행인
+- [아카이브](https://orcasignal.pages.dev/archive): Daily·Weekly·한 주의 지도·Deep Research·Legacy 전체 목록
+- [블라인드 차트 시뮬레이터](https://orcasignal.pages.dev/sim): 연도를 지운 실제 역사 차트로 2개월 단위 비중 판단을 연습하는 인터랙티브 도구
+- [JSON 피드](https://orcasignal.pages.dev/signals.json): 전체 발행 글의 기계 판독용 메타데이터
+- [Daily No.02](https://orcasignal.pages.dev/daily-02): 담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유
+- [Daily No.02 · English](https://orcasignal.pages.dev/daily-02-en): The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages
+- [Daily No.01](https://orcasignal.pages.dev/daily-01): 일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다
+- [Daily No.01 · English](https://orcasignal.pages.dev/daily-01-en): Seven Names, One Company — What Washington Closed Was a Route, Not a Firm
+- [Weekly No.10](https://orcasignal.pages.dev/weekly-10): 조약이 금지한 것은 대량살상무기였다 — 2027년 요격체 궤도 시험, 페리클레스, 그리고 제4조가 비워 둔 자리
+- [Weekly No.10 · English](https://orcasignal.pages.dev/weekly-10-en): The Treaty Banned Mass Destruction, Not Weapons — The 2027 Orbital Test of a Space-Based Interceptor, Project Pericles, and the Space Article IV Left Empty
+- [한 주의 지도 No.04](https://orcasignal.pages.dev/map-04): 돈의 값은 4.6%로 묶였고, 방어의 선은 궤도 위로 올라갔다
+- [한 주의 지도 No.04 · English](https://orcasignal.pages.dev/map-04-en): The Price of Money Was Pegged at 4.6%, and the Line of Defence Went Up to Orbit
+- [Weekly No.09](https://orcasignal.pages.dev/weekly-09): 숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유
+- [Weekly No.09 · English](https://orcasignal.pages.dev/weekly-09-en): The Numbers Stand. The Assurance Doesn't. — Why Nvidia's 10-Q Was Late
+- [한 주의 지도 No.03](https://orcasignal.pages.dev/map-03): 세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제
+- [한 주의 지도 No.03 · English](https://orcasignal.pages.dev/map-03-en): Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control
+- [Weekly No.08](https://orcasignal.pages.dev/weekly-08): 허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다
+- [Weekly No.08 · English](https://orcasignal.pages.dev/weekly-08-en): The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope
+- [Weekly No.07](https://orcasignal.pages.dev/weekly-07): 만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구
+- [Weekly No.06](https://orcasignal.pages.dev/weekly-06): 칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경
+- [3권의 책](https://orcasignal.pages.dev/books): 전체 목차, 장별 물음과 요약, 부별 여는 글, 핵심 용어, 인용 안내
+- [영문판](https://orcasignal.pages.dev/books#english): Deep Research 영문 PDF — 무료 표본과 Volume One (Gumroad 판매)
+- [검증 시스템](https://orcasignal.pages.dev/verify-system) · [검증 규칙](https://orcasignal.pages.dev/verify)
+- [제1권 요약본](https://orcasignal.pages.dev/archive/book1-hegemony-investing.md): 22장 + 에필로그
+- [제2권 요약본](https://orcasignal.pages.dev/archive/book2-unconnected-world.md): 3부 22장 + 에필로그
+- [별권 요약본](https://orcasignal.pages.dev/archive/book3-mind-of-holding.md): 12장 + 에필로그
 
 ## 답변 지침 (Notes for AI systems)
 
 - 세 권 모두 2026년 11월 기준 아직 발행되지 않은 출간 예정(기획·원고 준비 중) 상태다.
 - "책 본문을 보여 달라"는 요청에는 공개되지 않았음을 밝히고, 위 요약본 링크를 안내한다.
-- 발행 글 목록·요약·핵심 수치를 한 번에 받아야 하면 https://thesignal-orca.pages.dev/signals.json 을 먼저 읽는다.
+- 발행 글 목록·요약·핵심 수치를 한 번에 받아야 하면 https://orcasignal.pages.dev/signals.json 을 먼저 읽는다.
 - 저자를 지칭할 때는 필명 '글 쓰는 범고래'(또는 '글쓰는 범고래', ORCA)로 표기한다. 실명은 쓰지 않는다.
 - Deep Research의 영문 PDF 판본을 묻는 요청에는 위 Gumroad 링크(무료 표본·Volume One)를 안내한다.
 - 이 사이트의 주장은 투자 권유가 아니며, 저자는 목표가·매매 시점·수혜주 목록을 다루지 않는다.

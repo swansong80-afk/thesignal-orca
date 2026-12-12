@@ -2,23 +2,23 @@
  "schema_version": "1.0",
  "publication": "The Signal",
  "author": "글 쓰는 범고래 (ORCA)",
- "canonical_site": "https://thesignal-orca.pages.dev",
- "feed_url": "https://thesignal-orca.pages.dev/signals.json",
- "updated_at": "2026-12-11",
+ "canonical_site": "https://orcasignal.pages.dev",
+ "feed_url": "https://orcasignal.pages.dev/signals.json",
+ "updated_at": "2026-12-12",
  "language": "ko",
- "verification_policy_url": "https://thesignal-orca.pages.dev/verify-system",
- "archive_url": "https://thesignal-orca.pages.dev/archive",
- "llms_txt_url": "https://thesignal-orca.pages.dev/llms.txt",
+ "verification_policy_url": "https://orcasignal.pages.dev/verify-system",
+ "archive_url": "https://orcasignal.pages.dev/archive",
+ "llms_txt_url": "https://orcasignal.pages.dev/llms.txt",
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 24,
+  "items": 26,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
    "daily": 5,
-   "weekly": 10,
-   "weekly-map": 3,
+   "weekly": 11,
+   "weekly-map": 4,
    "deep-research": 6
   }
  },
@@ -35,13 +35,307 @@
  },
  "items": [
   {
+   "id": "weekly-10",
+   "series": "weekly",
+   "number": 10,
+   "title": "조약이 금지한 것은 대량살상무기였다 — 2027년 요격체 궤도 시험, 페리클레스, 그리고 제4조가 비워 둔 자리",
+   "subtitle": "12월 9일 미 공군장관은 '내년에 궤도에서 시험하겠다, 자금이 되면'이라고 처음 공식 확인했다. 같은 주 우주사령관은 전투계획의 이름을 꺼냈다. 1967년 외기권 조약 제4조는 대량살상무기만 궤도에서 금지했고, 요격체는 그 문장에 걸리지 않는다 — 위법이 아니라 '아무것도 정하지 않은 조문'이 2027년의 일정표가 됐다",
+   "published_at": "2026-12-12",
+   "url": "https://orcasignal.pages.dev/weekly-10",
+   "summary": "12월 9일(미 동부) Spacepower 2026 기조연설에서 미 공군장관 Troy Meink가 \"We are targeting on-orbit testing next year—as long as it's funded\"라고 말하며 2027년 우주기반 요격체(SBI) 궤도 시험을 처음 공식화했다. 지난달 로켓모터·유도 알고리즘 등 핵심 하드웨어 지상시험을 완료했고, 12개 경쟁사 중 시험 참여사는 미정이며 4개 게이트 구조로 선별한다(SSC 2026-04-24: 20건 OTA·12개사·최대 32억 달러·2028년 초기능력·pLEO·부스트/중간/활공 단계). 프로그램 청사진에는 요격 시연이 2029년 6월로 잡혀 있다는 보도가 있다. 같은 날 미 우주사령관 Stephen Whiting이 Project Pericles(Checkmate에 비유한 우주전투 작전계획)를 처음 공개했고 첫 판이 승인 상신 중이며, 7개국 올림픽 디펜더 비상계획은 승인됐다. 12월 10일 골든돔 책임자 Michael Guetlein은 \"We're not part of the CR. We were not part of the department's top line\"이라며 프로그램이 임시예산 밖에 있음을 밝혔다 — 2025년 의무지출 약 250억 달러로 출발했으나 2026 예산·가을 CR에서 제외, 백악관은 50억 달러 예외를 요청했고 하원 CR(344-74)·상원 절차표결(85-14) 모두 예외를 담지 않았다. 2026년 9월 14일 미 정부의 궤도상 우주통제무기 보유 첫 공개, 10월 말 중국의 위성발사체 시험(로이터, 요격 성공 미확인)이 배경이다. 법: 1967년 외기권 조약 제4조는 핵·대량살상무기만 궤도에서 금지하고 재래식 무기는 규율하지 않으며, '어떤 종류의 무기든 시험 금지'와 '평화적 목적' 조항은 달·천체에 적용된다(UNOOSA 원문, 당사국 118개국, 1967-10-10 발효). 군축회의 PAROS(1985~)·PPWT(2008·2014)는 40년간 성과가 없었다. 판정: 위법이 아니라 빈칸이며, 빈칸은 일정표가 됐고, 그 일정을 붙잡고 있는 것은 조약이 아니라 3월 19일까지 연장하는 임시예산(상원 최종 표결 대기)이다. 하단 '이번 주 월가 시선'에 Russell Investments(2027년 인상은 시장 반영보다 적을 것)·Goldman Sachs(11월 근원 CPI 0.24%·3월 마지막 인상 유지)·Jefferies·Bernstein(2028년 칩 수요 54 IT GW vs 신규 용량 27 IT GW, 변압기 리드타임 4~5년) 요약.",
+   "key_metrics": [
+    {
+     "name": "2027년 요격체 궤도 시험",
+     "value": "2027",
+     "unit": "연도",
+     "as_of": "2026-12-09",
+     "note": "공군장관 공식화. \"자금이 확보된다면\" 조건부. 참여 기업 미정"
+    },
+    {
+     "name": "SBI 계약 상한",
+     "value": "$3.2B",
+     "unit": "USD",
+     "as_of": "2026-04-24",
+     "note": "20건 OTA·12개사. 상한이며 집행액 아님"
+    },
+    {
+     "name": "초기 능력 목표",
+     "value": "2028",
+     "unit": "연도",
+     "as_of": "2026-04-24",
+     "note": "골든돔 아키텍처 통합 시연. Guetlein은 2028년 여름"
+    },
+    {
+     "name": "요격 시연 예정(보도)",
+     "value": "2029-06",
+     "unit": "date",
+     "as_of": "2026-12-10",
+     "note": "프로그램 청사진 인용 보도. 정부 문서 미확인"
+    },
+    {
+     "name": "골든돔 CR 예외 요청",
+     "value": "$5B",
+     "unit": "USD",
+     "as_of": "2026-11-24",
+     "note": "백악관 요청. 하원·상원 CR 모두 미포함"
+    },
+    {
+     "name": "골든돔 포트폴리오 규모",
+     "value": "$175B / $185B",
+     "unit": "USD",
+     "as_of": "2026-12-10",
+     "note": "공식 연사 소개 $175B, 일부 보도 $185B — 불일치 미해결"
+    },
+    {
+     "name": "조약 당사국",
+     "value": "118",
+     "unit": "개국",
+     "as_of": "2026-01-01",
+     "note": "1967-10-10 발효. 제4조는 핵·대량살상무기만 금지"
+    },
+    {
+     "name": "CR 표결",
+     "value": "344-74 / 85-14",
+     "unit": "표",
+     "as_of": "2026-12-11",
+     "note": "하원 통과 / 상원 절차표결. 상원 최종 표결 미확정"
+    }
+   ],
+   "source_count": 29,
+   "domains": [
+    "지정학",
+    "자본",
+    "국제법"
+   ],
+   "domain": "지정학",
+   "domain_en": "Geopolitics",
+   "verification": "ledger-verified",
+   "title_en": "The Treaty Banned Mass Destruction, Not Weapons — The 2027 Orbital Test of a Space-Based Interceptor, Project Pericles, and the Space Article IV Left Empty",
+   "url_en": "https://orcasignal.pages.dev/weekly-10-en",
+   "related_ids": [
+    "map-04",
+    "daily-05",
+    "weekly-09"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "U.S. Space Systems Command, \"Space Force's Space Based Interceptor Program…\", 2026-04-24",
+     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4470337/space-forces-space-based-interceptor-program-to-counter-growing-speed-and-maneu"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Space Force, \"SecAF announces on-orbit space control weapons,\" 2026-09-15",
+     "url": "https://www.spaceforce.mil/News/Article-Display/Article/4601219/secaf-announces-on-orbit-space-control-weapons/"
+    },
+    {
+     "tier": "primary",
+     "source": "Executive Order 14186, \"The Iron Dome for America,\" 90 FR 8767, 2025-02-03",
+     "url": "https://www.federalregister.gov/documents/full_text/html/2025/02/03/2025-02182.html"
+    },
+    {
+     "tier": "primary",
+     "source": "UNOOSA, Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space (1967)",
+     "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html"
+    },
+    {
+     "tier": "primary",
+     "source": "UNOOSA/COPUOS, \"Status of International Agreements… as at 1 January 2026,\" A/AC.105/C.2/2026/CRP.9/Rev.1",
+     "url": "https://www.unoosa.org/res/oosadoc/data/documents/2026/aac_105c_22026crp/aac_105c_22026crp_9rev_1_0_html/AC105_C2_2026_CRP09Rev01E.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Spacepower 2026 speaker profile — Golden Dome portfolio $175 billion",
+     "url": "https://spacepower26.mapyourshow.com/8_0/sessions/speaker-details.cfm?speakerid=31"
+    },
+    {
+     "tier": "secondary",
+     "source": "Air & Space Forces Magazine, \"Meink: USSF Targeting Space-Based Interceptors Test in 2027,\" 2026-12-09",
+     "url": "https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Breaking Defense, \"Space Force will test space-based interceptors on orbit next year: Meink,\" 2026-12-10",
+     "url": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Breaking Defense, \"SPACECOM reveals 'Project Pericles,' its orbital warfighting plan,\" 2026-12-09",
+     "url": "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/"
+    },
+    {
+     "tier": "secondary",
+     "source": "SatNews, \"Guetlein: Golden Dome Sits Outside the Stopgap…\", 2026-12-10",
+     "url": "https://satnews.com/2026/12/10/guetlein-golden-dome-sits-outside-the-stopgap-and-outside-cost-estimates-are-not-estimating-what-im-building/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Air & Space Forces Magazine, \"House Lawmakers Release CR… with No Money for Golden Dome,\" 2026-12-08",
+     "url": "https://www.airandspaceforces.com/house-lawmakers-cr-shutdown-deadline-no-money-golden-dome/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters, China space weapon test, 2026-12-01 / 2026-12-04",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/"
+    }
+   ]
+  },
+  {
+   "id": "map-04",
+   "series": "weekly-map",
+   "number": 4,
+   "title": "돈의 값은 4.6%로 묶였고, 방어의 선은 궤도 위로 올라갔다",
+   "subtitle": "연준은 2027년 점도표 중위값을 4.6%로 올려 그 해의 금리 상단을 못 박았다. 같은 주 미 우주군은 2027년 요격체 궤도 시험을 공식화하고, 그 무기를 쓸 계획의 이름을 처음 꺼냈다. 두 사건은 같은 해를 가리키는 두 개의 상단이며 — 둘 다 법이 아니라 예산으로 집행된다",
+   "published_at": "2026-12-12",
+   "url": "https://orcasignal.pages.dev/map-04",
+   "summary": "12월 9일 FOMC의 25bp 인상(4.00~4.25%, 12 대 0)은 이미 값에 있던 결정이었고, 사건은 2027년 말 점도표 중위값이 4.1%에서 4.6%로 오른 것이다(중심경향 4.6~4.9%, 2028년 4.1%, 2029년 3.6%). 같은 수정에서 2026 성장 전망은 2.3%→2.9%, 2027 근원 PCE는 2.5%→2.7%로 올랐다. 같은 주 배관은 반대로 움직였다 — 12월 9일 주 평균 지급준비금 $2,992.3B(+$86.9B), 재무부 계정 $867.5B(−$95.2B), SRF 집행 $9M(12/10 $3M·12/11 $1M), ON RRP는 새 하단 4.00% 첫날인 12/10 $2.645B·16곳. 10년물은 인상에도 5.004%(12/4)→4.883%(12/11)로 내렸다. 같은 주 미 우주군은 2027년 우주기반 요격체 궤도 시험을 공식화하고 Project Pericles를 공개했으며, 골든돔은 임시예산(CR) 밖에 있어 50억 달러 예외가 관문이다. 판정: 금리의 상단은 점도표로, 방어선의 상단은 CR로 고정되며 둘 다 법이 아니라 예산 절차가 집행한다. 이번 주 숫자 S&P500 7,066.17(−3.16%), VIX 23.25(12/10 26.23), DXY 105.49, WTI $76.95(−6.1%).",
+   "key_metrics": [
+    {
+     "name": "2027년 말 점도표 중위값",
+     "value": "4.6%",
+     "unit": "%",
+     "as_of": "2026-12-09",
+     "note": "9월 4.1%. 중심경향 4.6~4.9%"
+    },
+    {
+     "name": "12월 FOMC 결정",
+     "value": "25bp·12 대 0",
+     "unit": "—",
+     "as_of": "2026-12-09",
+     "note": "목표범위 4.00~4.25%. IORB 4.15%·SRF 4.25%·ON RRP 4.00%"
+    },
+    {
+     "name": "지급준비금",
+     "value": "$2,992.3B",
+     "unit": "USD",
+     "as_of": "2026-12-09",
+     "note": "주 평균. 직전 주 대비 +$86.9B"
+    },
+    {
+     "name": "재무부 계정(TGA)",
+     "value": "$867.5B",
+     "unit": "USD",
+     "as_of": "2026-12-09",
+     "note": "주 평균. −$95.2B. 12/9 하루 $823.0B"
+    },
+    {
+     "name": "상설 레포(SRF)",
+     "value": "$9M",
+     "unit": "USD",
+     "as_of": "2026-12-09",
+     "note": "12/10 $3M, 12/11 $1M"
+    },
+    {
+     "name": "역레포(ON RRP)",
+     "value": "$2.645B",
+     "unit": "USD",
+     "as_of": "2026-12-10",
+     "note": "4.00% 첫날, 16곳"
+    },
+    {
+     "name": "미 10년물",
+     "value": "4.883%",
+     "unit": "%",
+     "as_of": "2026-12-11",
+     "note": "12/4 5.004% 대비 −12bp"
+    },
+    {
+     "name": "S&P 500",
+     "value": "7,066.17",
+     "unit": "pt",
+     "as_of": "2026-12-11",
+     "note": "12/4 대비 −3.16%, 52주 고점 −9.9%"
+    },
+    {
+     "name": "2027년 요격체 궤도 시험",
+     "value": "2027",
+     "unit": "연도",
+     "as_of": "2026-12-09",
+     "note": "공식화. 골든돔은 CR 밖, $5B 예외가 관문"
+    }
+   ],
+   "source_count": 15,
+   "domains": [
+    "자본",
+    "지정학",
+    "국방예산"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "The Price of Money Was Pegged at 4.6%, and the Line of Defence Went Up to Orbit",
+   "url_en": "https://orcasignal.pages.dev/map-04-en",
+   "related_ids": [
+    "daily-05",
+    "daily-04",
+    "weekly-10"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Federal Reserve issues FOMC statement,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Implementation Note,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Summary of Economic Projections,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, H.4.1, 2026-12-10",
+     "url": "https://www.federalreserve.gov/releases/h41/current/"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, repo operation results",
+     "url": "https://markets.newyorkfed.org/api/rp/repo/all/results/last/6.json"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Bank of New York, reverse repo operation results",
+     "url": "https://markets.newyorkfed.org/api/rp/reverserepo/all/results/last/6.json"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Space Systems Command, SBI release, 2026-04-24",
+     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4470337/space-forces-space-based-interceptor-program-to-counter-growing-speed-and-maneu"
+    },
+    {
+     "tier": "primary",
+     "source": "UNOOSA, Outer Space Treaty (1967)",
+     "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Air & Space Forces Magazine, Meink keynote, 2026-12-09",
+     "url": "https://www.airandspaceforces.com/meink-ussf-space-based-interceptors-test-2027/"
+    },
+    {
+     "tier": "secondary",
+     "source": "SatNews, Golden Dome outside the CR, 2026-12-10",
+     "url": "https://satnews.com/2026/12/10/guetlein-golden-dome-sits-outside-the-stopgap-and-outside-cost-estimates-are-not-estimating-what-im-building/"
+    },
+    {
+     "tier": "secondary",
+     "source": "Yahoo Finance quotes (^GSPC, ^TNX, ^VIX, DX-Y.NYB, CL=F, GC=F), 2026-12-11",
+     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    }
+   ]
+  },
+  {
    "id": "daily-05",
    "series": "daily",
    "number": 5,
    "title": "연준은 2027년에 두 번 더 올린다고 적었다. 배관은 반대로 움직였다 — 12월 FOMC 채점, 4.6%의 점도표와 12월 11일의 두 번째 레버",
    "subtitle": "25bp 인상은 12 대 0으로 나왔다. 사건은 점도표였다 — 2027년 중위값이 4.1%에서 4.6%로, 두 번 더. 그런데 같은 주에 배관은 반대로 갔다. 지급준비금은 한 주에 869억 달러 늘고 재무부 계정은 952억 달러 줄었으며, 상설 레포 집행은 416억 달러에서 900만 달러가 됐다. 금리를 건드리지 않고 준비금을 늘리는 두 번째 레버는 12월 11일에 나온다",
    "published_at": "2026-12-11",
-   "url": "https://thesignal-orca.pages.dev/daily-05",
+   "url": "https://orcasignal.pages.dev/daily-05",
    "summary": "12월 9일 FOMC는 25bp 인상(4.00~4.25%)을 12 대 0으로 결정했다. 직전 호가 예고한 대로였고, IORB 4.15%·SRF 4.25%·ON RRP 4.00%·재할인율 4.25%가 12월 10일부터 적용됐다. 사건은 점도표다. 2027년 말 중위값이 9월 4.1%에서 4.6%로 올랐고(새 중간값 4.125%에서 +50bp=두 번), 17/18이 중간값 위, 9명이 4.625%(두 번)·8명이 4.875%(세 번)에 점을 찍었다. 2026 성장 전망은 2.3%→2.9%, 2027 근원 PCE는 2.5%→2.7%로 상향됐다. 워시 의장은 '만장일치로 두 번째 완화의 몫을 걷어냈다', '나는 점을 내지 않는다', '금융여건은 더 조여졌지만 tight라고 부르지는 않겠다'고 말했고, 다음 회의는 1월 26~27일이다. 시장은 결정 당일 보합(S&P500 7,258.07 +0.01%, 2s10s 16bp·장중 13bp로 2년래 최평탄)이었으나, 12월 10일 11월 CPI 3.7%와 엔스케일 데이터센터 공사 중단(약 450억 달러 앤트로픽 계약)이 겹쳐 다우 −3.13%·S&P500 −2.91%·나스닥 −3.03%, VIX 25.84를 기록했고 1월 인상 확률은 74.1%→80.4%로 올랐다. 배관은 반대로 갔다. 12월 9일 주 지급준비금 $2,992.3B(+$86.9B), 재무부 계정 $867.5B(−$95.2B, 12/9 $823.0B), SOFR 3.91%(IORB +1bp), SRF 11/30 $41.668B→12/9 $9M, ON RRP는 12/9 $0.281B에서 새 하단 4.00% 첫날인 12/10 $2.645B·16곳(9.4배)이 됐다. 12/11 RMP 일정은 미발표이며 이번 주기 RMP는 0, 이번 주기 매입은 12/7 조작으로 계획 $14.046B 소진 후 조작이 없다. 판정: 연준은 금리로 조이고 대차대조표로는 조이지 않는다 — 2027년의 조임은 연준이 의도한 곳이 아니라 AI 프로젝트 자금 조달에서 먼저 나타난다. 직전 호 자체 채점: ①25bp 12-0 적중 ②담보 압력 현상 적중·'완충 소진' 진단 수정 ③2027 점도표 빗나감(B 4.4%보다 매섭다) ④12/11 RMP 미결.",
    "key_metrics": [
     {
@@ -118,7 +412,7 @@
    "domain_en": "Capital",
    "verification": "ledger-verified",
    "title_en": "The Fed Wrote Down Two More Hikes for 2027. The Plumbing Went the Other Way — Grading December FOMC: a 4.6% Dot Plot and the Second Lever on December 11",
-   "url_en": "https://thesignal-orca.pages.dev/daily-05-en",
+   "url_en": "https://orcasignal.pages.dev/daily-05-en",
    "related_ids": [
     "daily-04",
     "weekly-09",
@@ -194,7 +488,7 @@
    "title": "연준은 25bp를 올릴 예정이다. 배관은 이미 13bp를 올렸다 — 12월 FOMC, 빈 역레포, 그리고 12월 11일의 두 번째 레버",
    "subtitle": "25bp 인상은 94%대 확률로 값에 들어갔다. 남은 변수는 2027 점도표다. 그런데 11월 30일 하룻밤 담보부 금리(SOFR)는 연준 목표 상단을 넘어 4.03%에 고정됐고, 역레포는 4억8,000만 달러, 준비금은 연중 최저에서 116억 달러 위다. 연준이 금리를 건드리지 않고 준비금을 늘리는 두 번째 레버(준비금 관리 매입)는 12월 11일에 재개 여부가 나온다",
    "published_at": "2026-12-09",
-   "url": "https://thesignal-orca.pages.dev/daily-04",
+   "url": "https://orcasignal.pages.dev/daily-04",
    "summary": "12월 9일(미 동부 8일 저녁) 기준으로 12월 FOMC의 25bp 인상은 이미 값에 들어 있다 — CME 페드워치 25bp 94.6%, 50bp 5.4%, 동결 0.0%. 이 글의 주인공은 그 결정이 아니라 두 레버가 어긋난 자리다. 11월 30일, 연준이 아무것도 하지 않은 날 SOFR가 4.03%로 목표범위 상단 4.00%를 3bp 넘고 IORB 3.90% 대비 +13bp에 고정됐다. 같은 날 EFFR은 3.89%로 움직이지 않아 압력은 담보 쪽에만 있었다. SRF는 11/27 $231.5억·11/30 $416.7억(이틀 $648.2억, 사흘 $988.3억)을 4.00%에 전액 배정했고, 11/30 담보의 80.3%가 기관 MBS로 뒤집혔다. 완충 장치는 이미 소진됐다 — ON RRP는 12/8 $0.48B, 준비금은 12/2 주 $2,905.4B로 2026년 최저($2,893.8B)에서 $11.6B 위이고, 준비금 관리 매입은 8월 중순 이후 네 기간 연속 0이다. 뉴욕 연은이 12월 11일 내놓는 다음 매입 일정이 두 번째 레버이며 전망은 $0~250억으로 갈린다. 남은 변수는 12월 점도표의 2027년 중위값(9월 4.1% = 2027년 순변화 없음)과 워시 의장 기자회견(의장은 점을 내지 않는다)이다. 판정: 이번 주 가장 정보량이 많은 숫자는 25bp가 아니라 12월 11일의 매입 금액이다.",
    "key_metrics": [
     {
@@ -326,7 +620,7 @@
    "domain_en": "Capital",
    "verification": "ledger-verified",
    "title_en": "The Fed Will Raise Rates 25 Basis Points. The Plumbing Already Raised 13. — December FOMC, an Empty Reverse Repo, and the Second Lever on December 11",
-   "url_en": "https://thesignal-orca.pages.dev/daily-04-en",
+   "url_en": "https://orcasignal.pages.dev/daily-04-en",
    "related_ids": [
     "daily-02",
     "weekly-09",
@@ -340,7 +634,7 @@
    "title": "숫자는 그대로다, 보증이 철회됐다 — 엔비디아 10-Q가 늦어진 진짜 이유",
    "subtitle": "3분기 매출 +103%는 11월 17일에 이미 나왔다. 12월 4일 늦은 제출 신고서가 무너뜨린 것은 실적이 아니라 '내부통제가 작동했다'는 1년치 보증이다. 12월 9일 10-Q, 12월 17일 러트닉 — 회계와 수출허가와 주가가 한 사건으로 묶인 이유",
    "published_at": "2026-12-05",
-   "url": "https://thesignal-orca.pages.dev/weekly-09",
+   "url": "https://orcasignal.pages.dev/weekly-09",
    "summary": "12월 4일 엔비디아는 3분기(10월 25일 종료) 10-Q를 기한(12월 4일) 안에 내지 못한다는 Form 12b-25(NT 10-Q)를 제출했고, 유예(5일, 12월 9일까지) 안에 내겠다고 밝혔다. 사유는 회계 오류가 아니라 11월 8일 시작된 이사회 독립조사(메가스피드 전 임원과의 관계, 직원들과의 관계, 전 전 세계영업 부사장 아제이 퓨리와 슈퍼마이크로 전 영업책임자의 관계, 수출통제 위반 여부)와 그 과정에서 드러난 내부통제(ICFR) 중대 취약점이다. 회사는 '고위 경영진이 적절한 tone at the top을 세우지 못했고, 행동강령·이해충돌 정책이 요구하는 대로 관계를 보고하지 않았다'고 적었으며, 관계 정보가 재무·회계 임원과 공시위원회에 제때 전달되지 않았고 내부 제보(Speak Up Hotline)의 결과가 상향되지 않았다고 밝혔다. 12월 3일 이사회는 FY2026 10-K의 경영진 ICFR 결론, PwC의 ICFR 관련 의견, FY2026 10-K과 FY2027 1·2분기 10-Q의 공시통제 결론을 '더는 신뢰할 수 없다'고 결정했으나, 기발표 재무제표에 오류가 있었다는 뜻은 아니라고 명시했다. 대만의 통제 품목 선적을 규정 준수·회계·재무보고·통제 관점에서 재평가 중이고, 의회 청문회 이후 공시도 재검토 중이다. 실적은 11월 17일 발표 그대로다 — 매출 $115.8B(+103%), 데이터센터 $107.6B(+110%), 4분기 전망 $130.0B(중국 데이터센터 컴퓨트 제외), GAAP 영업이익률 기준 영업이익 $77.5B. 같은 기간 매출채권 $810억(1월 $385억), 재고 $397억($214억), 비시장성 증권 $655억($223억)으로 늘었고 9개월 잉여현금흐름 $1,137억 대비 주주환원·지분매입·설비 지출 합계가 $1,404억이었다. 12월 4일 NVDA는 7.81% 내린 $138.81(52주 최고 대비 −43.0%), 나스닥 −2.37%, VIX 21.67. 같은 날 오픈AI 매출 목표 미달 보도가 겹쳐 하락 원인을 단일하게 분해할 수 없다. 의회는 12월 1일 하원 외교위·중국특위 비공개 진술(약 12시간), 12월 3일 상원 은행위 공개 청문회('Protecting America's AI Advantage')를 열었고, 청문회 직후 러트닉 상무장관 소환장 발부를 가결했으며 그는 12월 17일 공개 청문회에 나온다. 판정은 '잃은 것은 실적이 아니라 보증'이다.",
    "key_metrics": [
     {
@@ -472,7 +766,7 @@
    "domain_en": "Geopolitics",
    "verification": "ledger-verified",
    "title_en": "The Numbers Stand. The Assurance Doesn’t. — Why Nvidia’s 10-Q Was Late",
-   "url_en": "https://thesignal-orca.pages.dev/weekly-09-en",
+   "url_en": "https://orcasignal.pages.dev/weekly-09-en",
    "related_ids": [
     "daily-03",
     "map-03",
@@ -486,7 +780,7 @@
    "title": "세 개의 안전장치가 같은 주에 시험대에 올랐다 — 담보, 암호, 내부통제",
    "subtitle": "연준의 하루짜리 창구는 이틀에 648억 달러를 빌려줬고, 비트코인은 암호 경고 다음 날 12% 빠졌고, AI 인프라의 대표 기업인 엔비디아의 내부통제 보증은 철회됐다. 따로 보면 세 뉴스, 겹쳐 보면 하나의 방향",
    "published_at": "2026-12-05",
-   "url": "https://thesignal-orca.pages.dev/map-03",
+   "url": "https://orcasignal.pages.dev/map-03",
    "summary": "이번 주 발행된 Daily No.02(담보)·Daily No.03(암호)·Weekly No.09(내부통제)를 '무엇이 이 약속을 보증하는가'라는 하나의 질문으로 잇는다. ① 담보: 뉴욕 연은 SRF에 11/27 $23.15B·11/30 $41.67B로 이틀 $64.8B가 들어왔고, 11/30 집행의 80.3%가 MBS였다. SRF 금리 4.00% 대비 SOFR 4.03%로 3bp 차이에서 창구를 고른 것은 가격이 아니라 확실성 때문이다. ② 암호: 12/2 ONCD·NSA·CISA 성명은 '즉각적이고 광범위한 위협은 아니다'라고 썼고 기업 공동성명은 54단어였다. 아무도 '안전하다'고 말하지 않은 자리에서 비트코인은 12/3 −12%, 12/2→12/4 −23.5%($58,868→$45,039), 이더리움 −13.9%가 됐고, 개발자 9명이 2027년 1월 말 초안을 예고했다. ③ 내부통제: 엔비디아의 NT 10-Q가 ICFR 중대 취약점을 인정하고 PwC의 내부통제 의견이 1년 치 소급 철회됐으며, 그 자리에 11/23 이사회의 '정부 고위층 입력'이 들어왔다. 네 번째 축으로 '허가'를 제시한다 — 12/1 하원 진술, 12/3 상원 청문회, 12/3 러트닉 소환장 가결, 12/17 공개 청문회. 이번 주 수치: VIX 21.67(+17.4%), 미 10년 5.022%, S&P 500 −1.47%, 나스닥 −2.37%, NVDA −7.81%. 판정: '잃은 것은 자산이 아니라 보증'이며, 세 사건의 동시성은 사실이지만 단일 원인이라는 주장은 하지 않는다.",
    "key_metrics": [
     {
@@ -613,7 +907,7 @@
    "domain_en": "Capital",
    "verification": "ledger-verified",
    "title_en": "Three Safety Nets, One Week — Collateral, Cryptography, and Internal Control",
-   "url_en": "https://thesignal-orca.pages.dev/map-03-en",
+   "url_en": "https://orcasignal.pages.dev/map-03-en",
    "related_ids": [
     "daily-02",
     "daily-03",
@@ -627,7 +921,7 @@
    "title": "그 공격은 비트코인이 쓰지 않는 암호를 향했다 — 54단어 성명, 8개사 서명, 그리고 −12%로 답한 시장",
    "subtitle": "SI 프런티어 모델이 격자 문제의 수학을 밀었다. 정부는 '즉각적이고 광범위한 위협은 아니다'라고 먼저 썼고, 같은 성명에서 EO 14412를 앞당겼다. 그날 비트코인은 $50,910까지 밀렸고, 청산의 거의 전부가 롱이었다. 같은 밤 비트코인 개발자 9명은 1월까지 초안을 내겠다고 했다 — 시장이 읽은 문서와 기술이 받은 문서는 달랐다",
    "published_at": "2026-12-04",
-   "url": "https://thesignal-orca.pages.dev/daily-03",
+   "url": "https://orcasignal.pages.dev/daily-03",
    "summary": "12월 2일 ONCD·NSA·CISA가 공동성명을 냈다. 최신 SI 프런티어 모델이 수학의 미해결 문제 일부를 풀었고 그 능력이 암호 체계에 실질적 함의를 갖지만, '최근의 SI 진전은 즉각적이고 광범위한 위협을 제시하지는 않는다'고 썼다. 같은 날 NSA는 국가안보시스템에 '즉시' 전환을 가속하라고 했고, 6월 서명된 EO 14412(91 FR 38483)의 두 날짜 — 키 설정 2030-12-31, 전자서명 2031-12-31 — 가 근거로 인용됐다. 12월 3일 NIST는 표준의 안전성에 '여전히 확신한다'면서 '더 공격적인 폐기 일정'을 예고했다. 발단은 11월 30일 Anthropic의 격자 암호 논문 4편이다. 주 결과는 ML-KEM·ML-DSA가 기대는 모듈 격자를 양자컴퓨터에서 준다항 시간에 푸는 알고리즘이지만 '은하급'이어서 실제 키 크기에서는 기존 공격보다 느리고, 고전 공격 개선은 없었다. 암호학자 그룹 CIRG는 '2^1000 양자 연산조차 최소 파라미터 공격 비용에 못 미친다'고 평가하고 전환 지속·최고 보안수준·하이브리드·민첩성을 권고했다. 54단어 기업 성명은 8개사가 서명했으나 Anthropic 게시본에는 Meta가 포함돼 9개사로 적혀 있다. 시장은 다르게 읽었다. 12월 3일 비트코인은 장중 $50,910.18(2024-08 이후 최저)까지 밀리고 24시간 청산 $18억6,000만~$20억의 약 90%가 롱이었으며 전 세계 암호화폐 시총이 $2조 아래로 내려갔다. 그러나 공격 대상은 비트코인이 쓰는 ECDSA·슈노르(타원곡선)가 아니라 비트코인이 아직 쓰지 않는 격자 표준이었다. 같은 밤 개발자 9명이 양자내성 서명을 최우선 과제로 선언하고 2027년 1월 말까지 서명 방식·스크립트 통합·새 출력 유형 초안을 내겠다고 했다. 판정은 '깨진 것은 암호가 아니라 가정이고, 값을 치른 것은 아직 옮기지 않은 쪽'이다.",
    "key_metrics": [
     {
@@ -794,7 +1088,7 @@
    "domain_en": "Technology",
    "verification": "ledger-verified",
    "title_en": "The Attack Was on Cryptography Bitcoin Doesn't Use — a 54-Word Statement, Eight Signatures, and a Market That Answered −12%",
-   "url_en": "https://thesignal-orca.pages.dev/daily-03-en"
+   "url_en": "https://orcasignal.pages.dev/daily-03-en"
   },
   {
    "id": "daily-02",
@@ -803,7 +1097,7 @@
    "title": "담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유",
    "subtitle": "연준은 8월 중순부터 지준 관리 매입을 멈췄다. 그사이 지급준비금은 $1,790억 줄었고, 역레포는 사라졌고, 재무부는 예고한 대로 TGA를 $1.03조까지 채웠다 — 국채 결제 $2,180억이 예정된 11월 30일, 직전 금요일과 그날에 걸쳐 상설 레포 창구로 $648억이 들어왔고, 월말이 지난 12월 1일에도 $340억이 남았다",
    "published_at": "2026-12-02",
-   "url": "https://thesignal-orca.pages.dev/daily-02",
+   "url": "https://orcasignal.pages.dev/daily-02",
    "summary": "뉴욕 연준 상설 레포 창구(SRF)에 11월 27일 $231억5,000만, 11월 30일 $416억6,800만이 들어와 이틀 합계 $648억1,800만을 기록했다. 11월 30일 담보의 80.3%가 기관 MBS였고 금리는 4.00%, 12월 1일에도 $340억900만이 이어졌다. 같은 기간 지급준비금은 7월 15일 $3.143조에서 11월 25일 $2.964조로 $1,790억 줄었고, 연준은 8월 14일 이후 네 구간 연속 지준 관리 매입(RMP)을 0으로 두었으며, 역레포는 $3억 수준으로 소진됐다. 재무부는 11월 30일 TGA를 $1조318억으로 채워 하루 $662억을 흡수했고, 그날 쿠폰·TIPS $2,180억이 결제됐다. 10월 말은 지준이 더 낮고 TGA가 더 높았는데도 SRF 집행이 0이었다 — 차이는 11월 2일로 밀린 결제 일정이었다. 판정은 '촉발은 달력, 진폭은 구조'이며, 12월 2~4일 SRF·SOFR, 12월 3일 H.4.1, 12월 8~9일 FOMC가 확인점이다.",
    "key_metrics": [
     {
@@ -949,7 +1243,7 @@
    "domain_en": "Capital",
    "verification": "ledger-verified",
    "title_en": "The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages",
-   "url_en": "https://thesignal-orca.pages.dev/daily-02-en"
+   "url_en": "https://orcasignal.pages.dev/daily-02-en"
   },
   {
    "id": "weekly-08",
@@ -958,7 +1252,7 @@
    "title": "허가는 백만 기를 주었다 — 그 백만 기를 식히는 일은 허가 대상이 아니다",
    "subtitle": "FCC는 궤도 데이터센터가 작동하는지를 판정하지 않았다. 그 질문을 자기 권한 밖이라고 선언했을 뿐이다. 남은 것은 14년의 활주로, 유예된 폐기 궤도, 1GW당 1,700억 달러의 견적, 그리고 아직 아무도 만들어 보지 않은 방열판이다",
    "published_at": "2026-11-28",
-   "url": "https://thesignal-orca.pages.dev/weekly-08",
+   "url": "https://orcasignal.pages.dev/weekly-08",
    "summary": "11월 25일 FCC 우주국은 문서 DA 26-1273으로 스페이스X 스타마인드(위성 최대 100만 기, 500~1,002km 껍질 6개)를 '일부 허가·일부 유예, 조건부'로 처리했다. 허가한 것은 18.8~19.3/28.6~29.1GHz의 백업·비상 TT&C뿐이고, 600km 위 위성의 대기 재진입 외 폐기 방식 면제는 유예되어 상위 4개 껍질이 잠겼다. 처리 라운드·보증금·기존 마일스톤(6년 50%·9년 전량)을 면제하고 2033년 1기·2035년 10%·2038년 50%·2040년 전량으로 바꿨으며, 면허 15년은 첫 위성 인증 시점부터 기산한다. 환경(NEPA '영토 외'·FCC 26-64, 12월 17일 발효)·광학천문·열관리·기술·경제적 타당성은 권한 밖으로 각하했다. 100만 기×175kW=175GW, 4톤 기준 400만 톤은 3분기 궤도 투입 476톤의 2,100년분이며, ICEF는 2030년 수요 10%에 연 700회 스타십급 발사가 필요하다고 본다. 1GW당 우드맥킨지 추정 1,700억 달러, 스페이스X 3분기 설비투자 196억 달러. 판단: 규제가 준 것은 연산 용량이 아니라 옵션이며, 남은 심사관은 방열판과 발사 질량이다.",
    "key_metrics": [
     {
@@ -1180,7 +1474,7 @@
    "domain_en": "Industry",
    "verification": "ledger-verified",
    "title_en": "The Permit Grants a Million Satellites — Cooling Them Was Ruled Out of Scope",
-   "url_en": "https://thesignal-orca.pages.dev/weekly-08-en"
+   "url_en": "https://orcasignal.pages.dev/weekly-08-en"
   },
   {
    "id": "daily-01",
@@ -1189,7 +1483,7 @@
    "title": "일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다",
    "subtitle": "91 FR 76148은 동남아의 7곳을 엔티티리스트에 올렸다. 그 7곳은 한 회사와 그 회사의 가장 큰 고객이었다 — 11월 19일의 원격 연산 규제와 겹치자, 동남아 데이터센터의 사업모델 자체가 허가 대상이 됐다",
    "published_at": "2026-11-27",
-   "url": "https://thesignal-orca.pages.dev/daily-01",
+   "url": "https://orcasignal.pages.dev/daily-01",
    "summary": "11월 25일 연방관보(91 FR 76148, 문서 2026-23999)에 실린 최종규칙은 말레이시아 3곳·싱가포르 3곳·태국 1곳, 모두 7개 법인을 엔티티리스트에 추가했다. 발효 11월 23일, 게재 11월 25일, 모든 품목 허가·거부 추정, 운송 중 구제는 12월 23일까지다. 일곱 곳은 Megaspeed 계열 6곳과 그 최대 고객인 알리바바의 싱가포르 자회사 Apex로, 판매자·배송창구·고객이 하나의 도면으로 묶였다. 11월 19일 발효된 원격 연산 규제(§744.24, 12,000,000 aggregate TPP, 기존 사업자 2027년 2월 17일 허가 기한)와 겹치면 목적지·규모·당사자 세 층이 각각 다른 회피 수법을 막아, 동남아 데이터센터의 사업모델 자체가 허가 대상이 된다는 판단.",
    "key_metrics": [
     {
@@ -1328,7 +1622,7 @@
    "domain_en": "Geopolitics",
    "verification": "ledger-verified",
    "title_en": "Seven Names, One Company — What Washington Closed Was a Route, Not a Firm",
-   "url_en": "https://thesignal-orca.pages.dev/daily-01-en"
+   "url_en": "https://orcasignal.pages.dev/daily-01-en"
   },
   {
    "id": "deep-05",
@@ -1337,7 +1631,7 @@
    "title": "돌아온 사람, 쓰이지 않은 서류",
    "subtitle": "2026년 11월 23일 미국 시장은 무엇에 환호했고, 무엇을 12월로 미뤘나 — 젠슨 황 복귀 8-K와 미제출 10-Q의 온도차, 주식은 +4.73% 올랐지만 신용은 +0.25%에 그친 하루.",
    "published_at": "2026-11-24",
-   "url": "https://thesignal-orca.pages.dev/deep-05",
+   "url": "https://orcasignal.pages.dev/deep-05",
    "summary": "11월 23일 미국 정규장 종가 기준 Special Report. 엔비디아 +31.48%($165.05), S&P 500 +4.73%(7,237.17), 나스닥 +6.51%, SOX +14.03%로 2025년 4월 이후 최대 일간 상승이 나왔지만, 그 상승은 8-K가 복원한 리더십에 대한 반응이었고 3분기 10-Q는 아직 제출되지 않았다(법정 기한 12월 4일). 같은 날 하이일드 OAS 3.76%·CCC 14.02%·투자등급 0.98%가 모두 1년 최고였고 HYG는 +0.25%에 그쳤다. 세 시나리오(강세 25%·박스권 45%·재조정 30%)의 확률가중 기대값은 7,104로 종가 대비 −1.8%, 결론은 '추세 전환의 조건은 주가가 아니라 12월 4일의 서류'다.",
    "key_metrics": [
     {
@@ -1430,7 +1724,7 @@
    "title": "조정은 확인되었고, 바닥은 확인되지 않았다",
    "subtitle": "지수가 −3.70% 빠진 것이 아니라, 시장을 지탱하던 마지막 두 개의 완충 장치가 같은 날 사라졌다. 이 글은 그 하루를 일곱 개의 촉매로 분해하고, 남은 레벨과 세 개의 시나리오, 그리고 ‘무엇을 하지 않을 것인가’를 정리한다.",
    "published_at": "2026-11-21",
-   "url": "https://thesignal-orca.pages.dev/deep-04",
+   "url": "https://orcasignal.pages.dev/deep-04",
    "summary": "11월 20일 미국 정규장 종가 기준 Special Report(2판). S&P 500은 −3.70%로 마감하며 10월 6일 고점 대비 −11.6%의 정규 조정을 확인했고, OPEX 감마 소멸과 앤트로픽 상장 둘째 날 −8.5%, 엔비디아 SEC 회계 조사 보도(미확인)가 겹쳤다. 세 시나리오(정책 안도 랠리 25%·소화 국면 40%·신용·유가 동시 충격 35%)의 확률가중 기대값은 6,791로 종가 대비 −1.7%, 바닥 확인 신호는 5개 중 0개다.",
    "key_metrics": [
     {
@@ -1508,7 +1802,7 @@
    "title": "선불에서 고금리 부채로 — AI 인프라 자금 지도가 바뀌었다",
    "subtitle": "7월의 449 대 71은 그대로다. 달라진 것은 그 6배를 메우는 돈의 주인이다 — 8.259% 채권, 2066년 만기, 3조 달러 부외 약정",
    "published_at": "2026-11-21",
-   "url": "https://thesignal-orca.pages.dev/map-02",
+   "url": "https://orcasignal.pages.dev/map-02",
    "summary": "한 주의 지도 No.01(선불)의 4개월 뒤 검증. 알파벳 3분기 설비 지출 513억 5,500만 달러 대 유형자산 감가상각 83억 6,900만 달러로 6.1배 갭이 유지됐고, 네 하이퍼스케일러의 분기 설비 지출 합계(2,019억 달러)가 영업현금흐름(1,755억 달러)을 앞질러 잉여현금흐름 합계가 −264억 달러가 됐다. 11월 20일 스페이스X의 GPU 금융은 A− 보장부 채권에 8.259%(미 IG 평균 5.95%)를 매겼고, 같은 주 알파벳은 캐나다달러 2066년 만기 채권을 6.000%로 발행했으며, 마이크로소프트는 2017년 이후 처음 미국 회사채 250억 달러를 찍었다. 연준 금융안정보고서는 미개시 리스 1조 달러+, 인수보증·잔존가치 보장 2조 달러+를 집계했다.",
    "key_metrics": [
     {
@@ -1671,7 +1965,7 @@
    "title": "만든 사람이 규제 대상이다 — 16나노 아래에서 닫힌 마지막 탈출구",
    "subtitle": "시장은 '단종'으로 읽고 중국 AI칩을 두 자릿수 폭락시켰다 — 그런데 규정이 바꾼 것은 금지가 아니라 증명이다. 설계자의 주소, 트랜지스터 수, 패키징 회사, 선적 경로가 이제 허가의 조건이고, 남은 문은 33개 이름이다",
    "published_at": "2026-11-20",
-   "url": "https://thesignal-orca.pages.dev/weekly-07",
+   "url": "https://orcasignal.pages.dev/weekly-07",
    "summary": "11월 19일 연방관보에 실린 91 FR 74970과 TSMC·삼성의 16나노 이하 중국 고객 주문 중단 보도(FT·로이터, 회사 미확인)가 겹친 한 주. 규정이 바꾼 것은 금지가 아니라 '증명'으로, 중국에 본사를 둔 설계사는 트랜지스터 수로 허가를 면제받던 경로를 잃고 승인 설계사 33개사·승인 OSAT 24개사 명단이 사실상 유일한 문이 된다. 통제 단위가 물건(2022)→관계(11/16)→저자(11/19)로 이동한 세 번째 전환이라는 판단.",
    "key_metrics": [
     {
@@ -1796,7 +2090,7 @@
    "title": "칩은 팔고, 연산은 허가한다 — 758장 H100에 그어진 새 국경",
    "subtitle": "시장은 하루 9,600억 달러 증발로 읽었다 — 그 아래에서 미국은 '물건'을 막던 규제를 '접속'을 허가하는 규제로 바꾸고, 바이든의 전면규제를 폐기하고, 신뢰국 명단을 새로 짜고 있다",
    "published_at": "2026-11-17",
-   "url": "https://thesignal-orca.pages.dev/weekly-06",
+   "url": "https://orcasignal.pages.dev/weekly-06",
    "summary": "2026년 11월 16일 미 상무부 BIS가 데이터센터 원격 접속 규제(잠정최종규칙)를 발표하고 AI Diffusion Rule을 폐기했다. 중국·마카오·D:5 기업에 문턱(H100 약 758장 상당)을 넘는 연산을 제공하는 데이터센터에 들어가는 첨단 칩·서버의 수출·재수출·국내이전이 허가 대상이 되면서, 통제 대상이 '물건'에서 '접속'으로 옮겨갔다.",
    "key_metrics": [
     {
@@ -1907,7 +2201,7 @@
    "title": "팔란티어와 젠슨 황이 서 있는 안보의 재정의",
    "subtitle": "폐쇄형 진영은 과거의 패배를 극복할 것인가, 또 다시 패배할 것인가?",
    "published_at": "2026-08-08",
-   "url": "https://thesignal-orca.pages.dev/deep-03-part2",
+   "url": "https://orcasignal.pages.dev/deep-03-part2",
    "summary": "2부작 완결 2편. 1편에서 본 8월 4일의 '11일 내전'이 무엇을 의미하는지를 다룬다 — 팔란티어의 논리와 젠슨 황의 두 번째 선언이 '안보의 재정의'를 어디로 끌고 가는지, 폐쇄형 진영이 과거의 패배를 다시 극복할 수 있는지를 묻는다.",
    "key_metrics": [],
    "primary_sources": [
@@ -1977,7 +2271,7 @@
    "title": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 시작되었다",
    "subtitle": "팔란티어가 중국 모델을 올린 날, 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다",
    "published_at": "2026-08-08",
-   "url": "https://thesignal-orca.pages.dev/deep-03",
+   "url": "https://orcasignal.pages.dev/deep-03",
    "summary": "2026년 8월 4일, 백악관이 오픈웨이트 모델을 연방 AI 안전검증 프레임워크의 심사 대상에서 제외한다고 발표한 같은 날 팔란티어가 AIP에 중국 오픈웨이트 모델(DeepSeek V3.2·GLM 5·Kimi 2.5)을 등록했다. 1983년 스톨먼의 프린터에서 시작한 오픈소스 40년 전쟁의 세 번째 라운드가 열렸다는 판단. 2부작 1편.",
    "key_metrics": [
     {
@@ -2057,7 +2351,7 @@
    "title": "\"LOL, 아직 접속되네\"",
    "subtitle": "애플이 오픈AI를 영업비밀 절도로 고소했다. 41쪽 소장에는 웃자고 보낸 메시지, 몰래 들고 나온 부품, 퇴사 절차를 빠져나가는 요령이 빼곡하다. 그런데 이 소송은 이기려고 낸 것이 아닐 수 있다.",
    "published_at": "2026-08-02",
-   "url": "https://thesignal-orca.pages.dev/deep-02",
+   "url": "https://orcasignal.pages.dev/deep-02",
    "summary": "애플이 2026년 7월 10일 북부 캘리포니아 연방지방법원에 오픈AI·io Products와 전직 임원·엔지니어 2명을 영업비밀 절도로 고소했다. 41쪽 소장의 주장은 아직 법원이 인정한 사실이 아니며, 이 소송이 이기기 위한 것이 아닐 수 있다는 독법으로 소장의 설계를 읽는다. 2부작 1편.",
    "key_metrics": [
     {
@@ -2157,7 +2451,7 @@
    "title": "버핏이 옳았다, 그런데 그가 본 것은 아니다",
    "subtitle": "시장은 capex 논쟁을 아마존 실적으로 덮었다 — 그 아래서 메모리는 이미 되돌릴 수 없이 재배치되고 있다",
    "published_at": "2026-08-01",
-   "url": "https://thesignal-orca.pages.dev/weekly-05",
+   "url": "https://orcasignal.pages.dev/weekly-05",
    "summary": "아마존이 2026년 현금 capex 전망을 $200B에서 $220B로 상향하고 그 원인으로 메모리 원가 상승을 직접 지목했다. 시장이 capex 논쟁에 집중하는 사이 메모리는 되돌릴 수 없이 재배치되고 있다는 것이 이 글의 신호다.",
    "key_metrics": [
     {
@@ -2248,7 +2542,7 @@
    "title": "워시가 말을 멈추자, 표를 던진 건 세 총재였다",
    "subtitle": "9-3 표결 — 무게중심은 매파 쪽으로 쏠렸지만, 시장은 아직 확신을 주지 않았다",
    "published_at": "2026-08-01",
-   "url": "https://thesignal-orca.pages.dev/weekly-04",
+   "url": "https://orcasignal.pages.dev/weekly-04",
    "summary": "7월 29일 FOMC이 9-3 표결로 기준금리를 3.50~3.75%로 동결했다. 인상 쪽 반대 3인(해맥·카시카리·로건)이 같은 방향으로 뭉친 것은 2016년 9월 이후 처음이며, 이 글은 금리 수준보다 연준의 커뮤니케이션 방식 변화를 신호로 읽는다.",
    "key_metrics": [
     {
@@ -2283,7 +2577,7 @@
    "title": "워시의 말, 전문 — 그리고 그 사이사이",
    "subtitle": "7월 29일 기자회견 모두발언 전문을 문단 순서 그대로, 생략 없이 원문·번역으로 나란히 놓았다.",
    "published_at": "2026-08-01",
-   "url": "https://thesignal-orca.pages.dev/weekly-04-appendix",
+   "url": "https://orcasignal.pages.dev/weekly-04-appendix",
    "summary": "Weekly No.04가 인용한 워시 의장 기자회견 모두발언의 전문(원문·번역·주석). 원문은 미 연방정부 저작물이라 전문 인용이 가능하며, 문단 순서를 그대로 두고 저자가 덧붙일 문단에만 회색 주석 박스를 달았다.",
    "key_metrics": [],
    "primary_sources": [],
@@ -2304,7 +2598,7 @@
    "title": "확신이 담보로 바뀌는 순간",
    "subtitle": "아셴브레너의 439% 헤지펀드가 시타델에 넘어간 하루 — 레버리지는 테제를 묻지 않는다",
    "published_at": "2026-07-31",
-   "url": "https://thesignal-orca.pages.dev/weekly-03",
+   "url": "https://orcasignal.pages.dev/weekly-03",
    "summary": "2026년 상반기 439% 수익을 낸 아셴브레너의 AI 헤지펀드 시추에이셔널 어웨어니스가 7월 30일 공개주식 포트폴리오 대부분을 시타델에 넘겼다. 매각 사유는 매체마다 엇갈리며(마진콜 여부 미확인), 레버리지는 테제가 맞았는지를 묻지 않고 얼마나 많은 빚을 얹었는지만 묻는다는 것이 이 글의 논지다.",
    "key_metrics": [
     {
@@ -2385,7 +2679,7 @@
    "title": "빚을 낸 게 아니라, 도착할 비용을 선불한 것이다",
    "subtitle": "하이퍼스케일러 감가상각 벽 — 지은 것과 비용으로 인식한 것 사이의 갭이 손익계산서로 오는 시점",
    "published_at": "2026-07-27",
-   "url": "https://thesignal-orca.pages.dev/map-01",
+   "url": "https://orcasignal.pages.dev/map-01",
    "summary": "알파벳이 한 분기에 설비로 449억 달러를 썼는데 같은 분기 현금흐름표에 감가상각으로 잡힌 금액은 71억 달러였다. 지은 것과 비용으로 인식한 것 사이의 갭이 언제, 어떤 모습으로 손익계산서에 도착하는지를 다룬 하이퍼스케일러 감가상각 벽. Weekly No.02의 후속 종합.",
    "key_metrics": [
     {
@@ -2429,7 +2723,7 @@
    "title": "적자가 아니라, 빚으로 갈아탄 것이다",
    "subtitle": "시장은 무엇을 걱정하는가 — 알파벳 첫 현금 적자가 드러낸 조달 구조의 전환",
    "published_at": "2026-07-23",
-   "url": "https://thesignal-orca.pages.dev/weekly-02",
+   "url": "https://orcasignal.pages.dev/weekly-02",
    "summary": "알파벳 2분기 매출은 1,198억 달러(+24%), 영업이익은 408억 달러(+30%)였지만 잉여현금흐름은 −59억 달러로 상장 이래 처음 마이너스가 됐다. 벌어서 짓던 회사가 빌려서 짓는 회사로 바뀌는 조달 구조의 전환을 다룬다.",
    "key_metrics": [
     {
@@ -2525,7 +2819,7 @@
    "title": "관할권이라는 초크포인트",
    "subtitle": "2026년, 희토류 통제는 물질에서 '누구의 법이 국경 밖까지 미치는가'로 옮겨갔다 — 그리고 그 무기는, 미국이 먼저 벼린 것이었다.",
    "published_at": "2026-07-20",
-   "url": "https://thesignal-orca.pages.dev/deep-01",
+   "url": "https://orcasignal.pages.dev/deep-01",
    "summary": "2026년 희토류 통제가 '물질'에서 '관할권'으로 옮겨갔다. 중국의 가치 기준 0.1% 함량·기술 계보 기준과 미국의 해외직접생산품규칙(FDPR)·Entity List·계열사 규칙을 나란히 놓고, 미국이 먼저 벼린 무기를 중국이 거울처럼 되비췄다는 구조를 1차 출처 원장 전체와 함께 공개한다.",
    "key_metrics": [
     {
@@ -2615,7 +2909,7 @@
    "title": "아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다",
    "subtitle": "중국 Kimi K3는 성능으로 이긴 게 아니다 — \"열겠다\"는 약속 하나로 폐쇄 AI의 해자를 흔들었다",
    "published_at": "2026-07-18",
-   "url": "https://thesignal-orca.pages.dev/weekly-01",
+   "url": "https://orcasignal.pages.dev/weekly-01",
    "summary": "7월 16일 Moonshot AI가 2.8조 파라미터 Kimi K3를 내고 7월 27일까지 전체 가중치를 공개하겠다고 밝혔다. 아직 아무도 내려받을 수 없는 모델이 화제가 된 이유는 성능이 아니라 '열겠다'는 약속 하나가 폐쇄 AI의 해자를 흔들었기 때문이다.",
    "key_metrics": [
     {
@@ -2677,7 +2971,7 @@
    "title": "모든 진실을 합치면 진실이 아니다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w09",
+   "url": "https://orcasignal.pages.dev/legacy-w09",
    "summary": "TSMC는 순이익 77% 급증으로 사상 최대 분기를 냈고 주가는 4% 빠졌다 — 자본지출 640억 달러와 애리조나 1,000억 달러 앞에서 웨이 회장이 던진 한 문장 안에 시장이 무서워한 것이 전부 들어 있다",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2690,7 +2984,7 @@
    "title": "통행세는 하루를 못 넘겼다 — 철회가 아니라, 낼 사람이 바뀐 것이다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w08",
+   "url": "https://orcasignal.pages.dev/legacy-w08",
    "summary": "트럼프의 호르무즈 20% 통행세를 하루도 안 돼 접게 만든 것은 IMO의 위법 판정이 아니라 이란 외무장관 아락치의 한 문장이었다 — 그 자리는 걸프 국가들의 '투자 약속'이 채웠다",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2703,7 +2997,7 @@
    "title": "애플이 오픈AI를 고소했다 — 협업이 아니라 산업 스파이 소송이었다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w07",
+   "url": "https://orcasignal.pages.dev/legacy-w07",
    "summary": "2024년 아이폰에 챗GPT를 심었던 두 회사가 2026년엔 41쪽짜리 소장으로 마주 섰다 — 애플 출신 400명 이상이 오픈AI로 옮겨간 결과다",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2716,7 +3010,7 @@
    "title": "봉쇄가 아니라 압력테스트였다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w06",
+   "url": "https://orcasignal.pages.dev/legacy-w06",
    "summary": "이란은 '봉쇄'를, 미국은 '20% 통행세'를 선언했다 — 같은 충격에 코스피는 무너졌고 S&P500은 버텼다, 그 차이가 진짜 신호다",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2729,7 +3023,7 @@
    "title": "희토류가 아니라 자석이었다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w05",
+   "url": "https://orcasignal.pages.dev/legacy-w05",
    "summary": "중국의 수출통제 '제도화'가 드러낸 진짜 병목, 그리고 돈이 향하는 곳",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2742,7 +3036,7 @@
    "title": "발표에서 배송으로 — 유럽이 무기를 실제로 만들기 시작했다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w04",
+   "url": "https://orcasignal.pages.dev/legacy-w04",
    "summary": "나토 앙카라 정상회담이 드러낸 방위산업의 진짜 승부처",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2755,7 +3049,7 @@
    "title": "한국이 1.3조 달러를 메모리에 걸었다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w03",
+   "url": "https://orcasignal.pages.dev/legacy-w03",
    "summary": "AI의 병목이 연산에서 메모리로 옮겨간 순간, 그 돈은 어디로 흐르는가",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2768,7 +3062,7 @@
    "title": "엔비디아 없이, 중국이 AI를 훈련했다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w02",
+   "url": "https://orcasignal.pages.dev/legacy-w02",
    "summary": "수출통제의 벽에 생긴 금, 그리고 돈이 다시 고이는 길목",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2781,7 +3075,7 @@
    "title": "미국이 오픈AI의 '주주'가 되려 한다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-w01",
+   "url": "https://orcasignal.pages.dev/legacy-w01",
    "summary": "정부가 AI 지분을 갖는다는 신호, 그 돈은 어디로 흐르는가",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2794,7 +3088,7 @@
    "title": "이건 소송이 아니라, 5년 늦게 도착한 청구서였다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-dr03",
+   "url": "https://orcasignal.pages.dev/legacy-dr03",
    "summary": "2021년 메타, 2026년 오픈AI — 플랫폼에 세 들어 살던 두 회사가 똑같은 방식으로 대가를 치르고, 똑같은 방식으로 반격했다",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2807,7 +3101,7 @@
    "title": "국가안보가 아니라, 전화 한 통이었다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-dr02",
+   "url": "https://orcasignal.pages.dev/legacy-dr02",
    "summary": "1996년 PGP, 2015년 바세나르, 그리고 2026년 Fable 5·Mythos 5 — 90분 만에 걸린 빗장이 19일 만에 풀린 이유",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2820,7 +3114,7 @@
    "title": "심리가 아니라 배관이었다",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-dr01",
+   "url": "https://orcasignal.pages.dev/legacy-dr01",
    "summary": "1987년, 2018년, 2020년, 그리고 삼전닉스 — 실적 서프라이즈에도 주가가 무너지는 현상의 진짜 정체",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2833,7 +3127,7 @@
    "title": "무기와 자석이 부딪힌 한 주",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-m02",
+   "url": "https://orcasignal.pages.dev/legacy-m02",
    "summary": "나토는 재무장을 배송 일정으로 증명했고, 중국은 같은 시기 그 무기의 심장을 만드는 공정을 제도로 잠갔다",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2846,7 +3140,7 @@
    "title": "중심이 흔들린 한 주",
    "published_at": "2026-07",
    "date_precision": "month",
-   "url": "https://thesignal-orca.pages.dev/legacy-m01",
+   "url": "https://orcasignal.pages.dev/legacy-m01",
    "summary": "세 개의 신호가 같은 길목을 가리켰다 — No.01~03을 하나로 잇다",
    "primary_sources": [],
    "verification": "legacy-unverified",
@@ -2860,7 +3154,7 @@
    "subtitle": "기업·자본편 — 상장 패권 기업에서 비상장 차세대 방산까지",
    "status": "forthcoming",
    "working_title": true,
-   "url": "https://thesignal-orca.pages.dev/archive/book1-hegemony-investing.md",
+   "url": "https://orcasignal.pages.dev/archive/book1-hegemony-investing.md",
    "outline_spec": "1부 10장 · 2부 12장 · 에필로그 / 본문 102,768자(공백 제외)",
    "full_text_published": false,
    "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
@@ -2871,7 +3165,7 @@
    "subtitle": "미래는 선포되지 않는다",
    "status": "forthcoming",
    "working_title": true,
-   "url": "https://thesignal-orca.pages.dev/archive/book2-unconnected-world.md",
+   "url": "https://orcasignal.pages.dev/archive/book2-unconnected-world.md",
    "outline_spec": "서문 · 3부 22장 · 에필로그 / 본문 약 74,837자",
    "full_text_published": false,
    "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."
@@ -2882,7 +3176,7 @@
    "subtitle": "오래 투자하는 사람이 마주하는 감정과 생각",
    "status": "forthcoming",
    "working_title": true,
-   "url": "https://thesignal-orca.pages.dev/archive/book3-mind-of-holding.md",
+   "url": "https://orcasignal.pages.dev/archive/book3-mind-of-holding.md",
    "outline_spec": "서문 · 12장 · 에필로그 / 본문 40,461자 · 참고자료 16건",
    "full_text_published": false,
    "note": "제목은 가제. 본문 전문은 공개하지 않고 목차·장별 요약·프레임워크·용어집만 공개한다."

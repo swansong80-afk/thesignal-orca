@@ -10,6 +10,12 @@
 // 우회 경로 처리: 퍼센트 인코딩(`%2F`, `%2E`), 중복 슬래시(`//`), 대소문자,
 // 점 세그먼트(`.`/`..`)를 정규화한 뒤 검사한다.
 
+// 2026-12-12 주소 전환: 구 주소(thesignal-orca.pages.dev)로 들어온 요청은
+// 새 주소(orcasignal.pages.dev) 같은 경로로 301한다. 새 주소에서는 그대로 통과한다.
+// 프리뷰 배포(*.thesignal-orca.pages.dev 등)는 정확히 일치하지 않으므로 리다이렉트하지 않는다.
+const OLD_HOST = "thesignal-orca.pages.dev";
+const NEW_HOST = "orcasignal.pages.dev";
+
 const BLOCKED = "/archive/ledgers";
 
 const NOT_FOUND_HTML = `<!doctype html>
@@ -79,6 +85,11 @@ function normalizePath(pathname) {
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   const path = normalizePath(url.pathname);
+
+  // 1) 구 주소 → 새 주소 301 (원장 경로 포함: 새 주소에서 아래 404 규칙이 적용된다)
+  if (url.hostname === OLD_HOST) {
+    return Response.redirect(`https://${NEW_HOST}${url.pathname}${url.search}`, 301);
+  }
 
   if (path === BLOCKED || path.startsWith(BLOCKED + "/")) {
     return new Response(NOT_FOUND_HTML, {

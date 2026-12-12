@@ -1,4 +1,4 @@
-# The Signal — thesignal-orca.pages.dev
+# The Signal — orcasignal.pages.dev
 
 필명 **글 쓰는 범고래**(ORCA)의 리서치 사이트입니다. 하나의 사이트에 두 개의 지식 스트림이 들어 있습니다.
 
@@ -15,7 +15,7 @@
   커밋 author: `글 쓰는 범고래 <297842629+swansong80-afk@users.noreply.github.com>`
 - **출판 계약 보호**: 세 권의 **본문 전문은 공개하지 않습니다.** 목차·장별 2~3줄 요약·프레임워크·용어집만 공개합니다.
   원고 `.docx`는 저장소에 넣지 않습니다.
-- **Canonical**: 모든 URL은 `https://thesignal-orca.pages.dev` 기준입니다.
+- **Canonical**: 모든 URL은 `https://orcasignal.pages.dev` 기준입니다.
 - **검증 규칙 유지**: 기사 본문은 「The Signal 검증 시스템」 규칙(사실/귀속/해석 분리, 1차 출처 원장,
   약한 고리 표기, 면책)을 그대로 따릅니다. 기존 글의 문구는 임의로 고치지 않습니다.
   검증 규칙 전문(`verify.html`)과 한 장 요약(`verify-system.html`)은 2026-11-29 제작 에이전트·독립 검증 에이전트·편집자(ORCA)의 분업 구조로 개정되었습니다.
@@ -60,9 +60,20 @@ favicon-32.png / apple-touch-icon.png
 
 ## 배포
 
-- GitHub `main` 푸시 → Cloudflare Pages 프로젝트 `thesignal-orca` 자동 배포(`production`)
-  (최종 주소: `https://thesignal-orca.pages.dev`).
-- 빌드 스텝 없음. 정적 파일 그대로 배포합니다. `_headers`는 Cloudflare Pages가 사이트 전체 응답에 적용합니다.
+**2026-12-12 주소 전환 이후 구조는 2개 프로젝트입니다.**
+
+| 프로젝트 | 주소 | 역할 | 배포 방법 |
+|---|---|---|---|
+| `orcasignal` | `https://orcasignal.pages.dev` (본 주소) | 실제 사이트 | `python3 scripts/deploy-pages.py --project orcasignal --dir deliverables/website-unified` |
+| `thesignal-orca` | `https://thesignal-orca.pages.dev` (구 주소) | 같은 경로로 `301` 리다이렉트만 | GitHub `main` 푸시 → 자동 배포 |
+
+- **본 주소 배포**: `scripts/deploy-pages.py` 는 이 폴더에 `functions/` 가 있으면 wrangler 경로로 넘겨
+  Pages Functions 번들과 `_headers` 까지 함께 배포합니다. 원시 API 업로드로 배포하면 Functions·`_headers` 가
+  빠져 원장이 다시 공개되고 CSP가 사라지므로, 반드시 이 스크립트(또는 폴더 안에서 `wrangler pages deploy .`)를 씁니다.
+  wrangler 는 `functions/` 를 **작업 디렉토리 기준**으로 찾으므로 사이트 폴더에서 실행해야 합니다.
+- 구 주소 프로젝트는 GitHub `main` 푸시로만 배포됩니다. `functions/_middleware.js` 가 `thesignal-orca.pages.dev`
+  요청을 `https://orcasignal.pages.dev` 같은 경로로 `301` 하고, 그 밖에는 아무 콘텐츠도 서비스하지 않습니다.
+- 빌드 스텝 없음(정적 파일 그대로). `_headers` 는 Pages가 사이트 전체 응답에 적용합니다.
 - `functions/`가 있으므로 Pages Functions가 함께 배포됩니다. 루트 `functions/_middleware.js`가 모든 요청을
   한 번 거르며, `/archive/ledgers/*`(인코딩·중복 슬래시·대소문자 변형 포함)만 `404`를 돌려줍니다.
   이 미들웨어를 지우면 원장 원문이 다시 공개됩니다 — 경계를 유지하려면 반드시 남겨 둡니다.
