@@ -4,7 +4,7 @@
  "author": "글 쓰는 범고래 (ORCA)",
  "canonical_site": "https://orcasignal.pages.dev",
  "feed_url": "https://orcasignal.pages.dev/signals.json",
- "updated_at": "2026-12-12",
+ "updated_at": "2026-12-14",
  "language": "ko",
  "verification_policy_url": "https://orcasignal.pages.dev/verify-system",
  "archive_url": "https://orcasignal.pages.dev/archive",
@@ -12,11 +12,11 @@
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 26,
+  "items": 27,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
-   "daily": 5,
+   "daily": 6,
    "weekly": 11,
    "weekly-map": 4,
    "deep-research": 6
@@ -34,6 +34,153 @@
   "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
  },
  "items": [
+  {
+   "id": "daily-06",
+   "series": "daily",
+   "number": 6,
+   "title": "선은 1,500와트에서 그어졌다 — 미국이 세계 전역 허가 대상에 올린 네 가지, 그리고 남은 문 38개국",
+   "subtitle": "4.5K에서 1,500W 이상을 식히는 헬륨 냉동기, 극저온 칩 설계 소프트웨어, 초안정 공진기, 후면전력공급(BSPD) 설계 소프트웨어와 기술. 미국은 이 네 가지를 목적지와 무관하게 허가 대상으로 묶었다. 허가예외로 남은 문은 미 정부와 상품군 A:5 38개국, 둘뿐이다. 한국은 그 안에 있고 대만·싱가포르는 밖에 있다. 그리고 같은 조문이 이 기술들을 외국인 투자 심사의 '핵심기술'로 바꿔 놓는다",
+   "published_at": "2026-12-14",
+   "url": "https://orcasignal.pages.dev/daily-06",
+   "summary": "미 상무부 산업안보국(BIS)이 2026-12-11 14:00(미 동부) 연방관보 사전공개로 잠정최종규칙(FR Doc. 2026-25447)을 올렸고, 2026-12-15 게재와 동시에 발효된다. 네 품목 — 4.5K에서 1,500W 이상을 식히는 폐회로 헬륨 냉동시스템(3A004), 극저온 CMOS IC 설계용 ECAD(3D008), BSPD 설계 ECAD(3D007)와 BSPD 기술·공정 레시피(3E005), 그리고 초안정 공진기의 거울(6A004.a.5, 총 광손실 30ppm 미만)·레이저(6A005.d.7·e.4, 선폭 10kHz 미만·파장 1,100nm 미만)·기판 블랭크(6C004.g, 1.0Å rms 이하) — 에 지역안보(RS) 사유로 목적지와 무관한 세계 전역 허가요건을 부과했다. 허가예외는 GOV 가운데 §740.11(b)(미국 정부)와 STA(§740.20(c)(1))의 상품군 A:5 38개 목적지뿐이며, §740.2(a)(27)이 3D006을 포함한 나머지 예외를 막는다. 한국은 A:5에 있고 대만·싱가포르는 A:6에만 있어 STA가 열리지 않는다. 간주수출은 D:1·D:5 국적자에게 원칙적으로 허가 사안이며, 일반허가 제6호 (f)(3)은 양자 계열(3D008·3D901·3A004용 3E001·3E901·4D906·4E906·6E001)만 열어 BSPD 소프트웨어·기술은 그 통로가 없다 — 규칙 산문은 3E005를 포함한다고 적었으나 개정 조문에는 빠져 있다. BIS는 같은 RS 사유로 이 품목들이 50 U.S.C. 4565(a)(6)(A)(ii)의 '핵심기술'이 되어 CFIUS 관할 표지가 된다고 적었다. BIS 행정부담 추정은 연 100건·50시간·1,881달러, 의견 마감은 2027-02-13, 경과조치는 2027-01-14 종료다. 판정: 잠근 것은 냉장고가 아니라 설계도이고, 남은 문은 동맹이 아니라 명단이다 — 다만 네 품목 가운데 셋(헬륨 냉동기·거울·기판)은 여전히 하드웨어이고, 산업적 무게중심이 3D007·3E005에 있다는 것은 이 글의 판단이다.",
+   "key_metrics": [
+    {
+     "name": "대형 헬륨 냉동시스템 문턱",
+     "value": "1,500W @ 4.5K",
+     "unit": "W",
+     "as_of": "2026-12-11",
+     "note": "ECCN 3A004. −268.65℃에서 냉각능력 1,500W 이상의 폐회로 시스템"
+    },
+    {
+     "name": "극저온 ECAD 대상 온도",
+     "value": "4.5K 이하",
+     "unit": "K",
+     "as_of": "2026-12-11",
+     "note": "ECCN 3D008. 주변온도 4.5K 이하 동작 CMOS IC의 개발·생산용 ECAD"
+    },
+    {
+     "name": "공진기 거울 총 광손실 문턱",
+     "value": "30ppm 미만",
+     "unit": "ppm",
+     "as_of": "2026-12-11",
+     "note": "ECCN 6A004.a.5. 반사율 99.997%, 피네스 약 100,000에 해당"
+    },
+    {
+     "name": "레이저 선폭·파장 문턱",
+     "value": "10kHz 미만 / 1,100nm 미만",
+     "unit": "kHz",
+     "as_of": "2026-12-11",
+     "note": "ECCN 6A005.d.7·e.4. 외부 광학 공진기로 주파수 안정화된 레이저"
+    },
+    {
+     "name": "기판 블랭크 표면조도 문턱",
+     "value": "1.0Å rms 이하",
+     "unit": "Å",
+     "as_of": "2026-12-11",
+     "note": "ECCN 6C004.g. 초저팽창 유리·유리세라믹·붕규산 크라운·용융실리카·사파이어 5종"
+    },
+    {
+     "name": "STA 허용 목적지",
+     "value": "38개국",
+     "unit": "개국",
+     "as_of": "2026-12-10",
+     "note": "상품군 A:5. 대한민국 포함, 대만·싱가포르·이스라엘 미포함. 아랍에미리트는 승인 법인만"
+    },
+    {
+     "name": "BIS 행정부담 추정",
+     "value": "연 100건·50시간·$1,881",
+     "unit": "USD",
+     "as_of": "2026-12-11",
+     "note": "실제 신청·승인 건수가 아닌 규칙의 추정치"
+    },
+    {
+     "name": "발효일",
+     "value": "2026-12-15",
+     "unit": "—",
+     "as_of": "2026-12-11",
+     "note": "연방관보 게재와 동시 발효. 사전공개 원문의 자리표시자에서 계산한 예정일"
+    },
+    {
+     "name": "의견 마감",
+     "value": "2027-02-13",
+     "unit": "—",
+     "as_of": "2026-12-11",
+     "note": "게재 후 60일. regulations.gov ID BIS-2026-0265"
+    }
+   ],
+   "source_count": 11,
+   "domains": [
+    "기술",
+    "산업",
+    "지정학"
+   ],
+   "domain": "기술",
+   "domain_en": "Technology",
+   "verification": "ledger-verified",
+   "title_en": "The Line Was Drawn at 1,500 Watts — Four Items the U.S. Put Under a Worldwide Licence, and the 38-Country Door Left Open",
+   "url_en": "https://orcasignal.pages.dev/daily-06-en",
+   "related_ids": [
+    "daily-03",
+    "weekly-09"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, \"Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies,\" interim final rule, FR Doc. 2026-25447, RIN 0694-AK17, public inspection 2026-12-11",
+     "url": "https://www.federalregister.gov/public-inspection/raw_text/202/625/447.txt"
+    },
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, same rule — public-inspection PDF",
+     "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "eCFR, 15 CFR Part 740, Supplement No. 1 to Part 740 — Country Groups (A:5 38 destinations, A:6, D:1, D:5), as of 2026-12-10",
+     "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/appendix-Supplement%20No.%201%20to%20Part%20740"
+    },
+    {
+     "tier": "primary",
+     "source": "eCFR, 15 CFR 740.20 — License Exception Strategic Trade Authorization",
+     "url": "https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/section-740.20"
+    },
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, \"Commerce Control List Additions and Revisions ...\", 89 FR 72926, 2024-09-06, Doc. 2024-19633 (3A901.a / 3E901 cryo-CMOS basis)",
+     "url": "https://www.federalregister.gov/citation/89-FR-72926"
+    },
+    {
+     "tier": "primary",
+     "source": "The White House, Proclamation 11002, \"Adjusting Imports of Semiconductors, Semiconductor Manufacturing Equipment, and Their Derivative Products Into the United States,\" 91 FR 2443, 2026-01-20, Doc. 2026-01052",
+     "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01052/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative"
+    },
+    {
+     "tier": "secondary",
+     "source": "Reuters (Raphael Satter, Ryan Patrick Jones), \"US to require export licenses for quantum-related tech amid encryption fears,\" 2026-12-11",
+     "url": "https://www.reuters.com/5f374b32b07b/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+    },
+    {
+     "tier": "secondary",
+     "source": "KPMG, \"U.S. BIS implements worldwide export controls on critical quantum and semiconductor technologies,\" 2026-12-11",
+     "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html"
+    },
+    {
+     "tier": "secondary",
+     "source": "Inside Deep Tech, \"Backside Power Delivery: A Full Guide (2026),\" 2026-08-20",
+     "url": "https://www.insidedeeptech.com/backside-power-delivery-powervia-full-guide/"
+    },
+    {
+     "tier": "secondary",
+     "source": "SemiAnalysis, \"VLSI 2026: TSMC A16, Intel 18A-P, CFETs and High-NA EUV,\" 2026-12-10",
+     "url": "https://newsletter.semianalysis.com/p/vlsi2026"
+    },
+    {
+     "tier": "secondary",
+     "source": "gomjeossi, \"TSMC A16 vs Intel 18A vs Samsung SF2Z: What the Numbers Hide,\" 2026-10-12",
+     "url": "https://gomjeossi.com/en/backside-power-delivery-tsmc-a16-intel-18a-samsung-sf2z/"
+    }
+   ]
+  },
   {
    "id": "weekly-10",
    "series": "weekly",

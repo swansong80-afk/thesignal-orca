@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>선은 1,500와트에서 그어졌다 — 미국이 세계 전역 허가 대상에 올린 네 가지, 그리고 남은 문 38개국 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#12355C; --accent:#2A5CA8;
+    --box:#f3f7fc; --boxline:#cfdff0;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 기술 #2A5CA8 */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-06">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-06">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-06-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-06">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="선은 1,500와트에서 그어졌다 — 미국이 세계 전역 허가 대상에 올린 네 가지, 그리고 남은 문 38개국">
+<meta property="og:description" content="4.5K에서 1,500W 이상을 식히는 헬륨 냉동기, 극저온 칩 설계 소프트웨어, 초안정 공진기, 그리고 후면전력공급(BSPD) 설계 소프트웨어·기술. 미국은 이 네 가지를 목적지와 무관하게 허가 대상으로 묶었다. 허가예외로 남은 문은 미 정부와 상품군 A:5 38개국 둘뿐이다. 한국은 안에, 대만·싱가포르는 밖에 있다. 잠긴 것은 물건이 아니라 설계도다.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-06">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a class="on" href="/daily-06">KO</a><span>|</span><a href="/daily-06-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">기술<span class="en">Technology</span></div>
+  <div class="meta">
+    <b>발행</b> · Daily No.06 · 2026년 12월 14일<br>
+    <b>도메인</b> · 기술 × 수출통제 × 동맹 명단<br>
+    <b>신선도</b> · 2026년 12월 14일 10시(한국시간)까지. 미 동부로는 12월 13일 오후 8시다. 확인된 마지막 값은 12월 11일 사전공개된 잠정최종규칙(문서번호 2026-25447)과 12월 10일자 상품군 표다. 연방관보 정식 게재본(12월 15일 예정)과 의견수렴 결과는 아직 없다
+  </div>
+
+  <h1>선은 1,500와트에서 그어졌다 — 미국이 세계 전역 허가 대상에 올린 네 가지, 그리고 남은 문 38개국</h1>
+  <h2 class="sub">4.5K에서 1,500W 이상을 식히는 헬륨 냉동기, 극저온 칩 설계 소프트웨어, 초안정 공진기, 후면전력공급(BSPD) 설계 소프트웨어와 기술. 미국은 이 네 가지를 목적지와 무관하게 허가 대상으로 묶었다. 허가예외로 남은 문은 미 정부와 상품군 A:5 38개국, 둘뿐이다. 한국은 그 안에 있고 대만·싱가포르는 밖에 있다. 그리고 같은 조문이 이 기술들을 외국인 투자 심사의 '핵심기술'로 바꿔 놓는다</h2>
+
+  <p class="lead">미 동부 <strong>2026년 12월 11일 오후 2시</strong>(한국시간 12월 12일 오전 4시), 미 상무부 산업안보국(<strong>BIS</strong>, Bureau of Industry and Security — 미국의 수출통제 집행 기관)은 연방관보 사전공개 창구에 잠정최종규칙 한 건을 올렸다. 문서번호 <strong>2026-25447</strong>. 제목은 「핵심 양자·반도체 기술에 대한 특정 통제의 시행」이다. 게재 예정일은 <strong>2026년 12월 15일</strong>이고, 발효는 게재와 동시다. 그러니 이 글을 쓰는 지금, 이 규칙은 아직 발효 전이다. 하루 뒤에 발효된다.</p>
+
+  <p>내용은 이렇다. 미국은 <strong>네 가지</strong>를 수출관리분류번호(<strong>ECCN</strong>, Export Control Classification Number — 수출관리목록에서 품목마다 붙는 번호)에 새로 올리거나 고쳐서, <strong>목적지가 어디든 허가를 받게</strong> 만들었다. 대형 헬륨 냉동시스템, 극저온 전자설계자동화(<strong>ECAD</strong>, Electronic Computer-Aided Design — 집적회로를 설계·검증하는 도구) 소프트웨어, 초안정 공진기(ultra stable resonator cavity), 그리고 후면전력공급(<strong>BSPD</strong>, Backside Power Delivery — 전력을 칩 뒷면으로 보내는 새 배선 구조) 소프트웨어와 기술이다.</p>
+
+  <p>여기까지는 흔한 수출통제 뉴스다. 이 규칙이 다른 것은 세 군데다.</p>
+
+  <p><strong>첫째, 목적지 제한이 없다.</strong> 새 통제 사유는 지역안보(<strong>RS</strong>, Regional Stability)이고, EAR §742.6에 신설된 (a)(15)항은 "목적지가 어디든 전 세계"라고 적는다. 중국을 겨냥한 규칙이 아니다. 동맹국도 원칙적으로 허가 대상이다.</p>
+
+  <p><strong>둘째, 남은 문이 두 개뿐이다.</strong> 허가예외는 <strong>GOV</strong>(정부·국제기구에 주는 예외, Governments) 가운데서도 <strong>미국 정부(§740.11(b))</strong> 부분, 그리고 <strong>STA</strong>(전략무역허가, Strategic Trade Authorization, §740.20(c)(1))로 <strong>상품군 A:5</strong> 목적지, 이 둘뿐이다. 다른 어떤 허가예외도 쓸 수 없게 §740.2에 (a)(27)항을 새로 넣었다.</p>
+
+  <p><strong>셋째, 이 규칙의 무게중심은 물건이 아니다.</strong> 네 가지 가운데 두 개는 <strong>설계 소프트웨어와 공정 기술</strong>이다. BSPD 소프트웨어(3D007)와 BSPD 기술(3E005)인데, 3E005는 <strong>'공정 레시피(process recipe)'를 포함</strong>한다고 규칙이 못 박았다. 칩을 만드는 기계가 아니라, 칩을 <em>설계하고 만드는 방법</em>에 허가증이 붙은 것이다.</p>
+
+  <blockquote>
+    <p>이 규칙은 네 가지 기술을 금지하지 않았다. 모든 선적이 허가를 묻게 만들고, 문을 두 개 남겼다. 그중 하나가 38개국 명단이다. 명단 안에 가장 첨단 논리 칩의 설계 소프트웨어가 들어 있고, 그 명단에 대만이 없다.</p>
+  </blockquote>
+
+  <p>이 글은 네 가지를 한다. 무엇이 통제 대상이 됐는지 숫자로 편다. 그 숫자가 왜 하필 그 자리에 그어졌는지 BIS의 설명으로 확인한다. 네 가지 가운데 실제 무게가 어디에 있는지 산업 일정과 겹쳐 본다. 그리고 남은 문이 '동맹'이 아니라 '명단'이라는 사실이 무엇을 뜻하는지 본다. 확인하지 못한 것은 확인하지 못했다고 적는다.</p>
+
+  <h3>무엇이 잠겼나 — 네 가지, 그리고 그 경계의 숫자</h3>
+  <p>규칙은 ECCN 네 개를 새로 만들고(3A004·3D007·3D008·3E005), 기존 네 개를 고쳤다(6A004·6A005·6C004·6E001). 여기에 정합 변경이 붙는다 — ECAD 정의를 3D006에서 떼어 EAR §772.1의 전역 정의로 옮기고, 3A004 기술을 3E001에 넣고, §740.2·§742.6·일반허가 제6호를 손봤다. 표에 쓰인 사유 약어는 RS(지역안보)와 AT(대테러, Anti-Terrorism)다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:31%">품목</th><th style="width:39%">통제 경계</th><th style="width:15%">ECCN</th><th>사유</th></tr></thead>
+    <tbody>
+      <tr><td><strong>대형 헬륨 냉동시스템</strong></td><td>4.5K(−268.65℃)에서 <strong>1,500W 이상</strong> 냉각하는 폐회로 시스템과 특별설계 구성품</td><td>3A004 (신설)</td><td>RS·AT<br>전 세계</td></tr>
+      <tr><td>헬륨 냉동기 기술</td><td>3A004 품목의 개발·생산 기술</td><td>3E001 (개정)</td><td>RS<br>전 세계</td></tr>
+      <tr><td><strong>극저온 칩 설계 소프트웨어</strong><br>Cryo-ECAD</td><td>주변온도 <strong>4.5K 이하</strong>에서 동작하도록 설계된 CMOS(상보형 금속산화막 반도체) 집적회로의 개발·생산용 ECAD</td><td>3D008 (신설)</td><td>RS·AT<br>전 세계</td></tr>
+      <tr><td><strong>초안정 공진기</strong> — 거울</td><td>총 광손실 <strong>30ppm(백만분율) 미만</strong> — 반사율 99.997%, 피네스 약 10만 — 의 유전체 코팅 거울 또는 GaAs/AlGaAs 결정질 거울</td><td>6A004.a.5<br>(개정)</td><td>RS<br>전 세계</td></tr>
+      <tr><td>초안정 공진기 — 레이저</td><td>선폭 <strong>10kHz 미만</strong>, 파장 <strong>1,100nm 미만</strong>, 외부 광학 공진기로 주파수 안정화된 레이저</td><td>6A005.d.7·e.4<br>(개정)</td><td>RS<br>전 세계</td></tr>
+      <tr><td>초안정 공진기 — 기판</td><td>표면조도 <strong>1.0Å rms 이하</strong>의 기판 블랭크 5종(초저팽창 유리·유리세라믹·붕규산 크라운·용융실리카·사파이어)</td><td>6C004.g<br>(개정)</td><td>RS<br>전 세계</td></tr>
+      <tr><td><strong>BSPD 설계 소프트웨어</strong></td><td>BSPD 구조를 가진 집적회로의 '개발'용 ECAD(달리 명시되지 않은 것)</td><td>3D007 (신설)</td><td>RS·AT<br>전 세계</td></tr>
+      <tr><td><strong>BSPD 기술</strong></td><td>BSPD 구조를 쓰는 집적회로·소자의 개발·생산 기술. <strong>공정 레시피 포함</strong>, 공구 적격성 확인·유지보수는 제외</td><td>3E005 (신설)</td><td>RS·AT<br>전 세계</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: FR Doc. 2026-25447 본문 Ⅱ·Ⅲ절 및 ECCN 조문. 모든 항목에 AT Column 1이 함께 적용된다.</p>
+
+  <p>표를 읽을 때 두 가지를 짚어야 한다. 첫째, 이 네 가지는 성격이 같지 않다. 헬륨 냉동기는 <strong>장비</strong>이고, 30ppm 거울과 1.0Å 기판은 <strong>광학 부품</strong>이며, 3D007·3D008은 <strong>소프트웨어</strong>, 3E005는 <strong>기술(노하우)</strong>이다. 규칙이 한 번에 훑은 범위가 물리적 물건에서 문서와 코드까지다. 둘째, 문턱값이 전부 <strong>물리 단위</strong>로 적혀 있다. 법이 아니라 측정이 대상을 정한다.</p>
+
+  <h3>왜 하필 1,500W인가 — BIS가 스스로 밝힌 이유</h3>
+  <p>이 숫자가 어디서 나왔는지는 규칙 본문에 그대로 있다. BIS는 헬륨 냉동기술이 <strong>양자와 무관한 산업에서도 초전도 전자석을 식히는 데</strong> 널리 쓰인다는 점을 먼저 인정한다. 그래서 문턱값을 <strong>"우려되는 양자 응용에 가장 적합한 냉각시스템을 겨냥하려고"</strong> 1,500와트·4.5켈빈에 그었다고 적었다.</p>
+
+  <p>그 뒤에 오는 규모 논리는 이렇다. 양자컴퓨터의 기본 단위는 큐비트인데, <strong>군용급 암호를 깨려면 수백만에서 수천만 개의 큐비트</strong>가 필요하다. 그 규모의 기계는 <strong>대형 헬륨 냉동기술로만 감당할 수 있는 냉각 수요</strong>를 갖는다. 즉 1,500W는 "위험한 기계"의 절대 기준이 아니라, <strong>아직 존재하지 않는 기계를 상정한 추정선</strong>이다. 규칙도 그렇게 말한다 — 통제 대상은 "암호학적으로 유의미한(cryptographically relevant)" 양자컴퓨터에 가장 잘 맞는 냉각시스템이다.</p>
+
+  <p>이 문장을 정확히 읽으면 규칙의 성격이 드러난다. 문턱 아래 장치는 이 조문에 걸리지 않는다. BIS가 겨냥한 것은 <strong>산업 규모의 헬륨 플랜트</strong>이고, 그 플랜트는 양자컴퓨터뿐 아니라 다른 초전도 설비에도 들어간다. 그래서 이 조문은 "무엇이 위험한가"보다 <strong>"어느 크기부터 위험하다고 볼 것인가"</strong>를 정한 규칙에 가깝다.</p>
+
+  <h3>냉장고는 좁고, 설계도는 넓다 — 네 가지의 무게는 같지 않다</h3>
+  <p>네 항목을 나란히 놓으면 실제 무게가 어디에 있는지 보인다. 헬륨 냉동기는 규칙 자신이 밝힌 대로 좁은 표적이고, 30ppm 거울과 사파이어 기판은 더 좁다. 정작 넓은 것은 <strong>BSPD</strong>다. 그리고 규칙은 BSPD의 <strong>완성된 칩이 아니라 그 칩을 설계하고 만드는 소프트웨어와 기술</strong>을 잠갔다.</p>
+
+  <p>규칙이 든 BSPD의 정의는 이렇다. 전력 공급 수단을 <strong>웨이퍼·소자의 뒷면으로 떼어내</strong> 전력공급망과 신호 배선을 분리하는 구조·기법이다. 앞면 배선이 물리적 한계에 닿은 고성능 컴퓨팅에서 <strong>배선 혼잡(routing congestion)을 풀고 크기·무게·전력(SWaP)을 개선</strong>하는 것이 핵심 이점이라고 적었다. 규칙은 이 구조를 "상업적·군사적 응용 모두에 파괴적 우위를 주는 혁명적 신구조"라고 부른다.</p>
+
+  <p>이것이 지금 어디까지 왔는지는 별도로 확인해야 한다. 업계 정리 기준으로 이렇다. 인텔은 <strong>18A 공정에 PowerVia</strong>를 넣어 2025년 생산에 들어갔고, 첫 클라이언트 칩(Panther Lake)은 2026년 1월부터 폭넓게 공급됐으며, 성능형 파생 18A-P는 2026년 6월 위험생산 단계다. TSMC는 후면전력을 <strong>A16</strong>에 붙였고(Super Power Rail, 직접 후면접점) <strong>2026년 4분기 양산 목표</strong>이며, N2·N2P는 앞면 전력이다. 삼성은 2024년 파운드리 포럼에서 후면전력망을 얹은 <strong>SF2Z</strong>를 소개하며 <strong>2027년 양산</strong>을 목표로 제시했고, 2026년 발표에서 SF2P는 앞면 전력을 유지했다.</p>
+
+  <p>정리하면 이렇다. BSPD는 연구 단계가 아니다. <strong>이미 제품에 들어갔고, 최첨단 논리 공정 셋의 로드맵에 전부 올라 있다.</strong> 그 셋이 BSPD를 쓰는 설계 흐름을 갖는다는 사실은 로드맵으로 확인되지만, 각사가 그 흐름에 어떤 ECAD를 쓰는지는 이 글의 1차 출처로 확인하지 못했다. 3D007이 겨냥하는 것이 바로 그 단계의 소프트웨어다. 냉동기 쪽보다 이 한 줄이 산업적으로 훨씬 넓다.</p>
+
+  <p>규칙의 범위도 여기서 정확히 갈린다. 3D007·3E005는 <strong>BSPD로 이미 만들어진 집적회로의 통제 범위를 바꾸지 않는다.</strong> 규칙은 BSPD 칩을 수출하는 당사자가 해당 상품군 A ECCN에 자기 품목이 들어가는지 <strong>스스로 분류</strong>하고, 못 하면 §748.3에 따라 품목분류를 신청하라고 안내한다. 다시 말해 <strong>칩은 그대로 두고, 칩을 만드는 방법만 잠갔다.</strong></p>
+
+  <p>이 방식은 이 규칙이 처음 쓴 것이 아니다. 극저온 CMOS 집적회로는 이미 2024년 9월 6일(89 FR 72926)에 3A901.a로, 그 기술은 3E901로 통제되고 있었다. 이번 3D008은 그 <strong>설계 도구</strong>를 잠그는 것이고, 규칙은 그 이유를 "적대국이 암호학적으로 유의미한 양자컴퓨팅 능력을 자국에서 개발하는 것을 막기 위해 <strong>결정적 허점을 닫는</strong> 것"이라고 적었다. 물건을 잠그고, 그 물건을 만드는 기술을 잠그고, 이제 그 기술을 설계하는 도구를 잠근 순서다.</p>
+
+  <h3>같은 도구, 더 센 자물쇠 — 3D006과 3D007의 비대칭</h3>
+  <p>여기에 이 규칙에서 가장 조용하지만 가장 눈에 띄는 대조가 있다. BIS에는 이미 <strong>GAAFET</strong>(게이트올어라운드, 차세대 트랜지스터 구조) 설계용 ECAD를 잠그는 3D006이 있다. 이번 개정 뒤에도 3D006의 통제 사유는 <strong>국가안보(NS) Column 2와 대테러(AT)</strong> 다. 즉 <strong>세계 전역이 아니다.</strong> 국가안보 대상국 중심이다.</p>
+
+  <p>그런데 같은 성격의 도구인 <strong>3D007(BSPD 설계 ECAD)</strong> 과 <strong>3D008(극저온 설계 ECAD)</strong> 은 사유가 <strong>RS, 전 세계</strong>다. 특정 첨단 구조를 설계하는 소프트웨어에 붙는 자물쇠가, 먼저 만든 것보다 나중에 만든 것에서 더 세졌다. 규칙은 이 차이를 설명하지 않는다. 다만 사실관계는 분명하다 — <strong>설계 소프트웨어 통제가 목적지 맞춤형에서 전 세계형으로 옮겨 갔다.</strong> 이것이 이 규칙을 "양자 냉동기 뉴스"로만 읽으면 놓치는 부분이다.</p>
+
+  <p>한 가지는 함께 적어야 한다. §740.2(a)(27)의 목록에는 <strong>3D006도 들어 있다.</strong> 그래서 3D006도 GOV(§740.11(b))와 STA(A:5) 말고는 다른 허가예외를 쓸 수 없다 — 허가예외가 막힌 범위는 3D007·3D008과 같다. 달라진 것은 사유와 지리적 범위다. 3D006은 이번 개정 뒤에도 국가안보(NS) Column 2로 남아 대상국 중심이고, 3D007·3D008만 RS 전 세계가 됐다.</p>
+
+  <h3>"세계 전역"의 정확한 뜻 — 만능이 아니다</h3>
+  <p>여기서 한 번 정확히 써야 한다. 규칙이 "worldwide"라고 할 때 그것은 <strong>목적지 제한이 없다</strong>는 뜻이지, <strong>미국 기술이 전혀 들어가지 않은 외국산 물품까지 잡는다</strong>는 뜻이 아니다. §742.6(a)(15)의 문구는 "수출관리규정(<strong>EAR</strong>) 적용 대상이면서 통제목록에 오른 품목"으로 범위를 한정한다. 미국산 부품·기술이 충분히 들어간 물품, 미국에서 나가는 물품, 미국인이 제공하는 기술이 대상이다. 프랑스에서 만든 헬륨 냉동기가 미국 부품 없이 한국으로 가는 경우는 이 조문만으로는 잡히지 않는다.</p>
+
+  <p>그래서 이 규칙의 실효성은 <strong>외국 공급 가능성</strong>에 달려 있다. 그리고 BIS는 바로 그 점을 의견수렴 항목으로 걸었다. 규칙은 "새로 만든 ECCN의 범위와 명확성, 그리고 <strong>그 품목들의 외국 공급 가능성(foreign availability)</strong> 에 대한 의견", "세계 전역 허가요건의 영향", "STA가 그 영향을 완화하는지"를 묻는다. 다시 말해 <strong>BIS 스스로 "이 품목들이 미국 밖에서 얼마나 만들어지는지"를 모른다고 인정한 셈</strong>이다. 헬륨 플랜트와 초정밀 거울의 공급 기반이 미국 밖에 있다는 지적이 있지만, 이 글은 그 공급 구조를 1차 출처로 확인하지 못했으므로 제조사나 국가를 특정하지 않는다.</p>
+
+  <h3>남은 문 — 동맹이 아니라 명단이다</h3>
+  <p>허가예외 STA가 열리는 곳은 <strong>상품군 A:5</strong>다. EAR 제740편 부속서 제1호(2026년 12월 10일자 기준)의 A:5 명단은 <strong>38개 목적지</strong>다. 아르헨티나, 호주, 오스트리아, 벨기에, 불가리아, 캐나다, 크로아티아, 체코, 덴마크, 에스토니아, 핀란드, 프랑스, 독일, 그리스, 헝가리, 아이슬란드, <strong>인도</strong>, 아일랜드, 이탈리아, 일본, <strong>대한민국</strong>, 라트비아, 리투아니아, 룩셈부르크, 네덜란드, 뉴질랜드, 노르웨이, 폴란드, 포르투갈, 루마니아, 슬로바키아, 슬로베니아, 스페인, 스웨덴, 스위스, 튀르키예, 아랍에미리트, 영국.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:34%">구분</th><th>이번 품목에 STA(무허가 통로)가 열리는가</th></tr></thead>
+    <tbody>
+      <tr><td><strong>대한민국</strong></td><td><strong>열린다.</strong> A:5에 있다. 다만 STA는 조건부 예외이고(§740.20(d) 요건), 거래별로 수출자·수입자·최종용도가 요건을 맞춰야 한다</td></tr>
+      <tr><td>일본 · 독일 · 영국 · 프랑스 · 인도 · 튀르키예 등</td><td>열린다. A:5 38개 목적지</td></tr>
+      <tr><td><strong>아랍에미리트</strong></td><td>조건부. A:5에 있지만 §740.2(a)(26)에 따라 <strong>승인된 법인만</strong> STA를 쓸 수 있다(부속서 제8호)</td></tr>
+      <tr><td><strong>대만 · 싱가포르 · 이스라엘</strong></td><td><strong>열리지 않는다.</strong> 대만·싱가포르는 A:6에만, 이스라엘은 A:2·A:3·A:4·A:6에 속하며 셋 다 A:5에는 없다. 이번 품목은 A:5만 열려 있으므로 원칙대로 허가를 받아야 한다</td></tr>
+      <tr><td>미국 정부</td><td>연다. GOV 중 §740.11(b)(미국 정부) 부분만</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: EAR 제740편 부속서 제1호(Country Groups), §740.20, §740.2(a)(26)·(27), FR Doc. 2026-25447. A:5는 국가 명단이 아니라 수출 목적지 명단이며, 미국은 A:5 표에 표기되지 않는다.</p>
+
+  <p>이 표에서 두 줄이 중요하다.</p>
+
+  <p><strong>한국은 안에 있다.</strong> 이번 규칙의 네 품목 가운데 한국 산업에 직접 닿는 것은 3D007(BSPD 설계 ECAD)과 3E005(BSPD 기술·공정 레시피), 그리고 3D008 계열이다. 한국의 파운드리가 후면전력 노드를 준비하는 구간에서, 미국산 설계 도구와 공정 기술은 <strong>허가 없이 STA로</strong> 갈 수 있다. 다만 STA는 "면제"가 아니라 <strong>조건이 붙은 통로</strong>다. §740.20(c)(1)은 사유가 NS(국가안보)·CB(화학·생물무기)·NP(핵비확산)·RS·CC(범죄통제)·SI(중요품목)뿐인 수출을 A:5에 허용하고, 이용자는 §740.20(d)의 요건을 지켜야 한다. 거래마다 사실관계가 다르므로 "한국이니까 자동으로 된다"는 문장은 틀린 문장이다.</p>
+
+  <p><strong>대만은 밖에 있다.</strong> 대만은 A:6에만 있고 A:5에는 없다. 이번 품목의 STA는 A:5만 열려 있으므로, 대만에 있는 파운드리가 미국산 BSPD 설계 도구나 공정 레시피를 받는 일은 <strong>원칙적으로 허가 사안</strong>이 된다. TSMC의 A16 후면전력 양산 목표가 2026년 4분기이고 이 규칙의 발효가 2026년 12월 15일이다. 두 일정이 겹친다. 다만 업계는 A16의 '2026년 4분기 양산'을 <strong>공정 준비 완료</strong>로 읽고, 실제 제품 물량은 고객사에 달렸다고 본다. 그리고 이 조문이 실제로 어떤 거래를 막는지는 거래별 사실관계에 달려 있고, 이 글은 그 사례를 확인하지 못했다.</p>
+
+  <p>간주수출 쪽도 짚어야 한다. 미국 안에서 외국인 연구자·엔지니어에게 이 기술·소프트웨어를 넘기는 것은 원칙적으로 허가 대상에서 빠지지만, <strong>그 사람의 가장 최근 시민권국 또는 영주권국이 상품군 D:1 또는 D:5</strong>면 빠지지 않는다. D:5는 미 무기금수 대상국 명단이고, D:1은 국가안보 대상국 명단이다. 중국·러시아·벨라루스·이란·북한 등이 여기 들어 있다.</p>
+
+  <p>이 국적자들에게 열린 조건부 통로는 일반허가 제6호 (f)(3)인데, 그 조문이 열거한 품목은 <strong>양자 계열뿐</strong>이다 — 3D008·3D901, 3A004용 3E001·3E901, 4D906·4E906(양자 품목용 기술), 6E001. <strong>BSPD 소프트웨어(3D007)와 BSPD 기술(3E005)은 이 목록에 없다.</strong> 즉 D:1·D:5 국적자에게 BSPD 설계 소프트웨어나 공정 레시피를 넘기는 간주수출은 이 규칙 아래에서 허가 사안이다. 제한명단(엔티티리스트 등)에 오른 사람이 일반허가 대상에서 빠지는 것은 양자 계열에도 그대로 적용된다.</p>
+
+  <p>여기에 규칙 자체의 흠이 하나 있다. 규칙의 산문은 3E005도 일반허가 제6호 (3)항에 추가됐다고 적었지만, 실제로 개정된 조문 목록에는 3E005가 없다. 어느 표기가 유효한지에 대한 BIS의 설명은 확인하지 못했다.</p>
+
+  <h3>수출허가가 투자심사를 바꾼다 — 가장 조용한 조문</h3>
+  <p>이 규칙에서 가장 과소평가된 문장은 배경 절에 있다. BIS는 RS 통제 사유를 택한 이유 가운데 하나로 <strong>대외투자심사(CFIUS)</strong> 를 적었다. RS로 묶이면 이 품목들이 <strong>50 U.S.C. 4565(a)(6)(A)(ii)에 따른 '핵심기술(critical technologies)'</strong> 로 취급된다는 것이다.</p>
+
+  <blockquote>
+    <p>"This RS reason for control will ensure these items are considered critical technologies for the purposes of Committee on Foreign Investment in the United States (CFIUS) pursuant to 50 U.S.C. 4565(a)(6)(A)(ii)."</p>
+  </blockquote>
+
+  <p>뜻은 이렇다. 수출허가 규칙은 <strong>물건이 국경을 넘는 순간</strong>을 규율한다. 그런데 같은 목록에 오르면 <strong>회사의 지분이 국경을 넘는 순간</strong>에도 닿는다. '핵심기술'은 외국인 투자 심사의 관할을 만드는 요건 가운데 하나이기 때문이다. 그래서 이 규칙은 선적 허가증을 하나 더 만든 것이 아니라, <strong>이 네 가지 기술을 가진 회사에 외국 자본이 들어오는 경로</strong>에도 표지를 하나 더 붙였다.</p>
+
+  <p>다만 여기서 정확히 멈춰야 한다. 이 규칙이 실제로 어떤 투자 건을 CFIUS 관할로 끌어들이는지, 그 사례나 집계는 이 글의 기준 시점에 확인되지 않았다. 문장이 규칙에 있다는 사실과, 그 문장이 만든 실제 효과는 다른 층위다. 이 글은 앞의 것만 사실로 쓴다.</p>
+
+  <h3>절차 — 지금 발효하고, 의견은 나중에 받는다</h3>
+  <p>이 규칙의 형식도 내용만큼 중요하다. <strong>잠정최종규칙(IFR)</strong> 은 사전 통지와 의견수렴 없이 발효되고, 의견은 그 뒤에 받는다. 근거는 수출관리개혁법(ECRA) §1762(50 U.S.C. 4821(a))이고, 규칙은 행정절차법(5 U.S.C. 553)의 사전통지·의견·발효유예 요건에서 면제된다고 적는다. 이미 시행 중인 규칙에 대해 의견을 내는 구조다.</p>
+
+  <div class="box">
+    <div class="h">이 규칙의 시계 — 2026년 12월 14일 기준</div>
+    <div class="l"><b>사전공개</b> 2026-12-11 14:00 ET (한국시간 12-12 04:00) · FR Doc. 2026-25447</div>
+    <div class="l"><b>연방관보 게재 = 발효</b> 2026-12-15 (예정) · 사전공개 원문의 날짜 자리표시자가 이날 확정된다</div>
+    <div class="l"><b>경과조치 종료</b> 2027-01-14 · 게재일 당시 운송 중이던 실제 주문분만, 30일 안에 도착 조건</div>
+    <div class="l"><b>의견 마감</b> 2027-02-13 · 게재 후 60일. regulations.gov ID BIS-2026-0265, RIN(규제식별번호) 0694-AK17</div>
+    <div class="l"><b>BIS 행정부담 추정</b> 연 100건 · 50시간 · 1,881달러</div>
+  </div>
+
+  <p>마지막 숫자를 곱씹어 볼 만하다. BIS는 이 규칙으로 <strong>연간 약 100건의 허가 신청이 늘고, 부담시간은 연 50시간, 비용은 1,881달러</strong> 늘 것으로 추정했다. 100건에 50시간이면 건당 30분이다. 규칙은 그 내역을 설명하지 않는다. 이 숫자가 말하는 것은 정확도가 아니라 <strong>규모감</strong>이다. 네 품목을 전 세계에 걸어 놓고, BIS가 스스로 잡은 신청량은 <strong>주당 두 건꼴</strong>이다.</p>
+
+  <p>왜 그럴까. 세 가지가 겹치면 설명이 된다. 첫째, 1,500W·4.5K를 넘는 헬륨 플랜트는 BIS가 스스로 그은 선 안쪽이라 대상이 좁다. 둘째, BSPD 소프트웨어와 기술은 A:5 안에서 STA로 흐를 수 있다 — 그러면 허가 신청서가 아니라 진술서와 기록으로 처리된다. 이 통로가 실제로 얼마나 쓰이는지는 이 글의 추정이며, 확인된 수치는 없다. 셋째, 애초에 미국산 기술이 들어가지 않은 거래는 이 조문의 대상이 아니다. <strong>세계 전역이라는 문구와 연 100건이라는 추정 사이의 간격이, 이 규칙의 실제 사정거리다.</strong></p>
+
+  <p>심사 기준도 함께 봐야 한다. 이 규칙은 <strong>거부 추정(presumption of denial)이 아니다.</strong> §742.6(b)(16)은 "그 거래가 미국의 국가안보·대외정책 이익에 반하는지"를 <strong>사안별로(case-by-case)</strong> 심사한다고 적는다. 엔티티리스트에 오르면 모든 품목이 거부 추정이 되는 것과는 다른 층이다. 이 품목들은 <strong>금지된 것이 아니라, 매번 물어야 하는 것</strong>이 됐다.</p>
+
+  <h3>판정 — 잠긴 것은 물건이 아니라 설계도다</h3>
+  <p>정리하자. 미국은 네 가지 기술을 금지하지 않았다. <strong>모든 선적이 허가를 묻게 만들고, 문을 두 개 남겼다.</strong> 하나는 자기 정부, 하나는 38개 목적지 명단이다. 그 명단 안에 이미 제품에 들어간 가장 첨단 논리 구조의 <strong>설계 소프트웨어와 공정 레시피</strong>가 있고, 그 명단 밖에 최첨단 파운드리 산지가 있다.</p>
+
+  <p>그래서 이 규칙의 무게중심은 냉동기가 아니다. 헬륨 냉동기는 이 규칙이 <strong>양자</strong>라는 이름을 달 수 있게 해 주는 품목이다. 실제로 산업에 닿는 것은 <strong>3D007과 3E005</strong>다. BIS가 2024년에 극저온 CMOS 칩을 잠그고, 그 기술을 잠그고, 이제 그 설계 도구를 잠근 순서는 한 방향으로 일관된다 — <strong>물건에서 방법으로, 방법에서 도구로.</strong> 같은 방향의 다음 걸음이 어디인지는 규칙이 말하지 않는다. 다만 3D006(GAAFET 설계 ECAD, 국가안보형)과 3D007·3D008(전 세계형)의 비대칭은 그 걸음이 <strong>더 세지는 쪽</strong>으로 갔다는 것을 보여 준다.</p>
+
+  <p>두 번째 판정은 남은 문에 관한 것이다. 이 규칙이 만든 구분은 "동맹 대 비동맹"이 아니라 <strong>"명단 대 나머지"</strong> 다. A:5는 38개 목적지의 목록이고, 그 목록에 대만·싱가포르·이스라엘이 없다. 이것은 정치적 신호라기보다 <strong>행정 목록의 결과</strong>에 가깝다 — A:5는 그 자체로 STA가 열리는 목적지의 명단이기 때문이다. 그러나 결과는 결과다. <strong>후면전력을 얹은 가장 첨단 노드를 준비하는 곳과, 그 노드를 설계하는 도구가 면제되는 곳이 서로 다르다.</strong></p>
+
+  <p>세 번째 판정은 절차에 관한 것이다. 이 규칙은 이미 발효를 앞두고 있고, 의견은 발효 뒤에 받는다. 그러니 지금 할 수 있는 일은 막는 것이 아니라 <strong>바꾸는 것</strong>이다. BIS가 물은 것은 세 가지다 — ECCN의 범위와 명확성, 외국 공급 가능성, 그리고 세계 전역 요건의 영향. 이 세 질문에 답이 몰리면 <strong>3D007·3E005의 범위가 좁아지거나, 1,500W 문턱이 움직이거나, A:5 적용 방식이 조정될 수 있다.</strong> 그 가능성의 크기는 이 글의 기준 시점에 알 수 없다.</p>
+
+  <div class="box">
+    <div class="h">다음 판정을 뒤집을 증거</div>
+    <div class="l"><b>규칙이 좁아지려면</b> — ① 의견수렴에서 3D007·3E005의 "특별설계" 범위가 지나치게 넓다는 지적이 다수 나온다 ② 외국 공급 가능성이 확인되어 특정 품목이 목록에서 빠지거나 문턱이 올라간다 ③ BIS가 개정 규칙에서 A:6 일부를 STA 대상에 추가한다</div>
+    <div class="l"><b>규칙이 넓어지려면</b> — ① 3D007·3E005의 "달리 명시되지 않은(n.e.s.)" 부분에 대한 유권해석이 넓게 나온다 ② BSPD로 만든 칩 자체의 상품군 A 분류가 새로 정리된다 ③ 같은 방식(설계 도구·공정 레시피)의 통제가 다른 첨단 구조로 확장된다 ④ CFIUS가 이 목록을 근거로 특정 투자 건을 심사한다고 공개한다</div>
+    <div class="l"><b>한국에 실무 영향이 생기려면</b> — ① STA 조건(§740.20(d))을 충족하지 못하는 거래가 나온다 ② 미국산 ECAD의 BSPD 모듈이 별도 라이선스로 분리된다 ③ D:1·D:5 국적 연구인력의 간주수출 문제가 부각된다 ④ 3E005의 '공정 레시피' 해석이 장비사-팹 간 기술이전까지 넓어진다</div>
+  </div>
+
+  <p>확률은 쓰지 않는다. 이 글에는 그 근거가 없다. 다만 한 문장은 분명히 말할 수 있다. <strong>이 규칙이 잠근 것은 냉장고가 아니라 설계도이고, 남은 문은 동맹이 아니라 명단이다.</strong> 그 두 문장이 2027년의 반도체·양자 공급망을 읽는 출발점이 된다.</p>
+
+  <h3>지켜볼 시각</h3>
+  <p><strong>2026년 12월 15일</strong> — 연방관보 게재. 사전공개 원문의 날짜 자리표시자가 확정되고, 이 규칙이 발효된다. 문서번호는 2026-25447로 유지되는지, 권·페이지는 어떻게 붙는지 확인할 지점이다.</p>
+  <p><strong>2026년 12월 중</strong> — 대만 A16의 2026년 4분기 양산 목표 시점. 규칙 발효와 공정 일정이 겹치는 첫 구간이다. 여기서 확인할 것은 '공정 준비 완료'가 실제 고객 물량으로 이어지는지다.</p>
+  <p><strong>2027년 1월 14일</strong> — 경과조치 종료. 게재일 당시 운송 중이던 물량의 마지막 날이다.</p>
+  <p><strong>2027년 2월 13일</strong> — 의견 마감. BIS가 물은 세 질문(범위·외국 공급 가능성·세계 전역 요건의 영향)에 업계가 무엇으로 답하는지가 이 규칙의 다음 판을 정한다.</p>
+  <p><strong>2027년</strong> — 삼성 SF2Z의 후면전력망 양산 목표. 한국이 A:5 안에 있다는 사실의 실무 가치가 이때 시험된다.</p>
+  <p><strong>그 뒤</strong> — 개정 규칙이 나오는지, 3D007·3E005의 범위가 조정되는지, 같은 방식의 통제가 GAAFET·CFET 등 다른 첨단 구조로 확장되는지.</p>
+
+  <div class="weak">
+    <b>약한 고리 — 확인하지 못한 것</b><br>
+    ① <b>2026-12-15자 연방관보 정식 게재본은 아직 없다.</b> 이 글의 인용은 전부 사전공개 원문(raw text) 기준이고, 권·페이지(예: 91 FR xxxxx)와 정식 문서 URL은 확인하지 못했다. ② 사전공개 원문의 대괄호 자리표시자가 게재본에서 어떤 날짜로 확정되는지 확인하지 못했다. 본문의 발효일 2026-12-15, 의견 마감 2027-02-13, 경과조치 종료 2027-01-14는 <b>게재 예정일에서 계산한 값</b>이며 그렇게 밝혀 썼다. ③ 1,500W·4.5K 문턱에 실제로 걸리는 상용 제품의 목록을 확인하지 못해, 제조사나 모델명을 쓰지 않았다. ④ 통제 품목의 외국 공급 가능성에 대한 공개 데이터가 없다. BIS가 바로 이 점을 의견수렴 항목으로 걸었다는 사실만 확인된다. ⑤ 3D006과 3D007·3D008의 사유 비대칭(국가안보형 대 전 세계형)은 규칙이 설명하지 않는다. 본문의 해석은 사실관계 위에 놓인 판단이다. ⑥ CFIUS 조항이 실제로 어떤 투자 건의 관할을 만드는지 사례·집계가 없다. ⑦ 연 100건은 BIS의 행정부담 추정치이며 실제 신청·승인 건수가 아니다. 100건당 50시간이라는 내역도 규칙이 설명하지 않는다. ⑧ 대만·싱가포르 기업이 실제로 허가를 받는 데 걸리는 기간과 승인율은 공개 자료가 없다. ⑨ BSPD가 이미 만들어진 칩의 상품군 A 분류에 대한 BIS 유권해석을 확인하지 못했다. ⑩ 규칙이 인용한 "2026년 1월 반도체 포고문"의 문장은 포고문 11002 원문(제1조 3항)과 대조해 일치를 확인했다. 다만 포고문은 이 문장을 '장관은 …라고 판단했다' 형식으로 적고 있고, 규칙 자체는 포고문 번호를 적지 않았으므로 본문은 여전히 "규칙이 이렇게 인용한다"는 형식으로 썼다. ⑪ BSPD 공정 현황(인텔 18A·TSMC A16·삼성 SF2Z)은 업계 정리와 2차 보도에 근거한다. 각사가 밝힌 성능 개선 수치는 자사 가정의 목표치여서 본문에 수치를 쓰지 않았다. ⑫ 이 규칙과 다른 대중 수출통제·관세 조치의 상호작용은 다루지 않았다. ⑬ 한국 기업이 특정 거래에서 STA를 실제로 쓸 수 있는지는 거래별 사실문제라 일반론으로만 썼다. ⑭ 의견수렴(2027-02-13 마감)의 결과가 규칙을 어떻게 바꿀지 알 수 없다. BIS가 범위·명확성과 외국 공급 가능성에 대한 의견을 명시적으로 구했다는 사실만 확인된다. ⑮ 일반허가 제6호 (f)(3)의 산문과 조문이 어긋난다 — 산문은 3E005를 (3)항에 추가했다고 적고, 개정 조문에는 3E005가 없다. 어느 표기가 유효한지에 대한 BIS 해석은 확인하지 못했다. ⑯ 시리아의 상품군 재편(2026-12-10 최종규칙, 문서번호 2026-25027)과 이 규칙의 상호작용은 다루지 않았다.
+  </div>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 규칙 원문·정부 자료</div>
+    <ol>
+      <li><span class="tier">1차</span>Bureau of Industry and Security, 「Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies」, Interim final rule, FR Doc. <strong>2026-25447</strong>, Docket No. 260918-0010, RIN 0694-AK17, 15 CFR Parts 736·740·742·772·774. 사전공개 2026-12-11 14:00 ET, 게재 예정 2026-12-15 — <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/447.txt">federalregister.gov (사전공개 원문)</a> · <a href="https://public-inspection.federalregister.gov/2026-25447.pdf">PDF</a></li>
+      <li><span class="tier">1차</span>eCFR, 15 CFR Part 740, Supplement No. 1 to Part 740 — Country Groups (A:5 38개 목적지, A:6, D:1, D:5; 2026-12-10 기준) — <a href="https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/appendix-Supplement%20No.%201%20to%20Part%20740">ecfr.gov</a></li>
+      <li><span class="tier">1차</span>eCFR, 15 CFR 740.20 — License Exception Strategic Trade Authorization (STA) (§740.20(b)(1), (c)(1)(i), (d)) — <a href="https://www.ecfr.gov/current/title-15/subtitle-B/chapter-VII/subchapter-C/part-740/section-740.20">ecfr.gov</a></li>
+      <li><span class="tier">1차</span>Bureau of Industry and Security, 「Commerce Control List Additions and Revisions; Implementation of Controls on Advanced Technologies Consistent With Controls Implemented by International Partners」, 89 FR 72926, 2024-09-06, Doc. 2024-19633, RIN 0694-AJ60 (3A901.a·3E901 극저온 CMOS 통제 근거) — <a href="https://www.federalregister.gov/citation/89-FR-72926">federalregister.gov</a></li>
+      <li><span class="tier">1차</span>The White House, Proclamation 11002, 「Adjusting Imports of Semiconductors, Semiconductor Manufacturing Equipment, and Their Derivative Products Into the United States」, 2026-01-14 (91 FR 2443, 2026-01-20 게재, Doc. 2026-01052) — <a href="https://www.federalregister.gov/documents/2026/01/20/2026-01052/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative">federalregister.gov</a></li>
+    </ol>
+    <div class="grp">2차 — 보도·업계·전문기관</div>
+    <ol>
+      <li><span class="tier">2차</span>Reuters (Raphael Satter, Ryan Patrick Jones), 「US to require export licenses for quantum-related tech amid encryption fears」, 2026-12-11 — <a href="https://www.reuters.com/5f374b32b07b/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/">reuters.com</a></li>
+      <li><span class="tier">2차</span>KPMG, 「U.S. BIS implements worldwide export controls on critical quantum and semiconductor technologies」, 2026-12-11 — <a href="https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html">kpmg.com</a></li>
+      <li><span class="tier">2차</span>Inside Deep Tech, 「Backside Power Delivery: A Full Guide (2026)」, 2026-08-20 (인텔 18A PowerVia·TSMC A16·삼성 SF2Z) — <a href="https://www.insidedeeptech.com/backside-power-delivery-powervia-full-guide/">insidedeeptech.com</a></li>
+      <li><span class="tier">2차</span>SemiAnalysis, 「VLSI 2026: TSMC A16, Intel 18A-P, CFETs and High-NA EUV」, 2026-12-10 — <a href="https://newsletter.semianalysis.com/p/vlsi2026">semianalysis.com</a></li>
+      <li><span class="tier">2차</span>gomjeossi, 「TSMC A16 vs Intel 18A vs Samsung SF2Z: What the Numbers Hide」, 2026-10-12 — <a href="https://gomjeossi.com/en/backside-power-delivery-tsmc-a16-intel-18a-samsung-sf2z/">gomjeossi.com</a></li>
+    </ol>
+    <div class="grp">단일출처·추정치로 취급한 항목</div>
+    <ol>
+      <li><span class="tier">단일출처</span>BSPD 각사의 성능 개선 수치(인텔 블록 면적 11%·전압 드롭 10배, TSMC 8~10%·15~20%·1.10배)는 각사 자체 발표를 정리한 2차 자료 기준이며 상호 비교 가능한 실측이 아닙니다. 본문은 수치를 쓰지 않았습니다.</li>
+      <li><span class="tier">단일출처</span>연 100건·50시간·1,881달러는 BIS의 행정부담 추정치입니다. 실제 신청·승인 건수가 아닙니다.</li>
+      <li><span class="tier">단일출처</span>발효일 2026-12-15, 의견 마감 2027-02-13, 경과조치 종료 2027-01-14는 게재 예정일에서 계산한 값입니다.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 인용된 수치와 문구는 2026년 12월 14일 10시(한국시간)까지 공개된 사전공개 원문(FR Doc. 2026-25447) 기준입니다. <b>2026년 12월 15일자 연방관보 정식 게재본과 권·페이지는 이 글의 기준 시점에 발표되지 않았습니다.</b> 발효일·의견 마감일·경과조치 종료일은 게재 예정일에서 계산한 값입니다. 1,500W·4.5K 문턱에 걸리는 상용 제품 목록, 통제 품목의 외국 공급 가능성, CFIUS 조항의 실제 적용 사례는 확인 전입니다. 3D006과 3D007·3D008의 사유 비대칭에 대한 해석은 판단이며 규칙의 설명이 아닙니다. 투자·수출 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-06-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
