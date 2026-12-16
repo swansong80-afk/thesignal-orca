@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Yardsticks for Capital — a $5 Million Floor and a 4.1% Cut — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.86rem; font-weight:500; color:var(--muted); letter-spacing:0;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* domain theme — Capital #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  table.dt td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  table.dt thead th.num{text-align:right;}
+  table.dt tfoot td{background:#eef5f2;font-weight:700;color:var(--cap);border-top:1px solid var(--boxline);}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+    table.dt.sz td, table.dt.sz th{padding:6px 6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-07-en">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-07">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-07-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-07">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="Two Yardsticks for Capital — a $5 Million Floor and a 4.1% Cut">
+<meta property="og:description" content="On 14 December the OCC opened its application window for stablecoin issuers and set a flat floor of $5 million in capital plus a twelve-month expense backstop. In the same week the Federal Reserve completed all four pillars of its capital framework and cut the CET1 requirement for the largest banks by 4.1%. The two decisions take effect a year apart — 18 January 2027 and 1 January 2028. What both agencies changed is not the amount of capital but the unit in which capital is counted.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-07-en">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a href="/daily-07">KO</a><span>|</span><a class="on" href="/daily-07-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Capital<span class="en">자본</span></div>
+  <div class="meta">
+    <b>Published</b> · Daily No.07 · 16 December 2026<br>
+    <b>Domain</b> · Capital × Bank regulation × Stablecoin licensing<br>
+    <b>Freshness</b> · Through 10:00 KST, 16 December 2026 — 8pm on 15 December in New York. The latest confirmed inputs are the OCC announcement and the FDIC Federal Register printing of 14 December, the Senate testimony of 15 December, and the Federal Reserve final rules of 10 December. No issuer has been licensed yet, and the Fed&rsquo;s own stablecoin capital standards remain proposals
+  </div>
+
+  <h1>Two Yardsticks for Capital — a $5 Million Floor and a 4.1% Cut</h1>
+  <h2 class="sub">On 14 December the Office of the Comptroller of the Currency opened its application window for stablecoin issuers. The condition was an amount, not a ratio: $5 million at minimum, held for 36 months, plus a twelve-month expense backstop. In the same week the Federal Reserve completed all four pillars of its capital framework and cut the CET1 requirement for Category I and II banks by 4.1%. The two decisions take effect on 18 January 2027 and 1 January 2028. Capital for the door being opened was set as a floor. Capital for the banks already inside was lowered</h2>
+
+  <p class="lead">On <strong>14 December 2026</strong>, Eastern time, the Office of the Comptroller of the Currency (<strong>OCC</strong> &mdash; the Treasury bureau that charters and supervises national banks and federal savings associations) issued a one-page release: &ldquo;OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers.&rdquo; In it, Comptroller of the Currency Jonathan Gould wrote that <strong>&ldquo;the OCC is open for business for permitted payment stablecoin issuers.&rdquo;</strong></p>
+
+  <p>The next morning, <strong>15 December at 10am</strong> Eastern, Federal Reserve Vice Chair for Supervision Michelle Bowman sat in a Senate hearing room. The central sentence of her testimony: <strong>&ldquo;Last week, the Board finalized the risk-based capital and GSIB surcharge rules, completing reforms to all four pillars of the capital framework.&rdquo;</strong> The four pillars are stress testing, the enhanced supplementary leverage ratio, risk-based capital requirements and the GSIB (global systemically important bank) surcharge. And she described the method: <strong>&ldquo;We developed these changes through a bottom-up, risk-based review rather than working toward a predetermined aggregate capital target.&rdquo;</strong></p>
+
+  <p>Two regulators counted capital again in the same week, in opposite directions. The OCC put a floor of <strong>$5 million</strong> under the institutions now entering. The Fed lowered the requirement on the largest banks already inside by <strong>4.1%</strong>. And yet the sentences the two agencies chose say the same thing &mdash; that capital will not be fixed in advance as a single ratio.</p>
+
+  <blockquote>
+    <p>What the two agencies changed in the same week is not the amount of capital but the unit in which capital is counted. The OCC took an amount over a ratio. The Fed took a bottom-up risk calculation over an aggregate target. The two choices then pushed in opposite directions: one built a threshold, the other lowered one.</p>
+  </blockquote>
+
+  <p>This piece does four things. It sets out the conditions of the window opened on 14 December in numbers. It checks why the OCC chose an amount over a ratio, using the two options the agency costed itself. It decomposes where the Fed&rsquo;s 4.1% comes from. And it asks what changes first when the two decisions take effect a year apart. Where something could not be verified, it says so.</p>
+
+  <h3>14 December: the door opens, with nine lines of conditions</h3>
+  <p>Start with the record. Congress enacted the Guiding and Establishing National Innovation for U.S. Stablecoins Act (<strong>GENIUS Act</strong>, the federal law governing issuance, reserves and redemption of dollar-denominated payment stablecoins) on <strong>18 July 2025</strong> (Public Law 119-27). It takes effect on <strong>18 January 2027</strong>, and from that day issuing without a permission is in principle prohibited. The OCC printed its implementing final rule on <strong>23 October 2026</strong> (91 FR 67000), effective the same <strong>18 January 2027</strong>.</p>
+
+  <p>Then on <strong>14 December</strong> the OCC began accepting applications and waiver requests under that rule, and published the GENIUS Act booklet of its Comptroller&rsquo;s Licensing Manual. Filings go to <strong>GENIUSActLicenseRegister@occ.treas.gov</strong>.</p>
+
+  <p>Here are the conditions, with every number taken directly from the rule text or the manual.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:30%">Item</th><th>Terms</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Minimum capital &mdash; de novo</strong></td><td>The <strong>greater</strong> of the amount in the licensing conditions or <strong>$5 million</strong>, held for <strong>36 months</strong> (shorter or longer if the conditions say so)</td></tr>
+      <tr><td>Minimum capital &mdash; ongoing</td><td>Capital &ldquo;commensurate with the level and nature of all risks&rdquo; the issuer is exposed to, including off-balance-sheet risk. <strong>The floor is $5 million again</strong></td></tr>
+      <tr><td><strong>Operational backstop</strong></td><td>Assets equal to <strong>12 months of total expenses</strong>, <strong>separate</strong> from reserves, held only as cash and Reserve Bank balances, fully insured demand deposits, or <strong>Treasury securities with 93 days or less</strong> to maturity</td></tr>
+      <tr><td>Funding the backstop</td><td>Up to <strong>50%</strong> may be subordinated operational backstop debt: unsecured, at least five years to maturity, callable only after five years with OCC approval, eligibility reduced 20% a year over the final five years</td></tr>
+      <tr><td>Reserves</td><td>Reserve asset value must <strong>equal or exceed outstanding issuance at all times</strong>; identifiable and segregated</td></tr>
+      <tr><td>Review clock</td><td><strong>30 days</strong> to be told whether an application is substantially complete; a further 30 days after any supplement; an application still incomplete <strong>60 days</strong> after that notice is returned without decision; a decision within <strong>120 days</strong> of completeness, and <strong>deemed approval if none comes</strong></td></tr>
+      <tr><td>Waiver</td><td>Only for filers with a substantially complete application by <strong>18 January 2027</strong>; granted for <strong>up to 12 months</strong> from that date; on a finding of public interest or extraordinary circumstances</td></tr>
+      <tr><td>Foreign issuer registration</td><td>Registration deemed approved on the <strong>30th day</strong> after filing unless the OCC rejects it in writing</td></tr>
+      <tr><td>Effect of breach</td><td>Compliance with capital and the backstop tracked <strong>every day</strong> of each quarter and reported at quarter end; breach can bring a stop on new issuance, liquidation of reserve assets or redemption of outstanding coins</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Sources: 12 CFR &sect;15.11, &sect;15.30, &sect;15.32, &sect;15.40, &sect;15.41 (91 FR 67000); Comptroller&rsquo;s Licensing Manual, GENIUS Act booklet, December 2026; OCC Bulletins 2026-51 and 2026-64.</p>
+
+  <p>Three things stand out. First, <strong>capital is an amount, not a ratio</strong> &mdash; not a percentage of outstanding coins but the number five million dollars. Second, <strong>$5 million is not just an entry ticket for the start-up years</strong>; the same floor sits in the ongoing requirement. Third, what scales with size is not capital but the <strong>backstop</strong>. Twelve months of expenses grows with the organisation, but it is not loss-absorbing capital; it is the cost of an orderly shutdown, pre-funded.</p>
+
+  <p>Put the review clock on a calendar and the pressure shows. An application found substantially complete on 15 December would reach its 120th day on <strong>14 April 2027</strong>. So the earliest licence arrives in <strong>spring 2027</strong>. The effective date of 18 January passes in the meantime, which is why incumbents have to run on a waiver; and because that waiver runs at most twelve months from the effective date, it cannot stretch past <strong>17 January 2028</strong> (twelve months from the 18 January 2027 effective date).</p>
+
+  <p>The OCC said existing issuers are likely to file waivers, and asked them to file as soon as possible so it has time to act before the effective date. A waiver is not an exemption; it is a dated forbearance. The agency has said it <strong>&ldquo;generally expects to grant&rdquo;</strong> waivers from the prior-approval requirement for issuers already operating in the United States, and that non-compliance after the effective date carries <strong>criminal penalties</strong>. 14 December was <strong>35 days</strong> before that date.</p>
+
+  <h3>Why an amount and not a ratio &mdash; the option the OCC costed and dropped</h3>
+  <p>The choice was less discretion than a statutory instruction. Section 4(a)(4)(A)(i) of the GENIUS Act tells the OCC to set capital requirements that are <strong>&ldquo;tailored to the business model and risk profile&rdquo;</strong> of the issuer and that <strong>&ldquo;not exceed requirements sufficient to ensure the ongoing operations&rdquo;</strong> of that issuer. Capital set generously as a buffer is, in other words, prohibited. A ratio would do exactly that: it would make the requirement grow automatically with issuance, and the statute does not allow the automatic escalation.</p>
+
+  <p>In its cost-benefit analysis the OCC actually costed the alternative &mdash; a requirement to hold <strong>2% of issuance</strong> &mdash; and set it against the final rule.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:32%">2027 basis</th><th style="width:34%">Final rule &mdash; $5m</th><th>Option &mdash; 2%</th></tr></thead>
+    <tbody>
+      <tr><td>Aggregate equity required</td><td><strong>$110 million</strong></td><td><strong>$5.5 billion</strong> (0.02 &times; $273bn)</td></tr>
+      <tr><td>Difference</td><td>&mdash;</td><td>About <strong>$5.4 billion</strong> more</td></tr>
+      <tr><td>Cost of that equity at 7.34%</td><td>&mdash;</td><td><strong>$395.6 million</strong> a year more</td></tr>
+      <tr><td>OCC&rsquo;s verdict</td><td>the more appropriate level</td><td>unnecessary</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Source: 91 FR 67000, regulatory alternatives analysis (Executive Order 12866). The 7.34% cost of equity is the OCC&rsquo;s own assumption. The option would have required de novo issuers to hold 2% of issuance as capital.</p>
+
+  <p>The numbers describe a <strong>choice</strong>, not a calculation. Under the ratio, issuers would have had to build $5.5 billion of capital in 2027; under the floor, $110 million. The OCC judged that level of capital <strong>unnecessary relative to the more appropriate level</strong> in the final rule. Rather than hold stablecoin risk with capital, it chose to hold it with <strong>one-to-one reserves and a twelve-month expense backstop</strong>.</p>
+
+  <p>The market assumptions behind that arithmetic matter too. The OCC assumed outstanding US stablecoin issuance in 2027, absent the Act, of <strong>$272.3 billion</strong> ($222.3bn from bank-affiliated issuers the OCC does not regulate, $50bn from OCC-regulated bank-affiliated issuers). It recorded private forecasts as upper bounds of <strong>$378.8 billion</strong> for 2027 and <strong>$765 billion</strong> for 2028. In the proposal stage, the OCC had assumed a <strong>$1 trillion</strong> market in 2027. In the final rule it said that <strong>&ldquo;the market&rsquo;s growth has paused in 2026&rdquo;</strong> and pushed its $2 trillion milestone out to <strong>2029</strong>.</p>
+
+  <p>The OCC also adjusted that forecast for a <strong>public announcement by Tether</strong>: that its USDT coin will not be for domestic use, and that the firm will instead launch USAT, a coin intended to comply with the GENIUS Act. The agency did not treat the whole market as one pool. It <strong>carved out the issuance that would fall under US regulation</strong> and costed capital against that.</p>
+
+  <p>So the capital figure does not rest on an optimistic forecast. The OCC slowed its own growth assumption and put a flat floor on top of the slower number. Its paperwork burden table points the same way: <strong>39 respondents</strong> for the issuer reporting sections, and for applications <strong>25</strong> under the subsidiary route and <strong>14</strong> under the direct-issuer route. Those are assumptions used to cost the paperwork, not filings received, but they show the width of market the OCC has in mind.</p>
+
+  <h3>A subsidiary&rsquo;s capital is not the bank&rsquo;s capital</h3>
+  <p>The quietest provision of the week is not in the OCC&rsquo;s rule at all. It is in the rule of the <strong>FDIC</strong> (Federal Deposit Insurance Corporation, which supervises state-chartered insured banks and insures deposits), printed in the Federal Register on <strong>14 December</strong> (91 FR 82356), effective the same <strong>18 January 2027</strong>.</p>
+
+  <p>Its centre of gravity is on the parent bank&rsquo;s capital calculation. Section 4(a)(4)(C)(iii) of the GENIUS Act (12 U.S.C. 5903(a)(4)(C)(iii)) provides that consolidated capital requirements <strong>cannot require</strong> an insured depository institution or holding company that includes a stablecoin issuer subsidiary <strong>&ldquo;to hold any amount of regulatory capital with respect to such PPSI subsidiary and its assets and operations in excess of the capital that such PPSI must maintain&rdquo;</strong> under the GENIUS Act. To implement that, the FDIC amended 12 CFR &sect;324.22 so the parent <strong>deconsolidates</strong> the issuer and <strong>deducts</strong> the issuer&rsquo;s undistributed retained earnings from its common equity tier 1 capital.</p>
+
+  <blockquote>
+    <p>&ldquo;[T]he leverage and risk-based capital requirements &hellip; on a consolidated basis on an IDI or depository institution holding company that includes a PPSI as a consolidated subsidiary cannot require such an IDI or depository institution holding company to hold any amount of regulatory capital with respect to such PPSI subsidiary and its assets and operations in excess of the capital that such PPSI must maintain under the capital regulations issued pursuant to the GENIUS Act.&rdquo;</p>
+    <span class="src">GENIUS Act &sect;4(a)(4)(C)(iii), 12 U.S.C. 5903(a)(4)(C)(iii), quoted at footnote 98 of the FDIC final rule, 91 FR 82356</span>
+  </blockquote>
+
+  <p>The FDIC&rsquo;s stated reason: so that the same amount is <strong>not counted as capital twice</strong>, at the subsidiary and at the parent. When the subsidiary pays earnings up as dividends, the money becomes the parent&rsquo;s capital and stops being the subsidiary&rsquo;s. Commenters broadly backed the deconsolidation, and some asked the FDIC to watch that a bank does not use its issuer subsidiary&rsquo;s balance sheet to flatter its own ratios.</p>
+
+  <p>Put plainly: the stablecoin business sits inside the bank, but its capital sits <strong>outside the bank&rsquo;s capital ratios</strong>. The business&rsquo;s capital stops at its own statutory floor &mdash; $5 million plus twelve months of expenses &mdash; and the parent cannot be required to hold more. The door is open, and the capital behind it occupies <strong>a separate compartment that never enters the bank&rsquo;s risk-weighted assets</strong>.</p>
+
+  <h3>15 December: the four pillars close &mdash; where the 4.1% comes from</h3>
+  <p>Now the inner door. Bowman&rsquo;s testimony came at the Senate Banking Committee&rsquo;s <strong>15 December</strong> hearing, &ldquo;Oversight of Prudential Regulators.&rdquo; Comptroller Gould, NCUA Chairman John Crews and FDIC Chairman Travis Hill sat at the same table. Comptroller Gould, who opened the OCC&rsquo;s door on 14 December, was the man who explained the final capital rules at the same table the next day.</p>
+
+  <p>The four pillars closed on different dates. The Board staff memo of 25 November 2026 lays out the sequence.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:30%">Pillar</th><th style="width:27%">Finalised &rarr; effective</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td>Enhanced supplementary leverage ratio (eSLR)</td><td><strong>2025-11-25</strong><br>&rarr; 2026-04-01<br>(early 2026-01-01)</td><td>GSIB buffer becomes <strong>50% of the method 1 surcharge</strong> instead of a flat 2%; subsidiary banks capped at <strong>1%</strong></td></tr>
+      <tr><td>Stress testing</td><td><strong>2026-09-30</strong><br>&rarr; two-year averaging from 2028</td><td>Annual public input on models and scenarios; two global market shocks with the worse one applied; buffer uses the <strong>average of the last two tests</strong></td></tr>
+      <tr><td>Risk-based capital (Basel III)</td><td><strong>2026-12-10</strong><br>&rarr; 2028-01-01</td><td>Largest banks use <strong>one set of calculations, not two</strong>; banks over $100bn reflect <strong>AOCI</strong> in capital</td></tr>
+      <tr><td>GSIB surcharge</td><td><strong>2026-12-10</strong><br>&rarr; 2028-01-01</td><td>Better measurement of systemic risk; reweighting of short-term wholesale funding; <strong>2027 surcharges capped at 2026 levels</strong></td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Sources: Board memo, 2026-11-25; eSLR joint release, 2025-11-25; stress testing release, 2026-09-30; capital rules joint release, 2026-12-10.</p>
+
+  <p>The numbers come from the Board&rsquo;s fact sheet, which breaks the change in <strong>common equity tier 1 (CET1)</strong> requirements &mdash; the core loss-absorbing capital &mdash; into its components across three groups of bank holding companies, buffers included.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:40%">Component</th><th class="num" style="width:20%">I&nbsp;&amp;&nbsp;II</th><th class="num" style="width:20%">Other large</th><th class="num">Small</th></tr></thead>
+    <tbody>
+      <tr><td>Basel III risk-based capital</td><td class="num">+0.4%</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+      <tr><td>GSIB surcharge final rule</td><td class="num">&minus;3.9%</td><td class="num">&mdash;</td><td class="num">&mdash;</td></tr>
+      <tr><td>Revised standardized approach</td><td class="num">&mdash;</td><td class="num">&minus;6.7%</td><td class="num">&minus;7.9%</td></tr>
+      <tr><td>AOCI requirement</td><td class="num">&mdash;</td><td class="num">+3.2%</td><td class="num">&mdash;</td></tr>
+      <tr><td>Stress test reforms</td><td class="num">&minus;0.6%</td><td class="num">&minus;1.7%</td><td class="num">&mdash;</td></tr>
+    </tbody>
+    <tfoot><tr><td>Total</td><td class="num">&minus;4.1%</td><td class="num">&minus;5.2%</td><td class="num">&minus;7.9%</td></tr></tfoot>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Source: Board fact sheet, Table 1, 2026-12-10. I&nbsp;&amp;&nbsp;II = Category I and II firms (the largest and most complex); Other large = other large banking organisations; Small = banks under $100bn in assets. Categories are the Board&rsquo;s buckets by size and complexity. Check: +0.4 &minus; 3.9 &minus; 0.6 = &minus;4.1; &minus;6.7 + 3.2 &minus; 1.7 = &minus;5.2.</p>
+
+  <p>Two things need saying about that table. First, <strong>what the 4.1% is</strong>. It is not the effect of the risk-based capital rule. On its own, the risk-based rule <strong>raises</strong> Category I and II requirements by 0.4%: trading requirements go up, and lower requirements on traditional lending mostly offset them. The 4.1% is that 0.4%, plus a <strong>3.9% cut from the GSIB surcharge</strong>, plus <strong>0.6% from the stress test reforms</strong>. &ldquo;Basel III cut capital by 4.1%&rdquo; is the wrong sentence. What cut capital was the surcharge and the stress test; the risk-based rule itself came out close to neutral.</p>
+
+  <p>Second, <strong>adding eSLR widens it further</strong>. The staff memo puts the fall in <strong>Tier 1 requirements for Category I and II firms at 5.9%</strong> once the eSLR change is included. The eSLR was designed as a backstop to risk-based capital; lowering the backstop is part of that 5.9%. The Board estimated the eSLR rule alone as reducing Tier 1 requirements for the affected holding companies by <strong>less than 2%</strong>, and Bowman said in October 2026 that <strong>&ldquo;seven of the eight U.S. GSIBs adopted it early in the first quarter.&rdquo;</strong></p>
+
+  <p>And one baseline is attached: the memo says requirements after the changes <strong>&ldquo;will remain at least as stringent as they were in 2019.&rdquo;</strong> That sentence is Board staff&rsquo;s own analysis, not an independently verified figure.</p>
+
+  <h3>Same principle, opposite directions</h3>
+  <p>Put the two decisions side by side. The method is the same; the direction is not.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:26%"></th><th style="width:37%">OCC &mdash; issuer</th><th>Federal Reserve &mdash; bank</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Effective</strong></td><td><strong>18 January 2027</strong></td><td><strong>1 January 2028</strong></td></tr>
+      <tr><td>Who</td><td>Newly licensed issuers; incumbents get a waiver for a period</td><td>Existing bank holding companies and insured banks</td></tr>
+      <tr><td>Unit of capital</td><td><strong>A fixed amount</strong>: $5 million plus twelve months of expenses</td><td><strong>A ratio</strong>: against risk-weighted assets, against leverage</td></tr>
+      <tr><td>How it is set</td><td>Statute requires tailoring to the business model and risk, and forbids going beyond what ongoing operations need</td><td>&ldquo;Bottom-up, risk-based review rather than a predetermined aggregate target&rdquo;</td></tr>
+      <tr><td>This week&rsquo;s direction</td><td>Raising a threshold</td><td>Lowering one (&minus;4.1%)</td></tr>
+      <tr><td>Relation to the parent</td><td>Issuer capital is <strong>deconsolidated and deducted</strong> from the parent&rsquo;s capital</td><td>Parent <strong>cannot be required</strong> to hold more for that subsidiary</td></tr>
+    </tbody>
+  </table>
+
+  <p>The most important row is the last. Capital for the new business moves <strong>outside the bank&rsquo;s risk-weighted assets</strong>, and a flat floor takes its place. Two things then happen at once. New issuance can grow without <strong>proportionally raising</strong> the capital requirement. And the bank that owns the business does not see its ratio <strong>move with that business</strong>. The OCC&rsquo;s stated aim is &ldquo;a functional chartering process&rdquo; that lets the banking system evolve with technology while keeping practical standards for reserve backing, redemption and risk management.</p>
+
+  <p>The sequencing carries weight too. New issuers enter on <strong>18 January 2027</strong>; the bank capital rules take effect on <strong>1 January 2028</strong>. The entrants meet the cheaper capital regime <strong>a year earlier</strong> than the incumbents move into it. Whether that gap rearranges the industry is not yet observable.</p>
+
+  <h3>The other side of the ledger: $82 billion, $35 billion, $25 billion</h3>
+  <p>The judgment was not unanimous. Governor Lisa Cook dissented from the capital rules on <strong>10 December</strong>, and her numbers measure the same direction with a different weight.</p>
+
+  <div class="box">
+    <div class="h">Governor Cook&rsquo;s arithmetic &mdash; dissent of 10 December 2026</div>
+    <div class="l"><b>CET1 requirements, entire banking system</b> down more than 5% &middot; about <b>$82 billion</b></div>
+    <div class="l"><b>Largest and most systemic institutions</b> down 4.1% &middot; about <b>$35 billion</b></div>
+    <div class="l"><b>GSIB short-term wholesale funding reweighting alone</b> about <b>$25 billion</b></div>
+    <div class="l"><b>Her evidence</b> GSIB use of short-term wholesale funding rose about <b>66%</b> from end-2018 to end-2025, faster than nominal GDP and GSIB assets, both up 50%</div>
+  </div>
+
+  <p>Her words: she is &ldquo;uncomfortable with the magnitude of the overall reduction in capital requirements&rdquo; once today&rsquo;s rules are added to changes already adopted, and &ldquo;it does not appear that the current capital requirements are at a level that is constraining lending to creditworthy borrowers.&rdquo;</p>
+
+  <p>The stress test reforms drew a dissent of their own. Governor Michael Barr wrote on <strong>30 September</strong> that &ldquo;over time, the rule will reduce the dynamism, rigor, conservatism, and credibility of the stress test and thus undermine financial stability.&rdquo; Publishing the models and taking annual comment, in his reading, lets banks optimise their balance sheets to the test.</p>
+
+  <p>There is another number on the other side. At the same 15 December hearing, Comptroller Gould said the OCC&rsquo;s actions on capital, examination cycles, third-party risk management and supervisory standards had produced <strong>&ldquo;an estimated $64 billion in capital freed up to be deployed in communities across the country.&rdquo;</strong> In one week, one agency says $64 billion has been released and one governor says $82 billion is being released. The populations differ &mdash; all OCC actions versus the Fed&rsquo;s capital rules &mdash; and so do the methods. The direction is the same: <strong>capital requirements are coming down.</strong></p>
+
+  <h3>Verdict: the unit changed</h3>
+  <p>What the two agencies did this week was not to add or subtract a little capital. It was to <strong>change the unit in which capital is counted</strong>.</p>
+
+  <p><strong>First, capital in the new door does not scale with risk.</strong> An issuer&rsquo;s capital is a function of <strong>a constant &mdash; $5 million</strong> &mdash; and of twelve months of expenses, not of outstanding coins. The OCC costed a 2% ratio at $5.5 billion for 2027 and chose the $110 million version instead. The reason is not efficiency but statute: the GENIUS Act forbids requiring more than ongoing operations need.</p>
+
+  <p><strong>Second, that capital does not mingle with the bank&rsquo;s.</strong> The issuer subsidiary is deconsolidated from the parent&rsquo;s capital calculation and its undistributed earnings are deducted from CET1. The statute then bars the parent from requiring more than the issuer must itself hold. The door is inside the bank; the capital compartment is outside it.</p>
+
+  <p><strong>Third, the inner door came down.</strong> CET1 requirements for Category I and II banks fall 4.1%, and Tier 1 including eSLR falls 5.9%. Most of that comes not from the risk-based rule but from the <strong>GSIB surcharge (3.9%)</strong> and the <strong>stress test (0.6%)</strong>; the risk-based rule itself is +0.4%, near neutral. &ldquo;Capital was cut 4.1%&rdquo; is true, but only accurate alongside <strong>where</strong> it was cut.</p>
+
+  <blockquote>
+    <p>Both agencies moved from fixing capital in advance as one number to tailoring it institution by institution. In the new door, that tailoring became a floor. In the old one, it became a cut. The question is not which way the tailoring leaned, but who verifies the lean.</p>
+  </blockquote>
+
+  <div class="box">
+    <div class="h">What would flip this verdict</div>
+    <div class="l"><b>If the new door narrows</b> &mdash; the OCC imposes licensing-condition capital well above $5 million; &sect;15.42 individual add-ons are actually used; the Fed finalises a higher standard for its own issuers; or Congress amends the Act&rsquo;s capital provisions</div>
+    <div class="l"><b>If the new door widens</b> &mdash; the first approvals arrive inside the 120-day clock; waivers are granted in volume as expected; foreign registrations clear on the 30-day deemed basis; or outstanding issuance runs past the OCC&rsquo;s $272.3 billion assumption</div>
+    <div class="l"><b>If the inner door goes back up</b> &mdash; the Board recalibrates before 2028; Congress or the courts unwind the 10 December rules; stress test results push buffers higher than expected; or macroprudential tools are formally deployed, the direction Cook raised in her dissent</div>
+  </div>
+
+  <p>No probabilities. There is no basis for them here. One sentence can be stated plainly. <strong>What changed this week is the unit, not the total.</strong> Capital for the new business became a constant; capital for existing banks became the output of a bottom-up review rather than a risk formula. On 18 January 2027 and 1 January 2028 those two units meet the market.</p>
+
+  <h3>Dates to watch</h3>
+  <p><strong>Through 18 January 2027</strong> &mdash; incumbent filings and waiver requests. That is 35 days from 14 December. How many completeness notices the OCC issues in the first 30 days is the first signal.</p>
+  <p><strong>18 January 2027</strong> &mdash; the GENIUS Act takes effect; the OCC and FDIC rules apply. Issuing without permission becomes a criminal matter, and waivers run from this date for up to twelve months.</p>
+  <p><strong>First half of 2027</strong> &mdash; the first approvals. A decision is due within 120 days of completeness, and no decision means approval. The first licensee&rsquo;s name and the capital figure in its conditions will show the rule&rsquo;s real threshold.</p>
+  <p><strong>2027</strong> &mdash; outstanding issuance. The OCC designed its capital figures on $272.3 billion. If the market passes that line, the flat floor gets its first test of scale.</p>
+  <p><strong>1 January 2028</strong> &mdash; the risk-based capital and GSIB surcharge rules take effect. 4.1% becomes a requirement rather than a projection.</p>
+  <p><strong>2028</strong> &mdash; stress capital buffers begin using a two-year average. The first year in which the Board&rsquo;s expected 50% reduction in volatility can be observed.</p>
+  <p><strong>After that</strong> &mdash; whether the Fed&rsquo;s stablecoin capital standards are finalised, and whether their floor converges on $5 million. Whether the two agencies&rsquo; units of capital come together or stay apart.</p>
+
+  <div class="weak">
+    <b>Weak links &mdash; what could not be verified</b><br>
+    ① As of 16 December 2026 <b>no issuer has been licensed.</b> The OCC has not published a list of filers, and I could not establish which firms applied. ② The figure &ldquo;39&rdquo; comes from the OCC&rsquo;s paperwork burden assumptions, not from filings received. ③ The Fed&rsquo;s stablecoin capital standards are <b>still proposals</b>; whether its final floor equals $5 million is unknown. ④ The claim that waivers expire &ldquo;three months after a rejection or return&rdquo; appears only in secondary reporting; the rule text sets only a twelve-month maximum. ⑤ How far above $5 million the OCC will actually set licensing-condition capital is unknown (&sect;15.41(a)(1)(i)(A) and &sect;15.42 give it that power). ⑥ The capital and backstop actually held by existing issuers could not be verified, so no company-level figures are used. ⑦ Whether 2027 issuance reaches the OCC&rsquo;s $272.3 billion assumption is unknown. ⑧ The effect of the new capital regime on issuer numbers, market share or bank lending has not been observed. ⑨ No aggregate exists for how much the FDIC&rsquo;s deconsolidation changes bank holding company capital ratios. ⑩ The vote count at the 10 December meeting is unknown; only that dissents were filed. ⑪ &ldquo;At least as stringent as 2019&rdquo; is Board staff&rsquo;s own analysis, not an independent measure. ⑫ The basis of Comptroller Gould&rsquo;s $64 billion figure could not be verified. ⑬ There is no example yet of the 120-day deemed-approval clause biting. ⑭ Whether the two agencies moved in parallel by coordination or by separate calendars is not stated in any primary source; this piece asserts only that the events fell in the same week. ⑮ &ldquo;The unit changed&rdquo; is this piece&rsquo;s reading of the facts, not a sentence either agency wrote.
+  </div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary &mdash; rule texts and supervisory agencies</div>
+    <ol>
+      <li><span class="tier">primary</span>OCC, &ldquo;OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers,&rdquo; News Release <strong>2026-115</strong>, 14 December 2026 — <a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html">occ.gov</a></li>
+      <li><span class="tier">primary</span>OCC, &ldquo;GENIUS Act: Comptroller&rsquo;s Licensing Manual on Payment Stablecoin Issuers,&rdquo; OCC Bulletin <strong>2026-64</strong>, 14 December 2026 — <a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html">occ.gov</a></li>
+      <li><span class="tier">primary</span>OCC, Comptroller&rsquo;s Licensing Manual — GENIUS Act: Payment Stablecoin Issuers, December 2026 (review clock, waiver deadline) — <a href="https://www.occ.gov/publications-and-resources/publications/comptrollers-licensing-manual/files/genius-act-payment-stablecoin-issuers.pdf">PDF</a></li>
+      <li><span class="tier">primary</span>OCC, &ldquo;Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act &hellip;,&rdquo; Final rule, <strong>91 FR 67000</strong>, 23 October 2026, Doc. 2026-21706, Docket ID OCC-2025-0372, RIN 1557-AF41, 12 CFR Parts 3, 6, 8, 15, 19 — <a href="https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the">federalregister.gov</a></li>
+      <li><span class="tier">primary</span>OCC, &ldquo;GENIUS Act: Waivers and Application Submission Guidance,&rdquo; OCC Bulletin <strong>2026-51</strong>, 21 October 2026 — <a href="https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html">occ.gov</a></li>
+      <li><span class="tier">primary</span>FDIC, &ldquo;Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions &hellip;,&rdquo; Final rule, <strong>91 FR 82356</strong>, 14 December 2026, Doc. 2026-25361, RIN 3064-AG19/AG20 — <a href="https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured">federalregister.gov</a></li>
+      <li><span class="tier">primary</span>Federal Reserve Board, &ldquo;Testimony by Vice Chair for Supervision Bowman on supervision and regulation,&rdquo; 15 December 2026 — <a href="https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">primary</span>Senate Committee on Banking, Housing, and Urban Affairs, &ldquo;Oversight of Prudential Regulators,&rdquo; 15 December 2026 (witnesses and testimony PDFs) — <a href="https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/">banking.senate.gov</a></li>
+      <li><span class="tier">primary</span>Jonathan V. Gould, Statement before the Senate Committee on Banking, Housing, and Urban Affairs, 15 December 2026 — <a href="https://www.banking.senate.gov/wp-content/uploads/meetings/9e8c4f55-36d4-4f48-9a08-bd9cef04c533/Gould-Testimony-12-15-26_4b3ad2cc-3aa9-4825-bd81-a9228433cf69.pdf">PDF</a></li>
+      <li><span class="tier">primary</span>FDIC, FRB and OCC, &ldquo;Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system,&rdquo; joint release, 10 December 2026 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">primary</span>Federal Reserve Board, &ldquo;Fact Sheet on Draft Final Rules to Modernize the Regulatory Capital Framework,&rdquo; 10 December 2026 (Table 1) — <a href="https://www.federalreserve.gov/aboutthefed/boardmeetings/files/fact-sheet-20261210.pdf">PDF</a></li>
+      <li><span class="tier">primary</span>Board of Governors, &ldquo;Risk-based capital draft final rule and GSIB surcharge draft final rule,&rdquo; Board memo, 25 November 2026 (four pillars, effect decomposition) — <a href="https://www.federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-risk-based-capital-gsib-surcharge-20261210.pdf">PDF</a></li>
+      <li><span class="tier">primary</span>Federal Reserve Board, stress testing framework final rule, 30 September 2026 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">primary</span>FRB, FDIC and OCC, eSLR final rule, 25 November 2025 (90 FR 55248) — <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm">federalreserve.gov</a></li>
+      <li><span class="tier">primary</span>Federal Reserve Board, two proposals on Board-supervised payment stablecoin issuers, 24 September 2026 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">primary</span>Michelle W. Bowman, &ldquo;Modernizing Financial Regulation,&rdquo; 1 October 2026 (seven of eight GSIBs adopted eSLR early) — <a href="https://www.federalreserve.gov/newsevents/speech/bowman20261001a.htm">federalreserve.gov</a></li>
+      <li><span class="tier">primary</span>Lisa D. Cook, &ldquo;Statement on Bank Capital Requirement Final Rules,&rdquo; 10 December 2026 (dissent) — <a href="https://www.federalreserve.gov/newsevents/pressreleases/cook-statement-20261210.htm">federalreserve.gov</a></li>
+      <li><span class="tier">primary</span>Michael S. Barr, statement on the stress testing framework final rule, 30 September 2026 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/barr-statement-20260930.htm">federalreserve.gov</a></li>
+    </ol>
+    <div class="grp">Secondary &mdash; reporting and professional analysis</div>
+    <ol>
+      <li><span class="tier">secondary</span>CoinDesk (Jesse Hamilton), &ldquo;U.S. application window opens for stablecoin issuers, and OCC urges rapid action,&rdquo; 14 December 2026 — <a href="https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action">coindesk.com</a></li>
+      <li><span class="tier">secondary</span>PYMNTS, &ldquo;OCC Gives Stablecoin Issuers 5 Weeks for GENIUS Act Waivers,&rdquo; 15 December 2026 — <a href="https://www.pymnts.com/legal/2026/occ-gives-stablecoin-issuers-5-weeks-to-seek-relief-before-genius-act-deadline/">pymnts.com</a></li>
+      <li><span class="tier">secondary</span>Sullivan &amp; Cromwell LLP, &ldquo;GENIUS Act Implementation,&rdquo; 14 December 2026 (maximum waiver period) — <a href="https://www.sullcrom.com/insights/memo/2026/December/OCC-Begins-Accepting-Applications-Payment-Stablecoin-Issuers-Subject-Jurisdiction">sullcrom.com</a></li>
+      <li><span class="tier">secondary</span>MarketReview (Monica Stankowski), &ldquo;Fed&rsquo;s Bowman Details Bank Regulation Reform Priorities,&rdquo; 15 December 2026 — <a href="https://www.marketreview.com/news/fed-bowman-banking-supervision-regulatory-reforms/">marketreview.com</a></li>
+    </ol>
+    <div class="grp">Treated as single-source or estimate</div>
+    <ol>
+      <li><span class="tier">single source</span>The OCC&rsquo;s $272.3 billion 2027 issuance assumption and the $5.5 billion 2% comparison are assumptions inside its cost-benefit analysis, not market data.</li>
+      <li><span class="tier">single source</span>&ldquo;39 / 25 / 14&rdquo; are respondent assumptions in the paperwork burden table, not filings.</li>
+      <li><span class="tier">single source</span>&minus;4.1%, &minus;5.2%, &minus;7.9% and &minus;5.9% are Federal Reserve staff estimates; so is the &ldquo;at least as stringent as 2019&rdquo; claim.</li>
+      <li><span class="tier">single source</span>Governor Cook&rsquo;s $82bn, $35bn and $25bn are her own estimates in dissent, on a different population and method from the agencies&rsquo; figures.</li>
+      <li><span class="tier">single source</span>The &ldquo;three months after rejection&rdquo; waiver expiry appears only in secondary reporting.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This piece is informational and analytical, based on public primary sources and reporting. It does not recommend buying or selling any security or asset, nor any target price or timing. Figures and quotations are as of 10:00 KST, 16 December 2026. <b>No payment stablecoin issuer has been licensed yet, and the Federal Reserve&rsquo;s stablecoin capital standards remain proposals.</b> &minus;4.1%, &minus;5.9%, &minus;5.2% and &minus;7.9% are Federal Reserve staff estimates; Governor Cook&rsquo;s $82 billion is a dissenting estimate. The OCC&rsquo;s $272.3 billion 2027 issuance figure is a regulatory cost assumption. The verdict that &ldquo;the unit changed&rdquo; is this piece&rsquo;s reading of the facts, not a statement either agency made. Final responsibility for investment or business decisions rests with the reader.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads change first</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past editions</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-07" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

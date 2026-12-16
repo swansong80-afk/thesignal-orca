@@ -4,7 +4,7 @@
  "author": "글 쓰는 범고래 (ORCA)",
  "canonical_site": "https://orcasignal.pages.dev",
  "feed_url": "https://orcasignal.pages.dev/signals.json",
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-16",
  "language": "ko",
  "verification_policy_url": "https://orcasignal.pages.dev/verify-system",
  "archive_url": "https://orcasignal.pages.dev/archive",
@@ -12,11 +12,11 @@
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 27,
+  "items": 28,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
-   "daily": 6,
+   "daily": 7,
    "weekly": 11,
    "weekly-map": 4,
    "deep-research": 6
@@ -34,6 +34,186 @@
   "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
  },
  "items": [
+  {
+   "id": "daily-07",
+   "series": "daily",
+   "number": 7,
+   "title": "자본을 세는 두 개의 자 — 5백만 달러의 바닥과 4.1%의 인하",
+   "subtitle": "OCC는 2026년 12월 14일 스테이블코인 발행사 인가 창구를 열며 비율 대신 5백만 달러의 고정 자본과 12개월치 비용 백스톱을 걸었다. 같은 주 연준은 자본규제 4대 기둥을 완성하며 대형은행의 CET1 요구치를 4.1% 낮췄다. 두 결정은 1년 간격으로 시행된다 — 2027년 1월 18일과 2028년 1월 1일",
+   "published_at": "2026-12-16",
+   "url": "https://orcasignal.pages.dev/daily-07",
+   "summary": "미 통화감독청(OCC)은 2026-12-14 보도자료 2026-115와 「감독관 인가 매뉴얼」 GENIUS Act 책자로 지급 스테이블코인 발행사 인가·웨이버 요청 접수를 시작했다. 조건은 비율이 아니라 금액이다 — 신생 발행사는 인가 조건에 적힌 금액과 $5백만 중 큰 쪽을 36개월 유지하고(12 CFR §15.41(a)(1)), 계속 운영 요건의 하한도 다시 $5백만이며(§15.41(a)(2)(iii)), 12개월치 총비용과 같은 자산을 준비금과 분리해 보유해야 한다(§15.41(b), 최대 50%는 후순위채). OCC는 비용편익 분석에서 발행액 2% 자본안(2027년 $55억)을 검토하고 고정안($1억 1,000만)을 택했다 — 차액 $54억, 자기자본 비용률 7.34%로 연 $3억 9,560만. GENIUS Act §4(a)(4)(A)(i)이 '계속 운영에 충분한 수준을 넘지 말 것'을 요구해 비율 확대 자체가 법으로 막혀 있다. 같은 법 §4(a)(4)(C)(iii)에 따라 FDIC는 2026-12-14 연방관보(91 FR 82356) 최종규칙에서 발행 자회사를 은행 자본 계산에서 연결 해제하고 미배당 유보이익을 CET1에서 차감하도록 12 CFR §324.22를 개정했다. 시행일은 둘 다 2027-01-18이고, 웨이버는 발효일 기산 최대 12개월, 심사는 실질적 완비 판정 뒤 120일(무결정 시 간주승인)이다. 같은 주 연준은 2026-12-10 위험가중자본·GSIB 할증 최종규칙을 확정해 자본규제 4대 기둥을 완성했다(시행 2028-01-01). 카테고리 I·II 은행의 CET1 요구치는 GSIB 할증 −3.9%와 스트레스테스트 −0.6%가 더해져 −4.1%, eSLR까지 넣은 Tier 1은 −5.9%다. 위험가중자본 규칙 자체는 +0.4%로 거의 중립이다. 쿡 이사는 12-10 반대 성명에서 시스템 전체 CET1 5% 이상·약 $820억, 최대 기관 4.1%·약 $350억 감소를 계산했다. 판정: 이 주에 바뀐 것은 자본의 총량이 아니라 자본을 세는 단위다 — 새 문은 고정 하한, 안쪽 문은 상향식 검토다.",
+   "key_metrics": [
+    {
+     "name": "신생 발행사 최소자본",
+     "value": "$5M (조건 금액과 큰 쪽)",
+     "unit": "USD",
+     "as_of": "2026-12-14",
+     "note": "12 CFR §15.41(a)(1). 36개월 유지(조건에 따라 가감)"
+    },
+    {
+     "name": "계속 운영 최소자본",
+     "value": "$5M",
+     "unit": "USD",
+     "as_of": "2026-12-14",
+     "note": "§15.41(a)(2)(iii). 위험 상응 자본의 영구 하한"
+    },
+    {
+     "name": "운영 백스톱",
+     "value": "12개월치 총비용",
+     "unit": "—",
+     "as_of": "2026-12-14",
+     "note": "§15.41(b). 현금·연준 잔액·전액보험 예금·잔존만기 93일 이하 국채로만 구성"
+    },
+    {
+     "name": "백스톱 후순위채 상한",
+     "value": "50",
+     "unit": "%",
+     "as_of": "2026-12-14",
+     "note": "§15.40(c). 무담보·최소 5년 만기, 만기 5년 전부터 매년 20% 자격 축소"
+    },
+    {
+     "name": "2% 대안 필요 자본(2027)",
+     "value": "$5.5B",
+     "unit": "USD",
+     "as_of": "2027",
+     "note": "OCC 비용편익 분석의 검토안. 0.02 × 2027년 발행 $273B"
+    },
+    {
+     "name": "고정안 필요 자본(2027)",
+     "value": "$110M",
+     "unit": "USD",
+     "as_of": "2027",
+     "note": "OCC 추정. 2%안 대비 차액 약 $5.4B"
+    },
+    {
+     "name": "2027년 발행 잔액 전제",
+     "value": "$272.3B",
+     "unit": "USD",
+     "as_of": "2027",
+     "note": "OCC 가정(규제 미적용 시). OCC 규제를 받지 않는 은행 계열 $222.3B + OCC 규제 은행 계열 $50B"
+    },
+    {
+     "name": "카테고리 I·II CET1 변화",
+     "value": "−4.1",
+     "unit": "%",
+     "as_of": "2026-12-10",
+     "note": "GSIB 할증 −3.9% + 스트레스테스트 −0.6% + 위험가중자본 +0.4%"
+    },
+    {
+     "name": "카테고리 I·II Tier 1 변화(eSLR 포함)",
+     "value": "−5.9",
+     "unit": "%",
+     "as_of": "2026-12-10",
+     "note": "연준 직원 메모 추정. 위험가중자본 규칙만 보면 +0.4%"
+    },
+    {
+     "name": "은행 시스템 전체 CET1 감소(쿡 이사)",
+     "value": "약 $82B",
+     "unit": "USD",
+     "as_of": "2026-12-10",
+     "note": "반대 성명의 추정. 5% 이상 감소, 최대 기관 4.1%·약 $35B"
+    },
+    {
+     "name": "웨이버 최장 기한",
+     "value": "12개월",
+     "unit": "—",
+     "as_of": "2026-12-14",
+     "note": "2027-01-18 기산 → 최장 2028-01-17(계산값). 2차 보도는 2028-01-18로 표기"
+    },
+    {
+     "name": "발효일까지 남은 기간",
+     "value": "35일",
+     "unit": "일",
+     "as_of": "2026-12-14",
+     "note": "2026-12-14 → 2027-01-18. OCC는 조기 신청을 요구"
+    },
+    {
+     "name": "심사 시계",
+     "value": "120일",
+     "unit": "일",
+     "as_of": "2026-12-14",
+     "note": "실질적 완비 판정 뒤. 미결정 시 승인으로 간주(12 CFR 15.30(b)(5))"
+    }
+   ],
+   "source_count": 27,
+   "domains": [
+    "자본",
+    "규제",
+    "은행"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "Two Yardsticks for Capital — a $5 Million Floor and a 4.1% Cut",
+   "url_en": "https://orcasignal.pages.dev/daily-07-en",
+   "related_ids": [
+    "daily-05",
+    "daily-02"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "OCC, \"OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers,\" News Release 2026-115, 2026-12-14",
+     "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+    },
+    {
+     "tier": "primary",
+     "source": "OCC, \"Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act,\" Final rule, 91 FR 67000, Doc. 2026-21706, 2026-10-23",
+     "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the"
+    },
+    {
+     "tier": "primary",
+     "source": "OCC, Comptroller's Licensing Manual — GENIUS Act: Payment Stablecoin Issuers, December 2026",
+     "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-licensing-manual/files/genius-act-payment-stablecoin-issuers.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "OCC, \"GENIUS Act: Waivers and Application Submission Guidance,\" OCC Bulletin 2026-51, 2026-10-21",
+     "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-51.html"
+    },
+    {
+     "tier": "primary",
+     "source": "OCC, \"GENIUS Act: Comptroller's Licensing Manual on Payment Stablecoin Issuers,\" OCC Bulletin 2026-64, 2026-12-14",
+     "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-64.html"
+    },
+    {
+     "tier": "primary",
+     "source": "FDIC, \"Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions,\" Final rule, 91 FR 82356, Doc. 2026-25361, 2026-12-14",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Board, \"Testimony by Vice Chair for Supervision Bowman on supervision and regulation,\" 2026-12-15",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Jonathan V. Gould, Statement before the Senate Committee on Banking, Housing, and Urban Affairs, 2026-12-15",
+     "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/9e8c4f55-36d4-4f48-9a08-bd9cef04c533/Gould-Testimony-12-15-26_4b3ad2cc-3aa9-4825-bd81-a9228433cf69.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "FDIC·FRB·OCC, \"Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system,\" 2026-12-10",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Federal Reserve Board, \"Fact Sheet on Draft Final Rules to Modernize the Regulatory Capital Framework,\" 2026-12-10",
+     "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/fact-sheet-20261210.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Risk-based capital draft final rule and GSIB surcharge draft final rule,\" board memo, 2026-11-25",
+     "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/board-memo-risk-based-capital-gsib-surcharge-20261210.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Lisa D. Cook, \"Statement on Bank Capital Requirement Final Rules,\" 2026-12-10",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/cook-statement-20261210.htm"
+    }
+   ]
+  },
   {
    "id": "daily-06",
    "series": "daily",
