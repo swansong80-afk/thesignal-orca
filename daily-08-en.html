@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Switch Belongs to the Company — Three Times the Control Line Moved in Four Weeks — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#7c231a; --accent:#B23A2E;
+    --box:#fdf4f3; --boxline:#efd5d2;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.86rem; font-weight:500; color:var(--muted); letter-spacing:0;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 지정학 #B23A2E */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#fbf7f6;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  table.dt td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  table.dt thead th.num{text-align:right;}
+  table.dt tfoot td{background:#faeeec;font-weight:700;color:var(--cap);border-top:1px solid var(--boxline);}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+    table.dt.sz td, table.dt.sz th{padding:6px 6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-08-en">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-08">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-08-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-08">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="The Switch Belongs to the Company — Three Times the Control Line Moved in Four Weeks">
+<meta property="og:description" content="On 19 November the United States locked down access to the computing power of advanced chips wherever those chips sit. On 15 December it put the software used to design chips under a worldwide licence. On 17 December the Commerce Secretary said chips should shut themselves down if they reach China. No text exists yet. All three moves say one thing: a sale is no longer the end of control.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-08-en">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a href="/daily-08">KO</a><span>|</span><a class="on" href="/daily-08-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Geopolitics<span class="en">지정학</span></div>
+  <div class="meta">
+    <b>Published</b> · Daily No.08 · 18 December 2026<br>
+    <b>Domain</b> · Geopolitics × Semiconductor export controls × Remote control<br>
+    <b>Freshness</b> · Through 10:00 KST, 18 December 2026 — 8pm on 17 December in New York. The latest confirmed inputs are the Senate hearing and committee letters of 17 December, the House defeat of the defence bill on 16 December, and the Federal Register printings of 15 December and 19 November. No text of the location-verification or bricking rule exists yet
+  </div>
+
+  <h1>The Switch Belongs to the Company — Three Times the Control Line Moved in Four Weeks</h1>
+  <h2 class="sub">On 19 November the United States locked down access to the computing power of advanced chips wherever those chips sit. On 15 December it put the software used to design chips under a worldwide licence. On 17 December the Commerce Secretary said chips should shut themselves down if they reach China. No text exists yet. All three moves say one thing — a sale is no longer the end of control</h2>
+
+  <p class="lead">At <strong>9am Eastern on 17 December 2026</strong>, in room 216 of the Hart Senate Office Building, the Senate Committee on Banking, Housing, and Urban Affairs held a hearing titled &ldquo;Oversight of U.S. Export Controls.&rdquo; There was one witness: <strong>Commerce Secretary Howard Lutnick</strong>. The hearing ran three hours, and the secretary spent most of it in combat with senators of both parties asking about his department&rsquo;s failures.</p>
+
+  <p>In the middle of that, he said something that was not asked for. &ldquo;Within the next couple of weeks,&rdquo; he said, a rule will require chipmakers to put <strong>location-verification software</strong> into their chips, and he added that &ldquo;over the next month&rdquo; we will see software that stops a chip if it goes to China.</p>
+
+  <blockquote>
+    <p>&ldquo;We are working on a rule to require the chip companies to put in their software — like the equivalent of a GPS in their software — that says when it goes to China, it bricks and shuts down. That&rsquo;s a rule we&rsquo;re working on. I think you&rsquo;ll see that over the next month.&rdquo;</p>
+    <span class="src">Commerce Secretary Howard Lutnick, Senate Banking Committee hearing, 17 December 2026 — as reported by TechCrunch</span>
+  </blockquote>
+
+  <p>A couple of hours later he named Nvidia and gave the reason. Smuggling is happening; Commerce alone does not have the resources to stop it; so <strong>put more power on the companies</strong>. &ldquo;Nvidia or companies like it have to put in their software a restriction that it can&rsquo;t go to China or it just turns it off.&rdquo;</p>
+
+  <p>On the same day, the committee&rsquo;s chairman and ranking member sent a different kind of letter. Chairman Tim Scott (R-S.C.) and Ranking Member Elizabeth Warren (D-Mass.) asked Nvidia&rsquo;s board chair, the three directors who sit on its <strong>National Security and Export Control Oversight Committee</strong>, its general counsel and the Commerce under secretary who runs export controls to appear at a public hearing <strong>by 29 January 2027</strong>. Six other directors were asked to sit for transcribed interviews with committee staff. If they decline, the senators wrote, the committee is prepared to use subpoenas.</p>
+
+  <p>One side aims at the device. The other aims at the company that makes it. The two look like separate scandals, but they meet in the same place: <strong>the company that builds the chip is being asked to become the U.S. government&rsquo;s eyes on where that chip went.</strong></p>
+
+  <blockquote>
+    <p>In four weeks, a control line that began at a single point — the export licence — stretched upward into the design drawing and downward into the power switch. What holds the end of that line is not the government. It is the company. A sale is no longer the end of control.</p>
+  </blockquote>
+
+  <p>This piece does four things. It sets the three documents and statements of the past four weeks on a calendar. It reads the 19 November rule to see what it locked and why in that form. It traces where the 15 December rule moved the line. And, on the fact that the 17 December announcement is not yet a document, it asks why the company holds the switch, and why the basis for this is a rule rather than a statute. Where something could not be verified, it says so.</p>
+
+  <h3>Three moves in four weeks: two documents and one sentence</h3>
+  <p>Start with the record. Between 19 November and 17 December 2026, U.S. export-control authorities locked the same industry down at three different points.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:22%">Date</th><th>What appeared, and what it locked</th></tr></thead>
+    <tbody>
+      <tr><td><strong>19 Nov</strong></td><td>Bureau of Industry and Security (BIS) interim final rule, &ldquo;Addressing Remote Access to Advanced Semiconductors&rdquo; (91 FR 74970)<br><strong>Locked</strong> — the <strong>computing power</strong> that overseas data centres hand to entities of concern, and advanced chips shipped to five countries</td></tr>
+      <tr><td><strong>15 Dec</strong></td><td>BIS interim final rule, &ldquo;Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies&rdquo; (91 FR 82664)<br><strong>Locked</strong> — the <strong>software and technology</strong> used to design and make chips</td></tr>
+      <tr><td><strong>17 Dec</strong></td><td>Secretary Lutnick&rsquo;s testimony<br><strong>Locked</strong> — the <strong>operation of chips already sold</strong>. No document, &ldquo;a couple of weeks&rdquo;, &ldquo;over the next month&rdquo;</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Sources: Federal Register 91 FR 74970 (19 November 2026); 91 FR 82664 (15 December 2026); Senate Banking Committee hearing (17 December 2026) and press coverage of it.</p>
+
+  <p>Only two of those three lines are documents. The third is a sentence spoken by a cabinet secretary, and it becomes a rule only when it appears in the Federal Register. As of <strong>10:00 KST on 18 December 2026</strong>, a Federal Register search for BIS documents published since 15 December returns three items — the quantum and semiconductor rule of 15 December, a drone-tariff procedure notice of 15 December and a battery Section 232 comment request of 16 December. None of them is a location-verification or bricking rule. What can be written about a rule that does not exist is the promise of what it would do.</p>
+
+  <h3>Step one, 19 November: it locked access, not objects</h3>
+  <p>The first move is easy to miss. Its name is &ldquo;Remote Access.&rdquo; It did not add a new ban on exporting chips. It locked <strong>who may use the computing power that chips already installed somewhere provide</strong>.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:30%">Item</th><th>Terms</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Compute threshold</strong></td><td><strong>12 million aggregate TPP</strong> (total processing performance, summed). Counted at one data centre or across &ldquo;linked&rdquo; data centres joined by network</td></tr>
+      <tr><td><strong>Target</strong></td><td>Providing that compute to a company headquartered in Macau or in Country Group <strong>D:5</strong> (the Export Administration Regulations (EAR) group of arms-embargoed and other countries of concern)</td></tr>
+      <tr><td>New destination licences</td><td><strong>Indonesia, Malaysia, Singapore, Brazil, Thailand.</strong> Shipments to U.S.-headquartered end users are excluded, subject to reporting</td></tr>
+      <tr><td>Due diligence</td><td>Data centres, foreign foundries and chip exporters must check direct or indirect ownership or control of customers</td></tr>
+      <tr><td>If information is withheld</td><td>A data centre that declines or cannot provide it is a <strong>&ldquo;red flag&rdquo;</strong> that <strong>presumptively gives the exporter &ldquo;knowledge&rdquo;</strong></td></tr>
+      <tr><td>Grace period</td><td>Data centres already providing such access get <strong>90 days</strong> — until <strong>17 February 2027</strong> — to obtain a licence</td></tr>
+      <tr><td>Savings clause</td><td>Shipments already en route on 19 November are exempt if completed by <strong>21 December 2026</strong></td></tr>
+      <tr><td>Comments</td><td>Close <strong>19 January 2027</strong>; <strong>25</strong> received so far</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Sources: 91 FR 74970 (§742.6(a)(6)(iii)(A)(1), §744.24), BIS Remote Access Rule FAQ (updated 1 December 2026), Federal Register document page.</p>
+
+  <p>The heaviest sentence in this rule is not a number. It is in the notes. Note 3 to §744.24(a)(1) says that a foreign data centre which &ldquo;declines or is unable to provide information sufficient to verify compliance&rdquo; is to be treated as a red flag that <strong>presumptively provides the exporter with &ldquo;knowledge&rdquo;</strong> unless the red flag is resolved first.</p>
+
+  <p>In export-control law, &ldquo;knowledge&rdquo; is where liability begins. If you do not know, you are not liable; if you know, shipping without a licence is a violation. That note closes off not knowing. If the counterparty will not tell you, that silence becomes knowledge. Which is how the rule enforces itself without the government looking into every transaction: <strong>it moves the duty to check onto the parties to the deal.</strong> The rule&rsquo;s own summary says so. &ldquo;Data centers, foreign foundries, and chip exporters are required to perform robust due diligence on their customers.&rdquo;</p>
+
+  <p>The rule goes one step further. <strong>The designer&rsquo;s location now sets the chip&rsquo;s presumed classification.</strong> Note 1 to Export Control Classification Number (ECCN) 3A090.a (the control-list entry for advanced computing chips) was amended so that a chip from a designer located in Country Group D:1, D:4 or D:5, or in one of the five countries above, is <strong>presumed to be an advanced chip</strong> unless that designer is approved or authorised. Front-end fabricators and OSAT (packaging and test) companies that want to overcome the presumption must do the diligence themselves.</p>
+
+  <p>The rule also erased the old framework. It formally rescinds the <strong>AI Diffusion Rule</strong> of January 2025 (90 FR 4544), along with model-weight controls, country tiers and the validated-end-user (VEU) system for data centres. Instead of grading countries, it looks at five destinations, at the end use, and at who owns the customer. The unit of regulation has come down <strong>from the country to the transaction</strong>.</p>
+
+  <p>And the rule&rsquo;s authorship is stated separately. BIS&rsquo;s press release says the interim final rule was &ldquo;<strong>written by and at the direction of the Department of Treasury and the National Security Council</strong>.&rdquo; This was not a rule written by the bureau that administers export controls on its own judgement; BIS published a rule written elsewhere in the government. It reads as a signal that export control has moved from technical regulation to an instrument of economic and security bargaining, though the reasoning behind it is not in the public record.</p>
+
+  <h3>Step two, 15 December: it locked the design drawing, not the product</h3>
+  <p>The second move goes the other way. The rule that took effect on 15 December does not aim at finished chips. It aims at <strong>the software and technology used before a chip is built</strong>. Four items: large-scale helium refrigeration systems, cryogenic electronic design automation (Cryo-ECAD) software, ultra-stable resonator cavities, and <strong>backside power delivery (BSPD) software and technology</strong> — an architecture that feeds power from the back of the chip. The rule creates four new classification numbers, revises four existing ones, and puts these items under licence <strong>worldwide, regardless of destination</strong>.</p>
+
+  <p>The rule also says why these four. Its description of BSPD is explicit.</p>
+
+  <blockquote>
+    <p>&ldquo;The software and technology to develop and produce semiconductors with backside power delivery (BSPD), a revolutionary new chip architecture that offers <strong>disruptive advantages for military/defense applications</strong> through a reduction of power loss, increases in logic density, and improvement in transistor performance for advanced computing capabilities.&rdquo;</p>
+    <span class="src">91 FR 82664, 15 December 2026, background section</span>
+  </blockquote>
+
+  <p>The mechanism is a new <strong>Regional Stability (RS)</strong> reason for control. Once an item sits under RS, a licence is required whatever the destination, and only two exceptions remain: U.S. government shipments, and Strategic Trade Authorization to Country Group A:5 allies. The rule also names the <strong>Committee on Foreign Investment in the United States (CFIUS)</strong> as a reason for choosing RS: these items become &ldquo;critical technologies&rdquo; under U.S. law, so foreign investment in them falls under review too.</p>
+
+  <p>Put the directions together. The 19 November rule went <strong>down</strong>, to how a chip is used. The 15 December rule went <strong>up</strong>, to how a chip is designed. What lies between them — the finished chip crossing a border — is no longer the only gate. There are now three.</p>
+
+  <p>This is the same document Daily No.06 covered on 14 December from its pre-publication copy. No.06 asked what had become controlled. This piece reads the same rule for something else: <strong>where the line was drawn</strong>.</p>
+
+  <h3>Step three, 17 December: into the device, without a document</h3>
+  <p>The third move is not yet a document. So the weight of the sentences has to be measured precisely.</p>
+
+  <p>When Sen. Kevin Cramer (R-N.D.) asked whether he supported the <strong>Chip Security Act</strong>, Lutnick answered with his department&rsquo;s plan instead of the bill. &ldquo;I think we have a rule coming out within the next couple of weeks that will require a chipmaker to put <strong>location verification software</strong> on their chips.&rdquo; He added: &ldquo;I think that&rsquo;s a great idea. I support that. I support the remote access.&rdquo;</p>
+
+  <p>&ldquo;Location verification&rdquo; here is not what already exists. Nvidia has run a tool called <strong>Fleet Intelligence</strong> since 2025, and on 30 November 2026 it said it would <strong>require</strong> the tool for non-U.S. neocloud (new AI-focused cloud) providers. It already covers <strong>more than 100,000 data-centre GPUs</strong>, and its purpose is to let customers verify the identity and location of their products <strong>for BIS audits</strong>. Technical analysis describes it as software installed on the host server that manages the GPUs, not a GPS inside the chip. The company itself has said it is <strong>not a kill switch</strong>.</p>
+
+  <p>What Lutnick described is the next step. Not verification — <strong>shutdown</strong>. And the shutdown is executed not by the U.S. government but by <strong>the manufacturer&rsquo;s software</strong>. &ldquo;When it goes to China, it bricks and shuts down&rdquo; describes something that happens inside a machine after it has been sold.</p>
+
+  <p>The problem is that the requirement runs straight into the company&rsquo;s own public position. Nvidia&rsquo;s chief security officer, David Reber Jr., wrote on the company blog in August 2025:</p>
+
+  <blockquote>
+    <p>&ldquo;NVIDIA GPUs do not and should not have kill switches and backdoors. Embedding backdoors and kill switches into chips would be <strong>a gift to hackers and hostile actors</strong>. It would undermine global digital infrastructure and fracture trust in U.S. technology.&rdquo;</p>
+    <span class="src">David Reber Jr., Chief Security Officer, NVIDIA, 5 August 2025</span>
+  </blockquote>
+
+  <p>The industry association has pushed in the same direction. The Semiconductor Industry Association said on 2 March 2026 that it &ldquo;cannot support <strong>blanket mandates for new, untested, and potentially infeasible on-chip mechanisms</strong>.&rdquo; That statement was aimed at Congress&rsquo;s Chip Security Act. The same requirement is now arriving not as that law but as an administrative rule.</p>
+
+  <h3>Why the company holds the switch</h3>
+  <p>Lutnick&rsquo;s reasoning is simple, and its simplicity is the point. The government does not have the resources. &ldquo;Smuggling happens.&rdquo; Commerce cannot track every shipment, so the conclusion is to <strong>put more power on the companies</strong>. &ldquo;These companies must be held accountable. They must know where their chips are. They must follow the law. Make them feel the pain. Make them feel the pain at a level that just makes it untenable for them.&rdquo;</p>
+
+  <p>He put enforcement numbers beside that. Export-control penalties rose from <strong>$16 million in 2024</strong> to <strong>$324 million in 2025</strong> — a twentyfold increase. More penalties can mean tougher enforcement; it can also mean more violations. The two readings are not exclusive.</p>
+
+  <p>None of this structure appeared suddenly on 17 December. <strong>The 19 November rule had already done the same thing.</strong> The government required diligence from data centres, foundries and exporters, and made silence equal to knowledge. The 17 December announcement is the continuation: if diligence produces knowledge, a switch produces a shutdown. Moving onto private parties the work the state does not want to do by hand had already been written into a rule once.</p>
+
+  <p>That leaves the company serving two masters: the U.S. government that writes the rule, and the customers around the world who buy the chips. From the customer&rsquo;s side, the product becomes <strong>a thing that can be stopped at the U.S. government&rsquo;s request</strong>. How that clause appears in a contract, who carries the warranty, who insures the risk, who pays when a false positive halts a factory line — none of it is in any document yet. The rule does not exist.</p>
+
+  <p>And the same company is simultaneously a subject of congressional investigation. On 3 December its CEO appeared; on 17 December the board and general counsel were called. Regulator&rsquo;s instrument and investigated party at once — that is the position this phase has built for the company.</p>
+
+  <h3>A rule, not a law — which makes it easier to undo</h3>
+  <p>That there is no statute behind this matters. A bill that would mandate location verification already exists. The <strong>Chip Security Act (S.1705)</strong>, introduced by Sen. Tom Cotton (R-Ark.) on 8 May 2025, would direct Commerce to require &ldquo;chip security mechanisms that implement location verification&rdquo; before a covered chip is exported, require licence holders to report credible evidence of diversion, and give Commerce powers to verify ownership and location. There is a House companion.</p>
+
+  <p>The bill did not pass. The <strong>National Defense Authorization Act</strong>, to which its language was attached, failed in the House on 16 December 2026 by <strong>205 to 216</strong> — the third failure this month, raising the prospect that the bill fails to pass for the first time in 65 years. So the same requirement arrives not as law but as an <strong>administrative rule</strong>.</p>
+
+  <p>The difference between a law and a rule is how each is undone. A law needs another law; a rule needs a department to run a procedure. A different secretary with a different judgement, a different Congress with a different majority, and the switch sits somewhere else. What holds this requirement up is not a statute. It is <strong>one secretary&rsquo;s promise</strong>.</p>
+
+  <p>The company appears to have grasped that first. In its 30 November release, Nvidia said it &ldquo;supports efforts by Congress to pass legislation to provide <strong>statutory authorization</strong> for the new remote access rules.&rdquo; Rather than oppose the rule, it asked for a law around it. A rule belongs to today&rsquo;s secretary; a law survives the next one.</p>
+
+  <p>Congress is holding that same point. The Scott–Warren letters cite, alongside the Senate rules, <strong>§1762(c) of the Export Control Reform Act of 2018</strong>: before amending the Export Administration Regulations, the President must notify the committee and explain the intent and rationale. That is leverage over the <strong>procedure</strong> by which rules are made. It is why the 29 January hearing summons both the department&rsquo;s rule-maker and the company&rsquo;s lawyer.</p>
+
+  <p>The committee&rsquo;s questions run in two directions. One is why the rules came so late. Warren said in her opening statement that Lutnick &ldquo;reportedly blocked a rule that would have required licenses for chip sales to Southeast Asia.&rdquo; The 19 November rule, however, added licences for exactly those five countries. &ldquo;Blocked&rdquo; and &ldquo;issued late&rdquo; are different claims, and what this record supports is narrower: that the 19 November rule added licences for exactly those five countries.</p>
+
+  <p>The other direction is what the company knew. At the 3 December hearing, CEO Jensen Huang acknowledged smuggling while saying, as the committee&rsquo;s letter records it, that &ldquo;no company alone can stop smuggling. It is too complex.&rdquo; Two weeks later, the Commerce Secretary said that company must install a device that stops its chips. The distance between those two sentences is this piece&rsquo;s subject.</p>
+
+  <h3>Verdict: control now begins where ownership ends</h3>
+  <p>Put it together. What changed in four weeks is not the intensity of regulation but <strong>its coordinates</strong>.</p>
+
+  <p><strong>First, the control line extended in both directions.</strong> Upward into design software (15 December), downward into the operation of a sold device (the 17 December announcement). A finished chip crossing a border is now one of three gates, not the only one. In the licensing model, a transfer of ownership ended control. Now it is a condition on which control continues.</p>
+
+  <p><strong>Second, the enforcer moved from the state to the company.</strong> The 19 November rule pushed knowledge and diligence onto private parties; the 17 December announcement hands the switch to the manufacturer. So &ldquo;the United States turns off chips&rdquo; is not an accurate sentence. The accurate one is &ldquo;the United States can require a company to turn them off.&rdquo; The difference is not small. A requirement can be litigated, execution belongs to the company, and liability blurs in between.</p>
+
+  <p><strong>Third, the basis is a rule, not a law.</strong> The statute that would mandate verification stalled with the defence bill; the same requirement arrives as an administrative rule. Rules are fast and weak. The next secretary, the next Congress, perhaps the next lawsuit, can undo it. Nvidia&rsquo;s request for a statute reads as the company having done that arithmetic first.</p>
+
+  <blockquote>
+    <p>Ownership of a chip is no longer the end of control; it is the beginning. The United States intends to have a say in what the object computes and when it stops, long after it is sold. The hand that carries out that say is not the government&rsquo;s. It is the company&rsquo;s software. Four weeks produced that one sentence.</p>
+  </blockquote>
+
+  <div class="box">
+    <div class="h">What would overturn this verdict</div>
+    <div class="l"><b>When the rule appears, check</b> — ① whether it covers only export-restricted advanced chips or effectively all chips ② whether location is decided by satellite positioning, by server-side software, or by attestation ③ whether shutdown is automatic or on a BIS order ④ whether it assigns liability for false positives or misuse ⑤ its effective date and transition rules</div>
+    <div class="l"><b>If the rule weakens</b> — ① the text arrives far narrower than the announcement ② litigation or congressional pushback halts a rule with no statutory basis ③ the defence bill revives, the Chip Security Act becomes law, and that law is narrower than the rule ④ allies win exemptions for their own data centres</div>
+    <div class="l"><b>If the rule hardens</b> — ① the text lands within weeks, as promised ② the first targets are the newest accelerators ③ it extends beyond Nvidia to Intel, AMD and others ④ licences for data centres arrive in volume when the grace period ends on 17 February 2027</div>
+    <div class="l"><b>Other tracks</b> — ① replies from the board and the under secretary by 31 December ② attendance, and any subpoenas, at the 29 January hearing ③ a renewed NDAA vote or a stand-alone bill ④ what industry files in the comment dockets closing 19 January and 16 February</div>
+  </div>
+
+  <p>No probabilities. This piece has no basis for them. One sentence can be said plainly. <strong>What changed in these four weeks is not what the United States controls, but when control ends.</strong> The 19 November and 15 December rules wrote that answer into documents, and both are already in force. The 17 December sentence has not been written down yet.</p>
+
+  <h3>Dates to watch</h3>
+  <p><strong>21 December 2026</strong> — the savings clause for advanced chips already en route on 19 November expires. From this date even shipments under existing orders fall under the new licence requirements. Which border stops which shipment is the first observation point.</p>
+  <p><strong>31 December 2026</strong> — deadline for the four directors and Under Secretary Kessler to reply to the Senate Banking Committee. No reply, and subpoenas are the next move.</p>
+  <p><strong>January 2027</strong> — the location-verification and bricking rule promised &ldquo;within weeks&rdquo; and &ldquo;over the next month.&rdquo; The first time a document arrives where this piece has recorded only an announcement.</p>
+  <p><strong>19 January 2027</strong> — comments close on the remote access rule. What data-centre and cloud businesses filed against the knowledge presumption and the diligence duty becomes public.</p>
+  <p><strong>29 January 2027</strong> — deadline for testimony at the Banking Committee hearing. If the board appears, the record gains what the company knew; if the under secretary appears, why the rules came late.</p>
+  <p><strong>16 February 2027</strong> — comments close on the quantum and BSPD rule. The first signal on whether design-software controls widen or narrow.</p>
+  <p><strong>17 February 2027</strong> — the 90-day grace period on remote access ends. Data centres without a licence must stop serving D:5 entities. This is the day the border around computing power is actually drawn.</p>
+  <p><strong>After that</strong> — whether the location-verification and bricking rule becomes law or stays a rule; whether the defence bill revives and the Chip Security Act passes; and, once companies install the switch, who supervises the hand that presses it.</p>
+
+  <div class="weak">
+    <b>Weak links — what could not be verified</b><br>
+    ① <b>No text of the location-verification or bricking rule exists.</b> Scope, exceptions, technical method, effective date and penalties are all open. ② It is not established whether the remarks describe <b>one rule or two</b>: &ldquo;a couple of weeks&rdquo; (location verification) and &ldquo;over the next month&rdquo; (bricking) came with different timelines, and no coverage explains the gap. ③ It is not established <b>who does what</b> in bricking — firmware, a remote command from server software, or satellite positioning. ④ No primary document addresses liability or compensation for a false positive. ⑤ No official Nvidia response to the announcement was found as of 10:00 KST on 18 December. ⑥ It is not established why the 19 November rule was written by Treasury and the NSC, or whether that reflects coordination or a specific episode. ⑦ Warren&rsquo;s claim that a Southeast Asia licensing rule was &ldquo;blocked&rdquo; could not be verified; the 19 November rule added licences for exactly those five countries. ⑧ The spoken testimony is confirmed only through <b>press quotation</b>; the committee webcasts the hearing, but this record did not compare a full transcript. ⑨ Whether the Chip Security Act passes this session, alone or otherwise, is unknown. ⑩ It is unknown who will appear at the 29 January hearing, or whether subpoenas will be issued. ⑪ It is unknown which data centres obtain licences by 17 February 2027. ⑫ No independent evaluation establishes how precisely the location software can fix a chip&rsquo;s position; the company&rsquo;s description and technical analysis distinguish monitoring and attestation from remote shutdown. ⑬ The verdict that the line extended in both directions is an interpretation laid on the facts, not a sentence any agency or company has written.</div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — rule texts, Congress, company filings</div>
+    <ol>
+      <li><span class="tier">Primary</span>Bureau of Industry and Security, &ldquo;Addressing Remote Access to Advanced Semiconductors,&rdquo; Interim final rule, <strong>91 FR 74970</strong> (pp. 74970&ndash;74999, 30 pages), 19 November 2026, Doc. 2026-23529, Docket No. 261116-0005, RIN 0694-AK50 — <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">federalregister.gov</a></li>
+      <li><span class="tier">Primary</span>Full text of the same rule (§742.6(a)(6)(iii)(A)(1), §744.24 and Note 3, Note 1 to ECCN 3A090.a, rescission of the AI Diffusion Rule) — <a href="https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt">full text</a></li>
+      <li><span class="tier">Primary</span>BIS, &ldquo;REMOTE ACCESS RULE FREQUENTLY ASKED QUESTIONS (FAQs),&rdquo; last updated 1 December 2026 (90-day grace to 17 February 2027; savings clause to 21 December 2026) — <a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf">PDF</a></li>
+      <li><span class="tier">Primary</span>BIS, &ldquo;BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology,&rdquo; 16 November 2026 (rule written by and at the direction of Treasury and the NSC) — <a href="https://media.bis.gov/news-updates/press-releases/commerce-expands-export-controls-advanced-chips-artificial-intelligence-0">bis.gov</a></li>
+      <li><span class="tier">Primary</span>Bureau of Industry and Security, &ldquo;Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies,&rdquo; Interim final rule, <strong>91 FR 82664</strong> (pp. 82664&ndash;82675, 12 pages), 15 December 2026, Doc. 2026-25447, Docket No. 260918-0010, RIN 0694-AK17 — <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies">federalregister.gov</a></li>
+      <li><span class="tier">Primary</span>U.S. Senate Committee on Banking, Housing, and Urban Affairs, &ldquo;Oversight of U.S. Export Controls,&rdquo; 17 December 2026 (witness: Secretary Lutnick) — <a href="https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/">banking.senate.gov</a></li>
+      <li><span class="tier">Primary</span>Howard Lutnick, prepared testimony, 17 December 2026 (May 2025 and November 2026 rule changes; penalties $16M to $324M) — <a href="https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf">PDF</a></li>
+      <li><span class="tier">Primary</span>U.S. Senate Committee on Banking, Housing, and Urban Affairs, &ldquo;Protecting America&rsquo;s AI Advantage: Oversight of U.S. Export Controls,&rdquo; 3 December 2026 (witness: Jensen Huang) — <a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls/">banking.senate.gov</a></li>
+      <li><span class="tier">Primary</span>Tim Scott and Elizabeth Warren, letter to counsel for the NVIDIA Board, 17 December 2026 (hearing by 29 January 2027; reply by 31 December 2026; ECRA §1762(c)) — <a href="https://drive.google.com/file/d/1_9_Ee4YInaE44tI2gT8VbhomajICi0-4/view">original</a></li>
+      <li><span class="tier">Primary</span>Tim Scott and Elizabeth Warren, letter to Under Secretary Jeffrey Kessler, 17 December 2026 (cites Huang and Teter testimony) — <a href="https://drive.google.com/file/d/1k9Moi_l9KFjvhB-rrEMN0aavgBNvWPkl/view">original</a></li>
+      <li><span class="tier">Primary</span>Sen. Tim Scott, &ldquo;Sen. Tim Scott calls next set of witnesses in U.S. export controls oversight hearing series,&rdquo; 17 December 2026 — <a href="https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-calls-next-set-of-witnesses-in-u-s-export-controls-oversight-hearing-series/">scott.senate.gov</a></li>
+      <li><span class="tier">Primary</span>Sen. Elizabeth Warren, opening statement as delivered, 17 December 2026 (senators&rsquo; allegations) — <a href="https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-hearing-with-commerce-secretary-howard-lutnick/">banking.senate.gov</a></li>
+      <li><span class="tier">Primary</span>Congress.gov, &ldquo;S.1705 — Chip Security Act,&rdquo; 119th Congress, introduced 8 May 2025 — <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1705">congress.gov</a></li>
+      <li><span class="tier">Primary</span>NVIDIA Newsroom, &ldquo;NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee,&rdquo; 17 November 2026 — <a href="https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee">nvidianews</a></li>
+      <li><span class="tier">Primary</span>NVIDIA Newsroom, &ldquo;NVIDIA Announces Expanded National Security and Export Controls Compliance Programs,&rdquo; 30 November 2026 (Fleet Intelligence mandate, 100,000 GPUs, statutory authorisation) — <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">nvidianews</a></li>
+      <li><span class="tier">Primary</span>David Reber Jr., &ldquo;No Backdoors. No Kill Switches. No Spyware.,&rdquo; NVIDIA Blog, 5 August 2025 — <a href="https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware/">blogs.nvidia.com</a></li>
+      <li><span class="tier">Primary</span>Semiconductor Industry Association, &ldquo;SIA Statement on Chip Security Act,&rdquo; 2 March 2026 — <a href="https://www.semiconductors.org/sia-statement-on-chip-security-act/">semiconductors.org</a></li>
+    </ol>
+    <div class="grp">Secondary — reporting and specialist press</div>
+    <ol>
+      <li><span class="tier">Secondary</span>TechCrunch (Julie Bort), &ldquo;Lutnick says he will require tech to &lsquo;brick&rsquo; chips and GPUs smuggled into China,&rdquo; 17 December 2026 — <a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/">techcrunch.com</a></li>
+      <li><span class="tier">Secondary</span>InsideTrade (Brett Fortnam), &ldquo;Lutnick: Commerce set to issue remote access kill-switch export control,&rdquo; 17 December 2026 — <a href="https://insidetrade.com/daily-news/lutnick-commerce-set-issue-remote-access-kill-switch-export-control">insidetrade.com</a></li>
+      <li><span class="tier">Secondary</span>Reuters (Karen Freifeld and Courtney Rozen), &ldquo;Lutnick says chip-tracking requirement in the works,&rdquo; 17 December 2026 — <a href="https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632">reuters.com</a></li>
+      <li><span class="tier">Secondary</span>POLITICO Pro (Ari Hawkins), &ldquo;Commerce to require chip location verification, Lutnick says,&rdquo; 17 December 2026 — <a href="https://subscriber.politicopro.com/article/2026/12/commerce-chip-location-verification-rule-lutnick-01218413">politicopro.com</a></li>
+      <li><span class="tier">Secondary</span>Just The News (Ben Whedon), &ldquo;Lutnick says Commerce to require location verification for chip makers,&rdquo; 17 December 2026 — <a href="https://justthenews.com/politics-policy/lutnick-says-commerce-require-location-verification-chip-makers">justthenews.com</a></li>
+      <li><span class="tier">Secondary</span>CNBC, &ldquo;Lutnick defends Commerce&rsquo;s pace on restricting chip sales to Megaspeed: Live updates,&rdquo; 17 December 2026 — <a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">cnbc.com</a></li>
+      <li><span class="tier">Secondary</span>The Guardian (Johana Bhuiyan), &ldquo;Six takeaways from Howard Lutnick&rsquo;s Senate hearing on Nvidia AI chips,&rdquo; 17 December 2026 — <a href="https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia">theguardian.com</a></li>
+      <li><span class="tier">Secondary</span>Nikkei Asia (Katherine Creel), &ldquo;US eyes new chip-tracking rules within weeks, Lutnick says,&rdquo; 17 December 2026 — <a href="https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says">asia.nikkei.com</a></li>
+      <li><span class="tier">Secondary</span>Business Insider (Truman Dickerson), &ldquo;A kill switch rule is coming that &lsquo;bricks&rsquo; banned Nvidia GPUs if they enter China,&rdquo; 17 December 2026 — <a href="https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12">businessinsider.com</a></li>
+      <li><span class="tier">Secondary</span>Fierce Sensors (Matt Hamblen), &ldquo;Can Nvidia really track where its AI chips end up?,&rdquo; 4 December 2026 — <a href="https://www.fiercesensors.com/ai/can-nvidia-really-track-where-its-ai-chips-end-0">fiercesensors.com</a></li>
+      <li><span class="tier">Secondary</span>Chip Dispatch (Rebecca Stone), &ldquo;US Plans Location Tracking Rule for AI Chips,&rdquo; 17 December 2026 — <a href="https://chipdispatch.com/articles/commerce-to-require-location-trackers-in-ai-chips-within-weeks-lutnick-says">chipdispatch.com</a></li>
+      <li><span class="tier">Secondary</span>Roll Call (John M. Donnelly), &ldquo;NDAA is knocked down again in the House,&rdquo; 17 December 2026 (205-216) — <a href="https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house">rollcall.com</a></li>
+    </ol>
+    <div class="grp">Treated as single-source or estimate</div>
+    <ol>
+      <li><span class="tier">Single source</span>The location-verification and bricking remarks are press quotations of spoken testimony. They are not in the prepared testimony, and no full transcript was compared.</li>
+      <li><span class="tier">Single source</span>&ldquo;A couple of weeks&rdquo; and &ldquo;over the next month&rdquo; are the secretary&rsquo;s spoken words; whether they describe one rule or two is not established.</li>
+      <li><span class="tier">Single source</span>The $16 million and $324 million penalty figures come from Commerce&rsquo;s submitted testimony.</li>
+      <li><span class="tier">Single source</span>The technical description of Fleet Intelligence (host-installed agent, hardware-backed attestation) comes from secondary technical reporting; no company document confirming that description was found.</li>
+      <li><span class="tier">Single source</span>Warren&rsquo;s claims about a &ldquo;blocked&rdquo; Southeast Asia rule and a lawyer editing draft rules are allegations in an opening statement, not committee findings.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This article is informational and analytical, based on public primary sources and reporting. It does not recommend buying or selling any security or asset, nor offer price targets or timing. Figures and quotations are as published through 10:00 KST on 18 December 2026. <b>The location-verification and bricking rule has no published text, and the hearing remarks are press quotations.</b> The rules at 91 FR 74970 and 91 FR 82664 are in force, but their effects and enforcement have not yet been observed. The verdict that the control line extended in both directions is an interpretation laid on the facts, not an official statement by either agency. Final responsibility for investment or business decisions rests with the reader.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads change first</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past editions</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-08" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

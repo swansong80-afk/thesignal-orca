@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스위치는 회사가 쥔다 — 4주에 세 번 옮겨진 통제선, 접속·설계·기기 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#7c231a; --accent:#B23A2E;
+    --box:#fdf4f3; --boxline:#efd5d2;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.86rem; font-weight:500; color:var(--muted); letter-spacing:0;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 지정학 #B23A2E */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#fbf7f6;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  table.dt td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  table.dt thead th.num{text-align:right;}
+  table.dt tfoot td{background:#faeeec;font-weight:700;color:var(--cap);border-top:1px solid var(--boxline);}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+    table.dt.sz td, table.dt.sz th{padding:6px 6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-08">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-08">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-08-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-08">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="스위치는 회사가 쥔다 — 4주에 세 번 옮겨진 통제선, 접속·설계·기기">
+<meta property="og:description" content="11월 19일 미국은 칩이 어디 있든 그 칩의 계산력에 접속하는 일을 통제했다. 12월 15일에는 칩을 설계하는 소프트웨어를 전 세계 허가 대상으로 묶었다. 12월 17일 상무장관은 칩이 중국에 들어가면 스스로 꺼지게 만들겠다고 예고했다 — 문서는 아직 없다. 세 번의 이동이 가리키는 것은 하나다. 칩의 소유권이 팔린 뒤에도 통제는 끝나지 않는다.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-08">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a class="on" href="/daily-08">KO</a><span>|</span><a href="/daily-08-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">지정학<span class="en">Geopolitics</span></div>
+  <div class="meta">
+    <b>발행</b> · Daily No.08 · 2026년 12월 18일<br>
+    <b>도메인</b> · 지정학 × 반도체 수출통제 × 원격 통제<br>
+    <b>신선도</b> · 2026년 12월 18일 10시(한국시간)까지. 미 동부로는 12월 17일 오후 8시다. 확인된 마지막 값은 12월 17일 상원 청문회와 위원회 서한, 12월 16일 국방수권법 부결, 12월 15일과 11월 19일의 연방관보 게재다. 위치검증·벽돌화 규칙의 원문은 아직 없다
+  </div>
+
+  <h1>스위치는 회사가 쥔다 — 4주에 세 번 옮겨진 통제선, 접속·설계·기기</h1>
+  <h2 class="sub">11월 19일 미국은 칩이 어디 있든 그 칩의 계산력에 접속하는 일을 잠갔고, 12월 15일에는 칩을 설계하는 소프트웨어를 전 세계 허가 대상으로 묶었다. 12월 17일 상무장관은 칩이 중국에 들어가면 스스로 꺼지게 만들겠다고 예고했다. 문서는 아직 없다. 세 번의 이동이 말하는 것은 하나다 — 판매는 더 이상 통제의 끝이 아니다</h2>
+
+  <p class="lead">미 동부 <strong>2026년 12월 17일 오전 9시</strong>, 하트 상원사무소 216호. 상원 은행·주택·도시문제위원회가 「수출통제 감독(Oversight of U.S. Export Controls)」 청문회를 열었다. 증인은 <strong>하워드 러트닉 상무장관</strong> 한 명이었다. 청문회는 세 시간 동안 이어졌고, 장관은 자기 관할의 실패를 묻는 양당 의원들과 계속 부딪쳤다.</p>
+
+  <p>그 자리에서 장관은, 묻는 말과 다른 것을 하나 더 말했다. “몇 주 안에” 칩 제조사가 자기 칩에 <strong>위치검증 소프트웨어</strong>를 넣도록 요구하는 규칙이 나온다는 것, 그리고 “한 달 안에” 보게 될 그 소프트웨어는 칩이 중국으로 가면 칩을 멈춘다는 것.</p>
+
+  <blockquote>
+    <p>“우리는 칩 회사들이 자기 소프트웨어에 — 소프트웨어 안의 GPS 같은 것을 — 넣도록 요구하는 규칙을 만들고 있다. 중국으로 가면 벽돌이 되고 꺼진다는 것을 적어 두는 것이다. 그게 우리가 만들고 있는 규칙이다. 한 달 안에 보게 될 것이다.”</p>
+    <span class="src">하워드 러트닉 미 상무장관, 2026-12-17 상원 은행위 청문회 발언 — TechCrunch 보도 인용</span>
+  </blockquote>
+
+  <p>몇 시간 뒤 그는 엔비디아를 이름으로 지목하며 이유를 붙였다. 밀수는 실제로 일어나고 있고, 상무부 자원만으로는 다 막을 수 없으니, <strong>기업에 권한을 더 주자</strong>는 것이다. “엔비디아 같은 회사가 소프트웨어에 제한을 넣어야 한다. 중국으로 갈 수 없거나, 그냥 꺼지거나.”</p>
+
+  <p>같은 날, 위원회의 위원장과 간사는 다른 편지를 보냈다. 팀 스콧 위원장(공화·사우스캐롤라이나)과 엘리자베스 워런 간사(민주·매사추세츠)는 엔비디아 이사회 의장과 <strong>국가안보·수출통제 감독위원회</strong> 위원 3명, 총괄변호사, 그리고 수출통제를 총괄하는 상무부 차관을 <strong>2027년 1월 29일까지</strong> 공개 청문회에 세우겠다고 요구했다. 나머지 이사 6명에게는 위원회 직원과의 기록 인터뷰를 요청했다. 불응하면 소환장을 쓰겠다고 적었다.</p>
+
+  <p>한쪽은 기기를 겨누고, 한쪽은 그 기기를 만드는 회사를 겨눈다. 두 사건은 별개의 스캔들처럼 보이지만 같은 자리에서 만난다. <strong>칩을 만드는 회사가, 칩이 어디로 갔는지에 대한 미국 정부의 눈이 되어야 한다</strong>는 요구다.</p>
+
+  <blockquote>
+    <p>수출 허가라는 한 점에서 시작했던 통제선이, 4주 만에 위로는 설계도까지, 아래로는 전원 스위치까지 늘어났다. 그 선의 끝을 쥔 것은 정부가 아니라 회사다. 판매는 더 이상 통제의 끝이 아니다.</p>
+  </blockquote>
+
+  <p>이 글은 네 가지를 한다. 4주 동안 나온 세 개의 문서·발언을 날짜로 세운다. 11월 19일 규칙이 무엇을 잠갔고 왜 그 방식이었는지 원문으로 확인한다. 12월 15일 규칙이 통제선을 어디로 올렸는지 본다. 그리고 12월 17일 예고가 아직 문서가 아니라는 사실 위에서, 스위치를 쥔 쪽이 왜 회사인지, 그 근거가 왜 법이 아니라 규칙인지 따진다. 확인하지 못한 것은 확인하지 못했다고 적는다.</p>
+
+  <h3>4주에 세 번 — 문서 두 개와 말 한 개</h3>
+  <p>먼저 사실관계다. 2026년 11월 19일부터 12월 17일까지, 미국의 수출통제 당국은 서로 다른 세 개의 지점에서 같은 산업을 다시 잠갔다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:22%">날짜</th><th>무엇이 나왔고, 무엇을 잠갔나</th></tr></thead>
+    <tbody>
+      <tr><td><strong>11월 19일</strong></td><td>산업안보국(BIS) 잠정최종규칙 「Addressing Remote Access to Advanced Semiconductors」 (91 FR 74970)<br><strong>잠근 것</strong> — 해외 데이터센터가 우려 기업에 넘기는 <strong>계산력</strong>, 그리고 다섯 나라로 가는 고급 칩</td></tr>
+      <tr><td><strong>12월 15일</strong></td><td>BIS 잠정최종규칙 「Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies」 (91 FR 82664)<br><strong>잠근 것</strong> — 칩을 설계·제조하는 <strong>소프트웨어와 기술</strong></td></tr>
+      <tr><td><strong>12월 17일</strong></td><td>러트닉 장관의 청문회 발언<br><strong>잠근 것</strong> — 이미 팔린 <strong>기기의 작동</strong>. 문서 없음, “몇 주”, “한 달”</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: 연방관보 91 FR 74970(2026-11-19) · 91 FR 82664(2026-12-15), 상원 은행위 청문회(2026-12-17)와 그 보도.</p>
+
+  <p>세 줄 가운데 두 줄만 문서다. 세 번째 줄은 장관의 말이고, 그 말이 규칙이 되려면 연방관보에 실려야 한다. <strong>2026년 12월 18일 오전 10시(한국시간)</strong>까지 연방관보에서 BIS 문서를 12월 15일 이후로 조회하면 세 건이 나온다 — 12월 15일 양자·반도체 규칙, 12월 15일 무인기 관세 절차 고시, 12월 16일 배터리 232조 의견 요청. 위치검증이나 벽돌화를 다루는 문서는 그 안에 없다. 아직 없는 규칙에 대해 쓸 수 있는 것은, 그것이 무엇을 하겠다는 약속인지까지다.</p>
+
+  <h3>1단계, 11월 19일 — 물건이 아니라 접속을 잠그다</h3>
+  <p>첫 번째 이동은 눈에 잘 띄지 않는다. 이름부터가 “원격 접속(Remote Access)”이다. 이 규칙의 새로운 축은 칩의 수출이 아니라, <strong>이미 어딘가에 설치된 칩이 제공하는 계산력을 누가 쓰는지</strong>를 잠근 데 있다.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:30%">항목</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td><strong>계산력 문턱</strong></td><td><strong>1,200만 aggregate TPP</strong>(총처리성능 합계). 한 데이터센터든, 네트워크로 묶인 여러 데이터센터든 합산한다</td></tr>
+      <tr><td><strong>대상</strong></td><td>마카오 또는 국가군 <strong>D:5</strong>(미국이 무기금수 등으로 묶어 둔 우려 대상국군)에 본사를 둔 기업에 그 계산력을 제공하는 경우</td></tr>
+      <tr><td>새 목적지 허가</td><td><strong>인도네시아·말레이시아·싱가포르·브라질·태국</strong>. 미국 본사 최종수하인은 보고를 조건으로 제외</td></tr>
+      <tr><td>실사 의무</td><td>데이터센터·해외 파운드리·칩 수출자가 고객의 직간접 소유·지배 구조를 확인해야 함</td></tr>
+      <tr><td>정보를 안 주면</td><td>데이터센터가 정보를 주지 못하면 <strong>‘의심 신호’</strong>로 보고, 반증하지 못하면 <strong>‘인지’가 있는 것으로 추정</strong></td></tr>
+      <tr><td>유예</td><td>이미 그런 접속을 제공하던 데이터센터는 <strong>90일</strong> — <strong>2027년 2월 17일</strong>까지 허가 신청</td></tr>
+      <tr><td>경과 규정</td><td>11월 19일에 이미 선적 중이던 물량은 <strong>12월 21일</strong>까지 수출을 마치면 적용 제외</td></tr>
+      <tr><td>의견</td><td><strong>2027년 1월 19일</strong> 마감, 현재 접수 <strong>25건</strong></td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: 91 FR 74970(§742.6(a)(6)(iii)(A)(1), §744.24), BIS 원격접근 규칙 FAQ(2026-12-01 갱신), 연방관보 문서 페이지.</p>
+
+  <p>이 규칙에서 가장 무거운 문장은 숫자가 아니라 규칙의 <strong>주석</strong>에 있다. §744.24(a)(1) 주석 3은 이렇게 적는다. 해외 데이터센터가 “이 통제의 준수를 확인하기에 충분한 정보를 제공하지 않거나 제공할 수 없다면, 그것은 의심 신호로 간주되어” 반증하지 못하는 한 수출자에게 <strong>‘인지’가 있는 것으로 추정</strong>된다.</p>
+
+  <p>‘인지(knowledge)’는 수출통제법에서 책임의 출발점이다. 모르면 책임이 없고, 알면 허가 없이 보내는 순간 위반이다. 이 주석은 그 ‘모른다’를 막는다. 상대가 말해 주지 않으면, 그것이 곧 아는 것이 된다. 그래서 규칙은 정부가 모든 거래를 들여다보지 않고도 집행할 수 있다 — <strong>확인 의무를 거래 당사자에게 옮겨 두었기 때문이다.</strong> 규칙의 요약도 같은 말을 한다. “데이터센터, 해외 파운드리, 칩 수출자는 고객에 대한 강한 실사를 수행해야 한다.”</p>
+
+  <p>규칙은 한 걸음 더 간다. <strong>설계사의 소재지가 칩의 추정 등급을 정한다.</strong> 고성능 칩 분류(ECCN 3A090.a — 수출관리분류번호 가운데 고급 연산 반도체 항목)의 주석이 개정되어, 국가군 D:1·D:4·D:5나 위 다섯 나라에 있는 설계사의 칩은 ‘승인·허가된 설계사’가 아닌 한 <strong>고성능 칩으로 추정</strong>된다. 전공정 위탁생산 업체와 후공정(OSAT — 패키징·테스트 전문 업체)이 그 추정을 넘으려면 자기 손으로 실사를 해야 한다.</p>
+
+  <p>이 규칙은 동시에 옛 체계를 지웠다. 2025년 1월의 <strong>AI 확산 규칙</strong>(90 FR 4544)을 공식 폐기하고, 모델 가중치 통제와 국가 계층(tier) 체계, 데이터센터별 검증된 최종사용자(VEU) 제도를 함께 없앴다. 국가를 등급으로 나누는 대신, 목적지 다섯 나라와 최종용도, 그리고 고객의 소유 구조를 본다. 규제의 단위가 <strong>국가에서 거래로</strong> 내려온 것이다.</p>
+
+  <p>그리고 이 규칙을 누가 썼는지가 따로 적혀 있다. BIS의 보도자료는 이 잠정최종규칙이 “<strong>재무부와 국가안보회의(NSC)가 작성하고 그 지시로</strong>” 나왔다고 밝혔다. 수출통제를 관장하는 부서가 자기 판단으로 쓴 규칙이 아니라, 다른 부처와 백악관 조직이 쓴 규칙을 BIS가 게재한 것이다. 수출통제가 기술 규제에서 경제·안보 협상의 도구로 옮겨 갔다는 신호로 읽히지만, 그 경위 자체는 공개 자료에 없다.</p>
+
+  <h3>2단계, 12월 15일 — 완성품이 아니라 설계도를 잠그다</h3>
+  <p>두 번째 이동은 반대 방향이다. 12월 15일 발효한 규칙은 완성된 칩을 겨누지 않는다. <strong>칩을 만들기 전에 쓰는 소프트웨어와 기술</strong>을 겨눈다. 품목은 네 가지다 — 대형 헬륨 냉동시스템, 극저온 전자설계자동화(Cryo-ECAD) 소프트웨어, 초안정 공진기, 그리고 <strong>후면전력공급(BSPD — 칩 뒷면으로 전력을 공급하는 새 배선 구조) 소프트웨어·기술</strong>이다. 규칙은 새 분류번호 4개를 만들고 기존 4개를 고쳤으며, 이 품목들을 <strong>목적지와 무관하게 전 세계</strong> 허가 대상으로 올렸다.</p>
+
+  <p>왜 이 넷인지도 규칙이 직접 적는다. BSPD 항목의 설명은 이렇다.</p>
+
+  <blockquote>
+    <p>“후면전력공급(BSPD)으로 반도체를 개발·생산하는 소프트웨어와 기술 — 전력 손실 감소, 논리 밀도 향상, 첨단 컴퓨팅을 위한 트랜지스터 성능 개선을 통해 <strong>군사·국방 응용에 파괴적 우위</strong>를 제공하는 혁신적인 새 칩 구조.”</p>
+    <span class="src">91 FR 82664, 2026-12-15, 규칙 배경 절</span>
+  </blockquote>
+
+  <p>이 규칙의 장치는 <strong>지역안보(RS)</strong>라는 통제 사유를 새로 만든 것이다. RS로 묶으면 목적지가 어디든 허가가 필요하고, 허가예외는 두 개만 남는다 — 미국 정부 물량과, 전략무역허가(STA)로 가는 상품군 A:5(동맹국군) 물량이다. 그리고 규칙은 RS를 택한 이유의 하나로 <strong>대외투자심사(CFIUS)</strong>를 명시한다. 이 품목들이 미국의 “핵심기술(critical technologies)”로 취급되어, 외국 자본이 이 기술에 투자할 때도 심사 대상이 된다는 뜻이다.</p>
+
+  <p>방향을 정리하면 이렇다. 11월 19일 규칙은 <strong>아래로</strong> 내려가 칩의 사용을 잠갔고, 12월 15일 규칙은 <strong>위로</strong> 올라가 칩의 설계를 잠갔다. 두 규칙 사이에 있는 것 — 완성된 칩이 국경을 넘는 순간 — 은 더 이상 유일한 관문이 아니다. 관문이 셋이 된 것이다.</p>
+
+  <p>이 규칙은 12월 14일자 No.06이 사전공개본으로 다룬 그 문서다. No.06은 “무엇이 통제 대상이 됐는가”를 물었다. 이 글은 같은 문서를 다른 각도로 읽는다 — <strong>통제선이 어디에 그어졌는가</strong>를 본다.</p>
+
+  <h3>3단계, 12월 17일 — 기기 속으로, 아직 문서 없이</h3>
+  <p>세 번째 이동은 아직 문서가 아니다. 그래서 문장의 무게를 정확히 달아야 한다.</p>
+
+  <p>공화당 케빈 크레이머 의원(노스다코타)이 <strong>칩보안법(Chip Security Act)</strong> 지지 여부를 물었을 때, 러트닉은 법안 답변 대신 자기 부처의 계획을 꺼냈다. “몇 주 안에 칩 제조사가 칩에 <strong>위치검증 소프트웨어</strong>를 넣도록 요구하는 규칙이 나올 것입니다.” 그리고 덧붙였다. “좋은 생각이고 지지합니다. 원격 접속도 지지합니다.”</p>
+
+  <p>여기서 ‘위치검증’은 지금 존재하는 것과 다르다. 엔비디아는 2025년부터 <strong>플릿 인텔리전스(Fleet Intelligence)</strong>라는 도구를 운영해 왔고, 2026년 11월 30일에는 미국 밖 신생 AI 클라우드(<strong>neocloud</strong>) 사업자에게 이 도구의 사용을 <strong>의무화</strong>한다고 발표했다. 이 도구는 이미 <strong>10만 개 이상의 데이터센터 GPU</strong>를 덮고 있으며, 고객이 제품의 정체와 위치를 <strong>BIS 감사에 대응해 검증</strong>하게 하는 것이 목적이다. 다만 기술 분석에 따르면 이것은 GPU 안에 심긴 GPS가 아니라, GPU를 관리하는 서버에 설치되는 소프트웨어다. 회사도 그것을 <strong>킬 스위치가 아니라고</strong> 말해 왔다.</p>
+
+  <p>러트닉이 말한 것은 그 다음 단계다. 검증이 아니라 <strong>정지</strong>다. 그리고 그 정지는 미국 정부의 손이 아니라 <strong>제조사의 소프트웨어</strong>가 실행한다. “중국으로 가면 벽돌이 되고 꺼진다”는 문장이 가리키는 것은, 팔린 뒤에 작동하는 기기 안에서 일어나는 일이다.</p>
+
+  <p>문제는 이 요구가 회사의 공개 입장과 정면으로 부딪친다는 점이다. 엔비디아 최고보안책임자 데이비드 리버 주니어는 2025년 8월 회사 블로그에 이렇게 썼다.</p>
+
+  <blockquote>
+    <p>“엔비디아 GPU는 킬 스위치와 백도어를 갖지 않으며, 가져서도 안 된다. 칩에 백도어와 킬 스위치를 심는 것은 <strong>해커와 적대 세력에게 주는 선물</strong>이다. 세계 디지털 기반을 약화시키고 미국 기술에 대한 신뢰를 갈라놓을 것이다.”</p>
+    <span class="src">데이비드 리버 주니어, 엔비디아 최고보안책임자, 2025-08-05 블로그</span>
+  </blockquote>
+
+  <p>업계 단체도 같은 방향으로 반대해 왔다. 미국반도체산업협회(SIA)는 2026년 3월 2일 성명에서 “새롭고 검증되지 않았으며 이행이 불가능할 수도 있는 <strong>온칩(on-chip) 장치의 일괄 의무화</strong>”를 지지할 수 없다고 밝혔다. 이 성명이 겨눈 것은 의회의 칩보안법이었다. 그 법이 아니라 행정규칙으로 같은 요구가 오고 있다.</p>
+
+  <h3>왜 회사가 스위치를 쥐는가</h3>
+  <p>러트닉의 논리는 단순하고, 그 단순함이 이 국면의 성격을 보여 준다. 정부에는 자원이 없다는 것이다. “밀수는 일어난다.” 상무부가 모든 화물을 추적할 수 없으니, <strong>기업에 권한을 더 주자</strong>는 결론이 나온다. “이 회사들은 책임을 져야 한다. 자기 칩이 어디 있는지 알아야 한다. 그들이 고통을 느끼게 하라. 견딜 수 없을 만큼 느끼게 하라.”</p>
+
+  <p>그는 집행 실적도 함께 내놓았다. 수출통제 벌금이 2024년 <strong>1,600만 달러</strong>에서 2025년 <strong>3억 2,400만 달러</strong>로 늘었다는 것이다. 20배다. 벌금이 늘었다는 것은 집행이 세졌다는 뜻이기도 하고, 그만큼 위반이 많았다는 뜻이기도 하다. 두 해석은 배타적이지 않다.</p>
+
+  <p>이 구조는 12월 17일에 갑자기 생긴 것이 아니다. <strong>11월 19일 규칙이 이미 같은 일을 했다.</strong> 정부는 데이터센터와 파운드리와 수출자에게 실사를 요구했고, 정보를 주지 않는 상대를 ‘아는 것’으로 만들었다. 12월 17일 예고는 그 연장이다. 실사가 ‘아는 것’을 만들었다면, 스위치는 ‘끄는 것’을 만든다. 정부가 직접 하지 않는 일을 회사가 하도록 옮기는 방식은 이미 한 번 문서로 확정된 셈이다.</p>
+
+  <p>여기서 회사는 두 주인을 섬기게 된다. 하나는 규칙을 만드는 미국 정부, 다른 하나는 칩을 사는 전 세계 고객이다. 고객의 입장에서 이 물건은 이제 <strong>“미국 정부의 요구로 멈출 수 있는 물건”</strong>이 된다. 계약서에 그 조항이 어떻게 적히는지, 보증과 보험은 누가 지는지, 오작동으로 공장이 멈추면 누가 배상하는지는 아직 어떤 문서에도 없다. 규칙이 나오기 전이기 때문이다.</p>
+
+  <p>그리고 그 회사는 동시에 의회의 조사 대상이다. 12월 3일에는 CEO가, 12월 17일에는 이사회와 총괄변호사를 청문회에 세우라는 요구가 나왔다. 규제의 집행자이면서 조사 대상이라는 이중의 자리에 회사를 세워 둔 것이 이 국면의 특징이다.</p>
+
+  <h3>법이 아니라 규칙 — 그래서 되돌리기 쉽다</h3>
+  <p>이 요구에 법이 없다는 점은 중요하다. 위치검증을 명하는 법안은 이미 있다. 톰 코튼 의원(공화·아칸소)이 2025년 5월 8일 발의한 <strong>칩보안법(S.1705)</strong>은 수출 전에 대상 칩에 “위치검증을 구현하는 칩 보안 장치”를 넣도록 상무부가 요구하게 하고, 전용 혐의를 인지한 허가 보유자의 신고 의무와 소유·위치 확인 같은 집행 권한을 담고 있다. 하원 대응 법안도 있다.</p>
+
+  <p>그 법은 통과하지 못했다. 이 법의 문구가 실린 <strong>국방수권법(NDAA)</strong>이 2026년 12월 16일 하원에서 <strong>205 대 216</strong>으로 부결됐다. 이번 달 세 번째 부결이고, 이 법안이 65년 만에 처음으로 통과되지 못할 가능성이 커졌다. 그래서 같은 요구가 법이 아니라 <strong>행정규칙</strong>으로 나온다.</p>
+
+  <p>법과 규칙의 차이는 되돌리는 방법이다. 법은 의회가 다시 법을 만들어야 지워지고, 규칙은 부처가 절차를 밟아 고치면 바뀐다. 다음 장관이 다른 판단을 하면, 다음 의회가 다른 다수를 가지면, 스위치는 다른 자리에 놓인다. 지금 이 요구를 지탱하는 것은 법률이 아니라 <strong>한 장관의 약속</strong>이다.</p>
+
+  <p>회사가 그 차이를 먼저 알아챈 것 같다. 엔비디아는 11월 30일 발표에서 “의회가 새 원격접속 규칙에 <strong>법적 근거(statutory authorization)</strong>를 주는 입법을 추진하는 것을 지지한다”고 적었다. 규칙을 반대하는 대신, 규칙에 법을 달라고 요구한 것이다. 규칙은 오늘의 장관이 만든 것이고, 법은 다음 장관도 못 지우는 것이기 때문이다.</p>
+
+  <p>의회도 그 지점을 잡고 있다. 스콧·워런 서한은 위원회의 관할 근거로 상원 규칙과 함께 <strong>2018년 수출통제개혁법 §1762(c)</strong>를 든다. 대통령은 수출관리규정을 개정하기 전에 위원회에 통보하고 그 취지와 근거를 설명해야 한다는 조항이다. 규칙을 만드는 권한의 <strong>절차</strong>를 문제 삼을 수 있는 지렛대다. 그래서 1월 29일 청문회에 부처의 규칙 담당자와 회사의 변호사가 함께 불려 나온다.</p>
+
+  <p>위원회가 던지는 질문은 두 갈래다. 하나는 규칙이 왜 이렇게 늦었는가. 워런 간사는 모두발언에서 “동남아로의 칩 판매에 허가를 요구하는 규칙”을 러트닉이 막았다고 (보도를 근거로) 주장했다. 다만 11월 19일 규칙은 바로 그 다섯 나라에 허가를 새로 걸었다. “막았다”와 “늦게 냈다”는 다른 말이고, 확인되는 것은 11월 19일 규칙이 그 다섯 나라에 허가를 새로 걸었다는 사실까지다.</p>
+
+  <p>다른 갈래는 회사가 무엇을 알고 있었는가다. 12월 3일 청문회에서 젠슨 황 CEO는 밀수를 인정하면서도 이렇게 말했다고 위원회 서한이 기록한다. “회사 혼자서는 밀수를 막을 수 없다. 너무 복잡하다.” 2주 뒤, 상무장관은 그 회사가 칩을 멈추는 장치를 넣어야 한다고 말했다. 두 문장 사이의 거리가 이 글의 주제다.</p>
+
+  <h3>판정 — 소유권이 끝나는 자리에서 통제가 시작된다</h3>
+  <p>정리하자. 4주 동안 바뀐 것은 규제의 강도가 아니라 <strong>규제의 좌표</strong>다.</p>
+
+  <p><strong>첫째, 통제선이 양쪽으로 늘었다.</strong> 위로는 설계 소프트웨어까지(12월 15일), 아래로는 팔린 기기의 작동까지(12월 17일 예고). 완성품이 국경을 넘는 순간은 이제 세 개의 관문 가운데 하나일 뿐이다. 수출 허가 모델에서 소유권 이전은 통제의 끝이었다. 지금은 통제가 계속되는 조건이다.</p>
+
+  <p><strong>둘째, 집행자가 국가에서 회사로 옮겨졌다.</strong> 11월 19일 규칙은 ‘인지’와 실사 의무를 민간에 씌웠고, 12월 17일 예고는 스위치를 제조사에 쥐여 준다. 그래서 “미국이 칩을 끈다”는 문장은 정확하지 않다. 정확한 문장은 “미국이 회사에 끄라고 요구할 수 있게 된다”이다. 이 차이는 사소하지 않다. 요구는 소송의 대상이 되고, 실행은 회사의 몫이 되고, 책임은 그 사이에서 흐려진다.</p>
+
+  <p><strong>셋째, 근거가 법이 아니라 규칙이다.</strong> 위치검증을 명하는 법은 국방수권법과 함께 멈췄고, 같은 요구가 행정규칙으로 온다. 규칙은 빠르지만 약하다. 다음 장관이, 다음 의회가, 어쩌면 다음 소송이 그것을 되돌릴 수 있다. 회사가 법을 달라고 요구한 것은 이 약함을 회사가 먼저 계산했다는 뜻으로 읽힌다.</p>
+
+  <blockquote>
+    <p>칩의 소유권은 이제 통제의 끝이 아니라 시작이다. 미국은 물건을 판 뒤에도 그 물건이 무엇을 계산하고 언제 멈추는지에 관여하려 한다. 그 관여를 실행하는 손은 정부가 아니라 회사의 소프트웨어다. 4주 동안 벌어진 일은 이 한 문장으로 압축된다.</p>
+  </blockquote>
+
+  <div class="box">
+    <div class="h">다음 판정을 뒤집을 증거</div>
+    <div class="l"><b>규칙이 실제로 나오면 확인할 것</b> — ① 대상이 ‘수출통제 대상 고급 칩’으로 좁혀지는지, 사실상 모든 칩인지 ② 위치 판정이 위성측위인지, 서버·증명 기반인지 ③ 정지가 자동인지, BIS 명령에 따른 것인지 ④ 오작동·오남용의 책임 조항이 있는지 ⑤ 시행일과 경과 규정</div>
+    <div class="l"><b>규칙이 약해지려면</b> — ① 원문이 예고보다 훨씬 좁게 나온다 ② 법적 근거 없는 규칙에 대한 소송·의회 제동이 걸린다 ③ 국방수권법이 살아나 칩보안법이 법이 되는데, 그 법이 행정규칙보다 좁다 ④ 동맹국이 자국 데이터센터에 적용되는 같은 요구를 문제 삼아 예외를 받아낸다</div>
+    <div class="l"><b>규칙이 세지려면</b> — ① 예고대로 몇 주 안에 원문이 나온다 ② 첫 적용 대상이 최신 가속기로 특정된다 ③ 엔비디아 밖의 칩 회사(인텔·AMD 등)로 확대된다 ④ 2027년 2월 17일 유예 종료 때 데이터센터 허가가 대량으로 나온다</div>
+    <div class="l"><b>다른 축</b> — ① 12월 31일까지 이사회·차관의 회신 ② 1월 29일 공개 청문회 출석 여부와 소환장 행사 ③ NDAA의 재표결 또는 독립 법안 처리 ④ 1월 19일·2월 16일 의견수렴에 업계가 무엇을 제출하는가</div>
+  </div>
+
+  <p>확률은 쓰지 않는다. 이 글에는 그 근거가 없다. 다만 한 문장은 분명히 말할 수 있다. <strong>이번 4주에 바뀐 것은 미국이 무엇을 통제하는가가 아니라, 통제가 언제 끝나는가다.</strong> 11월 19일과 12월 15일은 그 답을 문서로 적었고, 12월 17일은 그 답을 말로 예고했다. 문서 두 개는 이미 발효됐다.</p>
+
+  <h3>지켜볼 시각</h3>
+  <p><strong>2026년 12월 21일</strong> — 11월 19일에 이미 선적 중이던 고급 칩의 경과 규정이 끝난다. 이날부터는 구계약 물량도 예외 없이 새 허가 요건 아래 놓인다. 물량이 어느 국경에서 멈추는지가 첫 번째 관측점이다.</p>
+  <p><strong>2026년 12월 31일</strong> — 상원 은행위에 이사회 4명과 케슬러 차관이 일정을 회신하는 기한. 회신이 없으면 소환장이라는 다음 수가 나온다.</p>
+  <p><strong>2027년 1월 중</strong> — “몇 주 안”, “한 달 안”이라고 예고된 위치검증·벽돌화 규칙. 이 글이 예고만 기록한 자리에 처음으로 원문이 들어오는 시점이다.</p>
+  <p><strong>2027년 1월 19일</strong> — 원격접근 규칙 의견수렴 마감. 데이터센터·클라우드 업계가 ‘인지’ 추정과 실사 의무에 어떤 반대를 제출했는지가 드러난다.</p>
+  <p><strong>2027년 1월 29일</strong> — 상원 은행위 공개 청문회 증언 기한. 이사회가 나오면 ‘회사가 무엇을 알고 있었는가’가, 차관이 나오면 ‘규칙이 왜 늦었는가’가 공개 기록에 남는다.</p>
+  <p><strong>2027년 2월 16일</strong> — 양자·BSPD 규칙 의견 마감. 설계 소프트웨어 통제의 범위가 넓어질지 좁아질지의 첫 신호다.</p>
+  <p><strong>2027년 2월 17일</strong> — 원격접근 규칙의 90일 유예 종료. 이날까지 허가를 받지 못한 데이터센터는 D:5 기업에 대한 접속을 멈춰야 한다. 계산력의 국경이 실제로 그어지는 날이다.</p>
+  <p><strong>그 뒤</strong> — 위치검증·벽돌화 규칙이 법이 되는지, 규칙으로 남는지. 국방수권법이 살아나 칩보안법이 통과하는지. 그리고 회사가 스위치를 넣은 뒤, 그 스위치를 누가 감독하는지.</p>
+
+  <div class="weak">
+    <b>약한 고리 — 확인하지 못한 것</b><br>
+    ① 위치검증·벽돌화 규칙의 <b>원문이 없다.</b> 대상 칩의 범위, 예외, 기술 방식, 시행일, 벌칙이 모두 미정이다. ② 같은 발언이 <b>한 개 규칙인지 두 개 규칙인지</b> 확인되지 않는다. “몇 주 안”(위치검증)과 “한 달 안”(벽돌화)이 서로 다른 시한으로 나왔고, 이를 설명하는 보도가 없다. ③ ‘벽돌화’가 <b>누가 무엇을 하는 것인지</b> 확인되지 않는다 — 펌웨어에 심는 것인지, 서버 소프트웨어가 원격으로 내리는 명령인지, 위성측위에 의존하는지. ④ 오작동의 책임·보상 문제는 어떤 1차 자료에도 없다. ⑤ 엔비디아가 이 예고에 대해 공식 입장을 냈는지 확인하지 못했다(2026년 12월 18일 오전 10시 기준). ⑥ 11월 19일 규칙을 재무부·NSC가 작성하게 된 경위와, 그것이 정책 조율인지 개별 사건의 결과인지는 확인되지 않는다. ⑦ 워런 간사가 말한 “동남아 판매 허가 규칙 저지” 주장의 사실관계를 확인하지 못했다. 참고로 11월 19일 규칙은 바로 그 다섯 나라에 허가를 새로 걸었다. ⑧ 청문회 구두 발언은 <b>보도 인용</b>으로만 확인했다. 위원회는 청문회 영상을 제공하지만, 이 원장은 발언 전문 기록을 대조하지 못했다. ⑨ 칩보안법이 이 회기 안에 독립 법안으로 통과될지 알 수 없다. ⑩ 1월 29일 청문회에 실제로 누가 나올지, 소환장이 행사될지 알 수 없다. ⑪ 2027년 2월 17일에 어떤 데이터센터가 허가를 받는지 알 수 없다. ⑫ 위치검증 소프트웨어가 실제로 어느 수준까지 위치를 특정하는지 독립 검증된 자료를 확인하지 못했다. 회사 설명과 기술 분석은 “모니터링·증명”과 “원격 차단”을 구분한다. ⑬ 이 글의 “통제선이 양쪽으로 늘었다”는 판정은 사실관계 위에 놓인 해석이며, 두 기관이나 회사가 그렇게 선언한 문장은 아니다.
+  </div>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 규칙 원문·의회·기업 자료</div>
+    <ol>
+      <li><span class="tier">1차</span>Bureau of Industry and Security, 「Addressing Remote Access to Advanced Semiconductors」, Interim final rule, <strong>91 FR 74970</strong>, 2026-11-19, Doc. 2026-23529, Docket No. 261116-0005, RIN 0694-AK50 — <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">federalregister.gov</a></li>
+      <li><span class="tier">1차</span>같은 규칙 전문(§742.6(a)(6)(iii)(A)(1), §744.24 및 주석 3, ECCN 3A090.a 주석 1, AI Diffusion Rule 폐기) — <a href="https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt">전문 텍스트</a></li>
+      <li><span class="tier">1차</span>BIS, 「REMOTE ACCESS RULE FREQUENTLY ASKED QUESTIONS (FAQs)」, Last Updated 2026-12-01 (90일 유예 2027-02-17, 세이빙스 2026-12-21) — <a href="https://www.bis.gov/media/documents/faq-12.1.2026.pdf">PDF</a></li>
+      <li><span class="tier">1차</span>BIS, 「BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology」, 2026-11-16 (규칙 작성 주체: 재무부·NSC) — <a href="https://media.bis.gov/news-updates/press-releases/commerce-expands-export-controls-advanced-chips-artificial-intelligence-0">bis.gov</a></li>
+      <li><span class="tier">1차</span>Bureau of Industry and Security, 「Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies」, Interim final rule, <strong>91 FR 82664</strong>, 2026-12-15, Doc. 2026-25447, Docket No. 260918-0010, RIN 0694-AK17 — <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies">federalregister.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Senate Committee on Banking, Housing, and Urban Affairs, 「Oversight of U.S. Export Controls」, 2026-12-17 (증인 러트닉) — <a href="https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/">banking.senate.gov</a></li>
+      <li><span class="tier">1차</span>Howard Lutnick, 사전 제출 증언문, 2026-12-17 (2025-05·2026-11 규칙 강화, 벌금 $16M→$324M) — <a href="https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf">PDF</a></li>
+      <li><span class="tier">1차</span>U.S. Senate Committee on Banking, Housing, and Urban Affairs, 「Protecting America's AI Advantage: Oversight of U.S. Export Controls」, 2026-12-03 (증인 젠슨 황) — <a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls/">banking.senate.gov</a></li>
+      <li><span class="tier">1차</span>Tim Scott·Elizabeth Warren, 엔비디아 이사회 앞 서한, 2026-12-17 (1월 29일 청문회, 12월 31일 회신, ECRA §1762(c)) — <a href="https://drive.google.com/file/d/1_9_Ee4YInaE44tI2gT8VbhomajICi0-4/view">원문</a></li>
+      <li><span class="tier">1차</span>Tim Scott·Elizabeth Warren, 제프리 케슬러 차관 앞 서한, 2026-12-17 (황·테터 증언 인용) — <a href="https://drive.google.com/file/d/1k9Moi_l9KFjvhB-rrEMN0aavgBNvWPkl/view">원문</a></li>
+      <li><span class="tier">1차</span>Tim Scott, 「Sen. Tim Scott calls next set of witnesses in U.S. export controls oversight hearing series」, 2026-12-17 — <a href="https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-calls-next-set-of-witnesses-in-u-s-export-controls-oversight-hearing-series/">scott.senate.gov</a></li>
+      <li><span class="tier">1차</span>Elizabeth Warren, 청문회 모두발언 전문, 2026-12-17 (의원 주장) — <a href="https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-hearing-with-commerce-secretary-howard-lutnick/">banking.senate.gov</a></li>
+      <li><span class="tier">1차</span>Congress.gov, 「S.1705 — Chip Security Act」, 119대 의회, 2025-05-08 발의 — <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1705">congress.gov</a></li>
+      <li><span class="tier">1차</span>NVIDIA Newsroom, 「NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee」, 2026-11-17 — <a href="https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-controls-oversight-committee">nvidianews</a></li>
+      <li><span class="tier">1차</span>NVIDIA Newsroom, 「NVIDIA Announces Expanded National Security and Export Controls Compliance Programs」, 2026-11-30 (Fleet Intelligence 의무화, 10만 GPU, 법적 근거 지지) — <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">nvidianews</a></li>
+      <li><span class="tier">1차</span>David Reber Jr., 「No Backdoors. No Kill Switches. No Spyware.」, NVIDIA Blog, 2025-08-05 — <a href="https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware/">blogs.nvidia.com</a></li>
+      <li><span class="tier">1차</span>Semiconductor Industry Association, 「SIA Statement on Chip Security Act」, 2026-03-02 — <a href="https://www.semiconductors.org/sia-statement-on-chip-security-act/">semiconductors.org</a></li>
+    </ol>
+    <div class="grp">2차 — 보도·전문 매체</div>
+    <ol>
+      <li><span class="tier">2차</span>TechCrunch (Julie Bort), 「Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China」, 2026-12-17 (청문회 발언 인용) — <a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/">techcrunch.com</a></li>
+      <li><span class="tier">2차</span>InsideTrade (Brett Fortnam), 「Lutnick: Commerce set to issue remote access kill-switch export control」, 2026-12-17 — <a href="https://insidetrade.com/daily-news/lutnick-commerce-set-issue-remote-access-kill-switch-export-control">insidetrade.com</a></li>
+      <li><span class="tier">2차</span>Reuters (Karen Freifeld·Courtney Rozen), 「Lutnick says chip-tracking requirement in the works」, 2026-12-17 — <a href="https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632">reuters.com</a></li>
+      <li><span class="tier">2차</span>POLITICO Pro (Ari Hawkins), 「Commerce to require chip location verification, Lutnick says」, 2026-12-17 (크레이머 질문·칩보안법 맥락) — <a href="https://subscriber.politicopro.com/article/2026/12/commerce-chip-location-verification-rule-lutnick-01218413">politicopro.com</a></li>
+      <li><span class="tier">2차</span>Just The News (Ben Whedon), 「Lutnick says Commerce to require location verification for chip makers」, 2026-12-17 — <a href="https://justthenews.com/politics-policy/lutnick-says-commerce-require-location-verification-chip-makers">justthenews.com</a></li>
+      <li><span class="tier">2차</span>CNBC, 「Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates」, 2026-12-17 (기업 책임 발언) — <a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">cnbc.com</a></li>
+      <li><span class="tier">2차</span>The Guardian (Johana Bhuiyan), 「Six takeaways from Howard Lutnick's Senate hearing on Nvidia AI chips」, 2026-12-17 — <a href="https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia">theguardian.com</a></li>
+      <li><span class="tier">2차</span>Nikkei Asia (Katherine Creel), 「US eyes new chip-tracking rules within weeks, Lutnick says」, 2026-12-17 — <a href="https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says">asia.nikkei.com</a></li>
+      <li><span class="tier">2차</span>Business Insider (Truman Dickerson), 「A kill switch rule is coming that 'bricks' banned Nvidia GPUs if they enter China」, 2026-12-17 — <a href="https://www.businessinsider.com/howard-lutnick-remote-gpu-kill-switch-brick-china-2026-12">businessinsider.com</a></li>
+      <li><span class="tier">2차</span>Fierce Sensors (Matt Hamblen), 「Can Nvidia really track where its AI chips end up?」, 2026-12-04 (Fleet Intelligence 기술 성격) — <a href="https://www.fiercesensors.com/ai/can-nvidia-really-track-where-its-ai-chips-end-0">fiercesensors.com</a></li>
+      <li><span class="tier">2차</span>Chip Dispatch (Rebecca Stone), 「US Plans Location Tracking Rule for AI Chips」, 2026-12-17 — <a href="https://chipdispatch.com/articles/commerce-to-require-location-trackers-in-ai-chips-within-weeks-lutnick-says">chipdispatch.com</a></li>
+      <li><span class="tier">2차</span>Roll Call (John M. Donnelly), 「NDAA is knocked down again in the House」, 2026-12-17 (205-216) — <a href="https://rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house">rollcall.com</a></li>
+    </ol>
+    <div class="grp">단일출처·추정치로 취급한 항목</div>
+    <ol>
+      <li><span class="tier">단일출처</span>청문회의 위치검증·벽돌화 발언은 보도 인용입니다. 사전 제출 증언문에는 없고, 위원회의 발언 전문 기록은 대조하지 못했습니다.</li>
+      <li><span class="tier">단일출처</span>“몇 주 안”, “한 달 안”은 장관의 구두 표현이며, 한 개 규칙인지 두 개 규칙인지 확인되지 않습니다.</li>
+      <li><span class="tier">단일출처</span>벌금 1,600만 달러·3억 2,400만 달러는 상무부가 제출한 증언문의 수치입니다.</li>
+      <li><span class="tier">단일출처</span>Fleet Intelligence의 기술 방식(호스트 설치형 에이전트, 하드웨어 기반 증명)은 2차 기술 매체의 설명이며, 회사가 그 표현을 확인한 문서는 확인하지 못했습니다.</li>
+      <li><span class="tier">단일출처</span>워런 간사의 “동남아 규칙 저지” 주장과 “변호사가 규칙 초안을 편집했다”는 서술은 의원의 모두발언에 담긴 주장이며, 위원회의 사실 인정이 아닙니다.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 인용된 수치와 문구는 2026년 12월 18일 10시(한국시간)까지 공개된 자료 기준입니다. <b>위치검증·벽돌화 규칙은 아직 원문이 없고, 청문회 발언은 보도 인용입니다.</b> 91 FR 74970과 91 FR 82664는 발효된 규칙이지만, 그 효과와 집행 실적은 아직 관측되지 않았습니다. “통제선이 양쪽으로 늘었다”는 판정은 사실관계 위에 놓인 해석이며 두 기관의 공식 선언이 아닙니다. 투자·사업 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-08-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

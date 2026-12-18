@@ -4,7 +4,7 @@
  "author": "글 쓰는 범고래 (ORCA)",
  "canonical_site": "https://orcasignal.pages.dev",
  "feed_url": "https://orcasignal.pages.dev/signals.json",
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-18",
  "language": "ko",
  "verification_policy_url": "https://orcasignal.pages.dev/verify-system",
  "archive_url": "https://orcasignal.pages.dev/archive",
@@ -12,11 +12,11 @@
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 28,
+  "items": 29,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
-   "daily": 7,
+   "daily": 8,
    "weekly": 11,
    "weekly-map": 4,
    "deep-research": 6
@@ -34,6 +34,186 @@
   "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
  },
  "items": [
+  {
+   "id": "daily-08",
+   "series": "daily",
+   "number": 8,
+   "title": "스위치는 회사가 쥔다 — 4주에 세 번 옮겨진 통제선, 접속·설계·기기",
+   "subtitle": "11월 19일 미국은 칩이 어디 있든 그 칩의 계산력에 접속하는 일을 통제했다. 12월 15일에는 칩을 설계하는 소프트웨어를 전 세계 허가 대상으로 묶었다. 12월 17일 상무장관은 칩이 중국에 들어가면 스스로 꺼지게 만들겠다고 예고했다 — 문서는 아직 없다. 세 번의 이동이 가리키는 것은 하나다. 칩의 소유권이 팔린 뒤에도 통제는 끝나지 않는다.",
+   "published_at": "2026-12-18",
+   "url": "https://orcasignal.pages.dev/daily-08",
+   "summary": "2026-12-17(미 동부) 상원 은행·주택·도시문제위원회 「Oversight of U.S. Export Controls」 청문회에서 하워드 러트닉 상무장관은 칩 회사가 소프트웨어에 위치검증 기능을 넣도록 요구하는 규칙이 '몇 주 안' 나올 것이라며, 중국으로 가면 칩이 스스로 꺼지게 하는 규칙이 '한 달 안' 나온다고 말했다. 다만 2026-12-18 10:00 KST 기준 그 규칙의 원문은 연방관보에 없다. 같은 날 팀 스콧 위원장과 엘리자베스 워런 간사는 엔비디아 이사회 의장·국가안보 감독위원 3명·총괄변호사·상무부 차관을 2027-01-29 공개 청문회에 세우겠다고 요구했다(일정 회신 2026-12-31). 이 예고는 4주 사이 세 번 옮겨진 통제선의 세 번째다. 2026-11-19 잠정최종규칙 91 FR 74970(§744.24)은 마카오·D:5 기업에 1,200만 aggregate TPP를 넘는 계산력을 제공하는 해외 데이터센터를 허가 대상으로 묶고(90일 유예 2027-02-17, 적하 중 물량은 2026-12-21까지), 인도네시아·말레이시아·싱가포르·브라질·태국 다섯 나라에 새 목적지 허가를 걸었으며, 데이터센터가 정보를 주지 않으면 '의심 신호'로 보아 '인지'를 추정한다(§744.24(a)(1) 주석 3). 12월 15일 잠정최종규칙 91 FR 82664는 대형 헬륨 냉동시스템·극저온 전자설계자동화(Cryo-ECAD)·초안정 공진기·후면전력공급(BSPD) 소프트웨어·기술 네 품목을 지역안보(RS) 사유로 목적지와 무관하게 전 세계 허가 대상으로 올렸다(허가예외는 미 정부와 STA 상품군 A:5뿐). 칩보안법(S.1705) 문구를 실은 국방수권법(NDAA)은 2026-12-16 하원에서 205 대 216으로 부결됐다. 판정: 통제선이 설계 소프트웨어(위)와 이미 팔린 기기의 작동(아래)으로 양쪽에서 늘었다 — 소유권이 팔린 뒤에도 통제는 끝나지 않고, 스위치는 정부가 아니라 회사가 쥐며, 근거는 법이 아니라 되돌리기 쉬운 행정규칙이다.",
+   "key_metrics": [
+    {
+     "name": "원격접근 규칙 계산력 문턱",
+     "value": "1,200만",
+     "unit": "aggregate TPP",
+     "as_of": "2026-11-19",
+     "note": "91 FR 74970 §744.24(a). 한 데이터센터 또는 연결된 데이터센터 합산"
+    },
+    {
+     "name": "새 목적지 허가 국가",
+     "value": "5개국",
+     "unit": "개국",
+     "as_of": "2026-11-19",
+     "note": "인도네시아·말레이시아·싱가포르·브라질·태국. §742.6(a)(6)(iii)(A)(1)"
+    },
+    {
+     "name": "원격접근 규칙 90일 유예 종료",
+     "value": "2027-02-17",
+     "unit": "일자",
+     "as_of": "2026-12-01",
+     "note": "BIS FAQ(2026-12-01 갱신). 발효일 2026-11-19 기산 90일"
+    },
+    {
+     "name": "적하 중 물량 경과 규정",
+     "value": "2026-12-21",
+     "unit": "일자",
+     "as_of": "2026-11-19",
+     "note": "규칙 게재일 이미 선적 중이던 물량의 수출 마감"
+    },
+    {
+     "name": "원격접근 규칙 공개 의견",
+     "value": "25",
+     "unit": "건",
+     "as_of": "2026-12-18",
+     "note": "연방관보 문서 페이지. 의견 마감 2027-01-19"
+    },
+    {
+     "name": "12월 15일 양자·BSPD 규칙 품목",
+     "value": "4개",
+     "unit": "개",
+     "as_of": "2026-12-15",
+     "note": "헬륨 냉동시스템·Cryo-ECAD·초안정 공진기·BSPD 소프트웨어·기술. 새 ECCN 4개 추가·기존 4개 개정"
+    },
+    {
+     "name": "양자·BSPD 규칙 의견 마감",
+     "value": "2027-02-16",
+     "unit": "일자",
+     "as_of": "2026-12-15",
+     "note": "91 FR 82664. 발효 2026-12-15"
+    },
+    {
+     "name": "수출통제 벌금(2024→2025)",
+     "value": "$16M → $324M",
+     "unit": "USD",
+     "as_of": "2026-12-17",
+     "note": "러트닉 사전 제출 증언문. 20배 증가"
+    },
+    {
+     "name": "Fleet Intelligence 커버 GPU",
+     "value": "10만 개 이상",
+     "unit": "개",
+     "as_of": "2026-11-30",
+     "note": "엔비디아 발표. 미국 밖 neocloud 사업자 의무화"
+    },
+    {
+     "name": "국방수권법 하원 표결",
+     "value": "205-216",
+     "unit": "표",
+     "as_of": "2026-12-16",
+     "note": "부결. 이번 달 세 번째, 65년 만에 첫 부결 가능성"
+    },
+    {
+     "name": "상원 청문회 증인 수(2026-12-17)",
+     "value": "1명",
+     "unit": "명",
+     "as_of": "2026-12-17",
+     "note": "하워드 러트닉 상무장관 단독. 하트 상원사무소 216호 오전 9시"
+    },
+    {
+     "name": "엔비디아 이사회 공개 청문회 기한",
+     "value": "2027-01-29",
+     "unit": "일자",
+     "as_of": "2026-12-17",
+     "note": "스콧·워런 서한. 일정 회신 기한 2026-12-31"
+    },
+    {
+     "name": "위치검증·벽돌화 규칙 시한(청문회 발언)",
+     "value": "몇 주 / 한 달",
+     "unit": "—",
+     "as_of": "2026-12-17",
+     "note": "위치검증 '몇 주 안', 벽돌화 '한 달 안'. 규칙 원문은 2026-12-18 10:00 KST 기준 미게재"
+    }
+   ],
+   "source_count": 29,
+   "domains": [
+    "지정학",
+    "수출통제",
+    "반도체"
+   ],
+   "domain": "지정학",
+   "domain_en": "Geopolitics",
+   "verification": "ledger-verified",
+   "title_en": "The Switch Belongs to the Company — Three Times the Control Line Moved in Four Weeks",
+   "url_en": "https://orcasignal.pages.dev/daily-08-en",
+   "related_ids": [
+    "daily-06",
+    "daily-01"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, 「Addressing Remote Access to Advanced Semiconductors」, Interim final rule, 91 FR 74970, 2026-11-19, Doc. 2026-23529, Docket No. 261116-0005, RIN 0694-AK50",
+     "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    },
+    {
+     "tier": "primary",
+     "source": "같은 규칙 전문(§742.6(a)(6)(iii)(A)(1), §744.24 및 주석 3, ECCN 3A090.a 주석 1, AI Diffusion Rule 폐기)",
+     "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/19/2026-23529.txt"
+    },
+    {
+     "tier": "primary",
+     "source": "BIS, 「REMOTE ACCESS RULE FREQUENTLY ASKED QUESTIONS (FAQs)」, Last Updated 2026-12-01 (90일 유예 2027-02-17, 세이빙스 2026-12-21)",
+     "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "BIS, 「BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology」, 2026-11-16 (규칙 작성 주체: 재무부·NSC)",
+     "url": "https://media.bis.gov/news-updates/press-releases/commerce-expands-export-controls-advanced-chips-artificial-intelligence-0"
+    },
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, 「Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies」, Interim final rule, 91 FR 82664, 2026-12-15, Doc. 2026-25447, Docket No. 260918-0010, RIN 0694-AK1",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Senate Committee on Banking, Housing, and Urban Affairs, 「Oversight of U.S. Export Controls」, 2026-12-17 (증인 러트닉)",
+     "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    },
+    {
+     "tier": "primary",
+     "source": "Howard Lutnick, 사전 제출 증언문, 2026-12-17 (2025-05·2026-11 규칙 강화, 벌금 $16M→$324M)",
+     "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Senate Committee on Banking, Housing, and Urban Affairs, 「Protecting America's AI Advantage: Oversight of U.S. Export Controls」, 2026-12-03 (증인 젠슨 황)",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls/"
+    },
+    {
+     "tier": "primary",
+     "source": "Tim Scott·Elizabeth Warren, 엔비디아 이사회 앞 서한, 2026-12-17 (1월 29일 청문회, 12월 31일 회신, ECRA §1762(c))",
+     "url": "https://drive.google.com/file/d/1_9_Ee4YInaE44tI2gT8VbhomajICi0-4/view"
+    },
+    {
+     "tier": "primary",
+     "source": "Tim Scott·Elizabeth Warren, 제프리 케슬러 차관 앞 서한, 2026-12-17 (황·테터 증언 인용)",
+     "url": "https://drive.google.com/file/d/1k9Moi_l9KFjvhB-rrEMN0aavgBNvWPkl/view"
+    },
+    {
+     "tier": "primary",
+     "source": "Tim Scott, 「Sen. Tim Scott calls next set of witnesses in U.S. export controls oversight hearing series」, 2026-12-17",
+     "url": "https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-calls-next-set-of-witnesses-in-u-s-export-controls-oversight-hearing-series/"
+    },
+    {
+     "tier": "primary",
+     "source": "Elizabeth Warren, 청문회 모두발언 전문, 2026-12-17 (의원 주장)",
+     "url": "https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-hearing-with-commerce-secretary-howard-lutnick/"
+    }
+   ]
+  },
   {
    "id": "daily-07",
    "series": "daily",
