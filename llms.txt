@@ -24,7 +24,7 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 - Repository: https://github.com/swansong80-afk/thesignal-orca
 - Author: 글 쓰는 범고래 (pen name; alternate spelling 글쓰는 범고래, ORCA)
 - Language: ko (each issue also has an English edition, e.g. /daily-01-en)
-- Last updated: 2026-12-18
+- Last updated: 2026-12-19
 - Update cadence: Daily 수시 · Weekly 2주에 1회 · 서적 아카이브는 개정 시
 
 ## 저자 (Author)
@@ -73,6 +73,9 @@ https://orcasignal.pages.dev/verify 에 있습니다.
 
 ### The Signal : Weekly (주간 신호)
 
+- No.11 (2026-12-19) 「금리는 같은 방향이었고, 속도는 세 갈래였다 — ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표」 — 12월 18일 일본은행(BOJ)은 7 대 2로 무담보 익일물 콜금리 지침을 약 1.25%에서 **약 1.50%**로 올렸고(12-21 발효), 12월 17일 유럽중앙은행(ECB)은 세 정책금리를 25bp 올려 **예금금리 2.75%**·주요 재융자 운영 2.90%·한계대출 3.15%로(12-23 발효) 했으며, 같은 날 영란은행(MPC)은 기준금리를 **5 대 4로 4.00%에 동결**했다(반대 4명은 4.25% 인상). 직전 주 12월 9일 FOMC는 25bp 인상(4.00~4.25%, 12 대 0) 뒤 경제전망요약(SEP)의 **2027년 말 금리 중위값 4.6%**를 찍었다(9월 4.1%에서 +50bp). ECB 스태프는 헤드라인 물가 전망을 2026·2027년 **3.1%**로 올렸고(11월 헤드라인 3.7%, 근원 2.4%), 영란은행은 CPI 3.6%·서비스 3.7%에 정점 전망을 11월의 약 5%에서 2027년 중반 **약 4%**로 낮췄다. 같은 주 시장은 S&P 500 7,301.33(+3.33%), 나스닥 24,888.18(+5.51%), 미 10년물 4.979%(+9.6bp), VIX 17.39, 달러지수 106.441. 월가 시선: 씨티는 AI 수요 둔화 신호 없이 병목이 공급이라 했고, 골드만삭스는 2027년 4분기 성장 전망을 2.0%로 낮추며(미국 침체 확률 15%→20%) 마지막 인상을 3월로 봤다. 판정: 방향은 같고, 속도는 세 갈래며, 그 속도는 데이터가 정한다. https://orcasignal.pages.dev/weekly-11
+  - English edition: The Direction Was the Same, the Speed Split Three Ways — ECB and BOJ Hiked Again, the Bank of England Held 5–4, and the Fed's 4.6% Dot Plot. https://orcasignal.pages.dev/weekly-11-en
+
 - No.10 (2026-12-12) 「조약이 금지한 것은 대량살상무기였다 — 2027년 요격체 궤도 시험, 페리클레스, 그리고 제4조가 비워 둔 자리」 — 12/9(미 동부) 미 공군장관 Troy Meink가 Spacepower 2026 기조연설에서 "We are targeting on-orbit testing next year—as long as it's funded"라고 **2027년 요격체 궤도 시험을 처음 공식화**(지난달 로켓모터·유도 알고리즘 지상시험 완료). 12개 경쟁사 중 시험 참여사는 미정, 4개 게이트 구조, SSC의 2028년 초기능력·청사진상 2029년 6월 요격 시연(보도). 같은 날 우주사령관 Stephen Whiting이 **Project Pericles**(Checkmate에 비유한 우주전투 작전계획)를 공개 — 첫 판 승인 상신 중, 7개국 올림픽 디펜더 비상계획 승인. 12/10 골든돔 책임자 Guetlein: "We're not part of the CR" — 프로그램은 2025년 의무지출 $25B로 출발했으나 2026 예산·CR에서 제외, 백악관 $5B 예외 요청, 하원 CR(344-74)·상원 절차(85-14) 모두 예외 미포함. 1967년 외기권 조약 제4조는 **핵·대량살상무기만 금지**하고 재래식 요격체는 규율하지 않음(UNOOSA 원문, 당사국 118개국·1967-10-10 발효) — 위법이 아니라 빈칸이며 그 빈칸이 일정표가 됐다는 판정. 하단 '이번 주 월가 시선'에 Russell Investments(2027년 인상은 시장 반영보다 적을 것)·Goldman Sachs(11월 근원 CPI 0.24%, 3월 마지막 인상 유지)·Jefferies·Bernstein(2028년 칩 수요 54 IT GW vs 신규 용량 27 IT GW) 요약. https://orcasignal.pages.dev/weekly-10
   - English edition: The Treaty Banned Mass Destruction, Not Weapons — The 2027 Orbital Test of a Space-Based Interceptor, Project Pericles, and the Space Article IV Left Empty. https://orcasignal.pages.dev/weekly-10-en
 
@@ -92,6 +95,9 @@ https://orcasignal.pages.dev/verify 에 있습니다.
 - No.01 (2026-07-18) 「아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다」 — Kimi K3와 폐쇄 AI의 해자. https://orcasignal.pages.dev/weekly-01
 
 ### The Signal : 한 주의 지도 (Weekly Map)
+
+- No.05 (2026-12-19) 「금리는 세 갈래로 갈렸고, 자본과 기술의 선은 숫자로 다시 그어졌다」 — 12월 셋째 주 ECB·BOJ는 올렸고 영란은행은 5 대 4로 멈췄으며, 연준의 12월 9일 점도표는 2027년 말 4.6%를 찍었다. 같은 주 OCC는 12월 14일 지급 스테이블코인 발행사 인가·웨이버 접수를 시작하며 비율이 아니라 **500만 달러**의 고정 자본 바닥(12 CFR §15.41)을 걸었고, FDIC는 최종규칙(**91 FR 82356**)에서 발행 자회사를 은행 자본 계산에서 연결 해제했으며(시행 2027-01-18), 연준은 12월 10일 자본규제 4대 기둥을 완성하며 카테고리 I·II 은행의 CET1 요구치를 **4.1%** 낮췄다(시행 2028-01-01, 쿡 이사 반대). BIS는 12월 15일 **91 FR 82664**로 헬륨 냉동시스템(4.5K에서 1,500W 이상)·Cryo-ECAD·초안정 공진기(30ppm 미만)·BSPD 소프트웨어·기술에 목적지와 무관한 세계 전역 허가를 걸었고(허가예외는 GOV와 STA 상품군 A:5 38개국 — 한국 포함, 대만·싱가포르 제외), 11월 19일 원격접속 규칙(91 FR 74970, 1,200만 aggregate TPP, 유예 2027-02-17)과 함께 CFIUS '핵심기술' 표지가 된다. 12월 17일 상원 청문회에서 러트닉 상무장관은 위치검증 '몇 주 안'·벽돌화 '한 달 안' 규칙을 예고했고, 12월 16일 칩보안법 문구를 실은 국방수권법은 하원 205 대 216으로 부결됐다. 판정: 이번 주의 선은 법 조문이 아니라 기관이 정한 숫자와 날짜로 그어졌다. https://orcasignal.pages.dev/map-05
+  - English edition: Rates Split Three Ways, and the Lines for Capital and Technology Were Redrawn in Numbers. https://orcasignal.pages.dev/map-05-en
 
 - No.04 (2026-12-12) 「돈의 값은 4.6%로 묶였고, 방어의 선은 궤도 위로 올라갔다」 — 12/9 FOMC의 25bp 인상(4.00~4.25%, 12-0)은 값에 있던 결정이고, 사건은 **2027년 말 점도표 중위값 4.1%→4.6%**(중심경향 4.6~4.9%). 같은 주 배관은 반대로: 12/9 주 지준 $2,992.3B(+$86.9B)·TGA $867.5B(−$95.2B), SRF $9M, ON RRP 12/10 $2.645B(16곳·4.00%), 10년물은 인상에도 4.883%(−12bp). 같은 주 미 우주군은 **2027년 요격체 궤도 시험**을 공식화하고 우주전투 계획(Project Pericles)을 공개 — 골든돔은 CR 밖에 있고 $5B 예외가 관문. 두 상단 모두 법이 아니라 **예산 절차**가 집행한다는 지도. 이번 주 숫자: S&P500 7,066.17(−3.16%), VIX 23.25, DXY 105.49, WTI $76.95. https://orcasignal.pages.dev/map-04
   - English edition: The Price of Money Was Pegged at 4.6%, and the Line of Defence Went Up to Orbit. https://orcasignal.pages.dev/map-04-en
@@ -224,6 +230,10 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 - [Daily No.02 · English](https://orcasignal.pages.dev/daily-02-en): The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages
 - [Daily No.01](https://orcasignal.pages.dev/daily-01): 일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다
 - [Daily No.01 · English](https://orcasignal.pages.dev/daily-01-en): Seven Names, One Company — What Washington Closed Was a Route, Not a Firm
+- [Weekly No.11](https://orcasignal.pages.dev/weekly-11): 금리는 같은 방향이었고, 속도는 세 갈래였다 — ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표
+- [Weekly No.11 · English](https://orcasignal.pages.dev/weekly-11-en): The Direction Was the Same, the Speed Split Three Ways — ECB and BOJ Hiked Again, the Bank of England Held 5–4, and the Fed's 4.6% Dot Plot
+- [한 주의 지도 No.05](https://orcasignal.pages.dev/map-05): 금리는 세 갈래로 갈렸고, 자본과 기술의 선은 숫자로 다시 그어졌다
+- [한 주의 지도 No.05 · English](https://orcasignal.pages.dev/map-05-en): Rates Split Three Ways, and the Lines for Capital and Technology Were Redrawn in Numbers
 - [Weekly No.10](https://orcasignal.pages.dev/weekly-10): 조약이 금지한 것은 대량살상무기였다 — 2027년 요격체 궤도 시험, 페리클레스, 그리고 제4조가 비워 둔 자리
 - [Weekly No.10 · English](https://orcasignal.pages.dev/weekly-10-en): The Treaty Banned Mass Destruction, Not Weapons — The 2027 Orbital Test of a Space-Based Interceptor, Project Pericles, and the Space Article IV Left Empty
 - [한 주의 지도 No.04](https://orcasignal.pages.dev/map-04): 돈의 값은 4.6%로 묶였고, 방어의 선은 궤도 위로 올라갔다

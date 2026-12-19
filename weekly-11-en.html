@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Direction Was the Same, the Speed Split Three Ways — ECB and BOJ Hiked Again, the Bank of England Held 5–4, and the Fed's 4.6% Dot Plot — The Signal</title>
+<meta name="description" content="On December 17 the ECB raised its key rates by 25bp to a 2.75% deposit rate, and on the 18th the Bank of Japan raised to 1.50%. The same week the Bank of England held at 4.00% by 5–4, with four members wanting 4.25%. The prior week's Fed dot plot put end-2027 at 4.6% — the direction was the same, the speed split three ways.">
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.85; -webkit-font-smoothing:antialiased; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.1rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.28rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.1rem; color:#000;}
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.02rem; color:var(--cap); font-weight:600; line-height:1.75;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.8rem; font-weight:500; color:var(--muted);}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.8;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:10px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+  .glo{margin:26px 0; padding:6px 24px 16px; background:var(--box); border:1px solid var(--boxline); border-radius:5px; font-size:.96rem; line-height:1.75;}
+  .glo .h{font-weight:800; color:var(--cap); margin:18px 0 8px; font-size:1rem;}
+  .glo .t{margin:0 0 6px;}
+  .glo .t b{color:var(--ink);}
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.75;}
+  .weak b{color:var(--cap);}
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.7;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.55;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt td.n{white-space:nowrap;text-align:right;}
+  .tcap{font-size:.82rem;color:var(--muted);margin:-8px 0 26px;line-height:1.6;}
+  .lens{margin:34px 0 0; padding:22px 24px; background:#fbf9f4; border:1px solid #e8dcc0; border-left:4px solid #c8a24a; border-radius:5px; font-size:.97rem; line-height:1.75;}
+  .lens .h{font-weight:800; color:#8a6a20; margin-bottom:6px; letter-spacing:.02em;}
+  .lens .sub{font-size:.84rem; color:var(--muted); margin-bottom:16px;}
+  .lens .item{margin-bottom:18px;}
+  .lens .item:last-child{margin-bottom:0;}
+  .lens .item .t{font-weight:800; color:var(--ink); margin-bottom:3px; font-size:.96rem;}
+  .lens .item .d{font-size:.85rem; color:var(--muted); margin:0 0 8px;}
+  .lens .item .m{color:var(--ink-soft);}
+  .lens .item .u{font-size:.82rem; color:var(--muted); margin-top:5px; word-break:break-all;}
+  .lens .item .u a{color:var(--accent); text-decoration:underline; text-underline-offset:2px;}
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.5rem;} h2.sub{font-size:1.02rem;}
+    .masthead{font-size:.8rem; letter-spacing:.09em;}
+    table.dt{font-size:.76rem;line-height:1.5;} table.dt thead th{font-size:.72rem;} table.dt td, table.dt thead th{padding:7px 7px;}
+    table.dt td.n{text-align:left; white-space:normal;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/weekly-11-en">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/weekly-11">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/weekly-11-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/weekly-11">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="The Direction Was the Same, the Speed Split Three Ways — ECB and BOJ Hiked Again, the Bank of England Held 5–4, and the Fed's 4.6% Dot Plot">
+<meta property="og:description" content="On December 17 the ECB raised its key rates by 25bp to a 2.75% deposit rate, and on the 18th the Bank of Japan raised to 1.50%. The same week the Bank of England held at 4.00% by 5–4, with four members wanting 4.25%. The prior week's Fed dot plot put end-2027 at 4.6% — the direction was the same, the speed split three ways.">
+<meta property="og:url" content="https://orcasignal.pages.dev/weekly-11-en">
+</head>
+<body>
+<div class="wrap">
+<article>
+
+  <div class="masthead">The Signal · Weekly
+    <span class="langsw"><a href="/weekly-11">KO</a><span>|</span><a class="on" href="/weekly-11-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Capital<span class="en">자본</span></div>
+  <div class="meta">
+    <b>Published</b> · Weekly No.11 · December 19, 2026<br>
+    <b>Domain</b> · Capital × Monetary policy × Central banks<br>
+    <b>Freshness</b> · Through 10:00 KST, December 19, 2026. ECB and Bank of England decisions of December 17 (Frankfurt and London), Bank of Japan decision of December 18 (Tokyo), US market close of December 18 (New York), and the December 9 FOMC (Federal Open Market Committee) and dot plot
+  </div>
+
+  <h1>The Direction Was the Same, the Speed Split Three Ways</h1>
+  <h2 class="sub">ECB and BOJ hiked again, the Bank of England held 5–4, and the Fed plotted 4.6% for 2027 — over the second and third weeks of December, four central banks hit by the same energy shock moved at their own speeds. All four pointed the same way; what split was the timing of the next step.</h2>
+
+  <p class="lead">Tokyo, December 18. The Bank of Japan (BOJ) voted 7–2 to raise its guideline for the uncollateralized overnight call rate from <b>around 1.25% to around 1.50%</b>. A day earlier, on December 17 in Frankfurt, the European Central Bank (ECB) had raised its three key rates by 25bp, taking the <b>deposit rate to 2.75%</b>; the same day in London the Bank of England <b>held Bank Rate at 4.00% by a vote of 5–4</b>. The four dissenters wanted 4.25%.</p>
+
+  <p>And the week before, on December 9 in Washington, the Fed had already raised by 25bp to a target range of <b>4.00–4.25%</b> and put a <b>median end-2027 rate of 4.6%</b> on its dot plot — a path <b>50bp above</b> the end-2026 median of 4.1%. Three central banks in one week, one the week before. All four were pointing the same way at different speeds.</p>
+
+  <p>This issue follows <b>why the direction was the same while the speeds split</b>, through three decision statements, a press conference, and the Bank of England’s 5–4 vote. The answer is not “who is tougher.” It is <b>which numbers each committee carried into the room</b>.</p>
+
+  <div class="box">
+    <div class="h">In three lines</div>
+    <div class="l"><b>What was the same</b> · Direction. All four restated the goal of returning inflation to 2%, and none turned toward easing. The backdrop was the same too — an energy shock that began in March, and demand from AI investment and government spending.</div>
+    <div class="l"><b>What split</b> · Speed. The ECB (Dec 17) and BOJ (Dec 18) raised again; the Bank of England (Dec 17) paused for one meeting; the Fed (Dec 9) plotted 4.6% for end-2027 on its dot plot.</div>
+    <div class="l"><b>Why it split</b> · Each bank’s own numbers. Euro-area headline inflation 3.7%, UK CPI (consumer price index) 3.6% and services 3.7%, Japan’s weak yen and AI demand, and a 2.9% US growth forecast. The same shock arrived at different starting lines.</div>
+  </div>
+
+  <h3>1. Three decisions in one week — numbers and votes</h3>
+  <p>Start by setting the four decisions side by side. None turned toward easing. What differs is <b>whether they moved this time</b> and <b>when they meet next</b>.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:15%">Central bank</th><th style="width:20%">Decision · effective</th><th style="width:9%">Move</th><th style="width:24%">Policy rate</th><th style="width:15%">Vote</th><th>Next meeting</th></tr></thead>
+    <tbody>
+      <tr><td><b>Federal Reserve</b> (FOMC, Federal Open Market Committee)</td><td>Dec 9 · effective Dec 10</td><td>+25bp</td><td>Target range 4.00–4.25%</td><td>12–0</td><td>2027-01-26~27</td></tr>
+      <tr><td><b>ECB</b></td><td>Dec 17 · effective Dec 23</td><td>+25bp</td><td>Deposit 2.75% · MRO 2.90% · marginal lending 3.15%</td><td>No vote count in statement</td><td>2027-02-03~04</td></tr>
+      <tr><td><b>Bank of England</b> (MPC, Monetary Policy Committee)</td><td>Meeting ended Dec 16 · published Dec 17</td><td>Hold</td><td>Bank Rate 4.00%</td><td>5–4 (four wanted 4.25%)</td><td>2027-02-04</td></tr>
+      <tr><td><b>Bank of Japan</b> (BOJ)</td><td>Dec 18 · effective Dec 21</td><td>+25bp</td><td>Call rate around 1.50%</td><td>7–2</td><td>2027-01-21~22</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">Sources: statements, summaries and minutes of each institution (2026-12-09~18). The ECB does not put a vote count in its statement. For the ECB, “MRO” is the main refinancing operations rate.</p>
+
+  <p>The column that catches the eye is the last one. The four next meetings cluster in <b>late January and the first week of February 2027</b> — BOJ January 21–22, FOMC January 26–27, ECB February 3–4, Bank of England February 4. This week’s split will be tested again there. First, what happened in each room.</p>
+
+  <h3>2. ECB — a third hike in 2026, and “not pre-committing to a rate path”</h3>
+  <p>On December 17 the ECB’s Governing Council raised its three key rates by 25bp. The <b>deposit facility rate is 2.75%, the main refinancing operations rate 2.90%, and the marginal lending rate 3.15%</b>, effective December 23. The 2026 hikes are <b>June (effective the 17th), September (effective the 16th) and December (effective the 23rd)</b>; the October 29 meeting held.</p>
+
+  <p>The statement begins with energy. The <b>energy shock that started in March</b> has proved more persistent over recent months. The impact on underlying inflation and wages has been limited so far, but the full effects are still unfolding. The ECB wrote that the economy has kept growing, albeit more slowly, supported by “the global AI buildout and government spending on infrastructure and defence.”</p>
+
+  <blockquote>
+    “The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.”
+    <span class="src">ECB, “Monetary policy decisions,” December 17, 2026</span>
+  </blockquote>
+
+  <p>The projections went up. The new Eurosystem staff projections put <b>headline inflation at 3.1% in 2026 and 3.1% in 2027</b> (September: 3.0% and 2.5%) and <b>core inflation (excluding energy and food) at 2.8% in 2027</b> (September: 2.6%). Growth is projected at 1.1% in 2026 (September: 0.9%) and 1.4% in each of 2027–29.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:34%">Eurosystem staff projections</th><th class="n">2026</th><th class="n">2027</th><th class="n">2028</th><th class="n">2029</th></tr></thead>
+    <tbody>
+      <tr><td>Headline inflation — December</td><td class="n">3.1%</td><td class="n">3.1%</td><td class="n">2.3%</td><td class="n">2.0%</td></tr>
+      <tr><td>Headline inflation — September</td><td class="n">3.0%</td><td class="n">2.5%</td><td class="n">2.1%</td><td class="n">—</td></tr>
+      <tr><td>Core (excl. energy and food) — December</td><td class="n">2.4%</td><td class="n">2.8%</td><td class="n">2.4%</td><td class="n">2.3%</td></tr>
+      <tr><td>Core — September</td><td class="n">2.5%</td><td class="n">2.6%</td><td class="n">2.3%</td><td class="n">—</td></tr>
+      <tr><td>Real GDP (gross domestic product) growth — December</td><td class="n">1.1%</td><td class="n">1.4%</td><td class="n">1.4%</td><td class="n">1.4%</td></tr>
+      <tr><td>Real GDP growth — September</td><td class="n">0.9%</td><td class="n">1.4%</td><td class="n">1.5%</td><td class="n">—</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">Sources: ECB statement and press conference, 2026-12-17; ECB statement, 2026-09-10. The September statement gives no 2029 figure. The ECB gives persistently higher energy prices as the main reason for the upward revision.</p>
+
+  <p>The latest numbers in the press conference do not lift the shadow either. November headline inflation eased to <b>3.7%</b> from 4.0% in October, but energy was still up <b>17.9%</b> year on year. Core inflation (excluding energy and food) was 2.4%, and services 3.1%. Third-quarter growth slowed to <b>0.2%</b> (adjusted for the volatility of Irish GDP), and unemployment rose to 6.6% in October from 6.5% in September. The ECB expects headline inflation to rise further over the coming months before declining markedly over the course of 2027, and to remain somewhat above target in 2028 as high energy prices and a weaker euro feed into food and core inflation.</p>
+
+  <p>Yet the ECB never says what it will do next. The statement says it will follow a “data-dependent and meeting-by-meeting approach” and that it is <b>“not pre-committing to a particular rate path.”</b> Asked whether policy is restrictive, President Lagarde pointed to the neutral real rate, r*.</p>
+
+  <blockquote>
+    “Whether we are restrictive or not is something that has to do with our r-star, where it is situated, whether it's at 2.5 or 2.75 or a little north of that. … it's more of a borderline issue than a categorically restrictive characterisation of today's decision.”
+    <span class="src">Christine Lagarde, President of the ECB, press conference, December 17, 2026</span>
+  </blockquote>
+
+  <p>She also mentioned the exchange rate: the euro has depreciated against the dollar and against a trade-weighted basket, and that has an impact on inflation. As policy-driven factors she named France’s increase in social security contributions, the EU’s Emissions Trading System 2 (ETS2), and German health-care reforms. On wages, she said many agreements fall due around the turn of the year, and that the ECB will monitor them closely.</p>
+
+  <div class="glo">
+    <div class="h">Deposit facility rate — the ECB’s headline rate</div>
+    <p class="t">The ECB steers its policy stance through the <b>deposit facility rate</b>, the interest paid on money banks park at the ECB overnight. The main refinancing operations rate and the marginal lending facility rate sit above it in steps.</p>
+    <div class="h">r* — the neutral real rate</div>
+    <p class="t">The <b>real</b> (inflation-adjusted) rate that neither heats nor cools the economy. It is not observable and can only be estimated. When Lagarde names the 2.5–2.75% neighbourhood, she is saying that today’s 2.75% deposit rate may sit on that “borderline.”</p>
+    <div class="h">Dot plot — the Fed’s distribution of forecasts</div>
+    <p class="t">The 18 FOMC participants mark the policy rate they see as appropriate; the median is published. It is a <b>median forecast</b>, not a promise. The December SEP (Summary of Economic Projections) put the end-2027 median at 4.6%.</p>
+  </div>
+
+  <h3>3. Bank of England — 5–4, the closest call was the pause</h3>
+  <p>At its meeting ending December 16, the Bank of England’s Monetary Policy Committee (MPC) voted <b>5–4 to maintain Bank Rate at 4.00%</b>. The four dissenters wanted a <b>4.25%</b> hike. On November 5 the MPC had raised to 4.00% from 3.75% by 8–1. So this was not a repeat hike but a one-meeting pause — and the pause was the tightest decision of the week.</p>
+
+  <p>For the hold: <b>Andrew Bailey, Sarah Breeden, Swati Dhingra, Dave Ramsden and Alan Taylor</b>. Against, preferring 4.25%: <b>Megan Greene, Clare Lombardelli, Catherine L Mann and Huw Pill</b>.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:24%">Item</th><th>Value (December 2026 summary and minutes)</th></tr></thead>
+    <tbody>
+      <tr><td><b>Decision</b></td><td>Hold Bank Rate at 4.00% · <b>5–4</b> (four dissenters: 4.25%)</td></tr>
+      <tr><td><b>November CPI</b></td><td><b>3.6%</b> (unchanged) · services <b>3.7%</b> (unchanged; 3.4% in August)</td></tr>
+      <tr><td><b>Inflation peak</b></td><td><b>Around 4% in mid-2027</b> — down from around 5% in the November projection · around 3¾% in 2027 Q1</td></tr>
+      <tr><td><b>Energy prices</b></td><td>Brent spot −23%, UK wholesale gas −18% since the November Report · 2027 futures −13% and −16% · still above pre-conflict levels</td></tr>
+      <tr><td><b>Household energy cap</b></td><td>Ofgem Jan–Mar cap up around 26%, to £2,166</td></tr>
+      <tr><td><b>Growth and jobs</b></td><td>Q3 GDP +0.7% · October monthly GDP flat · LFS (Labour Force Survey) unemployment 4.7%</td></tr>
+      <tr><td><b>Wages</b></td><td>Private-sector regular AWE (average weekly earnings) 3.0% (three months to October) · 2027 pay settlements preliminarily 3.2–3.6% (2026: 3.6%)</td></tr>
+      <tr><td><b>Next meeting</b></td><td>2027-02-04</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">Source: Bank of England, “Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes,” 2026-12-17. November CPI of 3.6% triggered open letters between the Governor and the Chancellor; nearly 1 percentage point of the 1.6-point gap from the 2% target came from the direct contribution of energy prices.</p>
+
+  <p>The two sides’ arguments sit side by side in the minutes. The <b>five</b> judged that the projected inflation peak was now lower (though still well above target), that evidence of material second-round effects was still limited, and that the evidence on pay and pricing and the new forecasts for the February Report would give a firmer basis for reassessment. The <b>four</b> judged that policy was not sufficiently restrictive, that energy prices remained elevated, that underlying disinflation had stalled and activity had been resilient — and that delaying a hike now could require a larger tightening later.</p>
+
+  <blockquote>
+    “Having increased Bank Rate in November, the Committee judges that the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible.”
+    <span class="src">Bank of England, December 2026 Monetary Policy Summary, December 17, 2026</span>
+  </blockquote>
+
+  <p>One of the numbers behind the pause was the lower inflation peak. Bank staff’s mechanical update, based on the energy futures curve as of December 14, put the CPI peak at <b>around 4% in mid-2027</b>, down from <b>around 5%</b> in the November Report. Brent spot and UK wholesale gas had fallen 23% and 18% since the period on which the November Report was conditioned. The minutes still warn that the conflict is unresolved, that refinery run-rates and European gas stocks are fragile, and that indirect effects could build if energy stays high for long.</p>
+
+  <h3>4. Bank of Japan — a 31-year high and a third hike in 2026</h3>
+  <p>On December 18 the BOJ’s Policy Board voted <b>7–2</b> to set the guideline for the uncollateralized overnight call rate at <b>“around 1.50%”</b> (from around 1.25%). The complementary deposit facility rate became 1.50% and the basic loan rate 1.75%, both <b>effective December 21</b>.</p>
+
+  <p>This is the third hike of 2026 — June 16 (7–1, around 1.0%), September 18 (7–2, around 1.25%) and December 18 (7–2, around 1.50%). Its other meetings this year (January 23, March 19, April 28, July 31, October 30) did not change the money-market guideline. Jiji Press reported this was the <b>first year with three hikes since 1989</b> and that the new rate is the <b>highest since April 1995</b>. AP called it a 31-year high.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:20%">Decision</th><th style="width:28%">Call-rate guideline (effective)</th><th style="width:16%">Vote</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td>2026-06-16</td><td>Around 1.0% (6/17)</td><td>7–1</td><td>Deposit 1.0% · basic loan 1.25%</td></tr>
+      <tr><td>2026-09-18</td><td>Around 1.25% (9/24)</td><td>7–2</td><td>Deposit 1.25% · basic loan 1.5%</td></tr>
+      <tr><td><b>2026-12-18</b></td><td><b>Around 1.50% (12/21)</b></td><td><b>7–2</b></td><td>Deposit 1.50% · basic loan 1.75%</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">Sources: Bank of Japan, “Change in the Guideline for Money Market Operations,” 2026-06-16, 2026-09-18, 2026-12-18; “Statements on Monetary Policy 2026.”</p>
+
+  <blockquote>
+    “The Bank will encourage the uncollateralized overnight call rate to remain at around 1.5 percent.”
+    <span class="src">Bank of Japan, “Change in the Guideline for Money Market Operations,” December 18, 2026</span>
+  </blockquote>
+
+  <p>In its explanation the BOJ pointed to <b>expanding AI-related demand, high crude oil prices and the depreciation of the yen</b>: producer prices have kept rising, upward pressure on business-to-business prices is clearly spreading to consumer prices, and firms continue to pass wage increases into selling prices. It judged <b>underlying CPI inflation to be generally consistent with the 2% target</b>. On financial conditions it said they are accommodative, and that “accommodative financial conditions are expected to be maintained after the change in the policy interest rate.”</p>
+
+  <p>The forward guidance reads: <b>“the Bank will continue to raise the policy interest rate and adjust the degree of monetary accommodation”</b> in response to developments in activity, prices and financial conditions, weighing the timing and pace against risks including the Middle East, AI developments and exchange rates. The two dissenters were Toichiro Asada (wanted to keep the guideline to examine the cumulative effects of past hikes further) and Ayano Sato (cited increased two-sided uncertainty and the need to weigh past adjustments carefully).</p>
+
+  <h3>5. The Fed the week before — the contrast with the 4.6% dot plot</h3>
+  <p>On December 9 the Fed raised the target range for the federal funds rate by 25bp to <b>4.00–4.25%</b> on a <b>12–0</b> vote. The statement said the Committee is “continuing its policy of maintaining ample reserves in the banking system,” that “economic activity is expanding at a strong pace,” and that “inflation remains elevated.” The implementation note set, effective December 10, the interest on reserve balances (IORB) at 4.15%, standing repo at 4.25%, overnight reverse repo at 4.00% and the primary credit rate at 4.25%.</p>
+
+  <p>The event was less the rate decision than the new dot plot. In the Summary of Economic Projections (SEP), the median federal funds rate is <b>4.6% at end-2027</b> (September: 4.1%), 4.1% at end-2028, 3.6% at end-2029 and 3.4% in the longer run. That is a path <b>50bp higher</b> than the 4.1% end-2026 median, with a 2027 central tendency of 4.6–4.9%.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:32%">December SEP, median</th><th class="n">2026</th><th class="n">2027</th><th class="n">2028</th><th class="n">2029</th><th class="n">Longer run</th></tr></thead>
+    <tbody>
+      <tr><td>Federal funds rate — December</td><td class="n">4.1%</td><td class="n">4.6%</td><td class="n">4.1%</td><td class="n">3.6%</td><td class="n">3.4%</td></tr>
+      <tr><td>Federal funds rate — September</td><td class="n">4.1%</td><td class="n">4.1%</td><td class="n">3.9%</td><td class="n">3.6%</td><td class="n">3.2%</td></tr>
+      <tr><td>PCE (personal consumption expenditures) inflation</td><td class="n">3.7%</td><td class="n">2.4%</td><td class="n">2.2%</td><td class="n">2.0%</td><td class="n">2.0%</td></tr>
+      <tr><td>Core PCE inflation</td><td class="n">3.3%</td><td class="n">2.7%</td><td class="n">2.3%</td><td class="n">2.0%</td><td class="n">—</td></tr>
+      <tr><td>Real GDP growth</td><td class="n">2.9%</td><td class="n">2.5%</td><td class="n">2.2%</td><td class="n">2.3%</td><td class="n">2.2%</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">Source: Board of Governors, “Summary of Economic Projections,” 2026-12-09 (Table 1). Eighteen participants submitted projections; one did not submit 2028 and 2029. Longer-run core PCE is not collected.</p>
+
+  <p>Set that dot plot beside this week’s three decisions and the picture sharpens. The Fed has plotted 4.6% for end-2027, on the side of “at least one more step to go”; the ECB raised its inflation projections and will watch the data meeting by meeting; the BOJ wrote “continue to raise” into its statement. Only the Bank of England pushed the timing back by one meeting. <b>Three point the same way; one slowed its pace.</b></p>
+
+  <h3>6. Why the speeds split — the same shock, different starting lines</h3>
+  <p>The four institutions see the same shock: an energy shock that began in March, and demand from AI investment and government spending. But the latest numbers on each desk differed.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:13%">Central bank</th><th style="width:30%">Its latest numbers</th><th style="width:24%">Its choice</th><th>What it watches next</th></tr></thead>
+    <tbody>
+      <tr><td><b>ECB</b></td><td>November headline 3.7% · Q3 growth 0.2% · unemployment 6.6% · 2027 inflation projected at 3.1%</td><td>+25bp · “not pre-committing”</td><td>Year-end wage deals, energy prices, the exchange rate</td></tr>
+      <tr><td><b>Bank of England</b></td><td>November CPI 3.6% · services 3.7% · inflation peak cut from 5% to 4%</td><td>Hold at 4.00%, 5–4 · February kept open</td><td>Pay and pricing evidence in the February Report; second-round effects</td></tr>
+      <tr><td><b>Bank of Japan</b></td><td>Producer prices high on yen, oil and AI demand · CPI rising · underlying inflation near 2%</td><td>+25bp, 7–2 · “continue to raise”</td><td>Middle East, AI developments, FX</td></tr>
+      <tr><td><b>Federal Reserve</b></td><td>“Inflation remains elevated” · 2026 GDP 2.9% · PCE 3.7% · end-2027 dot 4.6%</td><td>+25bp, 12–0 · “ample reserves”</td><td>The inflation path, jobs, whether the 2027 path holds</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">Sources: statements, summaries and projections of each institution (2026-12-09~18). “Latest numbers” are values as written in each institution’s documents.</p>
+
+  <p>The table shows three differences. <b>First, the euro area raised its inflation projections while the UK cut its peak.</b> From the same energy shock, the ECB reads a shock that lasts longer and spreads wider; the Bank of England reads lower energy prices and a peak of 4% instead of 5%. <b>Second, Japan is dealing with a different problem.</b> A weak yen and AI demand are pushing up import and producer prices, with underlying inflation just arriving at 2%. <b>Third, US growth is strong.</b> A 2026 growth projection of 2.9% with PCE at 3.7% means less reason to ease, and the longer inflation sits, the longer rates stay high.</p>
+
+  <h3>7. The judgment — same direction, three speeds, and the data set the speed</h3>
+  <p>Three sentences.</p>
+
+  <p><b>First, what split this week was the speed, not the direction.</b> The Fed (Dec 9), ECB (Dec 17) and BOJ (Dec 18) each took a step up; the Bank of England paused for one meeting. All four restated the same 2% goal, and none turned toward easing.</p>
+
+  <p><b>Second, each bank’s own numbers set its speed.</b> The euro area raised its inflation projections and called 2.75% a “borderline”; the UK cut its peak from 5% to 4% and paused at 4.00% for one meeting; Japan rose to 1.50%, a 31-year high, amid a weak yen and AI demand; the US plotted 4.6% for end-2027 in advance.</p>
+
+  <p><b>Third, the question is therefore not “who is tougher” but “who can go longer, and how much further.”</b> None promised its next step. The ECB is “not pre-committing to a particular rate path”; the Bank of England called February “possible”; the BOJ wrote only “continue to raise”; and the Fed’s 4.6% is an 18-person median, not a promise. What this week showed is not a single direction but <b>four rooms moving the same way at their own speeds</b>.</p>
+
+  <div class="lens">
+    <div class="h">🏦 Wall Street Lens</div>
+    <div class="sub">Two institutional notes from the December 19 Vigil weekly report that bear on macro and industry. No personal holdings or accounts; only what the source documents say, as summarised by UnHideA.</div>
+
+    <div class="item">
+      <div class="t">① Citi — US semiconductor equipment summit</div>
+      <div class="d">“US Semiconductor Equipment Summit shows no signs of AI demand cooling; supply constraints identified as key variable for 2027” (source December 15, 2026 · UnHideA December 19)</div>
+      <div class="m">At its New York summit Citi met managers of more than ten small-to-mid-cap semiconductor and equipment firms, who were <strong>generally positive</strong> on 2027 equipment, test and AI infrastructure. Despite investor worries about AI funding and data-centre construction, <strong>no signs of slowing AI demand</strong> were seen. AEIS (Advanced Energy Industries) reaffirmed <strong>total revenue growth of about 30%</strong> for 2027 and said customer forecasts exceed its own assumptions. The binding constraint is not demand but <strong>supply</strong> — AEIS said component constraints intensified from <strong>Q4 2026</strong> and may tighten further in 2027; ICHR (Ichor Holdings) called <strong>flow-control components</strong> the biggest bottleneck for wafer fab equipment. Customer indicators pointed to growth <strong>into 2028</strong>.</div>
+      <div class="u">Source: <a href="https://unhidea.com/en/articles/citi-us-semiconductor-equipment-summit-shows-no-signs-of-ai-35988c04">unhidea.com … Citi (2026-12-19)</a></div>
+    </div>
+
+    <div class="item">
+      <div class="t">② Goldman Sachs — 2027 outlook</div>
+      <div class="d">“U.S. growth is slowing but not in recession, bullish on stocks and gold in 2027” (source December 15, 2026 · UnHideA December 19)</div>
+      <div class="m">Goldman Sachs cut its 4Q27/4Q26 GDP growth forecast by <strong>30bp to 2.0%</strong>, reflecting AI-cycle strains (rising financing costs, project delays, return concerns) and tighter financial conditions (its index is up <strong>100bp</strong> since summer). It raised the 12-month US recession probability from <strong>15% to 20%</strong> but still sees it as low. Its base case is a <strong>final Fed hike in March, then cuts at end-2027 or early 2028</strong>; outside the US it expects the <strong>ECB, BOJ and Bank of England to tighten further near term</strong>. For 2027 it sees <strong>lower yields, a gradually weaker dollar and strong equity returns</strong>, is cautious on credit, and expects gold to rebound.</div>
+      <div class="u">Source: <a href="https://unhidea.com/en/articles/goldman-sachs-u-s-growth-is-slowing-but-not-in-recession-01d99ae8">unhidea.com … Goldman Sachs (2026-12-19)</a></div>
+    </div>
+
+    <div class="item" style="border-top:1px solid #e8dcc0;padding-top:14px;">
+      <div class="m" style="font-size:.9rem;color:#6b5a33;">Read together, the two notes say this: ① the bottleneck is supply, not demand; ② growth is slowing but not in recession — both notes name the AI investment cycle as a common variable.</div>
+    </div>
+  </div>
+
+  <div class="weak">
+    <b>Where this argument is weak</b>
+    <div style="margin-top:10px">① <strong>This issue groups four decisions as one “speed split,” but no central bank presented its decision as coordinated with another.</strong> We do not claim a common cause; we treat them as independent decisions in the same period.</div>
+    <div style="margin-top:10px">② <strong>The ECB does not publish a vote count in its statement.</strong> We do not claim a split.</div>
+    <div style="margin-top:10px">③ <strong>The UK peak of about 4% is a mechanical estimate.</strong> It reflects Bank staff’s calculation on the energy futures curve as of December 14; it moves if futures move.</div>
+    <div style="margin-top:10px">④ <strong>The BOJ’s “continue to raise” is a direction, not a timetable.</strong> The timing and size of the next hike are not set.</div>
+    <div style="margin-top:10px">⑤ <strong>The Fed’s 4.6% is the median of 18 participants.</strong> One did not submit 2028–29 projections, and the actual path depends on the data.</div>
+    <div style="margin-top:10px">⑥ <strong>The ECB’s 3.1% for 2027 is a staff projection.</strong> Whether it materialises is unknown.</div>
+    <div style="margin-top:10px">⑦ <strong>We do not know how long the energy shock lasts.</strong> The Bank of England minutes also list the unresolved conflict, refinery run-rates and European gas stocks as risks.</div>
+    <div style="margin-top:10px">⑧ <strong>The two Wall Street Lens notes are investment bank (IB) research summarised by UnHideA.</strong> We did not compare them against the original PDFs.</div>
+    <div style="margin-top:10px">⑨ <strong>We have no figures for the inflation impact of France’s social security contribution rise, ETS2 or German health-care reforms.</strong> We record only that Lagarde mentioned them.</div>
+  </div>
+
+  <h3>Next gates</h3>
+  <p><b>① January 21–22, 2027: Bank of Japan.</b> The timing and size of the next hike under “continue to raise,” with the Middle East, AI developments and the exchange rate listed as variables.</p>
+  <p><b>② January 26–27, 2027: FOMC.</b> Whether the 4.6% end-2027 dot holds, and with it the path 50bp above the end-2026 median of 4.1%.</p>
+  <p><b>③ February 3–4, 2027: ECB.</b> Whether a further hike follows from a 2.75% deposit rate. The ECB has said only that it is “not pre-committing.”</p>
+  <p><b>④ February 4, 2027: Bank of England.</b> Whether the four dissenters’ 4.25% carries, with the February Report’s pay and pricing evidence as the basis.</p>
+  <p><b>⑤ Year-end wages and the March projections.</b> The euro-area wage deals the ECB said it would watch closely, and the point at which each institution updates its numbers again.</p>
+
+  <h3>In one line</h3>
+  <p>In the third week of December the ECB and BOJ raised again and the Bank of England held 5–4. The prior week’s Fed dot plot had already put end-2027 at 4.6%, 50bp above end-2026. The direction was the same — all four, hit by the energy shock, restated the 2% goal. What split was the speed, and the speed is set by each bank’s own inflation, growth and wage numbers. None promised its next step.</p>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — central banks</div>
+    <ol>
+      <li><span class="tier">primary</span>European Central Bank, “Monetary policy decisions,” 2026-12-17 — <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html">ecb.europa.eu</a> (deposit 2.75%, MRO 2.90%, marginal lending 3.15%, effective 12-23, staff projections, “not pre-committing”)</li>
+      <li><span class="tier">primary</span>European Central Bank, “Monetary policy statement (with Q&amp;A),” 2026-12-17 — <a href="https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html">ecb.europa.eu</a> (November HICP (harmonised index of consumer prices) 3.7%, r* remarks, exchange rate, wages)</li>
+      <li><span class="tier">primary</span>European Central Bank, “Key ECB interest rates” — <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html">ecb.europa.eu</a> (rate history effective 2026-06-17, 09-16, 12-23)</li>
+      <li><span class="tier">primary</span>European Central Bank, “Monetary policy decisions,” 2026-10-29 — <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html">ecb.europa.eu</a> (hold at 2.50%, 2.65%, 2.90%)</li>
+      <li><span class="tier">primary</span>European Central Bank, “Monetary policy decisions,” 2026-09-10 — <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html">ecb.europa.eu</a> (September projections)</li>
+      <li><span class="tier">primary</span>European Central Bank, “Schedules for the meetings of the Governing Council and General Council” — <a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html">ecb.europa.eu</a> (2027-02-03~04)</li>
+      <li><span class="tier">primary</span>Bank of England, “Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes,” 2026-12-17 — <a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026">bankofengland.co.uk</a> (5–4, CPI 3.6%, peak around 4%, February possible)</li>
+      <li><span class="tier">primary</span>Bank of England, “Bank rate increased to 4% — November 2026 Monetary Policy Summary and Minutes,” 2026-11-05 — <a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026">bankofengland.co.uk</a> (8–1, 3.75% to 4.00%)</li>
+      <li><span class="tier">primary</span>Bank of Japan, “Change in the Guideline for Money Market Operations,” 2026-12-18 — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">boj.or.jp (PDF)</a> (7–2, around 1.50%, effective 12-21)</li>
+      <li><span class="tier">primary</span>Bank of Japan, “Change in the Guideline for Money Market Operations,” 2026-09-18 and 2026-06-16 — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf">2026-09-18 (PDF)</a> · <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260616a.pdf">2026-06-16 (PDF)</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, “Statements on Monetary Policy 2026” — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm">boj.or.jp</a> · <a href="https://www.boj.or.jp/en/">home page</a> (next meeting 2027-01-21~22)</li>
+      <li><span class="tier">primary</span>Board of Governors, “Federal Reserve issues FOMC statement,” 2026-12-09 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">federalreserve.gov</a> (25bp, 4.00–4.25%, 12–0)</li>
+      <li><span class="tier">primary</span>Board of Governors, “Implementation Note issued December 9, 2026” — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm">federalreserve.gov</a> (IORB 4.15%, SRF (Standing Repo Facility) 4.25%, ON RRP (overnight reverse repurchase facility) 4.00%)</li>
+      <li><span class="tier">primary</span>Board of Governors, “Summary of Economic Projections,” 2026-12-09 — <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">federalreserve.gov</a> (2027 4.6%, 2028 4.1%, 2029 3.6%)</li>
+      <li><span class="tier">primary</span>Board of Governors, “FOMC meeting calendar” — <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">federalreserve.gov</a> (2027-01-26~27)</li>
+    </ol>
+    <div class="grp">Secondary — reporting and quotes</div>
+    <ol>
+      <li><span class="tier">secondary</span>AP News (Yuri Kageyama), “Japan's central bank raises its benchmark interest rate to around 1.5%,” 2026-12-18 — <a href="https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c">apnews.com</a></li>
+      <li><span class="tier">secondary</span>Jiji Press (via nippon.com), “(Update) BOJ Decides to Hike Policy Rate to 1.5 Pct,” 2026-12-18 — <a href="https://www.nippon.com/en/articles/-/59168">nippon.com</a> (first three-hike year since 1989; highest since April 1995)</li>
+      <li><span class="tier">secondary</span>Japan Property Insight, “BOJ Raises Policy Rate to 1.5% on a 7-2 Vote,” 2026-12-17/18 — <a href="https://www.tochieye.com/en/news/boj-december-2026-hike-1-5-percent-2026-12/">tochieye.com</a> · Business Times, 2026-12-18 — <a href="https://www.businesstimes.com.sg/international/bank-japan-raises-rates-31-year-high-signals-more-hikes">businesstimes.com.sg</a></li>
+    </ol>
+    <div class="grp">Institutional research — Wall Street Lens</div>
+    <ol>
+      <li><span class="tier">secondary</span>UnHideA, “Citi: US Semiconductor Equipment Summit shows no signs of AI demand cooling; supply constraints identified as key variable for 2027,” 2026-12-19 (source Citi 2026-12-15) — <a href="https://unhidea.com/en/articles/citi-us-semiconductor-equipment-summit-shows-no-signs-of-ai-35988c04">unhidea.com</a></li>
+      <li><span class="tier">secondary</span>UnHideA, “Goldman Sachs: U.S. growth is slowing but not in recession, bullish on stocks and gold in 2027,” 2026-12-19 (source Goldman Sachs 2026-12-15) — <a href="https://unhidea.com/en/articles/goldman-sachs-u-s-growth-is-slowing-but-not-in-recession-01d99ae8">unhidea.com</a></li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This is informational and analytical work based on public primary documents and reporting. It does not recommend buying or selling any security, does not set targets, and does not time trades. Figures are as of 10:00 KST, December 19, 2026. Central bank decisions in January–February 2027, the realisation of the ECB staff projections, the UK inflation peak, the timing of the BOJ’s next hike, and the persistence of the energy shock were not settled at publication. The connection among the four decisions is the editor’s interpretation and does not assert causation. Wall Street Lens items were read through a summary service. Investment decisions remain the reader’s.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads change first</div>
+  </div>
+
+</article>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <div style="text-align:center;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past issues</a>
+    &nbsp;·&nbsp;
+    <a href="/weekly-11" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

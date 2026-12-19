@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금리는 같은 방향이었고, 속도는 세 갈래였다 — ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표 — The Signal</title>
+<meta name="description" content="12월 17일 ECB는 정책금리를 25bp 올려 예금금리 2.75%로, 18일 일본은행은 1.50%로 올렸다. 같은 주 영란은행은 5 대 4로 4.00%를 동결했고 넷은 4.25% 인상을 원했다. 직전 주 연준의 2027년 점도표 중위값은 4.6%였다 — 방향은 같고 속도는 세 갈래다.">
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.92; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.62; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.02rem; color:var(--cap); font-weight:600; line-height:1.8;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.8rem; font-weight:500; color:var(--muted); letter-spacing:.01em;}
+  blockquote .en{display:block; font-weight:500; font-size:.95rem; color:var(--ink-soft); margin-top:8px; line-height:1.7;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:10px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+  .glo{margin:26px 0; padding:6px 24px 16px; background:var(--box); border:1px solid var(--boxline); border-radius:5px; font-size:.96rem; line-height:1.8;}
+  .glo .h{font-weight:800; color:var(--cap); margin:18px 0 8px; font-size:1rem;}
+  .glo .t{margin:0 0 6px;}
+  .glo .t b{color:var(--ink);}
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt td.n{white-space:nowrap;text-align:right;}
+  .tcap{font-size:.82rem;color:var(--muted);margin:-8px 0 26px;line-height:1.6;}
+  .lens{margin:34px 0 0; padding:22px 24px; background:#fbf9f4; border:1px solid #e8dcc0; border-left:4px solid #c8a24a; border-radius:5px; font-size:.97rem; line-height:1.8;}
+  .lens .h{font-weight:800; color:#8a6a20; margin-bottom:6px; letter-spacing:.02em;}
+  .lens .sub{font-size:.84rem; color:var(--muted); margin-bottom:16px;}
+  .lens .item{margin-bottom:18px;}
+  .lens .item:last-child{margin-bottom:0;}
+  .lens .item .t{font-weight:800; color:var(--ink); margin-bottom:3px; font-size:.96rem;}
+  .lens .item .d{font-size:.85rem; color:var(--muted); margin:0 0 8px;}
+  .lens .item .m{color:var(--ink-soft);}
+  .lens .item .u{font-size:.82rem; color:var(--muted); margin-top:5px; word-break:break-all;}
+  .lens .item .u a{color:var(--accent); text-decoration:underline; text-underline-offset:2px;}
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.55rem;} h2.sub{font-size:1.04rem;}
+    .masthead{font-size:.8rem; letter-spacing:.09em;}
+    table.dt{font-size:.76rem;line-height:1.55;} table.dt thead th{font-size:.72rem;} table.dt td, table.dt thead th{padding:7px 7px;}
+    table.dt td.n{text-align:left; white-space:normal;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/weekly-11">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/weekly-11">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/weekly-11-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/weekly-11">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="금리는 같은 방향이었고, 속도는 세 갈래였다 — ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표">
+<meta property="og:description" content="12월 17일 ECB는 정책금리를 25bp 올려 예금금리 2.75%로, 18일 일본은행은 1.50%로 올렸다. 같은 주 영란은행은 5 대 4로 4.00%를 동결했고 넷은 4.25% 인상을 원했다. 직전 주 연준의 2027년 점도표 중위값은 4.6%였다 — 방향은 같고 속도는 세 갈래다.">
+<meta property="og:url" content="https://orcasignal.pages.dev/weekly-11">
+</head>
+<body>
+<div class="wrap">
+<article>
+
+  <div class="masthead">The Signal · Weekly
+    <span class="langsw"><a class="on" href="/weekly-11">KO</a><span>|</span><a href="/weekly-11-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">자본<span class="en">Capital</span></div>
+  <div class="meta">
+    <b>발행</b> · Weekly No.11 · 2026년 12월 19일<br>
+    <b>도메인</b> · 자본 × 통화정책 × 중앙은행<br>
+    <b>신선도</b> · 2026년 12월 19일 10시(한국시간)까지. 12월 17일(프랑크푸르트·런던) ECB·영란은행 결정, 12월 18일(도쿄) 일본은행 결정, 12월 18일(뉴욕) 미국 시장 종가, 12월 9일 FOMC(미 연방공개시장위원회)·점도표
+  </div>
+
+  <h1>금리는 같은 방향이었고, 속도는 세 갈래였다</h1>
+  <h2 class="sub">ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표 — 12월 둘째 주 말부터 셋째 주까지, 같은 에너지 충격을 받은 네 중앙은행이 각자의 속도로 움직였다. 방향은 모두 위쪽이고, 갈린 것은 “다음 한 걸음”의 시점이다</h2>
+
+  <p class="lead">12월 18일(도쿄). 일본은행(BOJ)은 7 대 2로 무담보 익일물 콜금리 지침을 <b>약 1.25%에서 약 1.50%로</b> 올렸다. 하루 전인 12월 17일(프랑크푸르트)에는 유럽중앙은행(ECB)이 세 가지 정책금리를 25bp 올려 <b>예금금리 2.75%</b>로, 같은 날(런던) 영란은행은 기준금리를 <b>5 대 4로 4.00%에 동결</b>했다. 반대한 4명은 4.25% 인상을 원했다.</p>
+
+  <p>그리고 그 전 주, 12월 9일(워싱턴) 연준은 이미 25bp 올려 목표범위를 <b>4.00~4.25%</b>로 두고, 경제전망요약(SEP)의 <b>2027년 말 금리 중위값 4.6%</b>를 점도표에 찍었다. 2026년 말 중위값 4.1%보다 <b>50bp 높은</b> 경로다. 한 주에 세 중앙은행, 그 전 주에 한 곳. 넷은 서로 다른 속도로 같은 방향을 가리켰다.</p>
+
+  <p>이 글은 <b>왜 방향이 같은데 속도가 갈렸는지</b>를 세 번의 결정문과 회견문, 그리고 영란은행의 5 대 4 표결로 따라간다. 답은 “누가 더 매섭나”가 아니다. <b>누가 어떤 숫자를 들고 회의실에 들어왔는가</b>다.</p>
+
+  <div class="box">
+    <div class="h">한눈에 — 세 줄</div>
+    <div class="l"><b>무엇이 같았나</b> · 방향. 네 중앙은행 모두 물가를 2%로 되돌리겠다는 목표를 다시 확인했고, 어느 곳도 완화로 돌아서지 않았다. 배경도 같다 — 3월에 시작된 에너지 충격, 그리고 AI 투자와 정부 지출이 만든 수요.</div>
+    <div class="l"><b>무엇이 갈렸나</b> · 속도. ECB(12/17)와 BOJ(12/18)는 또 올렸고, 영란은행(12/17)은 한 회의 멈췄으며, 연준(12/9)은 점도표로 2027년 말 4.6%를 찍어 두었다.</div>
+    <div class="l"><b>왜 갈렸나</b> · 각자의 숫자. 유로존 헤드라인 3.7%, 영국 CPI(소비자물가지수) 3.6%·서비스 3.7%, 일본의 엔저와 AI 수요, 미국의 2.9% 성장 전망. 같은 충격을 각자 다른 출발선에서 받았다.</div>
+  </div>
+
+  <h3>1. 한 주에 세 개의 결정 — 숫자와 표결</h3>
+  <p>먼저 네 결정을 나란히 놓아 보자. 어느 곳도 “완화”로 방향을 틀지 않았다. 다른 것은 <b>이번에 움직였는가</b>, 그리고 <b>다음 회의가 언제인가</b>다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:15%">중앙은행</th><th style="width:20%">결정 · 발효</th><th style="width:9%">조치</th><th style="width:24%">정책금리</th><th style="width:16%">표결</th><th>다음 회의</th></tr></thead>
+    <tbody>
+      <tr><td><b>미 연준</b> (FOMC·미 연방공개시장위원회)</td><td>12/9 결정 · 12/10 발효</td><td>+25bp</td><td>목표범위 4.00~4.25%</td><td>12 대 0</td><td>2027-01-26~27</td></tr>
+      <tr><td><b>ECB</b></td><td>12/17 결정 · 12/23 발효</td><td>+25bp</td><td>예금 2.75% · 기준 2.90% · 한계대출 3.15%</td><td>성명에 표결 수 없음</td><td>2027-02-03~04</td></tr>
+      <tr><td><b>영란은행</b> (MPC·통화정책위원회)</td><td>12/16 회의 종료 · 12/17 발표</td><td>동결</td><td>기준금리 4.00%</td><td>5 대 4 (4명: 4.25% 인상)</td><td>2027-02-04</td></tr>
+      <tr><td><b>일본은행</b> (BOJ)</td><td>12/18 결정 · 12/21 발효</td><td>+25bp</td><td>무담보 콜금리 약 1.50%</td><td>7 대 2</td><td>2027-01-21~22</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: 각 기관 성명·요약문·의사록(2026-12-09~18). ECB는 성명에 표결 수를 적지 않는다. ECB의 ‘기준금리’는 주요 재융자 운영 금리다.</p>
+
+  <p>표에서 눈에 걸리는 칸은 마지막 칸이다. 네 기관의 다음 회의가 <b>2027년 1월 하순에서 2월 첫째 주에 몰려 있다</b> — BOJ 1월 21~22일, FOMC 1월 26~27일, ECB 2월 3~4일, 영란은행 2월 4일. 이번 주의 갈림은 다음 회의에서 다시 시험된다. 그 전에 각자의 회의실에서 무슨 일이 있었는지 확인하자.</p>
+
+  <h3>2. ECB — 2026년 세 번째 인상, 그리고 “경로를 약속하지 않는다”</h3>
+  <p>ECB 관리이사회는 12월 17일 세 가지 정책금리를 25bp 인상했다. <b>예금금리 2.75%, 주요 재융자 운영 금리 2.90%, 한계대출금리 3.15%</b>이며 12월 23일 발효다. 2026년의 인상은 <b>6월(17일 발효)·9월(16일 발효)·12월(23일 발효)</b> 세 차례이고, 10월 29일 회의에서는 동결했다.</p>
+
+  <p>결정문은 에너지에서 시작한다. <b>3월에 시작된 에너지 충격</b>이 최근 몇 달 더 고집스러워졌고, 기저 인플레이션과 임금에 대한 영향은 아직 제한적이지만 충격의 전체 효과는 아직 진행 중이라는 것이다. ECB는 “세계 AI 투자 붐과 인프라·국방에 대한 정부 지출”이 성장을 받치고 있다고 적었다.</p>
+
+  <blockquote>
+    “3월에 시작된 에너지 충격은 최근 몇 달 동안 더 고집스러운 것으로 드러났습니다. 이는 특히 가까운 시기에 더 강한 물가 압력을 만들 것으로 예상됩니다. 기저 인플레이션과 임금에 대한 영향은 지금까지 제한적이지만, 충격의 전체 효과는 아직 전개 중입니다.”
+    <span class="en">“The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding.”</span>
+    <span class="src">ECB, 「Monetary policy decisions」, 2026-12-17</span>
+  </blockquote>
+
+  <p>전망은 상향됐다. 유로시스템 스태프의 새 전망은 헤드라인 물가를 <b>2026년 3.1%, 2027년 3.1%</b>(9월에는 3.0%·2.5%), 근원 물가(에너지·식품 제외)를 <b>2027년 2.8%</b>(9월 2.6%)로 올렸다. 성장률은 2026년 1.1%(9월 0.9%), 2027~2029년 각 1.4%다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:34%">유로시스템 스태프 전망</th><th class="n">2026</th><th class="n">2027</th><th class="n">2028</th><th class="n">2029</th></tr></thead>
+    <tbody>
+      <tr><td>헤드라인 물가 — 12월</td><td class="n">3.1%</td><td class="n">3.1%</td><td class="n">2.3%</td><td class="n">2.0%</td></tr>
+      <tr><td>헤드라인 물가 — 9월 전망</td><td class="n">3.0%</td><td class="n">2.5%</td><td class="n">2.1%</td><td class="n">—</td></tr>
+      <tr><td>근원 물가(에너지·식품 제외) — 12월</td><td class="n">2.4%</td><td class="n">2.8%</td><td class="n">2.4%</td><td class="n">2.3%</td></tr>
+      <tr><td>근원 물가 — 9월 전망</td><td class="n">2.5%</td><td class="n">2.6%</td><td class="n">2.3%</td><td class="n">—</td></tr>
+      <tr><td>실질 GDP(국내총생산) 성장률 — 12월</td><td class="n">1.1%</td><td class="n">1.4%</td><td class="n">1.4%</td><td class="n">1.4%</td></tr>
+      <tr><td>실질 GDP 성장률 — 9월 전망</td><td class="n">0.9%</td><td class="n">1.4%</td><td class="n">1.5%</td><td class="n">—</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: ECB 2026-12-17 성명·회견문, 2026-09-10 성명. 9월 전망의 2029년 값은 그 성명에 없다. 상향의 주된 이유로 ECB는 고집스러운 에너지 가격을 들었다.</p>
+
+  <p>회견문의 최신 숫자도 그늘을 거두지 않는다. 11월 헤드라인은 <b>3.7%</b>로 10월 4.0%에서 내렸지만, 에너지 상승률은 <b>17.9%</b>다. 에너지·식품 제외 근원은 2.4%, 서비스는 3.1%다. 3분기 성장은 <b>0.2%</b>(아일랜드 GDP 변동성을 조정한 수치)로 둔화했고, 10월 실업률은 6.6%로 9월 6.5%에서 올랐다. ECB는 헤드라인이 앞으로 몇 달 더 오른 뒤 2027년 동안 뚜렷하게 하락할 것으로 본다. 2028년에는 에너지 가격과 유로화 약세가 식품·근원 물가로 번지며 목표를 다소 웃도는 수준에 머문다고 적었다.</p>
+
+  <p>그런데 ECB는 어디에도 “다음에 무엇을 하겠다”고 쓰지 않았다. 성명은 “데이터에 따른 회의별 접근”을 따르며 <b>“특정 금리 경로를 미리 약속하지 않는다”</b>고만 적었다. 라가르드 총재는 금리가 제약적인지를 가늠하는 기준으로 중립 실질금리(r*)를 들며 이렇게 말했다.</p>
+
+  <blockquote>
+    “우리가 제약적인지 아닌지는 우리의 r*와 관련이 있습니다. 그것이 2.5에 있는지, 2.75에 있는지, 그보다 조금 위에 있는지에 달려 있습니다. … 오늘 결정의 성격을 범주적으로 제약적이라고 규정하기보다는 경계선의 문제입니다.”
+    <span class="en">“Whether we are restrictive or not is something that has to do with our r-star, where it is situated, whether it's at 2.5 or 2.75 or a little north of that. … it's more of a borderline issue than a categorically restrictive characterisation of today's decision”</span>
+    <span class="src">크리스틴 라가르드, ECB 총재, 2026-12-17 기자회견</span>
+  </blockquote>
+
+  <p>라가르드 총재는 환율도 언급했다. 유로화가 달러와 무역가중 바구니 대비 절하됐고 그것이 물가 전망에 더해졌다는 것이다. 정책이 만든 요인으로는 프랑스 사회보장 기여금 인상, EU 배출권거래제 2기(ETS2), 독일 의료 제도 개편 등을 들었다. 임금 협약이 연말·연초에 많이 몰려 있다는 점도 “주의 깊게 지켜보겠다”고 했다.</p>
+
+  <div class="glo">
+    <div class="h">예금금리 — ECB의 대표 정책금리</div>
+    <p class="t">ECB는 <b>예금금리(deposit facility rate)</b>를 정책 기조를 나타내는 대표 금리로 쓴다. 시중은행이 ECB에 하루 맡긴 돈에 붙는 이자다. 주요 재융자 운영(main refinancing operations) 금리와 한계대출금리(marginal lending facility rate)는 그 위에 차례로 놓인다.</p>
+    <div class="h">r* — 중립 실질금리</div>
+    <p class="t">경제를 과열도 침체도 시키지 않는 <b>실질</b> 금리(명목금리에서 물가 상승률을 뺀 것)를 말한다. 눈에 보이지 않아 추정치로만 다룬다. 라가르드 총재가 2.5~2.75% 부근을 언급한 것은, 현재 예금금리 2.75%가 그 선에 걸쳐 있는 “경계선”일 수 있다는 뜻이다.</p>
+    <div class="h">점도표(dot plot) — 연준의 전망 분포</div>
+    <p class="t">FOMC 위원 18명이 “적절한 정책금리”로 보는 값을 점으로 찍고, 그 중위값을 공표하는 표다. 약속이 아니라 <b>전망의 중앙값</b>이다. 12월 SEP의 2027년 말 중위값은 4.6%다.</p>
+  </div>
+
+  <h3>3. 영란은행 — 5 대 4, 멈춤이 가장 팽팽했다</h3>
+  <p>영란은행 통화정책위원회(MPC)는 12월 16일 끝난 회의에서 기준금리를 <b>4.00%로 유지</b>하기로 <b>5 대 4</b>로 표결했다. 반대한 4명은 <b>4.25% 인상</b>을 원했다. 11월 5일에는 8 대 1로 4.00%로 올렸다(3.75%에서). 이번은 인상의 반복이 아니라 한 회의의 멈춤인데, 그 멈춤이 이번 주 가장 팽팽한 결정이었다.</p>
+
+  <p>찬성한 5명은 <b>Andrew Bailey, Sarah Breeden, Swati Dhingra, Dave Ramsden, Alan Taylor</b>, 반대한 4명은 <b>Megan Greene, Clare Lombardelli, Catherine L Mann, Huw Pill</b>이다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:24%">항목</th><th>값 (2026년 12월 요약문·의사록)</th></tr></thead>
+    <tbody>
+      <tr><td><b>결정</b></td><td>기준금리 4.00% 유지 · <b>5 대 4</b> (반대 4명: 4.25% 인상)</td></tr>
+      <tr><td><b>11월 CPI</b></td><td><b>3.6%</b>(전월과 동일) · 서비스 <b>3.7%</b>(전월과 동일, 8월 3.4%)</td></tr>
+      <tr><td><b>물가 정점</b></td><td>2027년 중반 <b>약 4%</b> — 11월 전망의 약 5%에서 하향 · 2027년 1분기 약 3¾%</td></tr>
+      <tr><td><b>에너지 가격</b></td><td>Brent 현물 −23%, 영국 도매가스 −18%(11월 보고서 기준 대비) · 2027년 선물 −13%·−16% · 분쟁 전보다는 높음</td></tr>
+      <tr><td><b>가구 에너지 상한</b></td><td>Ofgem 1~3월 상한 약 +26%, £2,166</td></tr>
+      <tr><td><b>성장·고용</b></td><td>3분기 GDP +0.7% · 10월 월간 GDP 보합 · LFS(노동력조사) 실업률 4.7%</td></tr>
+      <tr><td><b>임금</b></td><td>민간 정규 AWE(주간 평균임금) 3.0%(10월까지 3개월) · 2027년 합의 임금 잠정 3.2~3.6%(2026년 3.6%)</td></tr>
+      <tr><td><b>다음 회의</b></td><td>2027-02-04</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: 영란은행 「Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes」(2026-12-17). CPI 3.6%는 총재·재무장관의 공개 서한 교환을 촉발했고, 목표(2%) 대비 1.6%p 이탈 가운데 거의 1%p가 에너지 가격의 직접 기여로 적혀 있다.</p>
+
+  <p>두 진영의 논거는 의사록에 나란히 적혀 있다. <b>찬성 5명</b>은 예상 물가 정점이 낮아졌고(여전히 목표를 크게 웃돌지만), 뚜렷한 2차 파급 효과의 증거는 아직 제한적이며, 2월 보고서까지의 임금·가격 데이터와 새 전망이 재평가에 더 단단한 근거가 된다고 봤다. <b>반대 4명</b>은 정책이 충분히 제약적이지 않고, 에너지 가격이 여전히 높으며, 기저 물가 하락이 멈춰 있고, 활동이 회복력을 보이므로 지금 늦추면 나중에 더 큰 긴축이 필요할 수 있다고 했다.</p>
+
+  <blockquote>
+    “11월에 기준금리를 인상한 뒤, 위원회는 그 이후의 증거가 이번 회의에서 연이은 인상을 정당화하지 않는다고 판단했다. 다만 이르면 2월의 추가 인상은 가능하다.”
+    <span class="en">“Having increased Bank Rate in November, the Committee judges that the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible.”</span>
+    <span class="src">영란은행, 2026년 12월 통화정책 요약문, 2026-12-17</span>
+  </blockquote>
+
+  <p>동결을 이끈 숫자 가운데 하나는 물가 정점의 하향이었다. 에너지 선물 곡선(12월 14일 종가 기준)을 반영한 은행 직원의 기계적 추정에서 CPI 정점은 <b>2027년 중반 약 4%</b>로, 11월 보고서의 <b>약 5%</b>에서 내려왔다. 브렌트 현물과 영국 도매 가스는 11월 보고서 기준 기간보다 각각 23%, 18% 하락했다. 다만 의사록은 분쟁이 끝나지 않았고, 정유 가동과 유럽 가스 재고가 불안하며, 에너지 가격이 오래 높은 채로 남으면 간접 효과가 번질 수 있다고 경고했다.</p>
+
+  <h3>4. 일본은행 — 31년 만의 최고금리, 2026년 세 번째 인상</h3>
+  <p>일본은행(BOJ) 정책위원회는 12월 18일 <b>7 대 2</b>로 무담보 익일물 콜금리 지침을 <b>“약 1.50%”</b>로 올렸다(종전 약 1.25%). 보완예금기구 적용 금리는 1.50%, 기본대출금리는 1.75%로 바뀌었고 모두 <b>12월 21일 발효</b>다.</p>
+
+  <p>2026년의 인상은 세 차례다 — 6월 16일(7 대 1, 약 1.0%), 9월 18일(7 대 2, 약 1.25%), 12월 18일(7 대 2, 약 1.50%). 그 밖의 회의(1월 23일, 3월 19일, 4월 28일, 7월 31일, 10월 30일)는 금융시장운영 지침을 바꾸지 않았다. 지지통신은 한 해 세 차례 인상이 <b>1989년 이후 처음</b>이고 새 정책금리가 <b>1995년 4월 이후 최고</b>라고 전했다. AP 통신은 “31년 만의 최고”라고 표현했다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:20%">결정일</th><th style="width:28%">무담보 콜금리 지침 (발효)</th><th style="width:18%">표결</th><th>메모</th></tr></thead>
+    <tbody>
+      <tr><td>2026-06-16</td><td>약 1.0% (6/17)</td><td>7 대 1</td><td>보완예금 1.0% · 기본대출 1.25%</td></tr>
+      <tr><td>2026-09-18</td><td>약 1.25% (9/24)</td><td>7 대 2</td><td>보완예금 1.25% · 기본대출 1.5%</td></tr>
+      <tr><td><b>2026-12-18</b></td><td><b>약 1.50% (12/21)</b></td><td><b>7 대 2</b></td><td>보완예금 1.50% · 기본대출 1.75%</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: 일본은행 「Change in the Guideline for Money Market Operations」 2026-06-16·09-18·12-18, 「Statements on Monetary Policy 2026」.</p>
+
+  <blockquote>
+    “은행은 무담보 익일물 콜금리를 약 1.5%로 유지하도록 권장한다.”
+    <span class="en">“The Bank will encourage the uncollateralized overnight call rate to remain at around 1.5 percent.”</span>
+    <span class="src">일본은행, 「Change in the Guideline for Money Market Operations」, 2026-12-18</span>
+  </blockquote>
+
+  <p>이유로 BOJ는 <b>AI 관련 수요 확대와 높은 원유 가격, 엔화 약세</b>를 반영해 생산자물가(PPI) 상승률이 높은 수준을 이어 갔고, 기업 간 거래 가격 압력이 소비자물가로 뚜렷하게 번지며 임금 인상의 판가 전가가 계속되고 있다고 적었다. 그러면서 <b>기저 CPI 인플레이션이 2% 목표와 대체로 부합하는 수준</b>이라고 평가했다. 금융 여건에 대해서는 “완화적이며, 정책금리 변경 뒤에도 완화적 금융 여건이 유지될 것으로 예상된다”고 했다.</p>
+
+  <p>앞으로의 정책 문장은 이렇다. <b>“경제·물가 및 금융 여건의 전개에 따라 정책금리를 계속 인상하고 통화완화 정도를 조정해 나갈 것.”</b> 조정의 시기와 속도는 중동 정세, AI 관련 전개, 환율 움직임을 포함한 리스크를 살펴 정한다고 했다. 반대한 2명은 아사다 도이치로(과거 인상의 누적 효과를 더 보기 위해 현 지침 유지)와 사토 아야노(최근 상·하방 불확실성 확대와 누적 효과를 신중히 보기 위해 현상 유지)다.</p>
+
+  <h3>5. 직전 주 연준 — 4.6% 점도표와의 대비</h3>
+  <p>직전 주 12월 9일 연준은 정책금리 목표범위를 25bp 올려 <b>4.00~4.25%</b>로 두었다. 표결은 <b>12 대 0</b>이었고, 성명은 “은행 시스템에 충분한 지급준비금을 유지하는 정책을 계속한다”고 적었다. “경제 활동이 강한 속도로 확장되고 있다”, “인플레이션이 여전히 높다”는 문장도 함께 나왔다. 이행 지침은 12월 10일 발효로 지급준비금 이자(IORB) 4.15%, 상설 레포 4.25%, 상설 역레포 4.00%, 창구 대출금리 4.25%를 정했다.</p>
+
+  <p>사건은 금리 결정 자체보다 새 점도표였다. 경제전망요약(SEP)의 연방기금금리 중위값은 2027년 말 <b>4.6%</b>(9월 4.1%), 2028년 4.1%, 2029년 3.6%, 장기 3.4%다. 2026년 말 4.1%에서 2027년 말 4.6%로 <b>50bp 높은 경로</b>이고, 2027년 중심경향은 4.6~4.9%다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:32%">12월 SEP 중위값</th><th class="n">2026</th><th class="n">2027</th><th class="n">2028</th><th class="n">2029</th><th class="n">장기</th></tr></thead>
+    <tbody>
+      <tr><td>연방기금금리 — 12월</td><td class="n">4.1%</td><td class="n">4.6%</td><td class="n">4.1%</td><td class="n">3.6%</td><td class="n">3.4%</td></tr>
+      <tr><td>연방기금금리 — 9월</td><td class="n">4.1%</td><td class="n">4.1%</td><td class="n">3.9%</td><td class="n">3.6%</td><td class="n">3.2%</td></tr>
+      <tr><td>PCE(개인소비지출) 물가</td><td class="n">3.7%</td><td class="n">2.4%</td><td class="n">2.2%</td><td class="n">2.0%</td><td class="n">2.0%</td></tr>
+      <tr><td>근원 PCE 물가</td><td class="n">3.3%</td><td class="n">2.7%</td><td class="n">2.3%</td><td class="n">2.0%</td><td class="n">—</td></tr>
+      <tr><td>실질 GDP 성장률</td><td class="n">2.9%</td><td class="n">2.5%</td><td class="n">2.2%</td><td class="n">2.3%</td><td class="n">2.2%</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: Board of Governors, 「Summary of Economic Projections」, 2026-12-09(Table 1). 18명이 응답했고 1명은 2028·2029년 전망을 내지 않았다. 근원 PCE의 장기 전망은 수집하지 않는다.</p>
+
+  <p>이 점도표를 이번 주의 세 결정 옆에 놓으면 그림이 선명해진다. 연준은 2027년 말 4.6%를 찍어 “아직 한 걸음 이상 남았다”는 쪽에 서 있고, ECB는 물가 전망을 올리며 “회의 때마다 데이터를 본다”고 했으며, BOJ는 “계속 인상”을 문서에 적었다. 영란은행만 그 시점을 한 회의 미뤘다. <b>세 곳은 같은 쪽을 가리키고, 한 곳이 속도를 늦춘 것</b>이다.</p>
+
+  <h3>6. 왜 속도가 갈렸나 — 같은 충격, 다른 출발선</h3>
+  <p>네 기관은 같은 충격을 보고 있다. 3월에 시작된 에너지 충격, 그리고 AI 투자와 정부 지출이 만든 수요다. 그런데 각자의 회의실 책상에 놓인 최신 숫자는 달랐다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:13%">중앙은행</th><th style="width:30%">각자의 최신 숫자</th><th style="width:24%">이번 선택</th><th>다음에 무엇을 보나</th></tr></thead>
+    <tbody>
+      <tr><td><b>ECB</b></td><td>11월 헤드라인 3.7% · 3분기 성장 0.2% · 실업률 6.6% · 2027년 물가 3.1% 전망</td><td>+25bp · “경로 미약속”</td><td>연말·연초 임금 협약, 에너지 가격, 환율</td></tr>
+      <tr><td><b>영란은행</b></td><td>11월 CPI 3.6% · 서비스 3.7% · 물가 정점 5%→4% 하향</td><td>4.00% 동결 5 대 4 · 2월 열어 둠</td><td>2월 보고서의 임금·가격 데이터, 2차 파급 효과</td></tr>
+      <tr><td><b>일본은행</b></td><td>엔저·원유·AI 수요로 PPI 높음 · CPI 상승 · 기저 물가 2% 부근</td><td>+25bp 7 대 2 · “계속 인상”</td><td>중동 정세, AI 관련 전개, 환율</td></tr>
+      <tr><td><b>미 연준</b></td><td>“인플레이션 여전히 높음” · 2026년 GDP 2.9% · PCE 3.7% · 2027년 점도표 4.6%</td><td>+25bp 12 대 0 · “충분한 지급준비금”</td><td>물가 경로, 고용, 2027년 전망의 유지 여부</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: 각 기관 성명·요약문·전망(2026-12-09~18). ‘최신 숫자’는 각 기관 문서에 적힌 값을 그대로 옮겼다.</p>
+
+  <p>이 표가 보여 주는 차이는 세 가지다. <b>첫째, 유로존은 물가 전망을 올렸고 영국은 내렸다.</b> 같은 에너지 충격이라도 ECB는 그 충격이 더 오래, 더 넓게 번진다고 봤고, 영란은행은 에너지 가격 하락으로 정점을 5%에서 4%로 낮췄다. <b>둘째, 일본은 다른 문제를 안고 있다.</b> 엔화 약세와 AI 수요가 수입 물가와 생산자 물가를 밀어 올리며, 기저 물가가 2% 목표에 막 도착한 상태다. <b>셋째, 미국은 성장이 강하다.</b> 2026년 성장 전망 2.9%에 PCE 3.7%다. 성장이 강한 곳은 덜 내려도 되고, 물가가 오래 눌러앉을수록 금리는 더 오래 높은 자리에 머문다.</p>
+
+  <h3>7. 판정 — 방향은 같고, 속도는 세 갈래, 그 속도는 데이터가 정한다</h3>
+  <p>이 글의 판정은 세 문장이다.</p>
+
+  <p><b>첫째, 이번 주에 갈린 것은 방향이 아니라 속도다.</b> 연준(12/9)·ECB(12/17)·BOJ(12/18)는 한 걸음씩 올렸고, 영란은행은 한 회의 멈췄다. 넷 모두 물가를 2%로 되돌리겠다는 같은 목표를 다시 확인했고, 어느 곳도 완화로 방향을 틀지 않았다.</p>
+
+  <p><b>둘째, 그 속도는 각자의 숫자가 정한다.</b> 유로존은 물가 전망을 올리며 2.75%를 “경계선”이라 불렀고, 영국은 정점 전망을 5%에서 4%로 낮추며 4.00%에서 한 회의 쉬었고, 일본은 엔저와 AI 수요 속에 1.50%로 31년 만의 최고에 올랐고, 미국은 4.6% 점도표로 2027년의 자리를 미리 찍어 두었다.</p>
+
+  <p><b>셋째, 그러므로 질문은 “누가 더 매섭나”가 아니라 “누가 더 오래, 얼마나 더 갈 수 있나”다.</b> 어느 중앙은행도 다음 걸음을 약속하지 않았다. ECB는 “경로를 미리 약속하지 않는다”고 썼고, 영란은행은 2월을 “가능”하다고 열어 두었고, BOJ는 “계속 인상”이라고만 적었다. 연준의 4.6%도 18명의 중위값이지 약속이 아니다. 이번 주가 보여 준 것은 방향의 통일이 아니라, <b>같은 방향을 각자의 속도로 가는 네 개의 회의실</b>이다.</p>
+
+  <div class="lens">
+    <div class="h">🏦 이번 주 월가 시선</div>
+    <div class="sub">Wall Street Lens · 12월 19일 적재된 Vigil 주간 리포트의 월가 리포트 3건 가운데 거시·산업 흐름에 해당하는 두 건. 개인 보유 종목·계좌와 무관하게, 요약 매체(UnHideA)가 옮긴 리포트의 문장만 정리했습니다.</div>
+
+    <div class="item">
+      <div class="t">① Citi — 미국 반도체 장비 서밋</div>
+      <div class="d">「US Semiconductor Equipment Summit shows no signs of AI demand cooling; supply constraints identified as key variable for 2027」 (원문 2026년 12월 15일 · UnHideA 12월 19일)</div>
+      <div class="m">씨티가 뉴욕 서밋에서 만난 중소형 반도체·장비사 10여 곳의 경영진은 <strong>2027년 장비·테스트·AI 인프라 전망에 대체로 긍정적</strong>이었다. AI 자금조달·데이터센터 건설 우려에도 <strong>수요 둔화 신호는 없었다</strong>. AEIS(어드밴스드 에너지 인더스트리즈)는 2027년 매출 성장 전망 <strong>약 30%</strong>를 재확인하며 고객 수요 전망이 자사 가정보다 높다고 했다. 눈에 걸리는 것은 수요가 아니라 <strong>공급</strong>이다 — AEIS는 부품 공급 제약이 <strong>2026년 4분기부터</strong> 심해져 2027년에 더 조여질 수 있다고 했고, ICHR(아이코아 홀딩스)는 <strong>유량제어 부품</strong>을 웨이퍼 공정 장비(WFE)의 최대 병목으로 꼽았다. 고객 지표는 <strong>2028년까지</strong> 성장을 가리켰다.</div>
+      <div class="u">원문: <a href="https://unhidea.com/en/articles/citi-us-semiconductor-equipment-summit-shows-no-signs-of-ai-35988c04">unhidea.com … Citi (2026-12-19)</a></div>
+    </div>
+
+    <div class="item">
+      <div class="t">② Goldman Sachs — 2027년 전망</div>
+      <div class="d">「U.S. growth is slowing but not in recession, bullish on stocks and gold in 2027」 (원문 2026년 12월 15일 · UnHideA 12월 19일)</div>
+      <div class="m">골드만삭스는 AI 투자 사이클의 자금조달 비용 상승·프로젝트 지연·수익률 우려와 금융여건 긴축(자체 지수 여름 이후 <strong>+100bp</strong>)을 반영해 2027년 4분기/2026년 4분기 성장 전망을 <strong>30bp 낮춰 2.0%</strong>로 제시했다. 향후 12개월 침체 확률은 <strong>15%→20%</strong>로 올렸지만 여전히 낮은 수준으로 봤다. 기본 시나리오는 <strong>연준의 마지막 인상 3월 → 2027년 말~2028년 초 인하</strong>이고, 미국 밖에서는 <strong>ECB·BOJ·영란은행이 가까운 시기에 추가 긴축</strong>할 것으로 봤다. 2027년 교차자산 시각은 <strong>수익률 하락·달러 점진적 약세·주식 강세</strong>, 크레딧에는 신중, 금은 반등이다.</div>
+      <div class="u">원문: <a href="https://unhidea.com/en/articles/goldman-sachs-u-s-growth-is-slowing-but-not-in-recession-01d99ae8">unhidea.com … Goldman Sachs (2026-12-19)</a></div>
+    </div>
+
+    <div class="item" style="border-top:1px solid #e8dcc0;padding-top:14px;">
+      <div class="m" style="font-size:.9rem;color:#6b5a33;">두 리포트를 겹쳐 놓으면 이렇게 정리됩니다. ①은 병목이 수요가 아니라 공급이라고 하고, ②는 성장이 둔해지지만 침체는 아니라고 본다 — 두 리포트 모두 AI 투자 사이클을 공통 변수로 듭니다.</div>
+    </div>
+  </div>
+
+  <div class="weak">
+    <b>약한 고리를 먼저 밝힙니다</b> — 이 글의 결론이 기대는 곳곳에 아직 굳지 않은 부분이 있습니다.
+    <div style="margin-top:10px">① <strong>이 글은 네 결정을 하나의 ‘속도 분기’로 묶지만, 어느 기관도 다른 기관과의 정책 조율을 언급하지 않았습니다.</strong> 공통 원인이 있다고 주장하지 않고, 같은 시기에 나온 각 기관의 독립 결정으로만 씁니다.</div>
+    <div style="margin-top:10px">② <strong>ECB는 성명에 표결 수를 적지 않습니다.</strong> 이 글은 찬반 구도를 주장하지 않습니다.</div>
+    <div style="margin-top:10px">③ <strong>영국의 CPI 정점 약 4%는 기계적 추정입니다.</strong> 12월 14일 종가 기준 에너지 선물 곡선을 반영한 은행 직원의 계산이며, 선물 가격이 바뀌면 정점도 바뀝니다.</div>
+    <div style="margin-top:10px">④ <strong>일본은행의 “계속 인상”은 방향이지 일정이 아닙니다.</strong> 다음 인상 시점과 폭은 정해지지 않았습니다.</div>
+    <div style="margin-top:10px">⑤ <strong>연준의 4.6%는 위원 18명의 중위값입니다.</strong> 1명은 2028·2029년 전망을 내지 않았고, 실제 경로는 데이터가 정합니다.</div>
+    <div style="margin-top:10px">⑥ <strong>ECB의 2027년 물가 3.1%는 스태프 전망입니다.</strong> 실현 여부는 아직 모릅니다.</div>
+    <div style="margin-top:10px">⑦ <strong>에너지 충격이 얼마나 더 지속될지는 모릅니다.</strong> 영란은행 의사록도 분쟁 미해결, 정유 가동, 유럽 가스 재고를 리스크로 들었습니다.</div>
+    <div style="margin-top:10px">⑧ <strong>월가 시선의 두 리포트는 요약 매체(UnHideA)가 옮긴 투자은행(IB) 리포트입니다.</strong> IB 원문 PDF는 직접 대조하지 않았습니다.</div>
+    <div style="margin-top:10px">⑨ <strong>프랑스 사회보장 기여금, ETS2, 독일 의료 제도 개편이 물가에 미치는 크기는 수치로 확인하지 않았습니다.</strong> 라가르드 총재가 기자회견에서 언급한 사실만 담았습니다.</div>
+  </div>
+
+  <h3>다음 관문</h3>
+  <p><b>① 2027년 1월 21~22일, 일본은행.</b> “계속 인상”의 다음 시점과 폭. 중동 정세, AI 관련 전개, 환율이 변수로 적혀 있다.</p>
+  <p><b>② 2027년 1월 26~27일, FOMC.</b> 2027년 말 4.6% 점도표가 유지되는지. 2026년 말 4.1%에서 50bp 높은 경로가 그대로인지.</p>
+  <p><b>③ 2027년 2월 3~4일, ECB.</b> 예금금리 2.75%에서 추가 인상이 나오는지. ECB는 “경로를 약속하지 않는다”고만 적었다.</p>
+  <p><b>④ 2027년 2월 4일, 영란은행.</b> 5 대 4의 반대 4명이 원한 4.25%로 인상하는지. 2월 보고서의 임금·가격 데이터가 근거가 된다.</p>
+  <p><b>⑤ 연말·연초의 임금과 3월의 새 전망.</b> ECB가 주의 깊게 지켜보겠다고 한 유로존 임금 협약, 그리고 각 기관이 다시 숫자를 바꿔 내놓는 시점.</p>
+
+  <h3>한 줄 요약</h3>
+  <p>12월 셋째 주, ECB와 BOJ는 또 올렸고 영란은행은 5 대 4로 멈췄다. 직전 주 연준의 2027년 점도표는 2026년 말보다 50bp 높은 4.6%를 찍어 두었다. 방향은 같았다 — 에너지 충격을 받은 넷 모두 물가를 2%로 되돌리겠다고 다시 확인했다. 갈린 것은 속도이고, 그 속도는 각자의 물가·성장·임금 숫자가 정한다. 어느 곳도 다음 걸음을 약속하지 않았다.</p>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 중앙은행</div>
+    <ol>
+      <li><span class="tier">1차</span>European Central Bank, 「Monetary policy decisions」, 2026-12-17 — <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html">ecb.europa.eu</a> (예금 2.75%·기준 2.90%·한계대출 3.15%, 12-23 발효, 스태프 전망, “경로 미약속”)</li>
+      <li><span class="tier">1차</span>European Central Bank, 「Monetary policy statement (with Q&A)」, 2026-12-17 — <a href="https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html">ecb.europa.eu</a> (11월 HICP(조화소비자물가지수) 3.7%, r* 발언, 환율·임금)</li>
+      <li><span class="tier">1차</span>European Central Bank, 「Key ECB interest rates」 — <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html">ecb.europa.eu</a> (2026-06-17·09-16·12-23 발효 금리표)</li>
+      <li><span class="tier">1차</span>European Central Bank, 「Monetary policy decisions」, 2026-10-29 — <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html">ecb.europa.eu</a> (동결 2.50%·2.65%·2.90%)</li>
+      <li><span class="tier">1차</span>European Central Bank, 「Monetary policy decisions」, 2026-09-10 — <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html">ecb.europa.eu</a> (9월 전망)</li>
+      <li><span class="tier">1차</span>European Central Bank, 「Schedules for the meetings of the Governing Council and General Council」 — <a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html">ecb.europa.eu</a> (2027-02-03~04)</li>
+      <li><span class="tier">1차</span>Bank of England, 「Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes」, 2026-12-17 — <a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026">bankofengland.co.uk</a> (5 대 4, CPI 3.6%, 정점 약 4%, 2월 가능)</li>
+      <li><span class="tier">1차</span>Bank of England, 「Bank rate increased to 4% — November 2026 Monetary Policy Summary and Minutes」, 2026-11-05 — <a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026">bankofengland.co.uk</a> (8 대 1, 3.75%→4.00%)</li>
+      <li><span class="tier">1차</span>Bank of Japan, 「Change in the Guideline for Money Market Operations」, 2026-12-18 — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">boj.or.jp (PDF)</a> (7 대 2, 약 1.50%, 12-21 발효)</li>
+      <li><span class="tier">1차</span>Bank of Japan, 「Change in the Guideline for Money Market Operations」, 2026-09-18 · 2026-06-16 — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf">2026-09-18 (PDF)</a> · <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260616a.pdf">2026-06-16 (PDF)</a></li>
+      <li><span class="tier">1차</span>Bank of Japan, 「Statements on Monetary Policy 2026」 — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm">boj.or.jp</a> · <a href="https://www.boj.or.jp/en/">홈페이지</a> (다음 회의 2027-01-21~22)</li>
+      <li><span class="tier">1차</span>Board of Governors, 「Federal Reserve issues FOMC statement」, 2026-12-09 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">federalreserve.gov</a> (25bp, 4.00~4.25%, 12 대 0)</li>
+      <li><span class="tier">1차</span>Board of Governors, 「Implementation Note issued December 9, 2026」 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm">federalreserve.gov</a> (IORB 4.15%, SRF(상설레포기구) 4.25%, ON RRP(역레포기구) 4.00%)</li>
+      <li><span class="tier">1차</span>Board of Governors, 「Summary of Economic Projections」, 2026-12-09 — <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">federalreserve.gov</a> (2027년 4.6%, 2028년 4.1%, 2029년 3.6%)</li>
+      <li><span class="tier">1차</span>Board of Governors, 「FOMC meeting calendar」 — <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">federalreserve.gov</a> (2027-01-26~27)</li>
+    </ol>
+    <div class="grp">2차 — 보도·시세</div>
+    <ol>
+      <li><span class="tier">2차</span>AP News (Yuri Kageyama), 「Japan's central bank raises its benchmark interest rate to around 1.5%」, 2026-12-18 — <a href="https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c">apnews.com</a></li>
+      <li><span class="tier">2차</span>Jiji Press (via nippon.com), 「(Update) BOJ Decides to Hike Policy Rate to 1.5 Pct」, 2026-12-18 — <a href="https://www.nippon.com/en/articles/-/59168">nippon.com</a> (1989년 이후 첫 3회 인상, 1995년 4월 이후 최고)</li>
+      <li><span class="tier">2차</span>Japan Property Insight, 「BOJ Raises Policy Rate to 1.5% on a 7-2 Vote」, 2026-12-17/18 — <a href="https://www.tochieye.com/en/news/boj-december-2026-hike-1-5-percent-2026-12/">tochieye.com</a> · Business Times, 2026-12-18 — <a href="https://www.businesstimes.com.sg/international/bank-japan-raises-rates-31-year-high-signals-more-hikes">businesstimes.com.sg</a></li>
+    </ol>
+    <div class="grp">기관 리포트 — 월가 시선</div>
+    <ol>
+      <li><span class="tier">2차</span>UnHideA, 「Citi: US Semiconductor Equipment Summit shows no signs of AI demand cooling; supply constraints identified as key variable for 2027」, 2026-12-19 (원문 Citi 2026-12-15) — <a href="https://unhidea.com/en/articles/citi-us-semiconductor-equipment-summit-shows-no-signs-of-ai-35988c04">unhidea.com</a></li>
+      <li><span class="tier">2차</span>UnHideA, 「Goldman Sachs: U.S. growth is slowing but not in recession, bullish on stocks and gold in 2027」, 2026-12-19 (원문 Goldman Sachs 2026-12-15) — <a href="https://unhidea.com/en/articles/goldman-sachs-u-s-growth-is-slowing-but-not-in-recession-01d99ae8">unhidea.com</a></li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 수치는 2026년 12월 19일 10시(한국시간)까지 공개된 값입니다. 2027년 1~2월 중앙은행의 결정, ECB 스태프 전망의 실현, 영국 CPI 정점, 일본은행의 다음 인상 시점, 에너지 충격의 지속 여부는 이 글을 쓰는 시점에 확정되지 않았습니다. 네 결정의 연결은 편집자의 해석이며 인과관계를 주장하지 않습니다. 월가 시선의 기관 리포트는 요약 매체를 통해 확인한 내용입니다. 투자 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/weekly-11-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

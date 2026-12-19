@@ -4,7 +4,7 @@
  "author": "글 쓰는 범고래 (ORCA)",
  "canonical_site": "https://orcasignal.pages.dev",
  "feed_url": "https://orcasignal.pages.dev/signals.json",
- "updated_at": "2026-12-18",
+ "updated_at": "2026-12-19",
  "language": "ko",
  "verification_policy_url": "https://orcasignal.pages.dev/verify-system",
  "archive_url": "https://orcasignal.pages.dev/archive",
@@ -12,13 +12,13 @@
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 29,
+  "items": 31,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
    "daily": 8,
-   "weekly": 11,
-   "weekly-map": 4,
+   "weekly": 12,
+   "weekly-map": 5,
    "deep-research": 6
   }
  },
@@ -34,6 +34,355 @@
   "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
  },
  "items": [
+  {
+   "id": "weekly-11",
+   "series": "weekly",
+   "number": 11,
+   "title": "금리는 같은 방향이었고, 속도는 세 갈래였다 — ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표",
+   "subtitle": "12월 셋째 주 ECB와 BOJ는 또 올렸고, 영란은행은 5 대 4로 멈췄다. 직전 주 연준의 2027년 점도표 중위값은 4.6%였다 — 방향은 같고, 속도는 세 갈래며, 그 속도는 데이터가 정한다",
+   "published_at": "2026-12-19",
+   "url": "https://orcasignal.pages.dev/weekly-11",
+   "summary": "12월 18일(도쿄) 일본은행(BOJ)은 7 대 2로 무담보 익일물 콜금리 지침을 약 1.25%에서 약 1.50%로 올렸다(12-21 발효). 하루 전인 12월 17일(프랑크푸르트) 유럽중앙은행(ECB)은 세 정책금리를 25bp 올려 예금금리 2.75%·주요 재융자 운영 2.90%·한계대출 3.15%로 했고(12-23 발효), 같은 날 런던에서 영란은행은 기준금리를 5 대 4로 4.00%에 동결했다 — 반대한 4명은 4.25% 인상을 원했고 요약문은 '이르면 2월의 추가 인상은 가능하다'고 적었다. 그 전 주 12월 9일 FOMC는 25bp 인상(4.00~4.25%, 12 대 0) 뒤 경제전망요약(SEP)에 2027년 말 금리 중위값 4.6%를 찍었다(9월 4.1%, 2026년 말 4.1%보다 50bp 높은 경로). ECB 스태프는 헤드라인 물가 전망을 2026·2027년 3.1%로 올렸고(11월 헤드라인 3.7%, 근원 2.4%), 영란은행은 CPI 3.6%·서비스 3.7%에 정점 전망을 11월의 약 5%에서 2027년 중반 약 4%로 낮췄다. 같은 주 시장은 S&P 500 7,301.33(+3.33%), 나스닥 24,888.18(+5.51%), 미 10년물 4.979%(+9.6bp), VIX 17.39, 달러지수 106.441이었다. 월가 시선: 씨티는 AI 수요 둔화 신호 없이 2027년의 병목이 공급이라고 했고, 골드만삭스는 2027년 4분기 성장 전망을 2.0%로 낮추며(미국 침체 확률 15%→20%) 연준의 마지막 인상을 3월로 봤다. 판정: 방향은 모두 위쪽이고, 갈린 것은 다음 한 걸음의 시점이다.",
+   "key_metrics": [
+    {
+     "name": "ECB 예금금리",
+     "value": "2.75%",
+     "unit": "%",
+     "as_of": "2026-12-17",
+     "note": "25bp 인상, 12-23 발효. 주요 재융자 2.90%·한계대출 3.15%"
+    },
+    {
+     "name": "영란은행 기준금리",
+     "value": "4.00%",
+     "unit": "%",
+     "as_of": "2026-12-17",
+     "note": "5 대 4 동결. 반대 4명은 4.25% 인상. 다음 회의 2027-02-04"
+    },
+    {
+     "name": "BOJ 무담보 콜금리",
+     "value": "약 1.50%",
+     "unit": "%",
+     "as_of": "2026-12-18",
+     "note": "7 대 2 인상, 12-21 발효. 2026년 세 번째 인상"
+    },
+    {
+     "name": "미 연준 목표범위",
+     "value": "4.00~4.25%",
+     "unit": "%",
+     "as_of": "2026-12-09",
+     "note": "25bp 인상, 12 대 0. IORB 4.15%·SRF 4.25%·ON RRP 4.00%"
+    },
+    {
+     "name": "2027년 말 점도표 중위값",
+     "value": "4.6%",
+     "unit": "%",
+     "as_of": "2026-12-09",
+     "note": "9월 4.1%에서 +50bp. 중심경향 4.6~4.9%, 범위 3.6~4.9%"
+    },
+    {
+     "name": "ECB 2027년 물가 전망",
+     "value": "3.1%",
+     "unit": "%",
+     "as_of": "2026-12-17",
+     "note": "헤드라인. 9월 2.5%에서 상향. 근원 2.8%"
+    },
+    {
+     "name": "영국 CPI",
+     "value": "3.6%",
+     "unit": "%",
+     "as_of": "2026-11",
+     "note": "서비스 3.7%. 정점 전망 2027년 중반 약 4%(11월 보고서 약 5%)"
+    },
+    {
+     "name": "S&P 500",
+     "value": "7,301.33",
+     "unit": "pt",
+     "as_of": "2026-12-18",
+     "note": "12/11 대비 +3.33%. 52주 고점 7,844.52"
+    },
+    {
+     "name": "미 10년물",
+     "value": "4.979%",
+     "unit": "%",
+     "as_of": "2026-12-18",
+     "note": "12/11 대비 +9.6bp"
+    },
+    {
+     "name": "VIX",
+     "value": "17.39",
+     "unit": "pt",
+     "as_of": "2026-12-18",
+     "note": "12/11 23.25에서 −5.86"
+    },
+    {
+     "name": "달러지수",
+     "value": "106.441",
+     "unit": "pt",
+     "as_of": "2026-12-18",
+     "note": "12/11 대비 +0.88%"
+    },
+    {
+     "name": "WTI",
+     "value": "81.05달러",
+     "unit": "USD",
+     "as_of": "2026-12-18",
+     "note": "1월물 종가. 52주 고점 119.48달러"
+    }
+   ],
+   "source_count": 23,
+   "domains": [
+    "자본",
+    "통화정책",
+    "중앙은행"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "The Direction Was the Same, the Speed Split Three Ways — ECB and BOJ Hiked Again, the Bank of England Held 5–4, and the Fed's 4.6% Dot Plot",
+   "url_en": "https://orcasignal.pages.dev/weekly-11-en",
+   "related_ids": [
+    "map-05",
+    "daily-07",
+    "weekly-10"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "European Central Bank, \"Monetary policy decisions,\" 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "European Central Bank, \"Monetary policy statement (with Q&A),\" 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "European Central Bank, \"Key ECB interest rates\"",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "European Central Bank, \"Monetary policy decisions,\" 2026-10-29",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "European Central Bank, \"Monetary policy decisions,\" 2026-09-10",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "Bank of England, \"Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes,\" 2026-12-17",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "tier": "primary",
+     "source": "Bank of England, \"Bank rate increased to 4% — November 2026 Monetary Policy Summary and Minutes,\" 2026-11-05",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
+    },
+    {
+     "tier": "primary",
+     "source": "Bank of Japan, \"Change in the Guideline for Money Market Operations,\" 2026-12-18",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Bank of Japan, \"Statements on Monetary Policy 2026\"",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Federal Reserve issues FOMC statement,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Summary of Economic Projections,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+     "tier": "secondary",
+     "source": "AP News (Yuri Kageyama), \"Japan's central bank raises its benchmark interest rate to around 1.5%,\" 2026-12-18",
+     "url": "https://apnews.com/article/boj-japan-yen-rate-economy-655a56fd3df89ad97fb37e604f8f859c"
+    }
+   ]
+  },
+  {
+   "id": "map-05",
+   "series": "weekly-map",
+   "number": 5,
+   "title": "금리는 세 갈래로 갈렸고, 자본과 기술의 선은 숫자로 다시 그어졌다",
+   "subtitle": "12월 셋째 주 ECB와 BOJ는 올렸고 영란은행은 5 대 4로 멈췄다. 같은 주 미국은 양자·반도체 네 품목을 1,500와트·4.5K·30ppm 같은 문턱으로 세계 허가 대상에 묶었고, 스테이블코인 새 문에는 비율 대신 5백만 달러의 바닥을 걸었으며, 기존 은행의 자본 요구치는 4.1% 낮췄다 — 이번 주의 선은 법이 아니라 숫자로 그어졌다",
+   "published_at": "2026-12-19",
+   "url": "https://orcasignal.pages.dev/map-05",
+   "summary": "12월 셋째 주에 세 종류의 선이 숫자로 다시 그어졌다. 금리 — ECB는 12월 17일 25bp 올려 예금금리 2.75%(12-23 발효), BOJ는 18일 7 대 2로 약 1.50%로 올렸고(12-21 발효), 영란은행은 17일 5 대 4로 4.00%를 동결했다(반대 4명은 4.25%). 그 전 주 12월 9일 연준은 25bp 인상(4.00~4.25%, 12 대 0) 뒤 2027년 말 점도표 중위값을 4.6%로 찍었다. 자본 — OCC는 12월 14일 지급 스테이블코인 발행사 인가·웨이버 접수를 시작하며 비율이 아니라 500만 달러의 고정 자본 바닥(12 CFR §15.41)과 12개월치 비용 백스톱을 걸었고, FDIC는 같은 날 최종규칙(91 FR 82356)에서 발행 자회사를 은행 자본 계산에서 연결 해제했다(시행 2027-01-18). 연준은 12월 10일 자본규제 4대 기둥을 완성하며 카테고리 I·II 은행의 CET1 요구치를 4.1% 낮췄다(시행 2028-01-01, 쿡 이사 반대). 기술 — BIS는 12월 15일 91 FR 82664로 헬륨 냉동시스템(4.5K에서 1,500W 이상)·Cryo-ECAD·초안정 공진기(30ppm 미만)·BSPD 소프트웨어·기술에 목적지와 무관한 세계 전역 허가를 걸었고(허가예외는 GOV와 STA 상품군 A:5 38개국 — 한국 포함, 대만·싱가포르 제외), 11월 19일 원격접속 규칙(91 FR 74970, 1,200만 aggregate TPP, 유예 2027-02-17)과 함께 CFIUS '핵심기술' 표지가 됐다. 12월 17일 상원 청문회에서 러트닉 상무장관은 위치검증 '몇 주 안', 벽돌화 '한 달 안' 규칙을 예고했으나 12-18 기준 원문은 없다. 12월 16일 칩보안법 문구를 실은 국방수권법은 하원 205 대 216으로 부결됐다. 시장: S&P 500 7,301.33(+3.33%), 나스닥 24,888.18(+5.51%), 미 10년물 4.979%, VIX 17.39, 달러지수 106.441. 판정: 이번 주의 선은 법 조문이 아니라 기관이 정한 숫자와 날짜로 그어졌다.",
+   "key_metrics": [
+    {
+     "name": "ECB 예금금리",
+     "value": "2.75%",
+     "unit": "%",
+     "as_of": "2026-12-17",
+     "note": "25bp 인상, 12-23 발효. 2026년 세 번째 인상"
+    },
+    {
+     "name": "BOJ 무담보 콜금리",
+     "value": "약 1.50%",
+     "unit": "%",
+     "as_of": "2026-12-18",
+     "note": "7 대 2 인상, 12-21 발효. 1995년 4월 이후 최고"
+    },
+    {
+     "name": "영란은행 기준금리",
+     "value": "4.00%",
+     "unit": "%",
+     "as_of": "2026-12-16",
+     "note": "5 대 4 동결. 반대 4명은 4.25% 인상. 다음 회의 2027-02-04"
+    },
+    {
+     "name": "2027년 말 점도표 중위값",
+     "value": "4.6%",
+     "unit": "%",
+     "as_of": "2026-12-09",
+     "note": "9월 4.1%에서 +50bp"
+    },
+    {
+     "name": "스테이블코인 최소자본",
+     "value": "$5M",
+     "unit": "USD",
+     "as_of": "2026-12-14",
+     "note": "12 CFR §15.41(a)(1). 인가 조건 금액과 큰 쪽을 36개월 유지"
+    },
+    {
+     "name": "대형은행 CET1 요구치 변화",
+     "value": "−4.1%",
+     "unit": "%",
+     "as_of": "2026-12-10",
+     "note": "카테고리 I·II. 시행 2028-01-01. eSLR 포함 Tier 1 −5.9%"
+    },
+    {
+     "name": "양자·BSPD 문턱",
+     "value": "1,500W·4.5K·30ppm",
+     "unit": "—",
+     "as_of": "2026-12-15",
+     "note": "헬륨 냉동 4.5K에서 1,500W 이상·공진기 30ppm 미만·레이저 10kHz 미만·기판 1.0Å rms. 91 FR 82664"
+    },
+    {
+     "name": "원격접속 계산력 문턱",
+     "value": "1,200만",
+     "unit": "aggregate TPP",
+     "as_of": "2026-11-19",
+     "note": "91 FR 74970 §744.24. 90일 유예 2027-02-17"
+    },
+    {
+     "name": "S&P 500",
+     "value": "7,301.33",
+     "unit": "pt",
+     "as_of": "2026-12-18",
+     "note": "12/11 대비 +3.33%"
+    },
+    {
+     "name": "미 10년물",
+     "value": "4.979%",
+     "unit": "%",
+     "as_of": "2026-12-18",
+     "note": "12/11 대비 +9.6bp"
+    },
+    {
+     "name": "VIX",
+     "value": "17.39",
+     "unit": "pt",
+     "as_of": "2026-12-18",
+     "note": "12/11 23.25"
+    },
+    {
+     "name": "달러지수",
+     "value": "106.441",
+     "unit": "pt",
+     "as_of": "2026-12-18",
+     "note": "12/11 대비 +0.88%"
+    }
+   ],
+   "source_count": 30,
+   "domains": [
+    "자본",
+    "기술",
+    "지정학"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "Rates Split Three Ways, and the Lines for Capital and Technology Were Redrawn in Numbers",
+   "url_en": "https://orcasignal.pages.dev/map-05-en",
+   "related_ids": [
+    "weekly-11",
+    "daily-07",
+    "daily-06",
+    "daily-08"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "European Central Bank, \"Monetary policy decisions\" · \"Key ECB interest rates,\" 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "European Central Bank, \"Monetary policy statement (with Q&A),\" 2026-12-17",
+     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+    },
+    {
+     "tier": "primary",
+     "source": "Bank of England, \"Bank Rate maintained at 4% — December 2026 Monetary Policy Summary and Minutes,\" 2026-12-17",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "tier": "primary",
+     "source": "Bank of Japan, \"Change in the Guideline for Money Market Operations,\" 2026-12-18",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Federal Reserve issues FOMC statement,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Summary of Economic Projections,\" 2026-12-09",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "OCC, \"OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers,\" News Release 2026-115, 2026-12-14",
+     "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+    },
+    {
+     "tier": "primary",
+     "source": "FDIC, GENIUS Act final rule, 91 FR 82356, 2026-12-14",
+     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Fact Sheet on Draft Final Rules to Modernize the Regulatory Capital Framework,\" 2026-12-10",
+     "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/fact-sheet-20261210.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "BIS, \"Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies,\" IFR, 91 FR 82664, 2026-12-15",
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+    },
+    {
+     "tier": "primary",
+     "source": "BIS, \"Addressing Remote Access to Advanced Semiconductors,\" IFR, 91 FR 74970, 2026-11-19",
+     "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    },
+    {
+     "tier": "primary",
+     "source": "U.S. Senate Banking Committee, \"Oversight of U.S. Export Controls,\" 2026-12-17",
+     "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    }
+   ]
+  },
   {
    "id": "daily-08",
    "series": "daily",
