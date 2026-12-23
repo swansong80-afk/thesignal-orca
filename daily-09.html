@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>331-0의 칩 국경 — 서명은 미정, 반발은 즉시 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#7c231a; --accent:#B23A2E;
+    --box:#fdf4f3; --boxline:#efd5d2;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.86rem; font-weight:500; color:var(--muted); letter-spacing:0;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 지정학 #B23A2E */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#fbf7f6;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  table.dt td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  table.dt thead th.num{text-align:right;}
+  table.dt tfoot td{background:#faeeec;font-weight:700;color:var(--cap);border-top:1px solid var(--boxline);}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+    table.dt.sz td, table.dt.sz th{padding:6px 6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-09">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-09">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-09-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-09">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="331-0의 칩 국경 — 서명은 미정, 반발은 즉시">
+<meta property="og:description" content="12월 20일 상원이 만장일치로, 21일 하원이 331 대 0으로 《수출통제 현대화법 2026》을 통과시켜 22일 성안본이 대통령에게 갔다. 대중국 AI 칩 통제를 행정규칙에서 법률로 올리고, 동맹에 150일 정렬을 요구하고, 위치검증·모델 탈취·벌칙 4배를 한 법에 넣었다. 서명은 아직 없고, 중국·EU·네덜란드·일본의 반발은 이미 나왔다.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-09">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a class="on" href="/daily-09">KO</a><span>|</span><a href="/daily-09-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">지정학<span class="en">Geopolitics</span></div>
+  <div class="meta">
+    <b>발행</b> · Daily No.09 · 2026년 12월 23일<br>
+    <b>도메인</b> · 지정학 × 반도체 수출통제 × AI<br>
+    <b>신선도</b> · 2026년 12월 23일 16시 55분(한국시간)까지. 미 동부로는 12월 23일 오전 2시 55분이다. 확인된 마지막 값은 12월 22일 성안본 공표와 대통령 발언, 중국 상무부·EU·네덜란드·일본의 반응, 12월 22일 연방관보에 게재된 BIS(산업안보국) 엔티티리스트 47개사다. 서명도 거부권도 없다
+  </div>
+
+  <h1>331-0의 칩 국경 — 서명은 미정, 반발은 즉시</h1>
+  <h2 class="sub">12월 20일 상원이 만장일치로, 21일 하원이 331 대 0으로 《수출통제 현대화법 2026》을 통과시켜 22일 성안본이 대통령에게 갔다. 대중국 AI 칩 통제를 행정규칙에서 법률로 올리고, 동맹에 150일 정렬을 요구하고, 위치검증·모델 탈취·벌칙 4배를 한 법에 넣었다. 서명은 아직 없고, 중국·EU·네덜란드·일본의 반발은 이미 나왔다</h2>
+
+  <p class="lead">미 동부 <strong>2026년 12월 21일 오후 4시 33분</strong>. 하원 본회의장의 전자 투표판에 <strong>331 대 0</strong>이 떴다. 반대 0, 기권 0, 불참 101. 2/3 찬성이 필요한 ‘규칙 정지(suspension of the rules)’ 절차로 《수출통제 현대화법 2026》(상원 법안 <strong>S.6088</strong>)이 통과했다. 찬성표 331장 가운데 공화당이 166표, 민주당이 165표였다.</p>
+
+  <p>법안이 하원에 접수된 것은 그날 오전 10시였다. 오전 11시 1분 브라이언 매스트 의원(공화·플로리다)이 규칙 정지를 동의했고, 40분 토론 뒤 표결이 잡혔다. 이틀 전인 12월 20일, 톰 코튼 의원(공화·아칸소)이 발의한 이 법안은 상원에서 수정 없이 <strong>만장일치 동의(UC — 반대 없이 구두 동의로 처리하는 상원 절차)</strong>로 통과했다. 하원 표결은 한 번뿐이었다.</p>
+
+  <p>다음 날인 12월 22일, <strong>성안본(ENR — 양원을 통과해 대통령에게 보내는 최종 확정 문안)</strong>이 연방관보 출판국 사이트에 공표됐다. 같은 날 트럼프 대통령은 기자들에게 이렇게 말했다. “We'll see, I'm looking at it now.” 법안이 백악관에 도착했느냐는 질문에는 “I just got it.”이라고 답했다.</p>
+
+  <blockquote>
+    <p>“We'll see, I'm looking at it now.” / “I just got it.”</p>
+    <span class="src">도널드 트럼프 미 대통령, 2026-12-22 플로리다 마러라고 — ABC News 보도</span>
+  </blockquote>
+
+  <p>법은 아직 아니다. <strong>2026년 12월 23일 오후 4시 55분(한국시간)</strong>, 미 동부로는 23일 오전 2시 55분까지 의회 공식 기록에 서명도, 거부권도 없다. Congress.gov의 법안 상태는 “Passed House”이고 최신 조치는 21일 하원의 재고(再考) 동의 탁상 처리다. 백악관의 대통령 행위 목록에도 12월 21일 무연탄 관세 포고가 마지막이다.</p>
+
+  <p>그런데 반발은 이미 법인 것처럼 왔다. 12월 22일 중국 상무부는 “단호한 반격”을 예고했다. 유럽연합 집행위원회와 네덜란드 정부는 12월 21일 성명으로 제3편 MATCH(동맹에 대중 장비 통제 정렬을 요구하는 편) 법안을 이름으로 반대했고, 일본 경제산업상은 12월 22일 “각국이 자기 주권 아래 수출 관리를 한다는 전제를 훼손할 우려가 있다”고 말했다. 적성국보다 동맹이 먼저 법의 이름을 불렀다.</p>
+
+  <p>이 글은 다섯 가지를 한다. 331 대 0이 어떤 숫자인지 본다. 법이 넣은 다섯 개의 자물쇠를 성안본 원문으로 확인한다. 왜 반발이 동맹에서 먼저 나왔는지 본다. 같은 날 연방관보에 실린 47개 기업 명단이 이 법과 어떻게 다른 도구인지 가른다. 그리고 서명이 아직 없다는 사실 위에서 10일의 시계를 읽는다. 확인하지 못한 것은 확인하지 못했다고 적는다.</p>
+
+  <blockquote>
+    <p>한 법이 다섯 개의 국경을 그었다. 그 국경은 중국만을 향하지 않는다. 150일 안에 동맹의 수출통제 정책을 다시 쓰라고 요구하는 선이 먼저 동맹을 향한다.</p>
+  </blockquote>
+
+  <h3>331 대 0 — 반대표가 하나도 없었다</h3>
+  <p>표결 숫자부터 정리하자. 하원 서기실의 Roll Call 382 페이지는 찬성 331, 반대 0, 기권 0, 불참 101로 적는다. 정당별로는 공화당 166-0(불참 52), 민주당 165-0(불참 48), 무소속 0-0(불참 1)이다. 반대표가 한 장도 없었고, 기권도 없었다.</p>
+
+  <p>표결은 ‘규칙 정지 및 통과 동의(On Motion to Suspend the Rules and Pass)’였다. 통상 절차를 건너뛰고 곧바로 표결에 붙이는 대신 <strong>2/3 찬성</strong>을 요구하는 방식이다. 의사록에는 수정안 표결이 없다. 상원도 12월 20일 “수정 없이” 만장일치 동의로 통과시켰다. 법안은 코튼 의원이 발의했고, 공화 4명과 민주 3명이 공동발의자로 이름을 올렸다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:24%">날짜 (2026)</th><th>무엇이 있었나</th></tr></thead>
+    <tbody>
+      <tr><td><strong>12월 20일</strong></td><td>상원 — 코튼 의원(공화·아칸소) 발의, <strong>수정 없이 만장일치 동의(UC)</strong>로 통과. 공동발의 7명(공화 4·민주 3)</td></tr>
+      <tr><td><strong>12월 21일</strong></td><td>하원 — 오전 10시 접수, 40분 토론, <strong>Roll Call 382: 331 대 0</strong>(불참 101). 규칙 정지·2/3 요건. 오후 4시 34분 재고 동의 탁상 처리</td></tr>
+      <tr><td><strong>12월 22일</strong></td><td>성안본(ENR) 공표. 대통령 “We'll see, I'm looking at it now” / “I just got it”. 중국 상무부 답기자문, EU·네덜란드 성명, 일본 경제산업상 발언. BIS 엔티티리스트 47개사 연방관보 게재(효력 12월 18일)</td></tr>
+      <tr><td><strong>12월 23일 16:55 KST</strong></td><td>기준 시점 — Congress.gov “Passed House”, 최신 조치 12월 21일. 백악관 대통령 행위 최신 12월 21일. <strong>서명·거부권 없음</strong></td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: House Clerk Roll Call 382(2026-12-21) · Congress.gov S.6088 All-Info·All-Actions(2026-12-23 조회) · GovInfo BILLS-119s6088enr · White House Presidential Actions(2026-12-23 조회). 하원 서기실 페이지는 표결 시각을 오후 4시 33분, Congress.gov 의사록은 4시 34분으로 적는다(1분 차이는 기록 시각의 차이다).</p>
+
+  <p>하원 외교위원장 브라이언 매스트는 성명에서 이 법을 “의회 역사상 가장 포괄적인 수출통제 패키지”라고 불렀다. 그는 내용을 다섯 이름으로 소개했다 — OVERWATCH Act(최첨단 AI 칩의 대중 수출 차단·의회 감독), Remote Access Security Act(원격 접근 제한), Chip Security Act(밀수 방지 보안조치), MATCH Act(동맹에 150일 정렬을 요구하는 하드웨어 기술 통제 다자 정렬 법안), BLADE Act(대규모 적대적 증류 차단 — 미국 AI 모델 탈취 행위자 지목·제재). 그러나 성안본의 편 제목에 그 이름들은 없다. 성안본은 같은 내용을 제2편의 새 <strong>ECRA</strong>(2018년 수출통제개혁법, 50 U.S.C. 4801 이하) §1758A, 제3편, 제4편, 제6편으로 묶었다. 이 글은 법의 효력을 성안본 조문으로만 쓰고, 이름은 출처를 붙여 소개한다.</p>
+
+  <h3>법이 잠근 다섯 개의 자물쇠</h3>
+  <p>성안본은 7개 편이다. 제1편은 약칭, 제7편은 펜타닐 제재법의 종료일을 2033년 12월 31일로 옮기는 한 줄이다. 나머지 다섯 편이 국경을 그린다.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:17%">편</th><th>무엇을 잠그나</th><th style="width:33%">핵심 숫자·기한</th></tr></thead>
+    <tbody>
+      <tr><td><strong>제2편</strong><br>새 ECRA(2018년 수출통제개혁법) §1758A</td><td>우려국 기업에 대한 피포함·제한 IC(집적회로) 수출·재수출·역내이전 허가. 일반허가 금지. 네트워크·클라우드를 통한 원격 접근 허가</td><td>승인 <strong>15일 전</strong> 의회 통보 · 중국·마카오 물량 <strong>50% 상한</strong> · 제한 IC <strong>전면 거부</strong> · 원격 접근 규칙 <strong>60일</strong> · AI 전략 <strong>180일</strong></td></tr>
+      <tr><td><strong>제3편</strong><br>MATCH</td><td>핵심 병목 반도체 제조장비의 다자 정렬. 동맹이 정렬하지 않으면 그 나라 장비에 미국 관할권 확장</td><td>검토·목록 <strong>90일</strong> · 동맹 인증 <strong>150일</strong> · 미국 장비 통제 <strong>150일</strong> · 1회 90일 연장 · <strong>5년 일몰</strong></td></tr>
+      <tr><td><strong>제4편</strong><br>칩 보안</td><td>피포함 IC 제품의 ‘칩 보안 메커니즘’(감사·확인·핑 기반 위치검증). 킬 스위치·지오펜싱은 배제</td><td>보고 <strong>210일</strong> · 제안 규정 <strong>270일</strong> · 잠정최종규칙 <strong>1년</strong></td></tr>
+      <tr><td><strong>제5편</strong><br>집행</td><td>민사 벌칙·소추시효·허가 기한·해외 담당관·영향 보고</td><td><strong>$300,000→$120만</strong> · 거래가 2배→<strong>4배</strong> · 소추시효 <strong>10년</strong> · 결정 90/120일 · 담당관 30명 · 보고 360일</td></tr>
+      <tr><td><strong>제6편</strong><br>BLADE</td><td>모델 추출 공격 평가·공개 명단·엔티티리스트 결정·IEEPA(국제비상경제권한법) 제재</td><td>평가 <strong>90일</strong> · 보고·명단 <strong>210일</strong> · 엔티티리스트 결정 210일 · <strong>5년 종료</strong></td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: GovInfo S.6088 성안본(BILLS-119s6088enr) 제1~7편. 기한은 모두 제정일 기산.</p>
+
+  <h3>피포함과 제한 — 두 문턱</h3>
+  <p>§1758A는 칩을 제품명이 아니라 숫자로 나눈다. <strong>TPP</strong>(총처리성능 — ECCN 3A090 기술주석이 정한 연산 성능 지표)와 <strong>DRAM 대역폭</strong>(칩이 메모리와 주고받는 초당 데이터량), 성능밀도가 기준이다. 여기서 <strong>ECCN</strong>은 수출관리분류번호(통제 품목마다 붙는 번호)다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:17%">구분</th><th>정의 (성안본 §1758A(g))</th><th style="width:30%">우려국 기업에 대한 처리</th></tr></thead>
+    <tbody>
+      <tr><td><strong>피포함 IC</strong><br>covered</td><td>ECCN 3A090·4A090 등 해당 품목, 또는 기능상 동등·실질적으로 유사한 품목. 또는 디지털 처리장치가 <strong>TPP 4,800 이상</strong>, <strong>TPP 2,400 이상·성능밀도 1.6 이상</strong>, <strong>TPP 1,600 이상·성능밀도 3.2 이상</strong>, 또는 <strong>총 DRAM 대역폭 1,400GB/s 이상</strong>, 인터커넥트 1,100GB/s 이상, 합 1,700GB/s 이상인 칩</td><td>허가 대상. 승인 <strong>15일 전</strong> 의회 통보, 중국·마카오 물량 <strong>50% 상한</strong> 등 조건</td></tr>
+      <tr><td><strong>제한 IC</strong><br>restricted</td><td>피포함 IC 가운데 <strong>TPP 21,000 이상</strong> 또는 <strong>총 DRAM 대역폭 6,500GB/s 이상</strong></td><td><strong>모든 허가 거부.</strong> 우려국 밖이라도 모회사가 1260H(미국 국방수권법상 중국 군사기업 명단 조항) 중국 군사기업이면 거부</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: GovInfo S.6088 성안본 §1758A(g)(4)·(g)(7). 두 정의 모두 제품에 들어간 경우를 포함하되, 데이터센터용으로 설계·판매되지 않은 제품과 GPU 등이 아닌 CPU 계열 마이크로프로세서는 뺀다. ‘우려국’은 제정일 기준 국가군 <strong>D:5</strong>(미국이 무기금수·우려 대상국으로 묶은 나라군) 또는 포괄 무기금수 대상국이며 홍콩·마카오 특별행정구를 포함한다(§1758A(g)(3)).</p>
+
+  <p>어느 칩이 어느 쪽인지는 법이 제품명으로 적지 않는다. 보도는 엔비디아의 최첨단 블랙웰을 제한 IC에, 이전 세대 H200을 피포함 IC에 각각 예시했다(ABC News, 성안본 초안 기준). 이 글은 제품별 실제 분류를 확인하지 않았다.</p>
+
+  <p>허가 문턱의 무게는 숫자가 아니라 <strong>조건</strong>에 있다. 우려국 기업에 피포함 IC를 승인하려면 차관은 최소 15일 전에 하원 외교위와 상원 은행위에 허가 신청서와 제안된 허가 사본을 보내야 한다. 조건에는 미국 내 공급에 지연을 주지 않을 만큼 충분한 공급, 파운드리 생산능력의 중국 전용 금지, 중국과 마카오 누적 물량이 그 칩의 미국 내 최종사용자 인도 총량의 <strong>50%를 넘지 않을 것</strong>, 고객 확인(KYC) 절차로 비인가 원격 접근을 막을 것, 벨라루스·중국·쿠바·이란·마카오·북한·러시아의 원격 최종사용자 명단, 안보·기술 주도권에 부정적 영향이 없을 안전장치가 들어간다. 같은 법은 우려국 밖에 있으나 본사·최종모회사가 우려국인 기업에 대해서는 <strong>거부 추정(presumption of denial)</strong>으로 심사하게 한다.</p>
+
+  <p>원격 접근 조항도 법에 들어왔다. §1758A(f)는 제정일부터 <strong>60일 안에</strong>, 미국 관할 피포함·제한 IC에 대한 접근을 목적을 가진(purposeful), 알고 하는(knowing), 무모한(reckless), 또는 과실(negligent) 방식으로 제공하는 경우 허가를 요구하는 최종규칙을 내도록 한다. 접근에는 <strong>인터넷·클라우드 서비스 같은 네트워크 연결</strong>이 포함된다. 연산 문턱은 차관이 정한다. 180일 안에는 “미국 AI 승리 전략”을 의회에 내야 한다.</p>
+
+  <h3>동맹을 향한 국경 — MATCH, 150일</h3>
+  <p>제3편 <strong>MATCH</strong>(하드웨어 기술 통제 다자 정렬법 — Multilateral Alignment of Technology Controls on Hardware Act)는 이 법에서 가장 논쟁적인 대목이다. 골격은 세 단계다. 제정일부터 <strong>90일 안에</strong> 차관과 국무장관이 핵심 병목 반도체 제조장비와 우려국의 피포함 시설을 식별해 목록을 의회에 낸다. 목록에는 불화칼슘 액침 노광장비(ECCN 3B993.f.1의 일부), ECCN 3B001·3B002 장비·부품, 첨단 관통실리콘비아 증착·식각 장비, 첨단 하이브리드·열압착 본딩 장비 등이 포함된다. 건식 DUV(자외선) 노광장비는 빠진다.</p>
+
+  <p>다음이 <strong>150일</strong>이다. 차관과 국무장관은 각 동맹 공급국이 미국과 조화(harmonized)된 통제를 시행하고 있거나 미국 통제와 동시에 시행하겠다고 함께 인증해야 한다. 조화되지 않았다고 인증되면 차관은 그 나라에서 생산·수출되는 핵심 병목 장비에 <strong>미국의 관할권을 세우는 규정</strong>(전국 통제, 정비 허가, 포괄 최종사용 제한)을 내야 한다. 한시적 연장은 차관과 국무장관 공동으로 <strong>1회, 최대 90일</strong>뿐이고, 이 편은 제정일부터 <strong>5년 뒤 종료</strong>한다.</p>
+
+  <p>미국 기업 장비에도 같은 150일 안에 전국 통제가 걸린다. 하원 외교위는 “동맹이 150일 안에 통제를 정렬하지 않으면, 행정부는 미국과 동맹국에서 만든 미국 기술 사용 칩 제조 장비에 정렬된 수출통제를 시행한다”고 요약했다.</p>
+
+  <p>반발이 동맹에서 먼저 나온 이유가 여기 있다. 유럽연합 집행위원회는 12월 21일 성명에서 이 법안을 “유감스럽게 여긴다”며 “역외적 수출통제 조치는 긴밀한 파트너 사이의 적절한 방식으로 볼 수 없다”고 했다. 네덜란드 정부는 같은 날 “불필요하고 지혜롭지 못한 법안”이라며 “미국 의회가 네덜란드 같은 동맹국에 수출통제 정책을 고치도록 강요할 정당성을 찾을 수 없다”고 했다. 일본의 아카자와 료세이 경제산업상은 12월 22일 “각국이 자기 주권 아래 수출 관리를 한다는 전제를 훼손할 우려가 있다”고 말했다.</p>
+
+  <blockquote>
+    <p>“역외적 수출통제 조치는 이 원칙에 어긋나며, 긴밀한 파트너 사이의 적절한 방식으로 볼 수 없다.”</p>
+    <span class="src">유럽연합 집행위원회, 「미국 의회의 MATCH Act 채택에 관한 성명」, 2026-12-21</span>
+  </blockquote>
+
+  <p>중국 상무부는 12월 22일 13시 10분 답기자문에서 이 법이 MATCH 법안, AI 감독 법안, 칩보안 법안, 미국 AI 도용 방지 법안, 2018년 수출통제개혁법 개정안 등을 포함한다고 밝힌 뒤, 미국이 ‘국가안전’을 남용하고 ‘장완(長臂) 관할’과 제재 협박으로 다른 나라에 일방적 통제 정렬을 강요한다고 비판했다. 그리고 이렇게 적었다.</p>
+
+  <blockquote>
+    <p>“如美方一意孤行，中方必将坚决采取措施予以反制.”<br>미국이 고집을 꺾지 않으면 중국은 반드시 단호한 조치를 취해 반격하겠다.</p>
+    <span class="src">중국 상무부 대변인 답기자 질문, 2026-12-22 — 반격의 구체적 조치(품목·시기·형식)는 적혀 있지 않다</span>
+  </blockquote>
+
+  <h3>위치검증은 법으로, 킬 스위치는 법 밖으로</h3>
+  <p>직전 호 Daily No.08(12월 18일)이 기록한 장면은 이것이었다. 12월 17일 상원 청문회에서 하워드 러트닉 상무장관은 “몇 주 안에” 칩 제조사가 위치검증 소프트웨어를 넣도록 요구하는 규칙이 나온다며, 중국으로 가면 칩이 스스로 꺼지는 규칙을 “한 달 안에” 보게 될 것이라고 말했다. 그때 그것은 법이 아니라 행정규칙의 예고였다.</p>
+
+  <p>닷새 뒤 성안본 제4편은 그 예고와 다른 자리를 차지한다. 의회는 <strong>위치검증을 법에 넣었고</strong>, 대신 <strong>킬 스위치와 지오펜싱을 법 밖에 두었다</strong>. 제4편(c)는 해석 규칙으로, 이 편이 차관에게 “작동·기능을 저해할 수 있는 칩 보안 메커니즘 — 예컨대 킬 스위치나 지오펜싱(geofencing, 지정 구역을 벗어나면 기능을 제한하는 기술) — 을 요구하도록” 지시하는 것으로 읽히지 않는다고 못 박는다. 하드웨어의 물리적 변경을 요구하도록, AI 데이터센터용이 아닌 제품에 요구하도록, 미국 내 제품에 적용하도록 읽히지도 않는다고 적는다.</p>
+
+  <blockquote>
+    <p>“이 편의 어떤 것도 차관에게 피포함 집적회로 제품의 성능·기능을 저해할 수 있는 칩 보안 메커니즘 — 예컨대 킬 스위치나 지오펜싱 — 을 요구하도록 지시하는 것으로 해석될 수 없다.”</p>
+    <span class="src">S.6088 성안본 제4편(c)(1)(A)</span>
+  </blockquote>
+
+  <p>법이 요구하는 메커니즘의 예시는 네 가지다. 최종사용자 승인 목적지의 정기 현장 감사·재고조사, 미국 본사 기업·자회사의 정기 확인(attestation), <strong>신뢰할 수 있는 기준 서버(trusted landmark server)를 이용한 핑(ping) 기반 위치 검증</strong>, 그 밖의 장치나 조합이다. 차관은 210일 안에 평가 보고서를, 270일 안에 제안 규정을, 1년 안에 잠정최종규칙을 내야 한다. 같은 1년 안에 외국으로 가는 피포함 IC 제품에 이 메커니즘을 요구해야 한다. 메커니즘이 전용되지 않았음을 확인하지 못하면(변조·무력화 시도 포함) 차관에게 보고할 의무도 규칙에 들어간다. 차관은 수출된 제품의 소유권·위치를 검증하고 위치·현재 최종사용자를 기록으로 유지할 권한을 받는다.</p>
+
+  <p>즉 지금 법이 허용하는 상한은 “원격 차단”이 아니라 “위치·소유권 확인, 감사, 확인(attestation), 핑 기반 위치검증, 보고”다. “벽돌화”는 법에 없다.</p>
+
+  <h3>모델 탈취와 벌칙 — BLADE, 그리고 4배</h3>
+  <p>제6편 BLADE(대규모 적대적 증류 차단법)는 AI 모델을 겨눈다. 제정일부터 <strong>90일 안에</strong> 대통령이 ① 미국 기업이 소유한 폐쇄형 AI 모델에 대해 <strong>모델 추출 공격</strong>(폐쇄형 AI 모델의 능력을 대량으로 뽑아내 다른 모델을 학습·개량하는 행위, model extraction attack)을 했거나 하는 우려 인물 ② 사기 계정 네트워크 제공자(fraudulent account network provider) ③ 그런 공격에서 파생되거나 그런 제공자의 활동으로 이익을 얻은 모델을 판정하는 평가를 한다. 법은 모델 추출 공격을 “폐쇄형 모델의 능력을 산업적 규모로 무단 추출해 다른 모델을 복제·개발·학습·개선하는 행위”로 정의한다. 접근 통제·신원 확인·지역 제한을 우회하거나, 사기·허위·무단 자격을 쓰거나, 위반으로 받은 이용 정지를 회피하는 경우다.</p>
+
+  <p>제정일부터 <strong>210일 안에</strong> 대통령은 평가 보고서를, 상무부는 공개 웹사이트에 <strong>“AI 모델 추출 공격자 목록”</strong>을 내야 한다. 같은 210일 안에 차관은 최종사용자 심사위원회(End-User Review Committee) 의원 기관들과 협력해 해당 기업을 <strong>엔티티리스트(entity list — BIS가 수출 허가를 요구하는 외국 기업·개인 명단)</strong> 에 올릴지 과반 찬성으로 결정한다. 사기 계정 네트워크 제공자가 모델 추출 공격을 고의로 실질적으로 도우면 대통령은 IEEPA 권한으로 자산 동결 등의 제재를 할 수 있다. 이 조항은 5년 뒤 종료한다.</p>
+
+  <p>제5편은 벌칙과 시계를 손본다. 민사 벌칙은 <strong>$300,000에서 $1,200,000</strong>으로, “거래가의 2배”에서 <strong>“거래가의 4배”</strong> 로 바뀐다. 소추시효는 10년으로 정해진다(하원 외교위는 종전 5년에서 10년으로 늘렸다고 설명한다. IEEPA와 맞추기 위해서다). 허가 심사는 90일 안에 결정·통지하고, 120일이 지나도록 결정이 없으면 신청자에게 상태·사유·추가 정보를 알린다. 180일 뒤부터는 분기별 허가 처리 보고서를 의회에 내고, 90일 안에 회계감사원(GAO)이 BIS 허가 심사 감사를 시작한다. 90일 안에는 5년간 <strong>최소 30명의 수출통제 담당관</strong>을 대사관·영사관에 보내는 프로그램을 설치한다. 360일 안에는 대중 반도체 수출통제의 영향·효과 보고서를 낸다.</p>
+
+  <h3>같은 날의 명단 — 47개사, 한국의 한 곳</h3>
+  <p>12월 22일 연방관보(91권 244호)에는 성안본과 별개로 <strong>BIS</strong>(상무부 산업안보국)의 최종규칙 「Additions and Revisions to the Entity List」(<strong>91 FR 84485</strong>~84497, 문서번호 2026-26009)가 실렸다. <strong>47개 기업</strong>을 <strong>12개 목적지</strong>(브라질·중국·프랑스·인도네시아·일본·말레이시아·파키스탄·싱가포르·한국·대만·태국·아랍에미리트)에 추가하고 기존 항목 3건을 고친다. 효력일은 게재일이 아니라 <strong>12월 18일</strong>이다.</p>
+
+  <p>눈에 띄는 대목은 <strong>원격 연산</strong>이다. Aolani Cloud Sdn Bhd·ZData Computility(말레이시아), Aolani Cloud Pte Ltd.·ZData Cloud Technology Pte. Ltd.(싱가포르), Pt Megaspeed International Indonesia(인도네시아) 5개사가 “우려 최종사용자에게 상당한 양의 연산을 원격으로 제공하는 등”의 이유로 추가됐다. 한국에서는 <strong>Mind SJ Corporation</strong> 한 곳이 들어갔다. 이 회사가 속한 묶음에는 <strong>footnote 4</strong>(외국산 직접생산품까지 <strong>EAR</strong> — 수출관리규정 — 관할로 끌어들이는 표시)가 붙어, EAR §734.9(e)(2)에 따른 해외 생산 품목까지 허가 대상이 된다. 이유는 “중국의 초지능(SI) 연구·개발을 위한 고급 연산 물자 전용의 용납할 수 없는 위험”과 “첨단노드 IC 선적에 관한 최종사용 조사에서의 지연·회피·오도 행위”다.</p>
+
+  <p>이 명단은 S.6088이 만든 것이 아니다. 근거는 기존 ECRA §1753·§1754이고, 규칙은 ECRA §1762(a)에 따라 사전 통지·의견수렴 없이 최종규칙으로 발한다. 효력일도 하원 통과보다 사흘 앞선다. 다만 같은 주에 같은 방향을 가리켰다. 법안은 네트워크를 통한 <strong>원격 접근</strong>을 허가 대상으로 넣었고, 규칙은 <strong>원격 연산을 제공한 5개사</strong>를 명단에 올렸다. 도구는 다르고 대상은 겹친다. 규칙의 경과 규정은 12월 18일에 이미 선적 중이던 물량이 <strong>2027년 1월 19일</strong>까지 수출을 마치면 종전 자격대로 진행될 수 있게 한다.</p>
+
+  <h3>서명은 미정 — 10일의 시계</h3>
+  <p>그래서 지금 상태는 이렇다. 12월 23일 16시 55분(한국시간)까지 트럼프 대통령은 서명하지도, 거부권을 쓰지도 않았다. 의회 공식 기록과 백악관 목록 어디에도 그 두 행위가 없다. 대통령은 12월 22일 “지켜보자, 지금 보고 있다”, “방금 받았다”고 말했고, 같은 날 월스트리트저널 인터뷰에서는 이 법이 “주식을 매우 크게 떨어뜨릴 수 있다. 칩을 만드는 우리에게 좋지 않다”고 했다. POLITICO와의 전화 인터뷰에서는 “아직 보지 못했고 읽지 않았다”고 했다.</p>
+
+  <p>미 헌법 제1조 제7절은 대통령에게 제시된 법안을 <strong>일요일을 제외한 10일 안에</strong> 반환하지 않으면 서명한 것과 같은 방식으로 법률이 된다고 정한다. 다만 의회가 휴회로 반환을 막으면 법이 되지 않는다(묵살). 거부권은 양원 각각 2/3의 재가결로 뒤집을 수 있다. 119대 의회 임기는 <strong>2027년 1월 3일 정오</strong>에 끝난다.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:18%">갈림길</th><th>그다음에 벌어지는 일</th></tr></thead>
+    <tbody>
+      <tr><td><strong>서명</strong></td><td>제정일부터 기한이 돈다 — 원격 접근 규칙 <strong>60일</strong>, MATCH 목록·GAO 감사·BLADE 평가 <strong>90일</strong>, 동맹 인증·미국 장비 통제 <strong>150일</strong>, AI 승리 전략 <strong>180일</strong>, 칩보안·BLADE 보고 <strong>210일</strong>, 칩보안 제안 규정 <strong>270일</strong>, 칩보안 잠정최종규칙 <strong>1년</strong></td></tr>
+      <tr><td><strong>거부권</strong></td><td>현행 행정권이 유지된다. 양원 2/3 재가결이 필요하지만 의회는 워싱턴을 떠났다. Semafor는 재소집이 사실상 어렵다고 적었다</td></tr>
+      <tr><td><strong>묵살(불반환)</strong></td><td>의회 휴회로 반환이 막히면 법이 되지 않는다. 다만 대통령이 이미 법안을 받았다고 말했으므로(Semafor는 이로써 묵살 가능성이 사라졌다고 봤다) 서명도 거부도 아닌 경로는 좁다</td></tr>
+    </tbody>
+  </table>
+
+  <p>서명이든 거부든, 남은 숫자는 어느 쪽도 확정해 주지 않는다. 331 대 0은 <strong>거부권을 무력화하는 사전 증명</strong>이라기보다 <strong>서명을 향한 정치적 압력</strong>이다. 의회가 휴회 중인 10일 안에 2/3를 다시 모으기는 어렵다. Semafor는 하원 공화당 일각에서 “MATCH 때문에 거부권을 쓸 수 있다”는 말이 돈다고 전했고, Yahoo Finance는 다음 서명식이 12월 23일 오후 4시(미 동부)로 예정돼 있다고 보도했다. 그 시각은 한국시간 12월 24일 오전 6시다.</p>
+
+  <h3>판정 — 숫자보다 방향이 바뀌었다</h3>
+  <p><strong>첫째, 근거가 규칙에서 법률로 올라갔다.</strong> 직전 호에서 위치검증·벽돌화는 부처가 만드는 행정규칙의 예고였다. 의회는 닷새 만에 같은 재료(원격 접근·위치검증·수출 허가)를 법률로 묶어 대통령의 책상으로 보냈다. 서명되면 원격 접근 60일, MATCH 90·150일, 칩 보안 210·270일·1년, BLADE 90·210일의 시계가 모두 제정일부터 돌기 시작한다. 행정부의 재량 위에 의회의 기한이 얹혔다.</p>
+
+  <p><strong>둘째, 국경의 첫 상대는 적성국이 아니라 동맹이다.</strong> 중국 상무부보다 유럽연합·네덜란드·일본이 먼저 MATCH를 이름으로 반대했다. 이 법은 수입국을 겨눈 관세가 아니라, 동맹의 수출통제 정책을 150일 안에 다시 쓰라는 요구다. “칩 국경”의 첫 반발이 통과국에서 나온 이유다.</p>
+
+  <p><strong>셋째, 위치검증은 들어왔지만 차단 스위치는 법 밖에 있다.</strong> 제4편은 위치·소유권 확인과 보고, 감사, 확인(attestation), 핑 기반 위치검증을 요구할 권한을 줬지만, “킬 스위치와 지오펜싱”은 요구하지 않는 것으로 읽히도록 해석 규칙을 박았다. “벽돌화”는 법에 없다. 행정부가 별도 규칙으로 그 선을 넘으려는지가 다음 관측점이다.</p>
+
+  <p><strong>넷째, 아직 법이 아니다.</strong> 331 대 0으로 통과했지만 12월 23일 16시 55분까지 서명도 거부권도 없다. 10일의 시계는 공식 제시일이 확인되지 않아 아직 기산일이 흐릿하다. 법이 되기 전까지는 모든 조항이 종이 위에 있다.</p>
+
+  <blockquote>
+    <p>이 법은 미국 칩의 국경을 한 번에 다섯 겹으로 그었다. 수출 허가, 동맹 정렬, 위치검증, 모델 탈취, 벌칙. 그중 가장 먼저 반응한 것은 국경 안쪽도, 적성국도 아닌 동맹이었다. 그리고 서명은 아직 없다.</p>
+  </blockquote>
+
+  <div class="box">
+    <div class="h">다음 판정을 뒤집을 증거</div>
+    <div class="l"><b>서명·거부·묵살이 정해지면 확인할 것</b> — ① 10일 시계의 기산일(공식 제시일) ② 거부권이면 의회 2/3 재가결을 위한 소집이 실제로 이뤄지는지 ③ 서명 뒤 첫 규정(원격 접근 60일)의 연산 문턱이 어떻게 정해지는지 ④ MATCH 90일 목록에 어떤 장비가 들어가는지 ⑤ 네덜란드·일본·EU가 150일 인증을 받는지, 아니면 미국 관할권 확장 규정이 나오는지 ⑥ 중국의 “단호한 반격”이 어떤 품목·형식으로 나오는지</div>
+    <div class="l"><b>법이 약해지려면</b> — ① 거부권을 쓰고 의회가 뒤집지 못한다 ② MATCH의 한시적 연장(1회 90일)으로 시계가 밀린다 ③ 동맹이 “조화” 인증을 받아 관할권 확장을 피한다 ④ 법원이나 후속 개정으로 조문이 좁아진다</div>
+    <div class="l"><b>법이 세지려면</b> — ① 서명 즉시 모든 기한이 돌기 시작한다 ② 첫 원격 접근 규칙이 넓게 나온다 ③ 엔티티리스트에 추가 명단이 이어진다 ④ 중국의 반격이 구체 조치로 나와 보복이 겹친다</div>
+    <div class="l"><b>다른 축</b> — ① 2027-01-03 119대 의회 종료·120대 의회 개원 ② 2027-01-19 엔티티리스트 경과 규정 종료(같은 날 Daily No.08 원격접근 규칙 의견 마감) ③ 2027-02-16 양자·BSPD 규칙 의견 마감, 2027-02-17 원격접근 규칙 90일 유예 종료(Daily No.08 배경) ④ BIS의 다음 엔티티리스트·원격연산 집행</div>
+  </div>
+
+  <p>확률은 쓰지 않는다. 이 글에는 그 근거가 없다. 다만 한 문장은 분명히 말할 수 있다. <strong>이번 주에 바뀐 것은 미국이 무엇을 통제하는가가 아니라, 그 통제를 누가 어떤 문서로 붙들고 있는가다.</strong> 예고는 행정규칙이었고, 의회는 법률을 보냈다. 서명이 나면 시계가 돌고, 나지 않으면 종이로 남는다.</p>
+
+  <h3>지켜볼 시각</h3>
+  <p><strong>2026년 12월 23일 오후 4시(미 동부)</strong> — 보도된 다음 서명식. 한국시간 12월 24일 오전 6시다. 보도 1건에만 나온 일정이라 공식 일정표로는 확인하지 못했다.</p>
+  <p><strong>2026년 12월 24일 오전 11시(미 동부)</strong> — 하원 프로포마 회의. 의회 임기 종료 전 남은 형식 회의 중 하나다.</p>
+  <p><strong>10일의 시계</strong> — 헌법은 대통령에게 제시된 날부터 일요일을 빼고 10일을 준다. 공식 제시일이 확인되지 않아 기산일은 미정이다. 대통령이 12월 22일 “방금 받았다”고 말했고, 12월 22일자 성안본이 공표됐다.</p>
+  <p><strong>2027년 1월 3일 정오(미 동부)</strong> — 119대 의회 임기 종료. 그 전에 서명·거부권 뒤집기·재통과가 없으면 법안은 죽는다.</p>
+  <p><strong>2027년 1월 19일</strong> — BIS 엔티티리스트 경과 규정 종료. 같은 날 Daily No.08이 기록한 11월 19일 원격접근 규칙의 의견수렴도 마감한다.</p>
+  <p><strong>2027년 2월 16일·17일</strong> — Daily No.08 배경: 양자·BSPD 규칙 의견 마감(2월 16일), 원격접근 규칙 90일 유예 종료(2월 17일).</p>
+  <p><strong>법이 서명되면</strong> — 제정일+60일 원격 접근 규칙, +90일 MATCH 목록·GAO 감사·BLADE 평가·수출통제 담당관 프로그램, +150일 동맹 인증·미국 장비 통제, +180일 AI 승리 전략, +210일 칩보안 보고·BLADE 보고·엔티티리스트 결정, +270일 칩보안 제안 규정, +1년 칩보안 잠정최종규칙, +2년 개선 평가, +5년 MATCH 일몰·BLADE 종료.</p>
+
+  <div class="weak">
+    <b>약한 고리 — 확인하지 못한 것</b><br>
+    ① <b>서명·거부권은 2026-12-23 16:55 KST 기준 없다.</b> Congress.gov 최신 조치는 12월 21일이고, 백악관 대통령 행위 목록 최신 항목은 12월 21일 무연탄 포고다. 오늘 남은 시간의 행사 여부는 기준 시점 밖이다. ② 법안이 대통령에게 <b>공식 제시(presented)된 날짜</b>는 1차 기록에서 확인되지 않는다. Congress.gov에 그 기록이 없고, VLSI도 미확인이라고 적었다. 따라서 10일 시계의 기산일은 다를 수 있다. ③ “다음 서명식이 12월 23일 오후 4시(미 동부)”라는 일정은 <b>Yahoo Finance 한 곳의 보도</b>다. ④ 대통령의 월스트리트저널·POLITICO 발언은 2차 보도로만 확인했다. ⑤ 거부권·묵살 가능성에 관한 Semafor의 하원 공화당 내부 전언은 <b>익명 소식통</b> 보도다. ⑥ 중국 상무부가 예고한 “단호한 반격”의 <b>구체적 조치(품목·시기·형식)</b>는 답기자문에 없다. 발표된 것도 없다. ⑦ 일본 정부의 공식 문서 성명은 확인하지 못했다. 아카자와 경제산업상의 기자회견 발언을 통신 보도로만 확인했다. ⑧ 네덜란드를 뺀 다른 EU 회원국의 공식 성명이나 EU 차원의 후속 조치는 확인하지 못했다. ⑨ S.6088이 실제로 법이 된 뒤 각 조항의 이행 규정이 정해진 기한에 나올지는 알 수 없다. ⑩ 47개 엔티티리스트 추가 가운데 <b>Mind SJ Corporation</b>의 소유·거래 관계와 국내 영향은 규칙 본문에서 확인되지 않는다. ⑪ 엔티티리스트 규칙과 S.6088의 정책적 연계는 공식 문서가 밝히지 않는다. 이 글은 “같은 주에 같은 방향”으로만 적었다. ⑫ “블랙웰은 제한 IC, H200은 피포함 IC”라는 분류는 보도의 설명이며, 성안본은 제품명이 아니라 TPP·DRAM 대역폭 숫자로 정의한다. 제품별 실제 해당 여부는 이 원장의 범위 밖이다. ⑬ “AI Overwatch Act·Remote Access Security Act”라는 명칭은 하원 외교위 성명과 중국 상무부 문구에는 있으나 성안본 편명에는 없다. 법률명으로 확정하지 않았다. ⑭ “동맹을 향한 국경”과 “벽돌화는 법에 없다”는 조문 위에 놓인 해석이며, 의회·행정부가 그렇게 선언한 문장은 아니다.
+  </div>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 의회·정부 공식 기록·원문</div>
+    <ol>
+      <li><span class="tier">1차</span>Congress.gov, 「S.6088 — Export Controls Modernization Act of 2026」, All Information (발의 2026-12-20, 상원 UC 통과, 공동발의 7명) — <a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-info">congress.gov</a></li>
+      <li><span class="tier">1차</span>Congress.gov, 「S.6088 — All Actions」, 2026-12-21 (하원 접수·40분 토론·매스트 동의·Roll Call 382·재고 동의 탁상 처리) — <a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions">congress.gov</a></li>
+      <li><span class="tier">1차</span>U.S. House of Representatives, Office of the Clerk, 「Roll Call 382 — Bill Number: S. 6088」, 2026-12-21 16:33 ET (331-0, 불참 101) — <a href="https://clerk.house.gov/Votes/2026382">clerk.house.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Government Publishing Office, GovInfo, 「S. 6088 (ENR) — Export Controls Modernization Act of 2026」, 2026-12-22 (성안본 서지 정보) — <a href="https://www.govinfo.gov/app/details/BILLS-119s6088enr">govinfo.gov</a></li>
+      <li><span class="tier">1차</span>같은 성안본 전문 — 제2편(새 ECRA §1758A), 제3편(MATCH), 제4편(Chip Security), 제5편(집행·벌칙), 제6편(BLADE), 제7편(펜타닐 제재 연장) — <a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm">성안본 원문</a></li>
+      <li><span class="tier">1차</span>House Committee on Foreign Affairs, 「Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026」, 2026-12-21 — <a href="https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026">foreignaffairs.house.gov</a></li>
+      <li><span class="tier">1차</span>The White House, Presidential Actions (2026-12-23 16:55 KST 조회 — 최신 2026-12-21 무연탄 관세 포고, S.6088 서명 없음) — <a href="https://www.whitehouse.gov/presidential-actions/">whitehouse.gov</a></li>
+      <li><span class="tier">1차</span>National Archives, 「The Constitution of the United States: A Transcription」, Article I Section 7 (10일, 일요일 제외), 수정헌법 제20조 (1월 3일 정오) — <a href="https://www.archives.gov/founding-docs/constitution-transcript">archives.gov</a></li>
+      <li><span class="tier">1차</span>中华人民共和国商务部, 「商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问」, 2026-12-22 13:10 — <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html">mofcom.gov.cn</a></li>
+      <li><span class="tier">1차</span>European Commission, 「Statement by the Commission on the adoption by the US Congress of the MATCH Act」, 2026-12-21 — <a href="https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT_26_2902">ec.europa.eu</a></li>
+      <li><span class="tier">1차</span>Government of the Netherlands, Ministry of Foreign Affairs, 「Statement by the Netherlands on the passage of the MATCH Act」, 2026-12-21 — <a href="https://www.government.nl/documents/2026/12/21/statement-by-the-netherlands-on-the-passage-of-the-match-act">government.nl</a></li>
+      <li><span class="tier">1차</span>Bureau of Industry and Security, 「Additions and Revisions to the Entity List」, Final rule, <strong>91 FR 84485</strong>~84497, 2026-12-22 (효력 2026-12-18) — <a href="https://www.govinfo.gov/app/details/FR-2026-12-22/2026-26009">govinfo.gov</a></li>
+      <li><span class="tier">1차</span>같은 규칙 전문(47개사·12개 목적지, 원격연산 5개사, Mind SJ Corporation, footnote 4, 경과 규정 2027-01-19) — <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm">연방관보 원문</a></li>
+    </ol>
+    <div class="grp">2차 — 보도·전문 매체</div>
+    <ol>
+      <li><span class="tier">2차</span>ABC News (Nicholas Kerr), 「'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously」, 2026-12-22 (대통령 발언·월스트리트저널 인용·블랙웰/H200 예시) — <a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170">abcnews.com</a></li>
+      <li><span class="tier">2차</span>POLITICO (Scott Waldman), 「Trump says he's undecided on AI chip export restrictions passed by Congress」, 2026-12-22 (전화 인터뷰) — <a href="https://www.politico.com/news/2026/12/22/trump-says-hes-undecided-on-ai-chip-export-ban-passed-by-congress-01225568">politico.com</a></li>
+      <li><span class="tier">2차</span>Semafor (Eleanor Mueller·Ashley Gold·Nicholas Wu), 「Fears grow Trump may veto export control bills」, 2026-12-22 — <a href="https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills">semafor.com</a></li>
+      <li><span class="tier">2차</span>Yahoo Finance (Jake Conley), 「Trump signals hesitation over signing chip export control bill」, 2026-12-22 (거부권 뒤집기 시한·다음 서명식) — <a href="https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html">finance.yahoo.com</a></li>
+      <li><span class="tier">2차</span>VLSI Korea Research, 「Will Trump Sign the Chip Export Bill S.6088? Sign, Veto and No-Signature Scenarios」, 2026-12-22 (2026-12-23 06:00 KST 재점검) — <a href="https://www.vlsi.kr/en/will-trump-sign-chip-export-bill-s6088-en/">vlsi.kr</a></li>
+      <li><span class="tier">2차</span>時事通信, 「自主的な輸出管理損なう 米半導体規制強化の新法案―赤沢経産相」, 2026-12-22 (일본 경제산업상 기자회견) — <a href="https://www.jiji.com/jc/article?g=pol&k=2026122201010">jiji.com</a></li>
+      <li><span class="tier">2차</span>DW (Roshni Majumdar), 「EU pushes back against new US export controls on AI chips」, 2026-12-22 (ASML 입장) — <a href="https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508">dw.com</a></li>
+    </ol>
+    <div class="grp">단일출처·추정치로 취급한 항목</div>
+    <ol>
+      <li><span class="tier">단일출처</span>“다음 서명식 12월 23일 오후 4시(미 동부)”는 Yahoo Finance 한 곳의 보도이며 백악관 공식 일정에서 확인하지 못했습니다.</li>
+      <li><span class="tier">단일출처</span>거부권·묵살 가능성에 관한 하원 공화당 내부 전언은 Semafor의 익명 소식통 보도입니다.</li>
+      <li><span class="tier">단일출처</span>대통령의 월스트리트저널·POLITICO 발언은 2차 보도 인용이며 백악관 공식 기록이 아닙니다.</li>
+      <li><span class="tier">단일출처</span>일본 경제산업상의 발언은 기자회견을 통신 보도로만 확인했으며 일본 정부의 공식 문서 성명은 확인하지 못했습니다.</li>
+      <li><span class="tier">단일출처</span>“블랙웰=제한 IC, H200=피포함 IC”라는 예시는 ABC News가 성안본 초안과 엔비디아 공개 사양을 근거로 제시한 설명입니다. 성안본은 제품명을 쓰지 않습니다.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 인용된 수치와 문구는 2026년 12월 23일 16시 55분(한국시간)까지 공개된 자료 기준입니다. <b>S.6088은 성안본 단계이며, 2026-12-23 16:55 KST 기준 서명도 거부권도 없습니다.</b> 10일 시계의 공식 제시일은 확인되지 않았습니다. 법안의 조문은 통과 문안이며, 이행 규정과 집행 실적은 아직 없습니다. “동맹을 향한 국경”, “벽돌화는 법에 없다”는 판정은 조문 위에 놓인 해석이며 의회·행정부의 공식 선언이 아닙니다. 투자·사업 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-09-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

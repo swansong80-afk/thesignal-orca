@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 331-0 Chip Border — The Signature Is Pending, the Pushback Is Immediate — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#7c231a; --accent:#B23A2E;
+    --box:#fdf4f3; --boxline:#efd5d2;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.86rem; font-weight:500; color:var(--muted); letter-spacing:0;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 지정학 #B23A2E */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#fbf7f6;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  table.dt td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  table.dt thead th.num{text-align:right;}
+  table.dt tfoot td{background:#faeeec;font-weight:700;color:var(--cap);border-top:1px solid var(--boxline);}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+    table.dt.sz td, table.dt.sz th{padding:6px 6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-09-en">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-09">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-09-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-09">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="The 331-0 Chip Border — The Signature Is Pending, the Pushback Is Immediate">
+<meta property="og:description" content="On December 20 the Senate passed the Export Controls Modernization Act of 2026 by unanimous consent; on December 21 the House passed it 331-0; on December 22 the enrolled text went to the President. The bill moves China AI-chip controls from regulation to statute, asks allies to align within 150 days, and puts location verification, model extraction and quadrupled penalties into one law. There is no signature yet; China, the EU, the Netherlands and Japan have already answered.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-09-en">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a href="/daily-09">KO</a><span>|</span><a class="on" href="/daily-09-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Geopolitics<span class="en">지정학</span></div>
+  <div class="meta">
+    <b>Published</b> · Daily No.09 · December 23, 2026<br>
+    <b>Domain</b> · Geopolitics × Semiconductor export controls × AI<br>
+    <b>Freshness</b> · As of 16:55 KST on December 23, 2026 — 02:55 ET on December 23. The last verified facts are the enrolled text published on December 22, the President's remarks that day, the responses of China's Commerce Ministry, the EU, the Netherlands and Japan, and the BIS (Bureau of Industry and Security) Entity List of 47 entities published in the Federal Register on December 22. There is no signature and no veto
+  </div>
+
+  <h1>The 331-0 Chip Border — The Signature Is Pending, the Pushback Is Immediate</h1>
+  <h2 class="sub">On December 20 the Senate passed the Export Controls Modernization Act of 2026 by unanimous consent; on December 21 the House passed it 331-0; on December 22 the enrolled text went to the President. The bill moves China AI-chip controls from regulation to statute, asks allies to align within 150 days, and puts location verification, model extraction and quadrupled penalties into one law. There is no signature yet; China, the EU, the Netherlands and Japan have already answered</h2>
+
+  <p class="lead">4:33 p.m. Eastern, <strong>December 21, 2026</strong>. The electronic board in the House chamber read <strong>331 to 0</strong>. No nays, no present votes, 101 not voting. Under a suspension of the rules, which requires a two-thirds majority, the House passed the <strong>Export Controls Modernization Act of 2026</strong> (Senate bill <strong>S.6088</strong>). Of the 331 yeas, 166 came from Republicans and 165 from Democrats.</p>
+
+  <p>The bill reached the House at 10:00 a.m. that morning. At 11:01 a.m. Representative Brian Mast (R-Fla.) moved to suspend the rules; after forty minutes of debate the vote was held. Two days earlier, on December 20, the bill introduced by Senator Tom Cotton (R-Ark.) had passed the Senate without amendment by <strong>unanimous consent (UC — a Senate procedure that clears a measure without a recorded vote when no senator objects)</strong>. The House took a single roll call.</p>
+
+  <p>On December 22 the <strong>enrolled text (ENR — the final agreed text sent to the President after both chambers pass a bill)</strong> was posted by the Government Publishing Office. That day President Trump told reporters: “We'll see, I'm looking at it now.” Asked whether the bill had reached the White House, he said: “I just got it.”</p>
+
+  <blockquote>
+    <p>“We'll see, I'm looking at it now.” / “I just got it.”</p>
+    <span class="src">President Donald Trump, Mar-a-Lago, Florida, 2026-12-22 — as reported by ABC News</span>
+  </blockquote>
+
+  <p>It is not law yet. As of <strong>16:55 KST on December 23, 2026</strong> — 02:55 ET on December 23 — there is no signature and no veto in the official congressional record. Congress.gov lists the status as “Passed House”, the latest action being the House's disposition of the motion to reconsider on December 21. The White House list of presidential actions still ends on December 21 with the anthracite coal proclamation.</p>
+
+  <p>Yet the pushback has already arrived as if it were law. On December 22 China's Commerce Ministry warned of a “resolute countermeasure”. On December 21 the European Commission and the Dutch government issued statements opposing Title III, the MATCH Act (the allied-alignment title), by name. On December 22 Japan's economy, trade and industry minister said he was concerned the bill “could undermine the premise that countries should cooperate in export controls under their own sovereignty”. Allies spoke the law's name before the adversary did.</p>
+
+  <p>This article does five things. It reads the number 331-0. It checks the five locks the bill installs against the enrolled text. It asks why the pushback came first from allies. It separates the list of 47 companies published in the Federal Register the same day from this bill. And it reads the ten-day clock on the fact that there is no signature yet. What could not be confirmed is marked as unconfirmed.</p>
+
+  <blockquote>
+    <p>One law drew five borders. They do not point at China alone. The line that asks allies to rewrite their export-control policy within 150 days points at allies first.</p>
+  </blockquote>
+
+  <h3>331 to 0 — not a single nay</h3>
+  <p>Start with the numbers. The House Clerk's Roll Call 382 records 331 yeas, 0 nays, 0 present, 101 not voting. By party: Republicans 166-0 (52 not voting), Democrats 165-0 (48 not voting), Independent 0-0 (1 not voting). Not one vote against, and not one present vote.</p>
+
+  <p>The vote was on a “Motion to Suspend the Rules and Pass”. That procedure skips the ordinary floor steps in exchange for a <strong>two-thirds</strong> threshold. The record shows no amendment vote. The Senate had passed the bill “without amendment” by unanimous consent on December 20. Senator Cotton introduced it, with four Republicans and three Democrats as cosponsors.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:24%">Date (2026)</th><th>What happened</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Dec 20</strong></td><td>Senate — introduced by Sen. Cotton (R-Ark.), passed <strong>without amendment by unanimous consent</strong>. Seven cosponsors (4 R, 3 D)</td></tr>
+      <tr><td><strong>Dec 21</strong></td><td>House — received 10:00 a.m., 40 minutes of debate, <strong>Roll Call 382: 331-0</strong> (101 not voting). Suspension of the rules, two-thirds required. Motion to reconsider laid on the table at 4:34 p.m.</td></tr>
+      <tr><td><strong>Dec 22</strong></td><td>Enrolled text (ENR) posted. President: “We'll see, I'm looking at it now” / “I just got it”. China MOFCOM Q&amp;A, EU and Netherlands statements, Japan trade minister's remarks. BIS Entity List of 47 entities in the Federal Register (effective Dec 18)</td></tr>
+      <tr><td><strong>Dec 23, 16:55 KST</strong></td><td>Cutoff — Congress.gov “Passed House”, latest action Dec 21. White House presidential actions latest Dec 21. <strong>No signature, no veto</strong></td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Sources: House Clerk Roll Call 382 (2026-12-21) · Congress.gov S.6088 All-Info and All-Actions (retrieved 2026-12-23) · GovInfo BILLS-119s6088enr · White House Presidential Actions (retrieved 2026-12-23). The Clerk's page records the vote at 4:33 p.m. and the Congress.gov record at 4:34 p.m.; the one-minute gap is a difference in recording time.</p>
+
+  <p>House Foreign Affairs Chairman Brian Mast called it “the most comprehensive export controls package in Congressional history”. He introduced its contents under five names — the OVERWATCH Act (keeping top AI chips out of China and giving Congress oversight), the Remote Access Security Act, the Chip Security Act, the MATCH Act (the Multilateral Alignment of Technology Controls on Hardware Act, a 150-day allied alignment demand), and the BLADE Act (Blocking Large-scale Adversarial Distillation Efforts — naming and sanctioning foreign actors who steal American AI models). Those names do not appear as titles in the enrolled text. The enrolled bill folds the same content into a new §1758A of the <strong>ECRA</strong> (Export Control Reform Act of 2018) in Title II, and Titles III, IV and VI. This article treats the bill's effect only through its enrolled sections, and gives the names with attribution.</p>
+
+  <h3>The five locks in the law</h3>
+  <p>The enrolled text has seven sections. Section 1 is the short title; Section 7 is a single line moving the Fentanyl Sanctions Act to December 31, 2033. The other five draw the borders.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:17%">Title</th><th>What it locks</th><th style="width:33%">Key numbers and deadlines</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Title II</strong><br>new ECRA (2018 Export Control Reform Act) §1758A</td><td>Licences for exports, reexports and in-country transfers of covered and restricted ICs to entities in countries of concern. General licence barred. Licences for remote access via network or cloud</td><td>Congress notified <strong>15 days</strong> before approval · <strong>50% cap</strong> on China/Macau volume · restricted ICs <strong>denied outright</strong> · remote-access rule in <strong>60 days</strong> · AI strategy in <strong>180 days</strong></td></tr>
+      <tr><td><strong>Title III</strong><br>MATCH</td><td>Multilateral alignment of key chokepoint chipmaking equipment. If allies do not align, U.S. jurisdiction extends to their equipment</td><td>Review and list in <strong>90 days</strong> · allied certification in <strong>150 days</strong> · U.S. equipment controls in <strong>150 days</strong> · one 90-day waiver · <strong>5-year sunset</strong></td></tr>
+      <tr><td><strong>Title IV</strong><br>Chip Security</td><td>“Chip security mechanisms” for covered IC products (audits, attestations, ping-based location verification). Kill switches and geofencing excluded</td><td>Report in <strong>210 days</strong> · proposed rule in <strong>270 days</strong> · interim final rule in <strong>1 year</strong></td></tr>
+      <tr><td><strong>Title V</strong><br>Enforcement</td><td>Civil penalties, statute of limitations, licence timelines, overseas officers, impact report</td><td><strong>$300,000→$1.2M</strong> · 2× to <strong>4×</strong> transaction value · <strong>10-year</strong> limitation · 90/120-day decisions · 30 officers · 360-day report</td></tr>
+      <tr><td><strong>Title VI</strong><br>BLADE</td><td>Model extraction assessment, public list, Entity List determination, IEEPA (International Emergency Economic Powers Act) sanctions</td><td>Assessment in <strong>90 days</strong> · report and list in <strong>210 days</strong> · Entity List decision in 210 days · <strong>ends after 5 years</strong></td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Source: GovInfo S.6088 enrolled text (BILLS-119s6088enr), Sections 1–7. All deadlines run from the date of enactment.</p>
+
+  <h3>Covered and restricted — two thresholds</h3>
+  <p>§1758A separates chips not by product name but by numbers: <strong>TPP</strong> (total processing performance — the compute metric defined in the technical note to ECCN 3A090), <strong>DRAM bandwidth</strong> (how many gigabytes per second a chip exchanges with memory) and performance density. <strong>ECCN</strong> is the Export Control Classification Number attached to each controlled item.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:17%">Tier</th><th>Definition (§1758A(g) of the enrolled text)</th><th style="width:30%">Treatment for entities in a country of concern</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Covered IC</strong></td><td>Items classified under ECCN 3A090, 4A090 or related ECCNs, or functionally equivalent or substantially similar items; or a chip with one or more digital processing units at <strong>TPP 4,800 or more</strong>, <strong>TPP 2,400 or more with density 1.6 or more</strong>, <strong>TPP 1,600 or more with density 3.2 or more</strong>, or <strong>total DRAM bandwidth 1,400GB/s or more</strong>, interconnect bandwidth 1,100GB/s or more, or a sum of 1,700GB/s or more</td><td>Licence required. Congress notified <strong>15 days</strong> before approval; <strong>50% cap</strong> on China and Macau volume; other conditions</td></tr>
+      <tr><td><strong>Restricted IC</strong></td><td>A covered IC with <strong>TPP 21,000 or more</strong> or <strong>total DRAM bandwidth 6,500GB/s or more</strong></td><td><strong>All licences denied.</strong> Also denied outside a country of concern if the parent is a 1260H (the U.S. defense authorization provision listing Chinese military companies) Chinese military company</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Source: GovInfo S.6088 enrolled text §1758A(g)(4), (g)(7). Both definitions include products containing such a chip, but exclude items not designed or marketed for data-center use and microprocessor microcircuits such as CPUs that are not GPUs. “Country of concern” means Country Group <strong>D:5</strong> (the U.S. export-control group of arms-embargoed and countries of concern) on the date of enactment or any country subject to a comprehensive arms embargo, including Hong Kong and Macau (§1758A(g)(3)).</p>
+
+  <p>The statute does not name chips. Press reports illustrated the tiers with Nvidia's most advanced Blackwell chips for restricted and the older H200 for covered (ABC News, citing a draft). This article does not verify the classification of any individual product.</p>
+
+  <p>The weight of the threshold is in the <strong>conditions</strong>, not the numbers. Before approving a covered IC licence for an entity in a country of concern, the Under Secretary must send the House Foreign Affairs Committee and the Senate Banking Committee a copy of the application and proposed licence at least 15 days earlier. The conditions include sufficient U.S. supply without delaying U.S. orders, no diversion of foundry capacity to China, a <strong>50% cap</strong> on cumulative China and Macau shipments as a share of total shipments to U.S. end users of that chip, know-your-customer procedures to screen and prevent unauthorised remote access, a list of remote end users in Belarus, China, Cuba, Iran, Macau, North Korea and Russia, and safeguards for U.S. national security and technology leadership. For entities headquartered or ultimately parented in a country of concern but located outside it, the bill applies a <strong>presumption of denial</strong>.</p>
+
+  <p>Remote access is now in the statute as well. §1758A(f) requires final regulations <strong>within 60 days</strong> of enactment requiring a licence for access, on a purposeful, knowing, reckless or negligent basis, to covered or restricted ICs under U.S. jurisdiction. Access includes <strong>network connections such as the internet or a cloud computing service</strong>. The Under Secretary sets the aggregate compute threshold. Within 180 days the Under Secretary must submit an “American Artificial Intelligence Victory Strategy” to Congress.</p>
+
+  <h3>A border aimed at allies — MATCH and 150 days</h3>
+  <p>Title III, the <strong>MATCH</strong> Act (Multilateral Alignment of Technology Controls on Hardware Act), is the most contested part. It has three steps. <strong>Within 90 days</strong> of enactment the Under Secretary and the Secretary of State must identify key chokepoint semiconductor manufacturing equipment and covered facilities in countries of concern and submit a list to Congress. It includes deep ultraviolet immersion lithography machines (part of ECCN 3B993.f.1), items and components under ECCN 3B001 and 3B002, advanced through-silicon via deposition and etch tools, and advanced hybrid and thermocompression bonding equipment. Dry deep ultraviolet (DUV) lithography is excluded.</p>
+
+  <p>Then comes <strong>150 days</strong>. The two officials must jointly certify, for each allied supplier country, that it has implemented controls harmonized with the U.S. controls or will implement them simultaneously. If a country is certified as not harmonized, the Under Secretary must issue regulations establishing <strong>U.S. jurisdiction</strong> over key chokepoint equipment produced or exported there — countrywide controls, servicing licences and comprehensive end-use restrictions. A one-time extension of up to <strong>90 days</strong> may be granted jointly, and the title sunsets after <strong>five years</strong>.</p>
+
+  <p>U.S.-made equipment faces the same 150-day deadline for countrywide controls. The House Foreign Affairs Committee summarised it this way: “If allies fail to align controls in 150 days, the Administration will enact aligned export controls on chipmaking tools that use U.S. technology made in both the U.S. and allied countries.”</p>
+
+  <p>That is why the pushback came from allies first. On December 21 the European Commission said it “regrets the adoption” and that “extraterritorial export control measures run counter to this principle and cannot be considered an appropriate approach between close partners”. The Dutch government called the legislation “unnecessary and ill-advised” and said it saw “no justification for Congress seeking to compel allies like the Netherlands to revise its export control policy”. On December 22 Japan's trade minister, Ryosei Akazawa, said he was concerned the bill “could undermine the premise that countries should cooperate in export controls under their own sovereignty”.</p>
+
+  <blockquote>
+    <p>“Extraterritorial export control measures run counter to this principle and cannot be considered an appropriate approach between close partners.”</p>
+    <span class="src">European Commission, “Statement by the Commission on the adoption by the US Congress of the MATCH Act,” 2026-12-21</span>
+  </blockquote>
+
+  <p>China's Commerce Ministry, in a Q&amp;A released at 13:10 on December 22, said the act contains the MATCH bill, an AI supervision bill, the Chip Security bill, a bill against the theft of U.S. AI and amendments to the Export Control Reform Act of 2018. It accused Washington of abusing ‘national security’ and ‘coercing other countries into alignment with unilateral controls through long-arm jurisdiction and sanctions blackmail’. Then it added a line.</p>
+
+  <blockquote>
+    <p>“如美方一意孤行，中方必将坚决采取措施予以反制.” — If the U.S. insists on going its own way, China will resolutely take measures to counter it.</p>
+    <span class="src">MOFCOM spokesperson's Q&amp;A, 2026-12-22 — no specific measures (items, timing, form) are named</span>
+  </blockquote>
+
+  <h3>Location verification in law, the kill switch outside it</h3>
+  <p>The previous issue, Daily No.08 (December 18), recorded this scene. At a Senate hearing on December 17, Commerce Secretary Howard Lutnick said a rule requiring chipmakers to put location-verification software on their chips was coming “within the next couple of weeks”, and that a rule that bricked chips in China would be seen “over the next month”. At that point it was a preview of an administrative rule, not a law.</p>
+
+  <p>Five days later Title IV of the enrolled bill occupies a different place. Congress put <strong>location verification into the statute</strong> and left <strong>kill switches and geofencing outside it</strong>. Section 4(c) is a rule of construction: nothing in the title may be construed to direct the Under Secretary “to require any chip security mechanisms that — (A) may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism”. It also may not be read to mandate physical changes to hardware, to require mechanisms for products not designed or marketed for AI data-center use, or to apply to products in the United States.</p>
+
+  <blockquote>
+    <p>“Nothing in this section may be construed to direct the Under Secretary to require any chip security mechanisms that (A) may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism.”</p>
+    <span class="src">S.6088 enrolled text, Section 4(c)(1)(A)</span>
+  </blockquote>
+
+  <p>The mechanisms the law does describe are four: periodic on-site audits or inventories at the approved destination, periodic attestations by a U.S.-headquartered entity or its subsidiaries, <strong>ping-based location verification through a trusted landmark server</strong>, and other mechanisms or combinations. The Under Secretary must produce a report within 210 days, proposed regulations within 270 days and an interim final rule within one year. Within the same year, covered IC products exported abroad must be secured by a chip security mechanism. The interim final rule must require reporting when a mechanism fails to confirm that a product has not been diverted, including attempts to tamper with or disable it. The Under Secretary may verify the ownership and location of exported products and keep a record of their location and current end-user.</p>
+
+  <p>So the ceiling the law now sets is not “remote shutdown” but “location and ownership verification, audits, attestations, ping-based location verification and reporting”. “Bricking” is not in the statute.</p>
+
+  <h3>Model extraction and penalties — BLADE, and four times</h3>
+  <p>Title VI, the BLADE Act (Blocking Large-scale Adversarial Distillation Efforts), targets AI models. <strong>Within 90 days</strong> of enactment the President must complete an assessment of (i) persons of concern who have conducted or are conducting a <strong>model extraction attack</strong> (pulling a closed model's capabilities at scale to train or improve another model) against closed-source AI models owned by U.S. persons, (ii) fraudulent account network providers and (iii) models derived from such attacks or benefiting from such providers. The bill defines a model extraction attack as the unauthorised, industrial-scale extraction of a closed-source model's capabilities to replicate, develop, train or improve another model, by circumventing access controls, using fraudulent or unauthorised credentials, or evading suspensions or revocations of access.</p>
+
+  <p><strong>Within 210 days</strong> the President must submit the assessment report and Commerce must publish an <strong>“AI Model Extraction Attackers List”</strong> on a public website. Within the same 210 days the Under Secretary, coordinating with the End-User Review Committee, must decide by majority vote whether the entities should be added to the <strong>Entity List</strong> (the BIS list of foreign entities that require export licences). If a fraudulent account network provider knowingly and materially facilitates a model extraction attack, the President may use IEEPA authorities to sanction it. The provision terminates after five years.</p>
+
+  <p>Title V reworks penalties and clocks. Civil penalties rise from <strong>$300,000 to $1,200,000</strong>, and from “twice the value of the transaction” to <strong>“four times the value of the transaction”</strong>. The statute of limitations is set at ten years (the House Foreign Affairs Committee describes it as extending the limit from five years to ten, to align with IEEPA). Licence decisions are due within 90 days, with a status notice at 120 days if no decision has been made. From 180 days on, quarterly licence-processing reports go to Congress; within 90 days the Comptroller General begins an audit of BIS licence processing. Within 90 days, an Export Control Officer Program must be set up for five years to place at least <strong>30 export control officers</strong> at U.S. diplomatic and consular posts. A report on the impact and effectiveness of semiconductor export controls on China is due within 360 days.</p>
+
+  <h3>The same-day list — 47 entities, one in Korea</h3>
+  <p>On December 22 the Federal Register (Vol. 91, No. 244) carried, separately from the enrolled bill, <strong>BIS</strong>'s (Commerce's Bureau of Industry and Security) final rule “Additions and Revisions to the Entity List” (<strong>91 FR 84485</strong>–84497, Doc. 2026-26009). It adds <strong>47 entities</strong> in <strong>12 destinations</strong> — Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the UAE — and modifies three existing entries. Its effective date is <strong>December 18</strong>, not the publication date.</p>
+
+  <p>The notable part is <strong>remote compute</strong>. Aolani Cloud Sdn Bhd and ZData Computility (Malaysia), Aolani Cloud Pte Ltd. and ZData Cloud Technology Pte. Ltd. (Singapore), and Pt Megaspeed International Indonesia (Indonesia) — five companies — were added for reasons including “the provision of a significant volume of compute to remote end users of concern”. In South Korea, <strong>Mind SJ Corporation</strong> was added. The group it belongs to carries a <strong>footnote 4</strong> designation (which brings foreign-produced direct products within the <strong>EAR</strong> — the Export Administration Regulations), meaning foreign-produced items under EAR §734.9(e)(2) are covered. The stated reasons are “an unacceptable risk of diversion of advanced computing items for China's research and development of SI capabilities” and “dilatory, evasive, or misleading behaviour regarding the importation of U.S.-origin items during end-use checks” of advanced-node IC shipments.</p>
+
+  <p>The list was not produced by S.6088. Its authority is the existing ECRA §1753 and §1754, and the rule issues as a final rule without notice and comment under ECRA §1762(a). Its effective date precedes the House vote by three days. Still, the two pointed the same way in the same week. The bill put <strong>remote access</strong> over a network under licence; the rule listed <strong>five firms that provided compute remotely</strong>. Different instruments, overlapping targets. The rule's savings clause lets items already en route on December 18 proceed under the prior eligibility if the export is completed no later than <strong>January 19, 2027</strong>.</p>
+
+  <h3>No signature yet — the ten-day clock</h3>
+  <p>So the state of play is this. As of 16:55 KST on December 23, President Trump has neither signed nor vetoed the bill. Neither act appears in the congressional record or the White House list. On December 22 he said “We'll see, I'm looking at it now” and “I just got it”; in a Wall Street Journal interview the same day he said the chip act “could drive these stocks down very substantially, which isn't good for us because we're making chips”. In a phone interview with POLITICO he said “I haven't seen it yet, I haven't read it”.</p>
+
+  <p>Article I, Section 7 of the Constitution provides that a bill becomes law, as if signed, if the President does not return it <strong>within ten days (Sundays excepted)</strong> after it is presented to him — unless Congress prevents its return by adjournment (a pocket veto). A veto can be overridden by two-thirds of each chamber. The 119th Congress ends at <strong>noon on January 3, 2027</strong>.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:18%">Fork</th><th>What follows</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Signature</strong></td><td>The clocks run from enactment — remote-access rule in <strong>60 days</strong>; MATCH list, GAO audit and BLADE assessment in <strong>90 days</strong>; allied certification and U.S. equipment controls in <strong>150 days</strong>; AI Victory Strategy in <strong>180 days</strong>; chip security and BLADE reports in <strong>210 days</strong>; proposed chip security rule in <strong>270 days</strong>; interim final rule in <strong>1 year</strong></td></tr>
+      <tr><td><strong>Veto</strong></td><td>Existing executive discretion stays. Overriding needs two-thirds in both chambers, and Congress has left Washington. Semafor reported that reconvening early next month is unlikely</td></tr>
+      <tr><td><strong>Pocket veto</strong></td><td>If adjournment prevents the return, the bill dies. But the President said he had already received the bill (Semafor read that as removing the pocket-veto path), so the neither-signed-nor-vetoed route is narrow</td></tr>
+    </tbody>
+  </table>
+
+  <p>Neither signature nor veto is fixed by the numbers. 331-0 is less a pre-proof that a veto would be overridden than <strong>political pressure toward a signature</strong>. Reassembling two-thirds in both chambers within ten days while Congress is out is hard. Semafor reported that some House Republicans privately floated a veto over MATCH, and Yahoo Finance reported that the next signing session is scheduled for 4 p.m. ET on Wednesday, December 23 — 6 a.m. KST on December 24.</p>
+
+  <h3>Verdict — the numbers changed less than the direction</h3>
+  <p><strong>First, the basis moved from regulation to statute.</strong> In the previous issue, location verification and bricking were a preview of an administrative rule. Within five days Congress put the same material — remote access, location verification, export licensing — into a bill on the President's desk. If signed, clocks start from enactment: 60 days for remote access, 90 and 150 for MATCH, 210, 270 days and one year for chip security, 90 and 210 days for BLADE. Congressional deadlines now sit on top of executive discretion.</p>
+
+  <p><strong>Second, the border's first counterpart is an ally, not an adversary.</strong> The EU, the Netherlands and Japan objected to MATCH by name before China's Commerce Ministry did. This is not a tariff aimed at an importing country; it is a demand that allies rewrite their export-control policy within 150 days. That is why the first pushback came from countries the line passes through.</p>
+
+  <p><strong>Third, location verification is in the law, but the cutoff switch is outside it.</strong> Title IV gives the Under Secretary authority to require location and ownership verification, reporting, audits, attestations and ping-based location verification — and pins a rule of construction so that it is not read to require kill switches or geofencing. “Bricking” is not in the statute. Whether the administration tries to cross that line with a separate rule is the next thing to watch.</p>
+
+  <p><strong>Fourth, it is not law yet.</strong> It passed 331-0, but as of 16:55 KST on December 23 there is no signature and no veto. Because the formal date of presentment is unconfirmed, the ten-day clock has no clear start yet. Until it becomes law, every provision is on paper.</p>
+
+  <blockquote>
+    <p>This bill drew the U.S. chip border in five layers at once: export licences, allied alignment, location verification, model extraction and penalties. The first to react was neither inside the border nor an adversary, but an ally. And there is still no signature.</p>
+  </blockquote>
+
+  <div class="box">
+    <div class="h">Evidence that would overturn this verdict</div>
+    <div class="l"><b>Once sign, veto or no-action is settled, check</b> — (1) the formal presentment date that starts the ten-day clock; (2) whether Congress is actually recalled for a two-thirds override if vetoed; (3) the aggregate compute threshold in the first rule after signature (remote access, 60 days); (4) which equipment lands on the 90-day MATCH list; (5) whether the Netherlands and Japan obtain the 150-day certification or U.S. jurisdiction is extended; (6) what items and form China's “resolute countermeasure” takes</div>
+    <div class="l"><b>For the law to weaken</b> — (1) a veto that Congress fails to override; (2) a one-time 90-day MATCH waiver pushes the clock; (3) allies obtain “harmonized” certification and avoid the jurisdiction extension; (4) courts or later amendments narrow the sections</div>
+    <div class="l"><b>For the law to bite</b> — (1) signature starts every clock; (2) the first remote-access rule comes out broad; (3) further Entity List additions follow; (4) China's countermeasure takes concrete form and retaliation stacks up</div>
+    <div class="l"><b>Other tracks</b> — (1) end of the 119th Congress on 2027-01-03 and the 120th; (2) end of the Entity List savings period on 2027-01-19 (same day the Daily No.08 remote-access comments close); (3) 2027-02-16 comments close on the quantum/BSPD rule and 2027-02-17 ends the remote-access 90-day grace period (Daily No.08 background); (4) the next BIS Entity List or remote-compute enforcement</div>
+  </div>
+
+  <p>No probabilities are given; this article has no basis for them. But one sentence can be said plainly. <strong>What changed this week is not only what the United States controls, but who holds that control in which instrument.</strong> The preview was a regulation; Congress sent a statute. If signed, the clocks run. If not, it stays paper.</p>
+
+  <h3>What to watch</h3>
+  <p><strong>December 23, 4 p.m. ET</strong> — the reported next signing session, 6 a.m. KST on December 24. It appears in one report only and was not confirmed on an official schedule.</p>
+  <p><strong>December 24, 11 a.m. ET</strong> — the House pro forma session, one of the formal meetings left before the Congress ends.</p>
+  <p><strong>The ten-day clock</strong> — the Constitution gives ten days excluding Sundays from presentment. The formal presentment date is unconfirmed. The President said on December 22 that he had “just got” the bill, and the enrolled text is dated December 22.</p>
+  <p><strong>January 3, 2027, noon ET</strong> — the 119th Congress ends. Without a signature, an override or re-passage before then, the bill dies.</p>
+  <p><strong>January 19, 2027</strong> — the BIS Entity List savings clause ends. The comment period on the November 19 remote-access rule recorded in Daily No.08 closes the same day.</p>
+  <p><strong>February 16–17, 2027</strong> — Daily No.08 background: comments close on the quantum/BSPD rule (Feb 16), and the 90-day grace period under the remote-access rule ends (Feb 17).</p>
+  <p><strong>If signed</strong> — enactment+60 days remote-access rule; +90 days MATCH list, GAO audit, BLADE assessment, export control officer programme; +150 days allied certification and U.S. equipment controls; +180 days AI Victory Strategy; +210 days chip security report, BLADE report, Entity List determination; +270 days proposed chip security rule; +1 year chip security interim final rule; +2 years enhancement assessment; +5 years MATCH sunset and BLADE termination.</p>
+
+  <div class="weak">
+    <b>Weak links — what could not be confirmed</b><br>
+    ① <b>There is no signature or veto as of 16:55 KST on December 23.</b> The latest Congress.gov action is December 21 and the latest White House presidential action is the December 21 anthracite proclamation. Anything later today is outside the cutoff. ② The <b>formal date of presentment</b> to the President could not be confirmed in a primary record. Congress.gov has no such entry, and VLSI also calls it unconfirmed. That leaves the start of the ten-day clock uncertain. ③ The “next signing session on December 23 at 4 p.m. ET” comes from <b>one Yahoo Finance report</b>. ④ The President's Wall Street Journal and POLITICO remarks are confirmed only through secondary reports. ⑤ Semafor's account of House Republican talk of a veto rests on <b>anonymous sources</b>. ⑥ No specific measures (items, timing, form) appear in China's Commerce Ministry warning, and none have been announced. ⑦ No official Japanese government statement was found; the minister's remarks were confirmed only through a wire report of his press conference. ⑧ No official statements from other EU member states besides the Netherlands, and no follow-up EU action, were confirmed. ⑨ Whether implementing rules will arrive on schedule after enactment is unknown. ⑩ For <b>Mind SJ Corporation</b>, the ownership and business relationships and domestic impact are not in the rule, which gives only the name and the reason. ⑪ The rule and S.6088 do not state any policy link; this article says only that they pointed the same way in the same week. ⑫ “Blackwell is restricted, H200 is covered” is press illustration; the enrolled text defines tiers by TPP and DRAM bandwidth, not product names. Individual product classification is outside this ledger. ⑬ “AI Overwatch Act” and “Remote Access Security Act” appear in the House committee statement and the Chinese Q&amp;A, not as titles in the enrolled text; they are not asserted here as the law's names. ⑭ “A border aimed at allies” and “bricking is not in the statute” are readings laid over the text, not declarations by Congress or the administration.
+  </div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — official congressional, government and statutory texts</div>
+    <ol>
+      <li><span class="tier">1차</span>Congress.gov, “S.6088 — Export Controls Modernization Act of 2026,” All Information (introduced 2026-12-20, passed Senate by UC, seven cosponsors) — <a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-info">congress.gov</a></li>
+      <li><span class="tier">1차</span>Congress.gov, “S.6088 — All Actions,” 2026-12-21 (House receipt, 40-minute debate, Mast motion, Roll Call 382, motion to reconsider laid on the table) — <a href="https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions">congress.gov</a></li>
+      <li><span class="tier">1차</span>U.S. House of Representatives, Office of the Clerk, “Roll Call 382 — Bill Number: S. 6088,” 2026-12-21 16:33 ET (331-0, 101 not voting) — <a href="https://clerk.house.gov/Votes/2026382">clerk.house.gov</a></li>
+      <li><span class="tier">1차</span>U.S. Government Publishing Office, GovInfo, “S. 6088 (ENR) — Export Controls Modernization Act of 2026,” 2026-12-22 (enrolled bill metadata) — <a href="https://www.govinfo.gov/app/details/BILLS-119s6088enr">govinfo.gov</a></li>
+      <li><span class="tier">1차</span>Same enrolled text in full — Title II (new ECRA §1758A), Title III (MATCH), Title IV (Chip Security), Title V (enforcement and penalties), Title VI (BLADE), Title VII (fentanyl extension) — <a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm">enrolled text</a></li>
+      <li><span class="tier">1차</span>House Committee on Foreign Affairs, “Chairman Mast Applauds House Passage of the Export Controls Modernization Act of 2026,” 2026-12-21 — <a href="https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026">foreignaffairs.house.gov</a></li>
+      <li><span class="tier">1차</span>The White House, Presidential Actions (retrieved 2026-12-23 16:55 KST — latest 2026-12-21 anthracite coal proclamation; no S.6088 action) — <a href="https://www.whitehouse.gov/presidential-actions/">whitehouse.gov</a></li>
+      <li><span class="tier">1차</span>National Archives, “The Constitution of the United States: A Transcription,” Article I Section 7 (ten days, Sundays excepted), Amendment XX (noon, January 3) — <a href="https://www.archives.gov/founding-docs/constitution-transcript">archives.gov</a></li>
+      <li><span class="tier">1차</span>Ministry of Commerce of the People's Republic of China, “商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问,” 2026-12-22 13:10 — <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html">mofcom.gov.cn</a></li>
+      <li><span class="tier">1차</span>European Commission, “Statement by the Commission on the adoption by the US Congress of the MATCH Act,” 2026-12-21 — <a href="https://ec.europa.eu/commission/presscorner/detail/en/STATEMENT_26_2902">ec.europa.eu</a></li>
+      <li><span class="tier">1차</span>Government of the Netherlands, Ministry of Foreign Affairs, “Statement by the Netherlands on the passage of the MATCH Act,” 2026-12-21 — <a href="https://www.government.nl/documents/2026/12/21/statement-by-the-netherlands-on-the-passage-of-the-match-act">government.nl</a></li>
+      <li><span class="tier">1차</span>Bureau of Industry and Security, “Additions and Revisions to the Entity List,” Final rule, <strong>91 FR 84485</strong>–84497, 2026-12-22 (effective 2026-12-18) — <a href="https://www.govinfo.gov/app/details/FR-2026-12-22/2026-26009">govinfo.gov</a></li>
+      <li><span class="tier">1차</span>Same rule in full (47 entities in 12 destinations, five remote-compute firms, Mind SJ Corporation, footnote 4, savings clause to 2027-01-19) — <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm">Federal Register text</a></li>
+    </ol>
+    <div class="grp">Secondary — reporting and specialist outlets</div>
+    <ol>
+      <li><span class="tier">2차</span>ABC News (Nicholas Kerr), “'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously,” 2026-12-22 (President's remarks, WSJ quote, Blackwell/H200 illustration) — <a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170">abcnews.com</a></li>
+      <li><span class="tier">2차</span>POLITICO (Scott Waldman), “Trump says he's undecided on AI chip export restrictions passed by Congress,” 2026-12-22 (phone interview) — <a href="https://www.politico.com/news/2026/12/22/trump-says-hes-undecided-on-ai-chip-export-ban-passed-by-congress-01225568">politico.com</a></li>
+      <li><span class="tier">2차</span>Semafor (Eleanor Mueller, Ashley Gold, Nicholas Wu), “Fears grow Trump may veto export control bills,” 2026-12-22 — <a href="https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills">semafor.com</a></li>
+      <li><span class="tier">2차</span>Yahoo Finance (Jake Conley), “Trump signals hesitation over signing chip export control bill,” 2026-12-22 (override deadline, next signing session) — <a href="https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html">finance.yahoo.com</a></li>
+      <li><span class="tier">2차</span>VLSI Korea Research, “Will Trump Sign the Chip Export Bill S.6088? Sign, Veto and No-Signature Scenarios,” 2026-12-22 (recheck as of 06:00 KST 2026-12-23) — <a href="https://www.vlsi.kr/en/will-trump-sign-chip-export-bill-s6088-en/">vlsi.kr</a></li>
+      <li><span class="tier">2차</span>Jiji Press, “自主的な輸出管理損なう 米半導体規制強化の新法案―赤沢経産相,” 2026-12-22 (Japan trade minister's press conference) — <a href="https://www.jiji.com/jc/article?g=pol&k=2026122201010">jiji.com</a></li>
+      <li><span class="tier">2차</span>DW (Roshni Majumdar), “EU pushes back against new US export controls on AI chips,” 2026-12-22 (ASML statement) — <a href="https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508">dw.com</a></li>
+    </ol>
+    <div class="grp">Treated as single-source or illustrative</div>
+    <ol>
+      <li><span class="tier">단일출처</span>The “next signing session on December 23 at 4 p.m. ET” is one Yahoo Finance report, not confirmed on an official White House schedule.</li>
+      <li><span class="tier">단일출처</span>The House Republican talk of a veto over MATCH comes from Semafor's anonymous sources.</li>
+      <li><span class="tier">단일출처</span>The President's WSJ and POLITICO remarks are secondary quotations, not an official White House record.</li>
+      <li><span class="tier">단일출처</span>The Japanese trade minister's remarks were confirmed through a wire report of his press conference; no official Japanese government statement was found.</li>
+      <li><span class="tier">단일출처</span>The “Blackwell = restricted, H200 = covered” illustration comes from ABC News, based on a draft and Nvidia's published specifications. The enrolled text names no products.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This article is informational and analytical, based on public primary sources and reporting. It does not recommend buying or selling any security or asset, give target prices or suggest timing. Figures and quotations are as of 16:55 KST on December 23, 2026. <b>S.6088 is an enrolled bill, and there is no signature or veto as of 16:55 KST on December 23.</b> The formal presentment date that starts the ten-day clock is unconfirmed. The sections are a passed text; implementing rules and enforcement data do not yet exist. “A border aimed at allies” and “bricking is not in the statute” are readings laid over the text, not declarations by Congress or the administration. Final investment and business decisions remain the reader's.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads change first</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past issues</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-09" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

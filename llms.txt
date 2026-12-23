@@ -24,7 +24,7 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 - Repository: https://github.com/swansong80-afk/thesignal-orca
 - Author: 글 쓰는 범고래 (pen name; alternate spelling 글쓰는 범고래, ORCA)
 - Language: ko (each issue also has an English edition, e.g. /daily-01-en)
-- Last updated: 2026-12-19
+- Last updated: 2026-12-23
 - Update cadence: Daily 수시 · Weekly 2주에 1회 · 서적 아카이브는 개정 시
 
 ## 저자 (Author)
@@ -46,6 +46,9 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 https://orcasignal.pages.dev/verify 에 있습니다.
 
 ### The Signal : Daily (일간 신호)
+
+- No.09 (2026-12-23) 「331-0의 칩 국경 — 서명은 미정, 반발은 즉시」 — 2026-12-20 상원이 수정 없이 만장일치 동의(UC)로, 12월 21일 하원이 규칙 정지(2/3 요건) 아래 **Roll Call 382: 331 대 0**(불참 101)으로 《수출통제 현대화법 2026》(**S.6088**)을 통과시켰고, 12월 22일 성안본(ENR)이 공표돼 대통령에게 갔다. **2026-12-23 16:55 KST 기준 서명도 거부권도 없다** — 트럼프 대통령은 12월 22일 "We'll see, I'm looking at it now. I just got it."이라고 말했다. 새 ECRA **§1758A**는 우려국(국가군 D:5, 홍콩·마카오 포함) 기업에 대한 피포함 IC(**TPP 4,800 이상** 등)·제한 IC(**TPP 21,000 이상 또는 DRAM 대역폭 6,500GB/s 이상**) 수출에 허가를 요구하고, 제한 IC는 우려국 기업과 1260H 중국 군사기업에 **전면 거부**, 피포함 IC 승인은 **15일 전** 의회 통보·중국·마카오 물량 **50% 상한** 등 조건을 달고, **60일 안에** 네트워크·클라우드 원격 접근 허가 규칙을 내도록 한다. 제3편 **MATCH**는 90일 검토·목록, **150일 동맹 인증**, 미정렬 시 동맹국 생산 장비에 미국 관할권 확장, 1회 90일 연장, 5년 일몰. 제4편 칩 보안은 위치검증·감사·확인(attestation)·핑 기반 위치검증을 요구하되 **'킬 스위치와 지오펜싱'은 요구하지 않는 것으로 읽히도록** 해석 규칙을 두었다. 제5편은 민사 벌칙 **$300,000→$1,200,000**·거래가의 **2배→4배**, 소추시효 10년. 제6편 **BLADE**는 모델 추출 공격 평가(90일)·보고·공개 명단(210일)·엔티티리스트 결정(210일)·IEEPA 제재. 반발은 즉시 왔다: 중국 상무부는 12월 22일 **'단호한 반격'**을 예고했고, EU 집행위와 네덜란드 정부는 12월 21일 MATCH를 반대했으며, 일본 경제산업상은 12월 22일 주권 훼손 우려를 말했다. 같은 날 연방관보에는 BIS 엔티티리스트 **91 FR 84485**가 실려 **47개사·12개국**(한국 Mind SJ Corporation, 원격연산 5개사)이 추가됐다(효력 12월 18일, 경과 규정 2027-01-19). 판정: 근거가 규칙에서 법률로 올라갔고, 국경의 첫 상대는 적성국이 아니라 동맹이며, 벽돌화는 법에 없고, 아직 서명 전이다. https://orcasignal.pages.dev/daily-09
+  - English edition: The 331-0 Chip Border — The Signature Is Pending, the Pushback Is Immediate. https://orcasignal.pages.dev/daily-09-en
 
 - No.08 (2026-12-18) 「스위치는 회사가 쥔다 — 4주에 세 번 옮겨진 통제선, 접속·설계·기기」 — 2026-12-17(미 동부) 상원 은행·주택·도시문제위원회 「Oversight of U.S. Export Controls」 청문회(증인 하워드 러트닉 상무장관 단독)에서 러트닉은 칩 회사가 위치검증 소프트웨어를 넣도록 요구하는 규칙이 **'몇 주 안'** 나올 것이라며, 중국에 가면 칩이 스스로 꺼지는(벽돌화) 규칙은 **'한 달 안'** 나온다고 말했다 — 2026-12-18 10:00 KST 기준 연방관보에 그 규칙 원문은 없다. 같은 날 팀 스콧 위원장·엘리자베스 워런 간사는 엔비디아 이사회 의장·국가안보·수출통제 감독위원 3명·총괄변호사·상무부 차관을 **2027-01-29** 공개 청문회에 세우겠다고 요구하고 이사 6명에 기록 인터뷰를 요청했다(**2026-12-31** 회신). 이 예고는 4주 사이 세 번째 이동이다. **91 FR 74970**(2026-11-19 잠정최종규칙)은 §744.24로 마카오·국가군 D:5 기업에 **1,200만 aggregate TPP** 초과 계산력을 제공하는 해외 데이터센터를 허가 대상으로 묶고(90일 유예 **2027-02-17**, 적하 중 물량 **2026-12-21**), §742.6(a)(6)(iii)(A)(1)로 인도네시아·말레이시아·싱가포르·브라질·태국 5개국에 새 목적지 허가를 걸었으며, 데이터센터가 정보를 주지 않으면 **'의심 신호'→'인지' 추정**(§744.24(a)(1) 주석 3)으로 만들고 AI 확산 규칙(90 FR 4544)을 폐기했다. **91 FR 82664**(2026-12-15 잠정최종규칙)는 헬륨 냉동시스템·Cryo-ECAD·초안정 공진기·BSPD 소프트웨어·기술 4개 품목에 새 ECCN 4개·개정 4개로 **지역안보(RS) 사유의 전 세계 허가**를 걸고(허가예외는 GOV·STA A:5뿐), CFIUS '핵심기술'로 지정했다(의견 마감 2027-02-16). 칩보안법(S.1705) 문구를 실은 **국방수권법(NDAA)은 2026-12-16 하원 205 대 216 부결**. 수출통제 벌금은 2024년 $1,600만→2025년 $3억 2,400만(20배). 판정: 통제선이 설계(위)와 팔린 기기의 작동(아래)으로 양쪽에서 늘었다 — 소유권이 팔린 뒤에도 통제는 끝나지 않고, 스위치는 정부가 아니라 회사가 쥐며, 근거는 법이 아니라 규칙이다. https://orcasignal.pages.dev/daily-08
   - English edition: The Switch Belongs to the Company — Three Times the Control Line Moved in Four Weeks. https://orcasignal.pages.dev/daily-08-en
@@ -226,6 +229,8 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 - [아카이브](https://orcasignal.pages.dev/archive): Daily·Weekly·한 주의 지도·Deep Research·Legacy 전체 목록
 - [블라인드 차트 시뮬레이터](https://orcasignal.pages.dev/sim): 연도를 지운 실제 역사 차트로 2개월 단위 비중 판단을 연습하는 인터랙티브 도구
 - [JSON 피드](https://orcasignal.pages.dev/signals.json): 전체 발행 글의 기계 판독용 메타데이터
+- [Daily No.09](https://orcasignal.pages.dev/daily-09): 331-0의 칩 국경 — 서명은 미정, 반발은 즉시
+- [Daily No.09 · English](https://orcasignal.pages.dev/daily-09-en): The 331-0 Chip Border — The Signature Is Pending, the Pushback Is Immediate
 - [Daily No.02](https://orcasignal.pages.dev/daily-02): 담보가 창구를 골랐다 — 연준 SRF 이틀 $648억, 월요일 담보의 80%가 MBS였던 이유
 - [Daily No.02 · English](https://orcasignal.pages.dev/daily-02-en): The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages
 - [Daily No.01](https://orcasignal.pages.dev/daily-01): 일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다
