@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Is Now in the Rate Equation — Tokyo Core CPI at 3.1% and Two Sentences from Ueda — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.3; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.86rem; font-weight:500; color:var(--muted); letter-spacing:0;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f4f9f7;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  table.dt td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  table.dt thead th.num{text-align:right;}
+  table.dt tfoot td{background:#e9f3ef;font-weight:700;color:var(--cap);border-top:1px solid var(--boxline);}
+  blockquote p.jp{word-break:normal; overflow-wrap:break-word; font-weight:500;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+    table.dt.sz td, table.dt.sz th{padding:6px 6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-10-en">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-10">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-10-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-10">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — Research that reads change first">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="AI Is Now in the Rate Equation — Tokyo Core CPI at 3.1% and Two Sentences from Ueda">
+<meta property="og:description" content="On December 24 Bank of Japan Governor Kazuo Ueda told a Keidanren meeting that developments surrounding AI are one of the important factors to monitor in considering the timing and pace of adjusting monetary accommodation. In the short run AI demand has lifted exports, profits and the prices of memory and copper, pushing up durable-goods prices such as PCs and tablets; over the medium term productivity gains push the other way. The same speech warned of adjustment pressure if earnings fail to match investment, and of financing risks to the financial system. At 08:30 on December 25, Tokyo's December core CPI rose to 3.1%, back in the 3% range for the first time in 18 months.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-10-en">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a href="/daily-10">KO</a><span>|</span><a class="on" href="/daily-10-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">Capital<span class="en">자본</span></div>
+  <div class="meta">
+    <b>Published</b> · Daily No.10 · December 25, 2026<br>
+    <b>Domain</b> · Capital × AI × Bank of Japan<br>
+    <b>Freshness</b> · As of 10:30 KST on December 25, 2026 (same as Japan time). The last verified facts are the December Tokyo CPI (mid-month preliminary) and the 2026 annual average released at 08:30 on December 25; Governor Ueda's Keidanren speech of December 24; the October meeting minutes published at 08:50 on December 23; and the December 18 decision
+  </div>
+
+  <h1>AI Is Now in the Rate Equation — Tokyo Core CPI at 3.1% and Two Sentences from Ueda</h1>
+  <h2 class="sub">On December 24, Bank of Japan Governor Kazuo Ueda told a Keidanren meeting that developments surrounding AI are one of the important checkpoints for the timing and pace of adjusting monetary accommodation. In the short run, AI demand pushed up exports, corporate profits and the prices of memory and copper, lifting durable-goods prices such as PCs and tablets; over the medium term, productivity gains work the other way. The same speech warned that adjustment pressure, with asset-price swings, could arise if earnings fail to match investment, and that financing could affect the financial system. At 08:30 on December 25, Tokyo's December core CPI rose to 3.1%, back in the 3% range for the first time in 18 months, while the Bank, which had raised its policy rate to 1.5% on December 18, has set its next meeting for January 21–22, 2027</h2>
+
+  <p class="lead">08:30 Japan time, <strong>December 25, 2026</strong>. The Statistics Bureau published its Consumer Price Index for the Ku-area of Tokyo (2025 base, December 2026, mid-month preliminary). The index excluding fresh food stood at <strong>104.0</strong>, up <strong>3.1%</strong> year on year. That is 0.3 points wider than November's 2.8% and the first reading in the 3% range since June 2025, eighteen months ago. The index excluding fresh food and energy (core-core CPI) rose 2.6%.</p>
+
+  <p>The day before, December 24, Governor Ueda delivered a speech titled “AI and Japan's Economy” to the Councillors' Meeting of Keidanren, the Japan Business Federation. Its monetary policy section compresses to one sentence: “The Bank regards developments surrounding AI as one of the important factors to monitor in considering the timing and pace of adjustment.” The first half of the speech is about how AI has pushed up Japan's exports and prices; the second half is about how productivity might push prices down.</p>
+
+  <p>This article does five things. It looks inside the Tokyo price number. It reads the December 18 decision that raised the rate to 1.5%, and what its wording changed from October's. It follows how the December 24 speech splits AI into prices, earnings and rates. It confirms that the October minutes had already written the same sentence two months earlier. And it maps the path to the January 21–22 meeting. What could not be confirmed is marked as such.</p>
+
+  <blockquote>
+    <p>AI is now a variable in the Bank of Japan's rate decision. But the same variable pulls three ways: it pushes prices up, it can push prices down through productivity, and if investment returns disappoint it can stop the hikes. The 3.1% is evidence for the first; the other two are written in the same speech and the same minutes.</p>
+  </blockquote>
+
+  <h3>08:30 — Tokyo spoke first</h3>
+  <p>The Ku-area mid-month preliminary figure is a provisional reading for the 23 wards taken at mid-month and released in the same month. The Statistics Bureau says it publishes “the result for the Ku-area of Tokyo alone (as of mid-month) as a preliminary, ahead of the national result, as a leading indicator.” For December, the all-items index was 103.9, up 3.1% year on year; the index excluding fresh food was 104.0, up 3.1%; the index excluding fresh food and energy was 103.5, up 2.6%. All three rose 0.2% month on month in seasonally adjusted terms.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:38%">Ku-area of Tokyo (2025=100)</th><th class="num">Dec index</th><th class="num">YoY</th><th class="num">Nov</th></tr></thead>
+    <tbody>
+      <tr><td><strong>All items</strong></td><td class="num">103.9</td><td class="num"><strong>+3.1%</strong></td><td class="num">+2.8%</td></tr>
+      <tr><td><strong>Excluding fresh food</strong><br>core CPI</td><td class="num">104.0</td><td class="num"><strong>+3.1%</strong></td><td class="num">+2.8%</td></tr>
+      <tr><td><strong>Excluding fresh food and energy</strong><br>core-core CPI</td><td class="num">103.5</td><td class="num">+2.6%</td><td class="num">+2.5%</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Source: Statistics Bureau of Japan, Consumer Price Index, Ku-area of Tokyo, December 2026 (mid-month preliminary), released 08:30 on 2026-12-25. Month-on-month (seasonally adjusted) was +0.2% for all three December measures. The 2026 annual average (preliminary) was 102.0 (+2.0%) all items, 102.0 (+2.0%) excluding fresh food, and 102.2 (+2.2%) excluding fresh food and energy — narrower than 2025's +2.9%, +2.7% and +2.7% (December uses the mid-month preliminary).</p>
+
+  <p>Against November, the pace widened by 0.3 points (2.8% to 3.1%). The Bureau says where it came from: fresh food added 0.03 points, <strong>energy — electricity, city gas and gasoline — added 0.15 points</strong>, and <strong>recreational durable goods subtracted 0.02 points</strong>.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:36%">December, year on year</th><th class="num">Dec</th><th class="num">Contribution</th><th class="num">Nov</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Energy</strong></td><td class="num"><strong>+12.9%</strong></td><td class="num">0.58</td><td class="num">+9.5%</td></tr>
+      <tr><td>Electricity</td><td class="num">+11.6%</td><td class="num">0.33</td><td class="num">+9.5%</td></tr>
+      <tr><td>City gas</td><td class="num">+18.5%</td><td class="num">0.21</td><td class="num">+13.7%</td></tr>
+      <tr><td>Gasoline</td><td class="num">+6.8%</td><td class="num">0.03</td><td class="num">−1.1%</td></tr>
+      <tr><td>Food excluding fresh food</td><td class="num">+3.1%</td><td class="num">0.72</td><td class="num">+3.1%</td></tr>
+      <tr><td>Recreational durable goods</td><td class="num"><strong>+6.8%</strong></td><td class="num">0.06</td><td class="num">+8.6%</td></tr>
+      <tr><td>Household durable goods</td><td class="num">+5.1%</td><td class="num">0.05</td><td class="num">+5.3%</td></tr>
+      <tr><td>Mobile phones</td><td class="num">+17.5%</td><td class="num">0.07</td><td class="num">—</td></tr>
+      <tr><td>Accommodation</td><td class="num">+4.1%</td><td class="num">0.08</td><td class="num">+3.6%</td></tr>
+      <tr><td>Rent</td><td class="num">+1.8%</td><td class="num">0.43</td><td class="num">+1.8%</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">Source: same release, Tables 5 and 6 and the ten major groups. Contribution is to the all-items year-on-year rate. Also: eating out +4.5%, prepared food +4.8%, meat +6.5%, fresh fish and seafood +10.2%, non-glutinous rice; excluding Koshihikari −33.4%, nursery school fees −100.0%.</p>
+
+  <p>Half of the acceleration is also a low base. The December 2025 core index was 100.8, lower than that November's 101.1. A year earlier, December's rate had been 2.3%. OANDA Lab calculated that even if the December index had stayed at November's 103.9, the year-on-year rate would have been 3.1%. The actual index rose 0.1 to 104.0.</p>
+
+  <p>The breadth ticked up too. According to Reuters Japanese, of 529 items in the core basket, 375 rose, 107 fell, 46 were unchanged and 1 was not surveyed — up from 371 rising items in November. But recreational durable goods, the category most directly tied to AI, slowed from 8.6% to 6.8%, and Reuters pointed to slower tablet price gains. The 2026 annual-average core CPI was 102.0, up 2.0% year on year, narrower than 2025's 2.7%. Reuters noted that core CPI stayed in the 1% range from February to August 2026 and that December was the fourth straight month above the Bank's 2% target.</p>
+
+  <h3>1.5% — 7 to 2, and a changed sentence</h3>
+  <p>On December 18, after a two-day meeting, the Bank of Japan raised its policy rate from around 1.25% to <strong>around 1.5%</strong>, encouraging the uncollateralized overnight call rate to remain at that level. The interest rate on the complementary deposit facility became 1.5% and the basic loan rate 1.75%, effective December 21. The vote was <strong>7 to 2</strong>. The two dissenters, Asada and Sato, both wanted more time to see the cumulative effects of earlier hikes. News reports framed the move as the third hike this year, the first such year since 1989, and the highest policy rate since April 1995 — a 31-year high. The Bank's own documents do not use those level comparisons.</p>
+
+  <blockquote>
+    <p class="jp">原油高や為替円安に加え、ＡＩ関連需要拡大の影響から、国内企業物価は前年比で高い伸びが続いている。消費者物価（除く生鮮食品）の前年比は、企業間取引における価格上昇圧力が消費者段階にもはっきりと波及してきているほか、賃金上昇の販売価格への転嫁の動きも続いており、プラス幅が拡大している。</p>
+    <span class="src">Bank of Japan, “Change in the Guideline for Money Market Operations,” 2026-12-18 — With crude oil prices high and the yen weak, and under the impact of expanding AI-related demand, domestic producer prices have kept rising sharply year on year. The year-on-year rate of increase in the CPI (all items less fresh food) has been rising, as upward pressure on prices in business-to-business transactions has clearly spread to consumer prices and moves to pass on wage increases to selling prices have continued.</span>
+  </blockquote>
+
+  <p>And the risk-factor sentence changed. The October Outlook Report listed <strong>“the expansion in AI-related demand”</strong> as a risk. The December decision says <strong>“developments surrounding AI.”</strong> It states that “attention continues to be warranted on the impact that factors such as the situation in the Middle East, developments surrounding AI, and developments in foreign exchange rates have on Japan's economic activity and prices.” Reuters-affiliated reporting flagged the swap and read it as a posture of watching both upside and downside AI risks. Whether the change was explicitly discussed at the meeting will only be known from the December minutes, due on January 27, 2027.</p>
+
+  <p>The decision also says the Bank “will continue to raise the policy interest rate and adjust the degree of monetary accommodation” in response to economic activity and prices, while the “timing and pace” will be considered “including the impact of factors such as the situation in the Middle East, developments surrounding AI, and developments in foreign exchange rates.” It judged financial conditions “accommodative,” with real interest rates “still at low levels, mainly in the short-term zone.”</p>
+
+  <h3>Ueda's speech — the inflation AI has added</h3>
+  <p>The first half of the December 24 speech is a diagnosis that AI is already in Japan's numbers. Governor Ueda says global AI-related demand kept expanding, driven mainly by vigorous capital spending by U.S. hyperscalers, and that the benefit shows clearly in Japan's exports and corporate profits. World semiconductor shipments grew extremely fast over the past year or two; AI-related demand has spread beyond chips to manufacturing equipment, data-centre construction, power demand and communications capacity. AI-related goods exports grew sharply, led by capital goods such as semiconductor manufacturing equipment and power and air-conditioning equipment, and the effect reached small and medium-sized firms, not only large ones. In the recent September and December Tankan, sentiment among SMEs improved noticeably, including in the regions. Domestic data-centre construction is supporting capital spending, and the government's Japan Growth Strategy, adopted in July 2026, put AI and semiconductors first among 17 strategic fields.</p>
+
+  <blockquote>
+    <p class="jp">この１年、メモリや銅などの国際価格が急上昇し、これが、為替円安の進行と相まって、関連製品の企業間取引価格を大きく押し上げました。その影響は、すでに、パソコンやタブレット端末といった耐久消費財の価格上昇という形で表れています。</p>
+    <span class="src">Kazuo Ueda, “AI and Japan's Economy,” 2026-12-24 — Over the past year, international prices of memory, copper and other items surged, and together with the yen's depreciation this sharply pushed up business-to-business prices for related products. The effect already appears as higher prices for durable consumer goods such as personal computers and tablet devices.</span>
+  </blockquote>
+
+  <p>The speech adds that “if capital investment and exports continue to increase, this could exert upward pressure on overall inflation in Japan through tighter supply and demand.” After saying earlier that “the impact of developments in the profitability and financing of AI-related investment on the real economy and the financial system” also needs attention, it closes that paragraph with this sentence.</p>
+
+  <blockquote>
+    <p class="jp">ＡＩを巡る動向は、そうした緩和度合いを調整するタイミングやペースを検討する際の重要な点検ポイントの一つであると認識しています。</p>
+    <p style="font-size:.94rem;color:var(--ink-soft);font-weight:500;margin-top:8px;">The Bank regards developments surrounding AI as one of the important factors to monitor in considering the timing and pace of adjustment.</p>
+    <span class="src">Kazuo Ueda, “AI and Japan's Economy,” 2026-12-24 — English edition, Bank of Japan</span>
+  </blockquote>
+
+  <h3>The other side of the same speech — adjustment pressure and the financial system</h3>
+  <p>The speech does not end there. Just behind that paragraph stand two other risks. The first is adjustment pressure.</p>
+
+  <blockquote>
+    <p class="jp">旺盛な投資に見合った形で収益の拡大が実現しない場合には、資産価格の変動なども伴って、調整圧力が生じる可能性があることには留意が必要です。</p>
+    <span class="src">Kazuo Ueda, “AI and Japan's Economy,” 2026-12-24 — It is important to bear in mind that adjustment pressures, accompanied by fluctuations in asset prices, for example, could arise if earnings do not grow in proportion to the robust investment.</span>
+  </blockquote>
+
+  <p>The speech places alongside this the ongoing U.S. debate on how AI development and data centres should be regulated, and a pledge to closely monitor “what pace of expansion in demand and investment is sustainable.” The second risk is financing. Governor Ueda names a <strong>“circular financing”</strong> structure: cash-rich semiconductor makers and cloud hyperscalers are at once investors and funders, customers and suppliers, which has the merit of securing money flexibly and speeding up investment. But he notes that “to cover the growing investment funds, fundraising from outside the ecosystem through corporate bond issuance and other means has been rising rapidly.” If AI earnings grow as hoped, a broad range of investors benefit; if they do not grow enough, “there is a possibility that this could affect the financial system through greater caution in investors' risk-taking and portfolio adjustments.”</p>
+
+  <p>Hyperscaler capital spending is planned to expand further next year. The charts for the five companies — Alphabet, Amazon, Meta, Microsoft and Oracle — mark their capital spending and public bond issuance as growing “at a pace exceeding past representative investment booms” (based on the BIS Annual Economic Report 2026). What matters in this speech is that these warnings are not an unfamiliar appendix: they sit in the same speech, sometimes the same paragraph, as the sentence about rates.</p>
+
+  <h3>The medium term — productivity pushing prices down</h3>
+  <p>The second half of the speech runs the other way. If AI raises productivity across the economy as a general-purpose technology, “this could increase the overall supply capacity of the economy, raise the potential growth rate, and exert downward pressure on inflation.” Governor Ueda treats AI as a general-purpose technology like the steam engine, electricity and the internet, and notes two differences: adoption is far faster (generative AI spreads about twice as fast as the internet) and it can complement human work. The key to productivity, he says, is the “reorganization” of work and people rather than the technology itself.</p>
+
+  <p>Timing is still uncertain. Nearly a decade passed after Robert Solow wrote that “you can see the computer age everywhere but in the productivity statistics” before the statistics showed the gain, and estimates vary widely even for the United States. A footnote cites BIS (2026): estimates of AI's productivity effect range from slightly below +0.1% to around +0.7% a year in TFP terms.</p>
+
+  <p>So the policy section ends with a sentence about how these changes will affect “economic variables key for the conduct of monetary policy, such as the natural rate of interest and underlying inflation.” Short-run upward pressure on prices and medium-term downward pressure sit in one speech.</p>
+
+  <h3>The October minutes had written it first</h3>
+  <p>At 08:50 on December 23, the Bank of Japan published the minutes of its October 29–30 meeting. That meeting had held the rate at 1.25% by an 8-to-1 vote (Board Member Takata proposed 1.5% and was outvoted) and issued the Outlook Report the same day. The October median forecasts were +2.5% for FY2026, +2.6% for FY2027 and +2.0% for FY2028 for core CPI, with the risk balance tilted to the upside for prices.</p>
+
+  <blockquote>
+    <p class="jp">ＡＩ関連需要の影響について、委員は、ＡＩの用途の急速な広がりとともに、グローバルな需要拡大が続いており、旺盛な設備投資が世界経済を一段と押し上げる可能性がある一方、投資に見合ったかたちで収益の拡大が実現しない場合には、資産価格の変動なども伴って、調整圧力が生じる可能性もあるとの認識で一致した。</p>
+    <span class="src">Bank of Japan, minutes of the October 29–30 Monetary Policy Meeting, published 2026-12-23 — On the impact of AI-related demand, members agreed that while rapid broadening of AI uses keeps global demand expanding and vigorous capital investment may push the world economy higher still, if earnings do not grow in line with investment, adjustment pressure could arise, accompanied by fluctuations in asset prices.</span>
+  </blockquote>
+
+  <p>Members shared the view that in prices, tight supply and demand for semiconductors, copper and other inputs in business-to-business trade could push up a wider range of consumer prices. Several members said a retreat in expectations for AI-related firms' future profitability and a large stock-market correction could weigh on the economy. The same document records a member noting that since this summer many central banks, including the Fed and the ECB, have shifted toward rate hikes, and another saying that the “norm” that produced Japan's long deflation has dissolved, lifting inflation expectations. One member said AI-related demand affects Japan mainly through semiconductor materials, manufacturing equipment and data centres, so its durability needs watching.</p>
+
+  <p>A debate on speed is visible too. “Several members pointed out the need to bring the policy rate to the neutral level quickly,” one saying that after each hike the Bank should check financial conditions for a few months and “make haste slowly.” Another said the next hike should come “without being overly cautious, at the earliest opportunity.” On the other side, one member said underlying inflation would settle around 2% without rushing to the neutral rate, and another flagged the risk that past hikes, with lags, could push the economy and prices below expectations.</p>
+
+  <p>On the neutral rate, the minutes record one member saying the current policy rate has entered the Bank's estimated range, another seeing the neutral rate “considerably above 1%,” and another saying it cannot be known a priori and must be found by adjusting the policy rate. Kyodo News reported that the Bank estimates the neutral rate at 1.1–2.5%. Several members said the degree of accommodation should be assessed along three axes: the real interest rate gap, the corporate finance and bank-lending channel, and asset prices. One noted that asset prices are driven by factors other than monetary policy — “as the recent stock rally has been driven mainly by global AI demand.”</p>
+
+  <p>Members shared the view that “it is important to confirm how firmly underlying inflation is anchoring around 2%,” and several said they were watching next year's spring wage talks (shuntō) for now. The same sentence shared in October reappears almost word for word in Ueda's speech two months later.</p>
+
+  <h3>Judgment — AI has entered the rate equation</h3>
+  <p><strong>First, AI is now inside the sentence that sets the rate.</strong> But it is not a one-way argument. The December decision put “developments surrounding AI” alongside the Middle East and the exchange rate as risk factors, and the December 24 speech presented AI in three directions: (1) a force lifting exports, capital spending and durable-goods prices; (2) a force lowering prices through productivity; and (3) a force that can stop hikes if profitability or financing slip, through asset-price adjustment and effects on the financial system.</p>
+
+  <p><strong>Second, 3.1% is a strong number but not a homogeneous one.</strong> Of the 0.3-point widening, 0.15 points came from energy (electricity +11.6%, city gas +18.5%, gasoline +6.8%), and a low base added to it. Recreational durable goods, the category tied directly to AI, slowed from 8.6% to 6.8% and shaved 0.02 points off the headline. The number of rising items edged up from 371 to 375, but the part of this month's move that “AI pushed up” cooled.</p>
+
+  <p><strong>Third, the wording changed before the direction did.</strong> October's “expansion in AI-related demand” pointed only at the upside from demand. December's “developments surrounding AI” can carry demand, profitability, financing and regulation at once. The enlarged content was already an item in the October Outlook Report and minutes — “the profitability and financing of AI-related investment” — and Ueda's speech summed it up in one sentence. How the change was discussed at the meeting will be known from the December minutes, due on January 27, 2027.</p>
+
+  <p><strong>Fourth, the next judgment passes to the January 21–22 meeting.</strong> The Bank will publish a new Outlook Report (basic view) that day. The October projection for FY2027 core CPI had a median of 2.6%, and the Bank noted that a temporary cut in the consumption tax rate on food and drink, if implemented, would mechanically lower it by about 1.3 points. Whether the January outlook includes the tax cut, and whether the “developments surrounding AI” sentence stays in the statement, are the first things to watch. At 08:30 the same morning, national December CPI (including the 2026 annual average) is released — the morning of the second day of the meeting.</p>
+
+  <blockquote>
+    <p>AI did not raise the rate. AI was added to the list of reasons the Bank of Japan raised rates, and other lines of the same list record the conditions under which AI could lower them or stop them. The 3.1% is this month's number attached to the first line.</p>
+    <span class="src">This article's judgment — not a sentence from any source</span>
+  </blockquote>
+
+  <div class="box">
+    <div class="h">What would flip this judgment</div>
+    <div class="l"><b>Once the January 21–22 meeting and Outlook Report are out</b> — (1) whether the rate is held or raised, and the vote; (2) the FY2027 core CPI median in the Outlook (2.6% in October); (3) whether the food consumption tax cut is included (mechanically −1.3 points); (4) whether the “developments surrounding AI” sentence stays; (5) the direction of Tokyo's January CPI on January 29</div>
+    <div class="l"><b>Hikes accelerate if</b> — (1) the January meeting leans toward a hike; (2) the December minutes (January 27) shift the speed debate toward hikes; (3) the weak yen and high crude keep feeding through to import prices; (4) the 2027 spring wage round delivers more than is consistent with the 2% target</div>
+    <div class="l"><b>Hikes slow or stop if</b> — (1) expectations for AI firms' earnings retreat, asset prices adjust, and members start citing financial-system effects; (2) capital spending plans bend as returns fail to match investment; (3) data-centre regulation tightens after the U.S. midterms; (4) the consumption tax cut is implemented and pulls prices down</div>
+    <div class="l"><b>Other markers</b> — (1) 2026-12-28 December key opinions · 2027-01-21–22 meeting · 2027-01-22 08:30 national December CPI · 2027-01-27 December minutes · 2027-01-29 Tokyo January CPI · 2027-03-17–18 meeting; (2) how the December “key opinions” record the reasons for the two dissents; (3) the U.S. debate on AI and data-centre regulation</div>
+  </div>
+
+  <p>No probabilities are given; this article has no basis for them. But one sentence can be stated plainly. <strong>What changed this week is not that the Bank of Japan raised rates; it is that “developments surrounding AI” entered the sentence that sets the rate.</strong> That sentence does not point only at the side that pushes prices up.</p>
+
+  <h3>Dates to watch</h3>
+  <p><strong>08:50, December 28, 2026</strong> — December meeting key opinions, scheduled.</p>
+  <p><strong>January 21–22, 2027</strong> — the next Monetary Policy Meeting. The Outlook Report (basic view) is due January 22, and the Governor's press conference is scheduled for 15:30 on January 22.</p>
+  <p><strong>08:30, January 22, 2027</strong> — national December CPI (with the 2026 annual average). The morning of the meeting's second day.</p>
+  <p><strong>08:50, January 27, 2027</strong> — December meeting minutes, scheduled. How the AI wording changed, and why two members dissented, will be written here.</p>
+  <p><strong>08:30, January 29, 2027</strong> — Tokyo January CPI (mid-month preliminary).</p>
+  <p><strong>March 17–18, 2027</strong> — the meeting after that. A private Reuters poll expects 1.75% by end-March 2027 and 2% before 2028.</p>
+  <p><strong>The 2027 spring wage round</strong> — the variable the October minutes called “the immediate focus.”</p>
+
+  <div class="weak">
+    <b>Weak links — what could not be confirmed</b><br>
+    (1) The January 2027 meeting outcome and the revised Outlook are not out as of 10:30 KST on 2026-12-25. (2) The market reaction in the yen, JGB yields and stocks right after the December 24 speech was not checked; the remark that major markets may be closed on December 25 is only InvestingLive's phrasing. (3) Whether the wording change in the December 18 decision (“expansion in AI-related demand” to “developments surrounding AI”) was explicitly discussed at the meeting cannot be known before the December minutes, due 2027-01-27; only what Reuters-affiliated reporting flagged was confirmed. (4) Governor Ueda's December 18 press conference remarks were not examined in detail. (5) Within “recreational durable goods,” item-level rates for PCs and tablets are not broken out in this release (mid-category and ten-group levels only). (6) “Positive for 64 consecutive months” is Jiji's report; the series since 2021 was not checked against the Statistics Bureau's own tables. (7) “Highest in 31 years (since April 1995)” and “third hike this year, first since 1989” come from news reports, not Bank of Japan documents. (8) The 1.1–2.5% neutral-rate estimate is from Kyodo News; the same numbers were not found in these primary documents. (9) Market forecasts (3.2%; 1.75% by end-March) are private surveys, not Bank of Japan projections. (10) The November Tokyo core CPI's revision from a preliminary 2.9% to 2.8% is OANDA's account; the Statistics Bureau's November release was not checked directly. (11) The legislative status and timing of the temporary food consumption tax cut were not verified. (12) Data-centre regulation after the U.S. midterms is a remark by a member in the minutes, not settled policy. (13) The chart numbers in Ueda's speech (semiconductor shipments, AI-related goods exports, memory and copper price indices, capital spending and bond issuance) appear only as graphs and are not quoted as figures here. (14) How much the December 25 preliminary Tokyo figure will be revised a month later is unknown. (15) That AI pushed up prices is the Bank of Japan's attribution; this article does not estimate its size separately.
+  </div>
+
+  <div class="sources">
+    <div class="h">Sources</div>
+    <div class="grp">Primary — Japanese government and central bank official records</div>
+    <ol>
+      <li><span class="tier">primary</span>Statistics Bureau of Japan, Consumer Price Index, Ku-area of Tokyo, December 2026 (mid-month preliminary), released 08:30 on 2026-12-25 (summary page) — <a href="https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm">stat.go.jp</a></li>
+      <li><span class="tier">primary</span>Same release, full PDF (all items, core, core-core; ten groups, mid-categories, energy, durable goods; 2026 annual average) — <a href="https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf">kubu.pdf</a></li>
+      <li><span class="tier">primary</span>Statistics Bureau of Japan, Consumer Price Index — Schedule of Release (national December on 2027-01-22, Tokyo January on 2027-01-29) — <a href="https://www.stat.go.jp/english/data/cpi/1582.html">stat.go.jp</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, “Change in the Guideline for Money Market Operations,” 2026-12-18 (1.5%, 7–2 vote, effective December 21) — <a href="https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf">boj.or.jp</a></li>
+      <li><span class="tier">primary</span>Same decision, English edition — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">boj.or.jp/en</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, “[Speech] AI and Japan's Economy — Speech at the Meeting of Councillors of Keidanren,” 2026-12-24 (page) — <a href="https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm">boj.or.jp</a></li>
+      <li><span class="tier">primary</span>Same speech, full PDF (Japanese, 18 pages) — <a href="https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf">ko261224a1.pdf</a></li>
+      <li><span class="tier">primary</span>Same speech, English page and PDF — <a href="https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm">boj.or.jp/en</a> · <a href="https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf">English PDF</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, Minutes of the Monetary Policy Meeting, October 29–30, 2026, published 08:50 on 2026-12-23 — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf">g261030.pdf</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, Monetary Policy Meeting Minutes 2026 index (October minutes posted December 23) — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/">boj.or.jp</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, “Statement on Monetary Policy,” 2026-10-30 (hold at 1.25% by 8–1; Takata's 1.5% proposal rejected; ETF sales pace to ¥860 billion) — <a href="https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf">k261030a.pdf</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, Outlook for Economic Activity and Prices (October 2026), basic view (FY2026–28 medians; risk balance; tax-cut note) — <a href="https://www.boj.or.jp/mopo/outlook/gor2610a.pdf">gor2610a.pdf</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, Outlook Report Highlights (October 2026) — <a href="https://www.boj.or.jp/mopo/outlook/highlight/ten202610.htm">boj.or.jp</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, Conduct of Monetary Policy Meetings (2027 schedule and release dates) — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/index.htm">boj.or.jp</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, Release Schedule (next meeting January 21–22, 2027; press conference January 22, 15:30) — <a href="https://www.boj.or.jp/about/calendar/index.htm">boj.or.jp</a></li>
+      <li><span class="tier">primary</span>Bank of Japan, Schedule of Monetary Policy Meetings for 2027 (December 2026 minutes due 2027-01-27) — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref260731a.pdf">mref260731a.pdf</a></li>
+    </ol>
+    <div class="grp">Secondary — reporting and specialist media</div>
+    <ol>
+      <li><span class="tier">secondary</span>Reuters (Leika Kihara), “Bank of Japan highlights AI as key factor affecting rate-hike schedule,” 2026-12-24 (via Investing.com) — <a href="https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653">investing.com</a></li>
+      <li><span class="tier">secondary</span>Reuters (Leika Kihara), “Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes,” 2026-12-25 (via The Straits Times) — <a href="https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes">straitstimes.com</a></li>
+      <li><span class="tier">secondary</span>Reuters Japanese (Takahiko Wada), “東京コアＣＰＩ、12月は＋3.1％と1年半ぶり3％台 エネルギーが伸び,” 2026-12-25 — <a href="https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261225019">docomo.ne.jp</a></li>
+      <li><span class="tier">secondary</span>Nikkei, “東京23区の消費者物価、12月3.1%上昇 25年6月以来の3%台,” 2026-12-25 — <a href="https://www.nikkei.com/article/DGXZQOUA211IJ0R21C26A2000000/">nikkei.com</a></li>
+      <li><span class="tier">secondary</span>Nikkei, “植田和男日銀総裁、AI動向「利上げペース検討の重要な点検ポイント」,” 2026-12-24 — <a href="https://www.nikkei.com/article/DGXZQOUB243UF0U6A221C2000000/">nikkei.com</a></li>
+      <li><span class="tier">secondary</span>Newsweek Japan (Reuters, Takahiko Wada), “ＡＩ動向、利上げ時期やペース検討で「重要な点検ポイント」と日銀総裁,” 2026-12-24 — <a href="https://www.newsweekjapan.jp/articles/-/344380">newsweekjapan.jp</a></li>
+      <li><span class="tier">secondary</span>Jiji Press, “１２月都内物価、３．１％上昇 総務省,” 2026-12-25 08:37 — <a href="https://www.jiji.com/jc/article?g=eco&k=2026122500185">jiji.com</a></li>
+      <li><span class="tier">secondary</span>KYODO NEWS, “Some BOJ policymakers called for early shift to neutral rate: Oct. minutes,” 2026-12-23 — <a href="https://english.kyodonews.net/articles/-/95381">kyodonews.net</a></li>
+      <li><span class="tier">secondary</span>Asahi Shimbun, “日銀、1.5%に利上げ決定、年3回は37年ぶり 9人中7人が賛成,” 2026-12-18 — <a href="https://www.asahi.com/articles/ASVDK3FKTVDKULFA02HM.html">asahi.com</a></li>
+      <li><span class="tier">secondary</span>TV Asahi, “日銀 年明け“追加利上げ”は 総裁「AIが判断のポイント」,” 2026-12-24 — <a href="https://news.tv-asahi.co.jp/news_economy/articles/000557669.html">tv-asahi.co.jp</a></li>
+      <li><span class="tier">secondary</span>InvestingLive, “Tokyo core inflation tops 3% in December but falls just short of forecast,” 2026-12-25 — <a href="https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/">investinglive.com</a></li>
+      <li><span class="tier">secondary</span>OANDA Lab, “12月東京都区部CPIの結果,” 2026-12-25 — <a href="https://www.oanda.jp/lab-education/market_news/tokyocpi-dec-2026-review/">oanda.jp</a></li>
+    </ol>
+    <div class="grp">Treated as single-source or estimate</div>
+    <ol>
+      <li><span class="tier">single-source</span>“Positive for 64 consecutive months” is reported by Jiji Press alone and was not recalculated from the Statistics Bureau's series.</li>
+      <li><span class="tier">single-source</span>The 1.1–2.5% neutral-rate estimate is from Kyodo News; the same numbers were not found in the primary documents used here.</li>
+      <li><span class="tier">single-source</span>The revision of November Tokyo core CPI from a preliminary 2.9% to 2.8% is OANDA's account; the Statistics Bureau's November release was not checked directly.</li>
+      <li><span class="tier">single-source</span>“Highest in 31 years (since April 1995)” and “third hike this year, first since 1989” come from newspapers and wire reports, not Bank of Japan documents.</li>
+      <li><span class="tier">single-source</span>Market forecasts — a 3.2% median (QUICK), 1.75% by end-March 2027 and 2% before 2028 (Reuters poll), and “many expect a January hold” — are private surveys and reporting, not Bank of Japan projections.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>Disclaimer</b>
+    This article is informational and analytical, based on public primary sources and reporting. It does not recommend buying or selling any security or asset, give target prices or suggest timing. Figures and quotations are as of 10:30 KST on December 25, 2026. <b>The December Tokyo CPI is a mid-month preliminary and will be revised when national figures are published on January 22, 2027.</b> Whether the change from “expansion in AI-related demand” to “developments surrounding AI” was discussed at the meeting cannot be confirmed before the December 2026 minutes, due January 27, 2027. The January 2027 meeting outcome and revised Outlook are not yet published. Final responsibility for investment and business decisions rests with the reader.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">Research that reads change first</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal home</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">All past issues</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-10" style="color:var(--accent);font-weight:600;text-decoration:none;">한국어판 &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

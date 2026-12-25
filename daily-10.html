@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금리를 정하는 변수에 AI가 들어왔다 — 도쿄 코어 3.1%와 우에다의 두 문장 — The Signal</title>
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+    --l3:#c0392b; --l3bg:#fdf0ef;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.9; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  .grid{display:block;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.6; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.08rem; color:var(--cap); font-weight:600;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.86rem; font-weight:500; color:var(--muted); letter-spacing:0;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:8px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.6rem;} }
+
+  /* 5영역 테마 — 자본 #1C6E5A */
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+
+  /* Daily — language switch + data tables */
+  .masthead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f4f9f7;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt.compact td{padding:8px 10px;}
+  table.dt.sz{font-size:.8rem;}
+  table.dt.sz td, table.dt.sz th{padding:7px 8px;}
+  table.dt td.num{text-align:right;font-variant-numeric:tabular-nums;}
+  table.dt thead th.num{text-align:right;}
+  table.dt tfoot td{background:#e9f3ef;font-weight:700;color:var(--cap);border-top:1px solid var(--boxline);}
+  blockquote p.jp{word-break:normal; overflow-wrap:break-word; font-weight:500;}
+  @media (max-width:560px){
+    table.dt{font-size:.78rem;line-height:1.5;}
+    table.dt thead th{font-size:.74rem;}
+    table.dt td, table.dt thead th{padding:7px 8px;}
+    table.dt.sz{font-size:.72rem;}
+    table.dt.sz td, table.dt.sz th{padding:6px 6px;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/daily-10">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/daily-10">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/daily-10-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/daily-10">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="금리를 정하는 변수에 AI가 들어왔다 — 도쿄 코어 3.1%와 우에다의 두 문장">
+<meta property="og:description" content="12월 24일 우에다 가즈오 일본은행 총재는 게이단렌 연설 「AI와 일본 경제」에서 AI 동향이 완화 정도를 조정하는 시점과 속도를 검토하는 중요한 점검 포인트 중 하나라고 말했다. 단기에는 AI 수요가 수출·기업이익과 메모리·구리 가격을 밀어 올려 PC·태블릿 같은 내구재 물가를 올렸고, 중장기에는 생산성 향상이 물가를 내리는 쪽으로 작동한다. 같은 연설은 투자에 걸맞은 수익이 없으면 자산가격 변동을 동반한 조정 압력이, 자금조달에서는 금융시스템 리스크가 생길 수 있다고 경고했다. 12월 25일 8시 30분, 도쿄 12월 근원 CPI는 3.1%로 1년 6개월 만에 3%대에 올랐다.">
+<meta property="og:url" content="https://orcasignal.pages.dev/daily-10">
+</head>
+<body>
+<div class="wrap">
+
+<div class="grid">
+<article>
+
+  <div class="masthead">The Signal · Daily
+    <span class="langsw"><a class="on" href="/daily-10">KO</a><span>|</span><a href="/daily-10-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">자본<span class="en">Capital</span></div>
+  <div class="meta">
+    <b>발행</b> · Daily No.10 · 2026년 12월 25일<br>
+    <b>도메인</b> · 자본 × AI × 일본은행<br>
+    <b>신선도</b> · 2026년 12월 25일 10시 30분(한국시간)까지. 일본 시간도 같다. 확인된 마지막 값은 12월 25일 8시 30분 공표된 도쿄 12월 소비자물가지수(중旬速報値)와 2026년 평균, 12월 24일 우에다 총재의 게이단렌 연설, 12월 23일 8시 50분 공표된 10월 회의 의사록, 12월 18일 결정문이다
+  </div>
+
+  <h1>금리를 정하는 변수에 AI가 들어왔다 — 도쿄 코어 3.1%와 우에다의 두 문장</h1>
+  <h2 class="sub">12월 24일 우에다 가즈오 일본은행 총재는 게이단렌 연설 「AI와 일본 경제」에서 AI 동향이 완화 정도를 조정하는 ‘시점과 속도’를 검토하는 중요한 점검 포인트 중 하나라고 말했다. 단기에는 AI 수요가 수출·기업이익과 메모리·구리 가격을 밀어 올려 PC·태블릿 같은 내구재 물가를 올렸고, 중장기에는 생산성 향상이 물가를 내리는 쪽으로 작동한다. 같은 연설은 투자에 걸맞은 수익이 없으면 자산가격 변동을 동반한 조정 압력이, 자금조달에서는 금융시스템 리스크가 생길 수 있다고 경고했다. 12월 25일 8시 30분, 도쿄 12월 근원 CPI는 3.1%로 1년 6개월 만에 3%대에 올랐고, 12월 18일 1.5%로 올린 일본은행은 다음 회의를 2027년 1월 21~22일로 잡아 두었다</h2>
+
+  <p class="lead">일본 시간 <strong>2026년 12월 25일 8시 30분</strong>. 총무성 통계국이 「2025년 기준 소비자물가지수 도쿄도 구부 2026년 12월분(중旬速報値)」를 냈다. 생선식품을 뺀 종합지수는 <strong>104.0</strong>, 전년동월비 <strong>3.1%</strong> 상승했다. 전월 2.8%에서 0.3포인트 확대됐고, 2025년 6월 이후 1년 6개월 만에 3%대다. 생선식품과 에너지를 뺀 종합(코어코어 CPI)은 2.6%였다.</p>
+
+  <p>하루 전인 12월 24일, 일본은행 우에다 가즈오 총재는 게이단렌 심의원회에서 「AI와 일본 경제」를 강연했다. 그 연설의 정책 부분은 한 문장으로 압축된다. “AI를 둘러싼 동향은, 그러한 완화 정도를 조정하는 타이밍이나 페이스를 검토할 때의 중요한 점검 포인트의 하나라고 인식하고 있습니다.” 같은 연설의 앞부분은 AI가 일본 수출과 물가를 어떻게 밀어 올렸는지에 할애되고, 뒷부분은 생산성이 물가를 내리는 경로에 할애된다.</p>
+
+  <p>이 글은 다섯 가지를 한다. 도쿄 물가 숫자의 속을 본다. 12월 18일 1.5% 결정문과 그 문장이 10월의 문장에서 무엇을 바꿨는지 본다. 12월 24일 연설이 AI를 가격·수익·금리의 세 갈래로 나눈 방식을 읽는다. 10월 회의 의사록이 두 달 전에 같은 문장을 적어 두었다는 것을 확인한다. 그리고 2027년 1월 21~22일 회의로 이어지는 길목을 정리한다. 확인하지 못한 것은 확인하지 못했다고 적는다.</p>
+
+  <blockquote>
+    <p>AI는 일본은행의 금리 결정에 들어온 변수다. 그런데 같은 변수가 세 방향으로 작동한다. 물가를 밀어 올리고, 생산성으로 물가를 내리고, 투자 수익이 어긋나면 금리를 멈추게 할 수 있다. 3.1%는 그중 첫 번째의 증거이고, 나머지 둘은 같은 연설과 같은 의사록에 적혀 있다.</p>
+  </blockquote>
+
+  <h3>08:30 — 도쿄가 먼저 말했다</h3>
+  <p>도쿄도 구부 중旬速報値는 23구의 중순 시점 가격을 그달에 먼저 내는 잠정치다. 통계국은 “전국 결과에 앞서 선행지표로서 도쿄도 구부(중순 시점)만의 결과를 속보로 공표하는 것”이라고 적는다. 12월의 종합지수는 103.9로 전년동월비 3.1%, 생선식품을 뺀 종합은 104.0으로 3.1%, 생선식품과 에너지를 뺀 종합은 103.5로 2.6%였다. 셋 다 전월비(계절조정)로는 0.2% 올랐다.</p>
+
+  <table class="dt compact">
+    <thead><tr><th style="width:36%">도쿄도 구부 (2025년=100)</th><th class="num">12월 지수</th><th class="num">전년동월비</th><th class="num">11월</th></tr></thead>
+    <tbody>
+      <tr><td><strong>종합</strong></td><td class="num">103.9</td><td class="num"><strong>+3.1%</strong></td><td class="num">+2.8%</td></tr>
+      <tr><td><strong>생선식품 제외 종합</strong><br>근원 CPI</td><td class="num">104.0</td><td class="num"><strong>+3.1%</strong></td><td class="num">+2.8%</td></tr>
+      <tr><td><strong>생선식품·에너지 제외</strong><br>코어코어 CPI</td><td class="num">103.5</td><td class="num">+2.6%</td><td class="num">+2.5%</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: 総務省統計局 「2025년 기준 소비자물가지수 도쿄도 구부 2026년 12월분(중旬速報値)」, 2026-12-25 08:30 공표. 전월비(계절조정)는 12월 종합·근원·코어코어 모두 +0.2%. 2026년 연평균(속보)은 종합 102.0(+2.0%)·근원 102.0(+2.0%)·코어코어 102.2(+2.2%)로, 2025년의 +2.9%·+2.7%·+2.7%보다 폭이 줄었다(12월분은 중旬速報値로 계산).</p>
+
+  <p>전월과 비교하면 상승폭은 0.3포인트 커졌다(11월 2.8% → 12월 3.1%). 어디서 왔는지는 통계국이 직접 밝힌다. 생선식품이 0.03포인트, <strong>전기료·도시가스료·휘발유 같은 에너지</strong>가 0.15포인트 상승폭을 키웠고, <strong>교양오락용 내구재</strong>가 0.02포인트 상승폭을 줄였다.</p>
+
+  <table class="dt sz">
+    <thead><tr><th style="width:34%">12월 전년동월비 항목</th><th class="num">12월</th><th class="num">기여도</th><th class="num">11월</th></tr></thead>
+    <tbody>
+      <tr><td><strong>에너지</strong></td><td class="num"><strong>+12.9%</strong></td><td class="num">0.58</td><td class="num">+9.5%</td></tr>
+      <tr><td>전기료</td><td class="num">+11.6%</td><td class="num">0.33</td><td class="num">+9.5%</td></tr>
+      <tr><td>도시가스료</td><td class="num">+18.5%</td><td class="num">0.21</td><td class="num">+13.7%</td></tr>
+      <tr><td>휘발유</td><td class="num">+6.8%</td><td class="num">0.03</td><td class="num">−1.1%</td></tr>
+      <tr><td>생선식품 제외 식료품</td><td class="num">+3.1%</td><td class="num">0.72</td><td class="num">+3.1%</td></tr>
+      <tr><td>교양오락용 내구재</td><td class="num"><strong>+6.8%</strong></td><td class="num">0.06</td><td class="num">+8.6%</td></tr>
+      <tr><td>가정용 내구재</td><td class="num">+5.1%</td><td class="num">0.05</td><td class="num">+5.3%</td></tr>
+      <tr><td>휴대전화기</td><td class="num">+17.5%</td><td class="num">0.07</td><td class="num">—</td></tr>
+      <tr><td>숙박료</td><td class="num">+4.1%</td><td class="num">0.08</td><td class="num">+3.6%</td></tr>
+      <tr><td>집세</td><td class="num">+1.8%</td><td class="num">0.43</td><td class="num">+1.8%</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);margin:-14px 0 26px;line-height:1.7;">출처: 같은 자료 표5·표6·10대 비목표. 기여도는 종합지수 전년동월비에 대한 것. 그 밖에 외식 +4.5%, 조리식품 +4.8%, 육류 +6.5%, 생선해산 +10.2%, 우루치쌀(코시히카리 제외) −33.4%, 보육소 보육료 −100.0%.</p>
+
+  <p>상승폭 확대의 절반은 비교 대상이 낮았던 탓이기도 하다. 2025년 12월의 근원 지수는 100.8로 그해 11월(101.1)보다 낮았다. 1년 전 12월의 상승률은 2.3%였다. 시장 분석(오안다랩)은 12월 지수가 11월 103.9에서 움직이지 않았어도 전년비가 3.1%가 되는 계산이었다고 적었다. 실제 지수는 104.0으로 0.1 올랐다.</p>
+
+  <p>표본의 속도는 조금 더 올랐다. 로이터 일본어판에 따르면 근원 대상 529품목 가운데 상승 375개, 하락 107개, 불변 46개, 미조사 1개로 상승 품목이 전월(371개)보다 늘었다. 다만 AI와 직접 이어지는 교양오락용 내구재는 8.6%에서 6.8%로 둔화했고, 로이터는 그 배경으로 태블릿 단말의 상승률 축소를 꼽았다. 2026년 연평균 근원 CPI는 102.0, 전년비 +2.0%로 2025년의 +2.7%보다 폭이 줄었다. 로이터는 근원 CPI가 2026년 2월에서 8월까지 1%대에 머물렀고, 12월은 4개월 연속 일본은행의 2% 목표를 웃돌았다고 전했다.</p>
+
+  <h3>1.5% — 7 대 2, 그리고 바뀐 문장</h3>
+  <p>12월 18일, 일본은행은 이틀 회의 끝에 정책금리를 1.25% 정도에서 <strong>1.5% 정도</strong>로 올렸다. 무담보 콜레이트(오버나이트물)를 1.5% 정도에서 추이하도록 촉구하는 방침이다. 보완당좌예금 적용이율은 1.5%, 기준대부이율은 1.75%로 바뀌었고 12월 21일부터 적용됐다. 투표는 <strong>찬성 7 대 반대 2</strong>. 반대한 두 위원은 아사다·사토 위원으로, 둘 다 종전 금리 인상의 누적적 영향을 더 보고 싶다는 쪽이었다. 보도들은 이 결정을 두고 연 3회 인상이 1989년 이후 37년 만이며 정책금리가 1995년 4월 이후 약 31년 만의 최고 수준이라고 썼다. 일본은행 문서에는 그 수준 표현이 없다.</p>
+
+  <blockquote>
+    <p class="jp">原油高や為替円安に加え、ＡＩ関連需要拡大の影響から、国内企業物価は前年比で高い伸びが続いている。消費者物価（除く生鮮食品）の前年比は、企業間取引における価格上昇圧力が消費者段階にもはっきりと波及してきているほか、賃金上昇の販売価格への転嫁の動きも続いており、プラス幅が拡大している。</p>
+    <span class="src">日本銀行, 「금융시장조절방침의 변경에 대해」, 2026-12-18 — 원유 고공과 환율 엔화 약세에 더해 AI 관련 수요 확대의 영향으로 국내 기업물가지수는 전년비 높은 상승이 계속되고 있다. 소비자물가(생선식품 제외)의 전년비는 기업 간 거래의 가격 상승 압력이 소비자 단계까지 확실히 파급되고 있는 데다 임금 상승의 판매가격 전가의 움직임도 이어져 플러스 폭이 확대되고 있다.</span>
+  </blockquote>
+
+  <p>그리고 리스크 요인 문장이 바뀌었다. 10월 전망 리포트는 <strong>“AI 관련 수요의 확대”</strong>를 리스크 요인으로 적었다. 12월 결정문은 그것을 <strong>“AI를 둘러싼 동향”</strong>으로 적는다. 결정문은 “중동 정세나 AI를 둘러싼 동향, 환율 변동 등이 일본 경제·물가에 미치는 영향에는 계속 유의할 필요가 있다”고 쓴다. 영문판은 <em>developments surrounding AI</em>다. 로이터 계열 보도는 이 문구 교체를 지적하며 “AI에 얽힌 상하 양쪽 리스크에 눈을 두겠다는 자세”라고 읽었다. 이 교체가 회의에서 명시적으로 논의됐는지는 12월 회의 의사록(2027년 1월 27일 공표 예정)이 나와야 확인된다.</p>
+
+  <p>결정문은 향후 운용에 대해 “경제·물가·금융정세에 응해 계속 정책금리를 인상해 금융완화의 정도를 조정해 나간다”고 적으면서, “조정의 타이밍과 페이스에 대해서는 중동 정세나 AI를 둘러싼 동향, 환율 변동 등의 영향을 포함해 … 점검하면서 검토”한다고 밝혔다. 금융환경은 “실질금리가 단기 존을 중심으로 아직 낮은 수준”이며 “완화한 상태”라고 봤다.</p>
+
+  <h3>우에다의 연설 — AI가 올린 물가</h3>
+  <p>12월 24일 연설의 앞 절반은 AI가 이미 일본 숫자에 들어와 있다는 진단이다. 우에다 총재는 글로벌 AI 관련 수요가 미국 하이퍼스케일러의 왕성한 설비투자를 주된 요인으로 확대를 계속했고, 그 좋은 영향이 일본의 수출과 기업이익에 뚜렷이 나타났다고 말한다. 세계 반도체 출하액은 이 1~2년 극히 빠른 페이스로 늘었고, AI 관련 수요는 반도체 자체를 넘어 제조설비·데이터센터 건설, 전력 수요·통신 용량 대응 같은 주변 분야로 번졌다. AI 관련 재화 수출은 반도체 제조장치나 전력·공조 관련 같은 자본재를 중심으로 크게 늘었고, 그 영향은 대기업뿐 아니라 중소기업에도 미쳤다. 최근 9월·12월 단칸에서는 지방을 포함해 중소기업의 업황감 개선이 두드러졌다. 국내 데이터센터 건설도 설비투자를 받치고 있고, 정부가 2026년 7월 책정한 「일본 성장전략」은 AI·반도체를 17개 전략분야의 필두로 올렸다.</p>
+
+  <blockquote>
+    <p class="jp">この１年、メモリや銅などの国際価格が急上昇し、これが、為替円安の進行と相まって、関連製品の企業間取引価格を大きく押し上げました。その影響は、すでに、パソコンやタブレット端末といった耐久消費財の価格上昇という形で表れています。</p>
+    <span class="src">우에다 가즈오, 「AI와 일본 경제」, 2026-12-24 — 이 1년 메모리나 구리 등의 국제가격이 급상승해, 이것이 엔화 약세의 진행과 맞물려 관련 제품의 기업 간 거래가격을 크게 밀어 올렸습니다. 그 영향은 이미 퍼스널컴퓨터나 태블릿 단말 같은 내구소비재의 가격 상승이라는 형태로 나타나 있습니다.</span>
+  </blockquote>
+
+  <p>연설은 이어 “앞으로 설비투자나 수출의 증가가 계속되면 수급의 긴축을 통해 일본 물가 전반의 밀어 올림으로 이어질 가능성도 있다는 점에 유의할 필요가 있다”고 덧붙인다. 서두에서 “AI 관련 투자의 수익성이나 자금조달의 동향이 실물경제나 금융시스템에 미치는 영향에도 유의할 필요가 있다”고 말한 뒤, 이 문단을 이렇게 닫는다.</p>
+
+  <blockquote>
+    <p class="jp">ＡＩを巡る動向は、そうした緩和度合いを調整するタイミングやペースを検討する際の重要な点検ポイントの一つであると認識しています。</p>
+    <p style="font-size:.94rem;color:var(--ink-soft);font-weight:500;margin-top:8px;">The Bank regards developments surrounding AI as one of the important factors to monitor in considering the timing and pace of adjustment.</p>
+    <span class="src">우에다 가즈오, 「AI와 일본 경제」, 2026-12-24 — 日本銀行 영문판. AI를 둘러싼 동향은 그러한 완화 정도를 조정하는 타이밍이나 페이스를 검토할 때의 중요한 점검 포인트의 하나라고 인식하고 있습니다</span>
+  </blockquote>
+
+  <h3>같은 연설의 반대편 — 조정 압력과 금융시스템</h3>
+  <p>연설은 이 문장으로 끝나지 않는다. 그 문단의 바로 뒤에는 다른 두 위험이 놓여 있다. 첫째는 조정 압력이다.</p>
+
+  <blockquote>
+    <p class="jp">旺盛な投資に見合った形で収益の拡大が実現しない場合には、資産価格の変動なども伴って、調整圧力が生じる可能性があることには留意が必要です。</p>
+    <span class="src">우에다 가즈오, 「AI와 일본 경제」, 2026-12-24 — 왕성한 투자에 걸맞은 형태로 수익의 확대가 실현되지 않는 경우에는 자산가격의 변동 등도 동반해 조정 압력이 생길 가능성이 있다는 점에는 유의할 필요가 있습니다</span>
+  </blockquote>
+
+  <p>연설은 미국에서 AI 개발·데이터센터 규제 논의가 계속되고 있다는 점과, “당면 어느 정도 속도로 수요나 투자가 확대되는 것이 지속가능한지”를 정성껏 보겠다는 말을 같이 둔다. 둘째는 자금조달이다. 우에다 총재는 AI 관련 기업의 자금조달 특징으로 <strong>‘순환형 금융’</strong>을 든다. 풍부한 수중자금을 가진 반도체 메이커나 클라우드 하이퍼스케일러가 출자자·자금제공자이면서 동시에 고객·거래처이기도 하다는 구조로, 빠른 투자 속도를 가능하게 하는 장점이 있다. 그러나 “최근 확대되는 투자자금을 메우기 위해 사채 발행 등으로 에코시스템 외부로부터의 자금조달이 급속히 증가하고 있다”고 짚는다. 기대대로 수익이 늘면 폭넓은 투자자가 혜택을 보지만, 수익이 충분히 확대되지 않으면 “투자자의 리스크테이크 자세의 신중화나 포트폴리오 조정 등을 통해 금융시스템에 영향을 미칠 가능성”도 지적되고 있다고 적는다.</p>
+
+  <p>하이퍼스케일러의 설비투자는 내년에도 한층 확대될 계획이다. 다섯 개사(알파벳·아마존·메타·마이크로소프트·오라클)의 설비투자와 공모사채 발행액을 보여주는 도표는 “과거의 대표적인 설비투자 붐을 능가하는 페이스”(BIS 「Annual Economic Report 2026」 기준)라고 표시한다. 이 연설에서 중요한 것은 이 경고들이 생경한 부록이 아니라, 금리 문장과 같은 연설, 때로는 같은 문단에 놓여 있다는 점이다.</p>
+
+  <h3>중장기 — 생산성이 물가를 내리는 쪽</h3>
+  <p>연설의 후반부는 반대 방향이다. AI가 범용기술로서 경제 전체의 생산성을 높이면 “경제 전체의 공급력이 높아져 잠재성장률을 밀어 올리는 동시에, 물가 상승을 억제하는 방향으로 작용할 가능성”이 있다는 것이다. 우에다 총재는 AI를 증기기관·전기·인터넷과 같은 범용기술로 놓고, 보급 속도가 훨씬 빠르며(생성 AI는 인터넷의 약 2배 속도) 사람의 역할을 보완할 수 있다는 두 가지 차이를 짚는다. 생산성 향상의 열쇠는 기술 자체보다 일과 인재의 ‘재편성’에 있다고 한다.</p>
+
+  <p>그래도 시점은 불확실하다. 솔로우가 “컴퓨터 시대의 도래는 어디서나 목격되지만 생산성 통계에서만은 찾아볼 수 없다”고 쓴 뒤 통계로 확인되기까지 10년 가까이 걸렸고, AI 선진국인 미국에서조차 시산 폭이 넓다. 연설 각주는 BIS(2026)를 인용해 AI의 생산성 향상 효과 추정치가 TFP 기준 <strong>연 +0.1% 약간 못 미침~+0.7% 정도</strong>라고 적는다.</p>
+
+  <p>그래서 연설의 정책 문단은 “이러한 경제·사회 환경의 큰 변화가 앞으로 자연이자율이나 기조적 물가상승률 같은 금융정책 운용에 중요한 경제변수에 어떤 영향을 미칠지 확실히 가려낼 필요가 있다”는 문장으로 끝난다. 단기의 물가 밀어 올림과 중장기의 물가 하방 압력이 한 연설 안에 같이 놓여 있다.</p>
+
+  <h3>10월 의사록이 먼저 적어 두었다</h3>
+  <p>12월 23일 8시 50분, 일본은행은 10월 29~30일 회의의 의사록을 공표했다. 그 회의는 1.25%를 8 대 1로 동결했고(다카타 위원이 1.5% 인상안을 냈다가 반대 다수로 기각), 같은 날 전망 리포트를 냈다. 10월 전망의 정책위원 중앙값은 소비자물가(생선식품 제외) 2026년도 +2.5%, 2027년도 +2.6%, 2028년도 +2.0%였고, 리스크 밸런스는 “물가는 상방 이탈 리스크 쪽이 크다”였다.</p>
+
+  <blockquote>
+    <p class="jp">ＡＩ関連需要の影響について、委員は、ＡＩの用途の急速な広がりとともに、グローバルな需要拡大が続いており、旺盛な設備投資が世界経済を一段と押し上げる可能性がある一方、投資に見合ったかたちで収益の拡大が実現しない場合には、資産価格の変動なども伴って、調整圧力が生じる可能性もあるとの認識で一致した。</p>
+    <span class="src">日本銀行, 10월 29~30일 금융정책결정회의 의사록, 2026-12-23 공표 — AI 관련 수요의 영향에 대해 위원들은, AI 용도의 급속한 확대로 글로벌한 수요 확대가 계속돼 왕성한 설비투자가 세계경제를 한층 더 밀어 올릴 가능성이 있는 한편, 투자에 걸맞은 형태로 수익의 확대가 실현되지 않는 경우에는 자산가격의 변동 등도 동반해 조정 압력이 생길 가능성도 있다는 인식으로 일치했다</span>
+  </blockquote>
+
+  <p>같은 회의에서 물가면은 “기업 간 거래에서 반도체나 구리 등 수급 타이트의 영향이 앞으로 소비자 단계의 여러 품목 가격 추가 상승으로 이어질 리스크가 있다”는 인식이 공유됐고, “AI 관련 기업의 장래 수익성에 대한 기대가 후퇴해 주식시장이 대폭 조정될 경우 경제를 하방 압박할 가능성”을 지적한 복수의 위원이 있었다. 올해 여름 이후 FRB나 ECB를 포함한 많은 중앙은행이 금리 인상 방향으로 정책을 전환하고 있다는 지적, 일본의 오랜 디플레이션을 가져온 ‘노름’(社會通念)이 해소되어 인플레이션 기대를 끌어올리고 있다는 위원 발언도 같은 문서에 있다. 한 위원은 AI 관련 수요의 일본 파급이 반도체 원자재·제조설비·데이터센터 중심이라 “장래에 걸친 지속성”에 유의해야 한다고 했다.</p>
+
+  <p>속도 논쟁도 드러난다. ‘몇몇 위원은 정책금리를 빨리 중립 수준으로 가져갈 필요가 있다고 지적’했고, 한 위원은 금리 인상 때마다 몇 달 정도 금융환경을 확인하며 조정을 ‘유유히 서두른다’(悠々として急ぐ) 것이 요구된다고 말했다. 다른 위원은 “다음 금리 인상은 과도하게 신중해지지 않고, 할 수 있을 때 실시하는 편이 좋다”고 했다. 반대로 “서둘러 중립금리 수준으로 올리지 않아도 기조 물가상승률은 앞으로도 대부분 2% 정도에 안착할 것”이라며 “지금까지의 금리 인상이 시차를 동반해 앞으로 경제·물가를 하방 이탈시킬 리스크”를 짚은 위원도 있다.</p>
+
+  <p>중립금리에 대해서는 “현재 정책금리가 일본은행의 추계 레인지 안에 들어오고 있다”는 위원, “중립금리는 1%보다 상당히 위”라고 본 위원, “중립금리 수준은 선험적으로 파악할 수 없으니 정책금리를 조정하며 찾아가야 한다”는 위원이 나란히 적혀 있다. 교도통신은 일본은행이 중립금리를 1.1~2.5%로 추정한다고 보도했다. 복수 위원은 완화 정도를 ‘실질금리 갭, 기업금융과 은행대출 채널, 자산가격’의 세 축으로 평가하자고 했고, 한 위원은 “최근 주가 상승의 주된 원인이 세계적인 AI 수요의 확대인 것처럼” 자산가격은 금융정책과 다른 요인으로 크게 변할 수 있다고 짚었다.</p>
+
+  <p>위원들은 “앞으로는 기조적 물가상승률의 2% 정도 수준에서의 안착 정도를 확인해 나가는 것이 중요하다”는 인식을 공유했고, 복수의 위원은 “당면은 내년 봄투쟁의 동향을 주목하고 있다”고 말했다. 10월에 공유된 이 문장이 두 달 뒤 우에다의 연설에 거의 그대로 다시 나온다.</p>
+
+  <h3>판정 — 금리 변수에 AI가 들어왔다</h3>
+  <p><strong>첫째, AI는 이제 금리 결정의 문장 안에 있다.</strong> 다만 한 방향의 근거가 아니다. 12월 결정문은 ‘AI를 둘러싼 동향’을 중동 정세·환율과 나란히 리스크 요인으로 올렸고, 12월 24일 연설은 AI를 ① 수출·설비투자·내구재 물가를 밀어 올리는 힘 ② 생산성을 통해 물가를 내리는 힘 ③ 수익성·자금조달이 어긋나면 자산가격 조정과 금융시스템 영향을 통해 금리를 멈추게 할 수 있는 힘 — 세 갈래로 제시했다.</p>
+
+  <p><strong>둘째, 3.1%는 강한 숫자이되 균질한 숫자가 아니다.</strong> 상승폭 확대 0.3포인트 가운데 0.15포인트가 에너지(전기료 +11.6%, 도시가스료 +18.5%, 휘발유 +6.8%)에서 나왔고, 전년 12월 지수가 낮았던 기저효과도 겹쳤다. AI와 직접 이어지는 교양오락용 내구재는 8.6%에서 6.8%로 둔화하며 상승폭을 0.02포인트 줄였다. 상승 품목 수는 371개에서 375개로 늘었지만, ‘AI가 올린 물가’라는 쪽의 이번 달 움직임은 식은 셈이다.</p>
+
+  <p><strong>셋째, 문구의 교체가 방향의 교체보다 먼저 왔다.</strong> 10월 문서의 ‘AI 관련 수요의 확대’는 수요가 밀어 올리는 리스크만 가리켰다. 12월 결정문의 ‘AI를 둘러싼 동향’은 수요·수익성·자금조달·규제를 한꺼번에 담을 수 있는 말이다. 그 확장된 내용은 10월 전망 리포트와 10월 의사록에 이미 ‘AI 관련 투자의 수익성과 자금조달’이라는 항목으로 적혀 있었고, 우에다의 연설이 그것을 한 문장으로 요약했다. 그 교체가 회의에서 논의된 경위는 12월 회의 의사록(2027년 1월 27일 공표 예정)이 나와야 확인된다.</p>
+
+  <p><strong>넷째, 다음 판단은 1월 21~22일 회의로 넘어간다.</strong> 일본은행은 그날 전망 리포트(기본견해)를 낸다. 10월 전망의 2027년도 근원 CPI 중앙값은 2.6%였고, 일본은행은 음식료품 소비세율 임시 인하가 시행되면 기계적으로 약 −1.3%포인트가 내려간다고 병기했다. 1월 전망이 세금 인하를 반영하는지, 12월 결정문의 ‘AI를 둘러싼 동향’이라는 문장이 그대로 남는지가 첫 관찰점이다. 같은 날 8시 30분에는 전국 12월 CPI(2026년 평균 포함)가 나온다. 1월 회의 이틀째와 같은 날 아침이다.</p>
+
+  <blockquote>
+    <p>AI가 금리를 올린 것은 아니다. 일본은행이 금리를 올린 이유의 목록에 AI가 올라갔고, 같은 목록의 다른 줄에는 AI가 금리를 내릴 수도, 멈출 수도 있는 조건이 적혔다. 3.1%는 그 목록의 첫 줄에 붙은 이번 달 숫자다.</p>
+    <span class="src">이 글의 판정 — 원문에 없는 문장</span>
+  </blockquote>
+
+  <div class="box">
+    <div class="h">다음 판정을 뒤집을 증거</div>
+    <div class="l"><b>1월 21~22일 회의와 전망 리포트가 확인되면</b> — ① 정책금리 동결·인상 여부와 표결 ② 전망 리포트의 2027년도 근원 CPI 중앙값(10월 2.6%) ③ 음식료품 소비세 인하의 반영 여부(기계적 −1.3%포인트) ④ 성명문에 ‘AI를 둘러싼 동향’ 문장이 유지되는지 ⑤ 도쿄 1월 CPI(1월 29일)의 방향</div>
+    <div class="l"><b>금리 인상이 빨라지려면</b> — ① 1월 회의에서 인상으로 기울거나 ② 12월 회의 의사록(1월 27일)이 속도 논쟁에서 인상 쪽으로 더 기울거나 ③ 엔화 약세·원유 고공이 이어져 수입물가가 2차 파급되거나 ④ 2027년 봄투쟁이 2% 목표와 정합적인 임금 인상을 넘어서는 결과를 낼 때</div>
+    <div class="l"><b>금리 인상이 늦어지거나 멈추려면</b> — ① AI 관련 기업의 수익성 기대 후퇴로 주식시장·자산가격이 조정되고 위원들이 금융시스템 영향을 거론할 때 ② 투자에 걸맞은 수익이 확인되지 않아 설비투자 계획이 꺾일 때 ③ 미국 중간선거 이후 데이터센터 규제가 강화될 때 ④ 소비세 인하가 시행돼 물가를 끌어내릴 때</div>
+    <div class="l"><b>다른 축</b> — ① 2026-12-28 12월 회의 주요 의견 · 2027-01-21~22 회의 · 2027-01-22 08:30 전국 12월 CPI · 2027-01-27 12월 회의 의사록 · 2027-01-29 도쿄 1월 CPI · 2027-03-17~18 회의 ② 12월 회의의 ‘주요 의견’에서 반대 2표의 이유가 어떻게 적히는지 ③ 미국의 AI·데이터센터 규제 논의</div>
+  </div>
+
+  <p>확률은 쓰지 않는다. 이 글에는 그 근거가 없다. 다만 한 문장은 분명히 말할 수 있다. <strong>이번 주에 바뀐 것은 일본은행이 금리를 올렸다는 사실이 아니라, 금리를 정하는 문장 안에 “AI를 둘러싼 동향”이 들어왔다는 것이다.</strong> 그 문장은 AI를 밀어 올리는 쪽만 가리키지 않는다.</p>
+
+  <h3>지켜볼 시각</h3>
+  <p><strong>2026년 12월 28일 8시 50분</strong> — 12월 회의 주요 의견 공표 예정.</p>
+  <p><strong>2027년 1월 21~22일</strong> — 다음 금융정책결정회의. 전망 리포트(기본견해)는 1월 22일, 총재 정례 기자회견은 1월 22일 15시 30분 예정.</p>
+  <p><strong>2027년 1월 22일 8시 30분</strong> — 전국 12월 소비자물가지수(2026년 평균 포함) 공표. 회의 이틀째 아침이다.</p>
+  <p><strong>2027년 1월 27일 8시 50분</strong> — 12월 회의 의사록 공표 예정. AI 문장 교체의 경위와 반대 2표의 이유가 여기 적힌다.</p>
+  <p><strong>2027년 1월 29일 8시 30분</strong> — 도쿄 1월분 소비자물가지수(중旬速報値).</p>
+  <p><strong>2027년 3월 17~18일</strong> — 그다음 회의. 로이터가 인용한 민간 설문은 2027년 3월 말까지 1.75%, 2028년 전 2%를 예상한다.</p>
+  <p><strong>2027년 봄투쟁</strong> — 10월 의사록이 “당면 주목”으로 적은 변수.</p>
+
+  <div class="weak">
+    <b>약한 고리 — 확인하지 못한 것</b><br>
+    ① 2027년 1월 회의 결과와 전망 리포트 수정치는 2026-12-25 10:30 KST 기준 발표 전이다. ② 12월 24일 연설 직후의 환율·국채금리·주가 반응은 확인하지 않았다. 12월 25일 주요 시장 휴장 여부에 대한 언급은 InvestingLive의 표현일 뿐이다. ③ 12월 18일 결정문의 문구 변경(“AI 관련 수요의 확대”→“AI를 둘러싼 동향”)이 회의에서 명시적으로 논의됐는지는 12월 회의 의사록(2027-01-27 공표 예정) 전에는 확인할 수 없다. 로이터 계열 보도가 지적한 사실만 확인했다. ④ 우에다 총재의 12월 18일 기자회견 발언은 상세하게 대조하지 않았다. ⑤ ‘교양오락용 내구재’ 가운데 PC·태블릿 등 품목별 상승률은 이번 원문(중분류·10대 비목 수준)에서 분리되지 않는다. ⑥ “플러스 64개월 연속”은 時事通信 보도이며 통계국 원문에서 2021년 이후 계열을 직접 대조하지 않았다. ⑦ “31년 만의 최고 수준(1995년 4월 이후)”, “연 3회 인상은 1989년 이후 37년 만”은 보도에서 확인했고 일본은행 문서에는 그 표현이 없다. ⑧ 중립금리 1.1~2.5%는 교도통신 보도이며 이번 원문에서 같은 숫자를 찾지 못했다. ⑨ 시장 예측치(3.2%, 3월 말 1.75% 등)는 민간 설문이며 일본은행 전망이 아니다. ⑩ 11월 도쿄 근원 CPI의 속보치 2.9%→수정 2.8%는 오안다의 설명이며 통계국 11월 발표문은 직접 대조하지 않았다. ⑪ 음식료품 소비세율 임시 인하의 입법·시행 시기는 확인하지 않았다. ⑫ 미국 중간선거 이후 데이터센터 규제는 의사록의 위원 발언이지 확정된 정책이 아니다. ⑬ 우에다 연설의 도표 수치(반도체 출하액, AI 관련재 수출, 메모리·구리 가격지수, 설비투자·공모사채 발행액)는 그래프로만 제시돼 있어 본문은 수치로 인용하지 않는다. ⑭ 12월 25일 도쿄 CPI 속보치가 다음 달 확정치에서 수정될 폭은 알 수 없다. ⑮ “AI가 물가를 밀어 올렸다”는 일본은행의 귀인이지, 이 글이 그 크기를 따로 추정한 것이 아니다.
+  </div>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 일본 정부·중앙은행 공식 기록·원문</div>
+    <ol>
+      <li><span class="tier">1차</span>総務省統計局, 「2025년 기준 소비자물가지수 도쿄도 구부 2026년(令和8년) 12월분(중旬速報値)」, 2026-12-25 08:30 공표 (요약 페이지) — <a href="https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm">stat.go.jp</a></li>
+      <li><span class="tier">1차</span>같은 자료 전문 PDF (종합·근원·코어코어, 10대 비목·중분류·에너지·내구재, 2026년 연평균) — <a href="https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf">kubu.pdf</a></li>
+      <li><span class="tier">1차</span>Statistics Bureau of Japan, 「Consumer Price Index — Schedule of Release」 (2026년 12월분 전국 2027-01-22, 2027년 1월분 도쿄 2027-01-29) — <a href="https://www.stat.go.jp/english/data/cpi/1582.html">stat.go.jp</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「금융시장조절방침의 변경에 대해」, 2026-12-18 (1.5%, 찬성 7 대 반대 2, 12-21 적용) — <a href="https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf">boj.or.jp</a></li>
+      <li><span class="tier">1차</span>같은 결정문 영문판 「Change in the Guideline for Money Market Operations」 — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">boj.or.jp/en</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「【강연】우에다 총재 「AI와 일본 경제」(일본경제단체연합회 심의원회)」, 2026-12-24 (강연 페이지) — <a href="https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm">boj.or.jp</a></li>
+      <li><span class="tier">1차</span>같은 강연 전문 PDF(일문, 18쪽) — <a href="https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf">ko261224a1.pdf</a></li>
+      <li><span class="tier">1차</span>같은 강연 영문 페이지·PDF — <a href="https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm">boj.or.jp/en</a> · <a href="https://www.boj.or.jp/en/about/press/koen_2026/data/ko261224a1.pdf">영문 PDF</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「정책위원회 금융정책결정회의 의사요지(2026년 10월 29, 30일 개최분)」, 2026-12-23 08:50 공표 — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf">g261030.pdf</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「금융정책결정회의 의사요지 2026년」 목록 (10월분 12-23 게재) — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/">boj.or.jp</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「당면의 금융정책 운영에 대해」, 2026-10-30 (1.25% 동결 8 대 1, 다카타 위원 1.5% 제안 기각, ETF 매각 연 8,600억 엔) — <a href="https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf">k261030a.pdf</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「경제·물가정세의 전망(2026년 10월)【기본견해】」, 2026-10-30 (2026~2028년도 중앙값, 리스크 밸런스, 소비세 인하 각주) — <a href="https://www.boj.or.jp/mopo/outlook/gor2610a.pdf">gor2610a.pdf</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「전망 리포트 하이라이트(2026년 10월)」 — <a href="https://www.boj.or.jp/mopo/outlook/highlight/ten202610.htm">boj.or.jp</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「금융정책결정회의 운영」 (2027년 일정·자료 공표일) — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/index.htm">boj.or.jp</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「공표 예정」 (다음 회의 2027년 1월 21일·22일, 총재 회견 1월 22일 15:30) — <a href="https://www.boj.or.jp/about/calendar/index.htm">boj.or.jp</a></li>
+      <li><span class="tier">1차</span>日本銀行, 「2027년의 금융정책결정회의 등 일정」 (12월 회의 의사요지 2027-01-27 공표) — <a href="https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref260731a.pdf">mref260731a.pdf</a></li>
+    </ol>
+    <div class="grp">2차 — 보도·전문 매체</div>
+    <ol>
+      <li><span class="tier">2차</span>Reuters (Leika Kihara), 「Bank of Japan highlights AI as key factor affecting rate-hike schedule」, 2026-12-24 (Investing.com 게재) — <a href="https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653">investing.com</a></li>
+      <li><span class="tier">2차</span>Reuters (Leika Kihara), 「Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes」, 2026-12-25 (The Straits Times 게재) — <a href="https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes">straitstimes.com</a></li>
+      <li><span class="tier">2차</span>Reuters 日本語 (Takahiko Wada), 「東京コアＣＰＩ、12月は＋3.1％と1年半ぶり3％台 エネルギーが伸び」, 2026-12-25 — <a href="https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261225019">docomo.ne.jp</a></li>
+      <li><span class="tier">2차</span>日本経済新聞, 「東京23区の消費者物価、12月3.1%上昇 25年6月以来の3%台」, 2026-12-25 — <a href="https://www.nikkei.com/article/DGXZQOUA211IJ0R21C26A2000000/">nikkei.com</a></li>
+      <li><span class="tier">2차</span>日本経済新聞, 「植田和男日銀総裁、AI動向「利上げペース検討の重要な点検ポイント」」, 2026-12-24 — <a href="https://www.nikkei.com/article/DGXZQOUB243UF0U6A221C2000000/">nikkei.com</a></li>
+      <li><span class="tier">2차</span>ニューズウィーク日本版 (ロイター, Takahiko Wada), 「ＡＩ動向、利上げ時期やペース検討で「重要な点検ポイント」と日銀総裁」, 2026-12-24 — <a href="https://www.newsweekjapan.jp/articles/-/344380">newsweekjapan.jp</a></li>
+      <li><span class="tier">2차</span>時事通信, 「１２月都内物価、３．１％上昇 総務省」, 2026-12-25 08:37 — <a href="https://www.jiji.com/jc/article?g=eco&k=2026122500185">jiji.com</a></li>
+      <li><span class="tier">2차</span>KYODO NEWS, 「Some BOJ policymakers called for early shift to neutral rate: Oct. minutes」, 2026-12-23 — <a href="https://english.kyodonews.net/articles/-/95381">kyodonews.net</a></li>
+      <li><span class="tier">2차</span>朝日新聞, 「日銀、1.5%に利上げ決定、年3回は37年ぶり 9人中7人が賛成」, 2026-12-18 — <a href="https://www.asahi.com/articles/ASVDK3FKTVDKULFA02HM.html">asahi.com</a></li>
+      <li><span class="tier">2차</span>テレビ朝日, 「日銀 年明け“追加利上げ”は 総裁「AIが判断のポイント」」, 2026-12-24 — <a href="https://news.tv-asahi.co.jp/news_economy/articles/000557669.html">tv-asahi.co.jp</a></li>
+      <li><span class="tier">2차</span>InvestingLive, 「Tokyo core inflation tops 3% in December but falls just short of forecast」, 2026-12-25 — <a href="https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/">investinglive.com</a></li>
+      <li><span class="tier">2차</span>OANDA Lab, 「12月東京都区部CPIの結果」, 2026-12-25 — <a href="https://www.oanda.jp/lab-education/market_news/tokyocpi-dec-2026-review/">oanda.jp</a></li>
+    </ol>
+    <div class="grp">단일출처·추정치로 취급한 항목</div>
+    <ol>
+      <li><span class="tier">단일출처</span>“플러스 64개월 연속”은 時事通信 한 곳의 보도이며, 통계국 원문 계열에서 직접 계산하지 않았습니다.</li>
+      <li><span class="tier">단일출처</span>“중립금리 1.1~2.5%”는 교도통신 보도이며, 이번 원문(의사록·전망 리포트)에서 같은 숫자를 찾지 못했습니다.</li>
+      <li><span class="tier">단일출처</span>“11월 도쿄 근원 CPI 속보 2.9%→수정 2.8%”는 OANDA의 설명이며 통계국 11월 발표문을 직접 대조하지 않았습니다.</li>
+      <li><span class="tier">단일출처</span>“31년 만의 최고 수준(1995년 4월 이후)·연 3회 인상은 1989년 이후 37년 만”은 신문·통신 보도에서 확인했고 일본은행 문서에는 없습니다.</li>
+      <li><span class="tier">단일출처</span>시장 예측 중앙값 3.2%(QUICK), 3월 말까지 1.75%·2028년 전 2%(로이터 설문), “1월 동결 전망 다수”는 민간 설문·보도이며 일본은행 전망이 아닙니다.</li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 인용된 수치와 문구는 2026년 12월 25일 10시 30분(한국시간)까지 공개된 자료 기준입니다. <b>도쿄도 구부 12월 CPI는 중旬速報値이며, 2027년 1월 22일 전국 공표 때 확정치로 수정됩니다.</b> ‘AI 관련 수요의 확대’에서 ‘AI를 둘러싼 동향’으로의 문구 교체가 회의에서 논의된 경위는 2026년 12월 회의 의사록(2027년 1월 27일 공표 예정) 전에는 확인되지 않습니다. 2027년 1월 회의 결과와 전망 리포트 수정치는 발표 전입니다. 투자·사업 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+
+</div>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;margin-top:0;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/daily-10-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
