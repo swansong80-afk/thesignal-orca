@@ -24,7 +24,7 @@ This site hosts two knowledge streams by the same Korean author, under the pen n
 - Repository: https://github.com/swansong80-afk/thesignal-orca
 - Author: 글 쓰는 범고래 (pen name; alternate spelling 글쓰는 범고래, ORCA)
 - Language: ko (each issue also has an English edition, e.g. /daily-01-en)
-- Last updated: 2026-12-25
+- Last updated: 2026-12-26
 - Update cadence: Daily 수시 · Weekly 2주에 1회 · 서적 아카이브는 개정 시
 
 ## 저자 (Author)
@@ -79,6 +79,9 @@ https://orcasignal.pages.dev/verify 에 있습니다.
 
 ### The Signal : Weekly (주간 신호)
 
+- No.12 (2026-12-26) 「eSLR 완화 1년 — 딜러의 국채 재고는 늘었고, repo는 그대로였다」 — 12월 21일 연준은 GSIB 할증을 2026년 수준으로 2027-12-31까지 유지한다고 발표했고(최종규칙 2028-01-01 발효), 첨부 서한에서 Bank of America 3.0%(예정 3.5%)·JPMorgan 4.5%(예정 5.0%)가 캡된다. 22일 FEDS Notes는 eSLR 완화 첫 해에 저버퍼 GSIB 딜러의 국채 포지션이 약 6,000억 달러에서 7,000억 달러를 넘고(계수 0.274) 거래비용이 내렸으며(−0.691) 역환매는 유의한 반응이 없었음(−0.016)을 보여 줬다 — 표본 6개 딜러 모회사는 2026년 1분기에 약 5조 달러의 eSLR 여력을 얻었다. 같은 날 연방관보 제안규칙(91 FR 84974, 의견 2027-02-22)은 24개 고정 달러 문턱을 명목 GDP·CPI-U에 연동하고 6개는 30억 달러로 정렬하며, 12월 21일 SEC은 ICE Clear Credit 국채청산 규칙 심사 기한을 2027-02-17로 늘렸다(34-107299). 시장: S&P 500 7,430.93(+1.78%), 나스닥 25,187.15(+1.20%), SOX 9,743.25(−4.43%), 미 10년물 5.028%, VIX 14.82. 판정: eSLR 완화는 국채 재고를 늘렸고 repo는 움직이지 않았으며, 자본의 숫자는 명목 GDP·CPI에 맞춰 다시 재어지고 있다. https://orcasignal.pages.dev/weekly-12
+  - English edition: One Year of eSLR Relief — Dealer Treasury Inventories Rose; Repo Did Not. https://orcasignal.pages.dev/weekly-12-en
+
 - No.11 (2026-12-19) 「금리는 같은 방향이었고, 속도는 세 갈래였다 — ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표」 — 12월 18일 일본은행(BOJ)은 7 대 2로 무담보 익일물 콜금리 지침을 약 1.25%에서 **약 1.50%**로 올렸고(12-21 발효), 12월 17일 유럽중앙은행(ECB)은 세 정책금리를 25bp 올려 **예금금리 2.75%**·주요 재융자 운영 2.90%·한계대출 3.15%로(12-23 발효) 했으며, 같은 날 영란은행(MPC)은 기준금리를 **5 대 4로 4.00%에 동결**했다(반대 4명은 4.25% 인상). 직전 주 12월 9일 FOMC는 25bp 인상(4.00~4.25%, 12 대 0) 뒤 경제전망요약(SEP)의 **2027년 말 금리 중위값 4.6%**를 찍었다(9월 4.1%에서 +50bp). ECB 스태프는 헤드라인 물가 전망을 2026·2027년 **3.1%**로 올렸고(11월 헤드라인 3.7%, 근원 2.4%), 영란은행은 CPI 3.6%·서비스 3.7%에 정점 전망을 11월의 약 5%에서 2027년 중반 **약 4%**로 낮췄다. 같은 주 시장은 S&P 500 7,301.33(+3.33%), 나스닥 24,888.18(+5.51%), 미 10년물 4.979%(+9.6bp), VIX 17.39, 달러지수 106.441. 월가 시선: 씨티는 AI 수요 둔화 신호 없이 병목이 공급이라 했고, 골드만삭스는 2027년 4분기 성장 전망을 2.0%로 낮추며(미국 침체 확률 15%→20%) 마지막 인상을 3월로 봤다. 판정: 방향은 같고, 속도는 세 갈래며, 그 속도는 데이터가 정한다. https://orcasignal.pages.dev/weekly-11
   - English edition: The Direction Was the Same, the Speed Split Three Ways — ECB and BOJ Hiked Again, the Bank of England Held 5–4, and the Fed's 4.6% Dot Plot. https://orcasignal.pages.dev/weekly-11-en
 
@@ -101,6 +104,9 @@ https://orcasignal.pages.dev/verify 에 있습니다.
 - No.01 (2026-07-18) 「아직 다운로드도 안 되는 모델이 실리콘밸리를 흔들었다」 — Kimi K3와 폐쇄 AI의 해자. https://orcasignal.pages.dev/weekly-01
 
 ### The Signal : 한 주의 지도 (Weekly Map)
+
+- No.06 (2026-12-26) 「칩의 국경은 좁아지고, 자본의 문턱은 넓어졌다 — 331 대 0의 법, 24개의 문턱, 그리고 금리의 AI」 — 12월 20~26일 미 의회는 S.6088(수출통제 현대화법 2026)을 상원 만장일치·하원 331 대 0으로 통과시켜 대통령에게 보냈고(12-26 기준 서명 미확인, 12-24 트럼프 대통령은 서명하겠다고 말했다), 법은 제한 IC를 TPP 21,000·DRAM 대역폭 6,500GB/s로 정의하고 MATCH 동맹 정렬에 150일을 요구한다. 12월 18일 일본은행은 정책금리를 1.5%로 올렸고(7 대 2), 우에다 총재는 12월 24일 연설에서 「AI를 둘러싼 동향」을 완화 조정의 중요한 점검 포인트로 꼽았으며, 도쿄 12월 근원 CPI는 3.1%로 올랐다. 연준은 12월 21일 GSIB 할증을 2026년 수준으로 2027-12-31까지 동결하고, 22일 eSLR 완화 1년 실증(딜러 국채 6,000억→7,000억 달러, repo 제자리)과 24개 문턱의 명목 GDP·CPI-U 연동 제안을 냈으며, SEC은 ICE Clear Credit 국채청산 심사 기한을 2027-02-17로 늘렸다. 판정: 이번 주 미국은 기술의 국경은 좁히고 자본의 문턱은 넓혔으며, 도쿄는 AI를 금리 판단의 변수로 넣었다 — 도구는 숫자와 기한이었다. https://orcasignal.pages.dev/map-06
+  - English edition: The Chip Border Narrowed, the Capital Thresholds Widened — a 331–0 Law, 24 Thresholds, and AI in the Rate Judgment. https://orcasignal.pages.dev/map-06-en
 
 - No.05 (2026-12-19) 「금리는 세 갈래로 갈렸고, 자본과 기술의 선은 숫자로 다시 그어졌다」 — 12월 셋째 주 ECB·BOJ는 올렸고 영란은행은 5 대 4로 멈췄으며, 연준의 12월 9일 점도표는 2027년 말 4.6%를 찍었다. 같은 주 OCC는 12월 14일 지급 스테이블코인 발행사 인가·웨이버 접수를 시작하며 비율이 아니라 **500만 달러**의 고정 자본 바닥(12 CFR §15.41)을 걸었고, FDIC는 최종규칙(**91 FR 82356**)에서 발행 자회사를 은행 자본 계산에서 연결 해제했으며(시행 2027-01-18), 연준은 12월 10일 자본규제 4대 기둥을 완성하며 카테고리 I·II 은행의 CET1 요구치를 **4.1%** 낮췄다(시행 2028-01-01, 쿡 이사 반대). BIS는 12월 15일 **91 FR 82664**로 헬륨 냉동시스템(4.5K에서 1,500W 이상)·Cryo-ECAD·초안정 공진기(30ppm 미만)·BSPD 소프트웨어·기술에 목적지와 무관한 세계 전역 허가를 걸었고(허가예외는 GOV와 STA 상품군 A:5 38개국 — 한국 포함, 대만·싱가포르 제외), 11월 19일 원격접속 규칙(91 FR 74970, 1,200만 aggregate TPP, 유예 2027-02-17)과 함께 CFIUS '핵심기술' 표지가 된다. 12월 17일 상원 청문회에서 러트닉 상무장관은 위치검증 '몇 주 안'·벽돌화 '한 달 안' 규칙을 예고했고, 12월 16일 칩보안법 문구를 실은 국방수권법은 하원 205 대 216으로 부결됐다. 판정: 이번 주의 선은 법 조문이 아니라 기관이 정한 숫자와 날짜로 그어졌다. https://orcasignal.pages.dev/map-05
   - English edition: Rates Split Three Ways, and the Lines for Capital and Technology Were Redrawn in Numbers. https://orcasignal.pages.dev/map-05-en
@@ -240,8 +246,12 @@ Signal Card, Weak Links and graded source ledger as the Korean originals.
 - [Daily No.02 · English](https://orcasignal.pages.dev/daily-02-en): The Collateral Chose the Window — $64.8 Billion at the Fed's SRF in Two Days, 80% of Monday's Collateral in Mortgages
 - [Daily No.01](https://orcasignal.pages.dev/daily-01): 일곱 개의 이름, 하나의 회사 — 미국이 지운 것은 회사가 아니라 경로다
 - [Daily No.01 · English](https://orcasignal.pages.dev/daily-01-en): Seven Names, One Company — What Washington Closed Was a Route, Not a Firm
+- [Weekly No.12](https://orcasignal.pages.dev/weekly-12): eSLR 완화 1년 — 딜러의 국채 재고는 늘었고, repo는 그대로였다
+- [Weekly No.12 · English](https://orcasignal.pages.dev/weekly-12-en): One Year of eSLR Relief — Dealer Treasury Inventories Rose; Repo Did Not
 - [Weekly No.11](https://orcasignal.pages.dev/weekly-11): 금리는 같은 방향이었고, 속도는 세 갈래였다 — ECB·BOJ 인상, 영란은행 5 대 4 동결, 그리고 연준 4.6% 점도표
 - [Weekly No.11 · English](https://orcasignal.pages.dev/weekly-11-en): The Direction Was the Same, the Speed Split Three Ways — ECB and BOJ Hiked Again, the Bank of England Held 5–4, and the Fed's 4.6% Dot Plot
+- [한 주의 지도 No.06](https://orcasignal.pages.dev/map-06): 칩의 국경은 좁아지고, 자본의 문턱은 넓어졌다 — 331 대 0의 법, 24개의 문턱, 그리고 금리의 AI
+- [한 주의 지도 No.06 · English](https://orcasignal.pages.dev/map-06-en): The Chip Border Narrowed, the Capital Thresholds Widened — a 331–0 Law, 24 Thresholds, and AI in the Rate Judgment
 - [한 주의 지도 No.05](https://orcasignal.pages.dev/map-05): 금리는 세 갈래로 갈렸고, 자본과 기술의 선은 숫자로 다시 그어졌다
 - [한 주의 지도 No.05 · English](https://orcasignal.pages.dev/map-05-en): Rates Split Three Ways, and the Lines for Capital and Technology Were Redrawn in Numbers
 - [Weekly No.10](https://orcasignal.pages.dev/weekly-10): 조약이 금지한 것은 대량살상무기였다 — 2027년 요격체 궤도 시험, 페리클레스, 그리고 제4조가 비워 둔 자리

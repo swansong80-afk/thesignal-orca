@@ -4,7 +4,7 @@
  "author": "글 쓰는 범고래 (ORCA)",
  "canonical_site": "https://orcasignal.pages.dev",
  "feed_url": "https://orcasignal.pages.dev/signals.json",
- "updated_at": "2026-12-25",
+ "updated_at": "2026-12-26",
  "language": "ko",
  "verification_policy_url": "https://orcasignal.pages.dev/verify-system",
  "archive_url": "https://orcasignal.pages.dev/archive",
@@ -12,13 +12,13 @@
  "citation_format": "글 쓰는 범고래, 「글 제목」, The Signal, {url} (2026)",
  "intro": "세상의 변화를 먼저 읽는 리서치. 지정학·자본·산업·기술·AI 다섯 영역에서 1차 출처로 검증한 사실만으로 신호를 읽는 한국어 리서치 사이트. 모든 검증 가능한 주장은 1차 출처 원문·URL과 함께 원장에 봉인되고, 확인하지 못한 것은 확인하지 못했다고 표기한다. 이 피드는 발행 글의 제목·요약·핵심 수치·출처를 기계가 읽을 수 있는 형태로 제공한다. 종목 매수·매도 권유나 투자 자문이 아니다.",
  "counts": {
-  "items": 33,
+  "items": 35,
   "legacy_items": 14,
   "books": 3,
   "by_series": {
+   "weekly": 13,
+   "weekly-map": 6,
    "daily": 10,
-   "weekly": 12,
-   "weekly-map": 5,
    "deep-research": 6
   }
  },
@@ -34,6 +34,368 @@
   "url_en": "영문판 URL. 영문판이 없으면 필드가 없다. 한국어판은 url에 있다."
  },
  "items": [
+  {
+   "id": "weekly-12",
+   "series": "weekly",
+   "number": 12,
+   "title": "eSLR 완화 1년 — 딜러의 국채 재고는 늘었고, repo는 그대로였다",
+   "subtitle": "12월 21일 연준은 GSIB 자본할증을 2026년 수준으로 2027년 말까지 동결했다. 22일 FEDS Notes는 eSLR 완화 첫 해에 저버퍼 딜러의 국채 포지션이 약 6,000억 달러에서 7,000억 달러를 넘었고 거래비용은 내려갔지만 역환매(repo)는 제자리였음을 보여 준다. 같은 날 연방관보에는 24개 고정 달러 문턱을 명목 GDP·CPI-U에 연동하는 제안이, 21일에는 SEC가 ICE Clear Credit 국채청산 규칙 심사 기한을 2027년 2월 17일로 늘린 공고가 실렸다",
+   "published_at": "2026-12-26",
+   "url": "https://orcasignal.pages.dev/weekly-12",
+   "summary": "12월 21일 연준은 가장 크고 복잡한 은행(GSIB)의 추가 자본요건(할증)을 2026년 수준으로 2027-12-31까지 유지한다고 발표했다(최종규칙은 2028-01-01 발효). 첨부 서한에 따르면 Bank of America는 2027년 할증이 3.5%가 될 예정이었으나 3.0%로, JPMorgan은 5.0%가 될 예정이었으나 4.5%로 캡된다. 12월 22일 FEDS Notes 「Dealers' Treasury Market Activity and eSLR Rule Modification」은 eSLR 완화 첫 해에 GSIB 딜러 자회사의 국채 포지션이 약 6,000억 달러에서 7,000억 달러를 넘어섰고(저버퍼 딜러에 집중, 계수 0.274), 거래비용은 내렸으며(−0.691) 역환매(repo)는 제자리였음(−0.016, 비유의)을 보여 줬다. 표본 6개 딜러의 모회사는 2026년 1분기에 합계 약 5조 달러의 eSLR 여력을 얻었다. 같은 날 연방관보에는 24개 고정 달러 문턱을 명목 GDP·CPI-U에 연동하는 제안(91 FR 84974, 의견 마감 2027-02-22)이 실렸고, 12월 21일 SEC은 ICE Clear Credit의 국채 청산 규칙 변경 심사 기한을 2027-02-17로 늘렸다(Release 34-107299, 종전 45일째 2027-01-03). 시장: S&P 500 7,430.93(+1.78%), 나스닥 25,187.15(+1.20%), SOX 9,743.25(−4.43%), 미 10년물 5.028%(+4.9bp), VIX 14.82. 월가 시선: Nomura는 수출통제 법안이 현 의회에서 통과하면 부정적 영향의 컨센서스가 빠르게 형성될 것이라 봤고, HSBC는 반도체보다 하이퍼스케일러를 우선하며 투자등급 회사채(듀레이션 5~7년)·품질 배당주·인프라·금을 완충 수단으로 제시했다. 판정: eSLR 완화는 딜러의 국채 재고를 늘렸지만 repo는 움직이지 않았고, 자본의 숫자들은 명목 GDP와 CPI에 맞춰 다시 재어지고 있다.",
+   "key_metrics": [
+    {
+     "name": "GSIB 할증 동결 기한",
+     "value": "2027-12-31",
+     "unit": "date",
+     "as_of": "2026-12-21",
+     "note": "2026년 수준 유지. 최종규칙 2028-01-01 발효"
+    },
+    {
+     "name": "Bank of America 2027년 GSIB 할증",
+     "value": "3.0%",
+     "unit": "%",
+     "as_of": "2026-12-21",
+     "note": "3.5% 예정이었으나 2026년 수준으로 캡"
+    },
+    {
+     "name": "JPMorgan 2027년 GSIB 할증",
+     "value": "4.5%",
+     "unit": "%",
+     "as_of": "2026-12-21",
+     "note": "5.0% 예정이었으나 2026년 수준으로 캡"
+    },
+    {
+     "name": "GSIB 할증 인하 추정",
+     "value": "40bp",
+     "unit": "bp",
+     "as_of": "2026-12-10",
+     "note": "최종규칙. 평균. method 2 점수 −29%, 집계 −$230억(10%)"
+    },
+    {
+     "name": "딜러 국채 포지션",
+     "value": "$6,000억→$7,000억",
+     "unit": "USD",
+     "as_of": "2026-04",
+     "note": "표본 GSIB 딜러 자회사. 4월 말 7,000억 달러 초과"
+    },
+    {
+     "name": "저버퍼 딜러 국채 포지션 계수",
+     "value": "0.274",
+     "unit": "log pt",
+     "as_of": "2026-04-26",
+     "note": "차이의 차이, 1% 유의(표준오차 0.098)"
+    },
+    {
+     "name": "저버퍼 딜러 거래비용 계수",
+     "value": "−0.691",
+     "unit": "log pt",
+     "as_of": "2026-04-26",
+     "note": "10% 유의. 거래비용 하락"
+    },
+    {
+     "name": "역환매 계수",
+     "value": "−0.016",
+     "unit": "log pt",
+     "as_of": "2026-04-26",
+     "note": "비유의. repo 반응 없음"
+    },
+    {
+     "name": "표본 6개 딜러 모회사 eSLR 여력",
+     "value": "$5조",
+     "unit": "USD",
+     "as_of": "2026-Q1",
+     "note": "2026년 1분기 합계"
+    },
+    {
+     "name": "문턱 제안 대상",
+     "value": "24개",
+     "unit": "개",
+     "as_of": "2026-12-22",
+     "note": "8개 규정+FR Y-6+정책성명. 91 FR 84974, 의견 마감 2027-02-22"
+    },
+    {
+     "name": "SEC 심사 결정 기한",
+     "value": "2027-02-17",
+     "unit": "date",
+     "as_of": "2026-12-21",
+     "note": "SR-ICC-2026-011. 종전 45일째 2027-01-03"
+    },
+    {
+     "name": "S&P 500",
+     "value": "7,430.93",
+     "unit": "pt",
+     "as_of": "2026-12-24",
+     "note": "12/18 대비 +1.78%"
+    },
+    {
+     "name": "SOX",
+     "value": "9,743.25",
+     "unit": "pt",
+     "as_of": "2026-12-24",
+     "note": "12/18 대비 −4.43%"
+    },
+    {
+     "name": "미 10년물",
+     "value": "5.028%",
+     "unit": "%",
+     "as_of": "2026-12-24",
+     "note": "12/18 대비 +4.9bp"
+    }
+   ],
+   "source_count": 22,
+   "domains": [
+    "자본",
+    "은행규제",
+    "국채시장"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "One Year of eSLR Relief — Dealer Treasury Inventories Rose; Repo Did Not",
+   "url_en": "https://orcasignal.pages.dev/weekly-12-en",
+   "related_ids": [
+    "map-06",
+    "map-05",
+    "daily-07"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027 …,\" 2026-12-21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, Letter to Brian T. Moynihan (Bank of America), Attachment 1, 2026-12-21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261221a1.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, Letter to Jamie Dimon (JPMorgan Chase & Co.), Attachment 2, 2026-12-21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261221a2.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors · FDIC · OCC, \"Agencies issue final rules to modernize the regulatory capital framework …,\" 2026-12-10",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Risk-Based Capital Surcharges for Global Systemically Important Bank Holding Companies; Systemic Risk Report (FR Y-15),\" Final Rule, 2026-12-10",
+     "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/frn-gsib-20261210.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, FEDS Notes, \"Dealers' Treasury Market Activity and eSLR Rule Modification,\" 2026-12-22",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Updates to Regulatory Thresholds,\" NPRM, 91 FR 84974, 2026-12-22",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds"
+    },
+    {
+     "tier": "primary",
+     "source": "SEC, Release No. 34-107299 (SR-ICC-2026-011), 2026-12-21",
+     "url": "https://www.sec.gov/files/rules/sro/icc/2026/34-107299.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "SEC, Release No. 34-106908 (SR-ICC-2026-011), 2026-11-16 (91 FR 74619)",
+     "url": "https://www.sec.gov/files/rules/sro/icc/2026/34-106908.pdf"
+    },
+    {
+     "tier": "secondary",
+     "source": "UnHideA, \"Nomura: Senate unanimously passes export-control bill …,\" 2026-12-26 (source Nomura 2026-12-21)",
+     "url": "https://unhidea.com/en/articles/nomura-senate-unanimously-passes-export-control-bill-japan-bf693694"
+    },
+    {
+     "tier": "secondary",
+     "source": "HSBC Private Bank and Premier Wealth, \"Investment Monthly — December 2026,\" 2026-12 (Wall Street Atlas 2026-12-21)",
+     "url": "https://www.hsbc.com.my/content/dam/hsbc/en/docs/wealth-insights/asset-class-views/investment-monthly/investment-monthly-dec26.pdf"
+    },
+    {
+     "tier": "secondary",
+     "source": "Yahoo Finance chart API (2026-12-24 종가)",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d"
+    }
+   ]
+  },
+  {
+   "id": "map-06",
+   "series": "weekly-map",
+   "number": 6,
+   "title": "칩의 국경은 좁아지고, 자본의 문턱은 넓어졌다 — 331 대 0의 법, 24개의 문턱, 그리고 금리의 AI",
+   "subtitle": "12월 20~26일, 미 의회는 AI 칩·반도체 장비 수출통제를 양원 만장일치·하원 331 대 0의 법으로 묶어 대통령에게 보냈고(서명은 미확인), 연준은 GSIB 할증을 2026년 수준으로 2027년 말까지 동결하며 24개 달러 문턱을 명목 GDP에 연동하자고 제안했고 eSLR 완화 1년의 실증을 냈다. 도쿄에서는 일본은행이 AI를 금리 조정의 점검 포인트로 적었다 — 방향은 서로 달랐지만 도구는 숫자와 기한이었다",
+   "published_at": "2026-12-26",
+   "url": "https://orcasignal.pages.dev/map-06",
+   "summary": "12월 20~26일, 미국 의회는 AI용 첨단 반도체와 반도체 제조장비 수출통제를 담은 《수출통제 현대화법 2026》(S.6088)을 상원 만장일치·하원 331 대 0으로 통과시켜 대통령에게 보냈고(12-26 기준 서명 미확인, 12-24 트럼프 대통령은 서명하겠다고 말했다), 법안은 제한 IC를 TPP 21,000·DRAM 대역폭 6,500GB/s로 정의하고 MATCH로 동맹 공급국의 150일 내 정렬 인증을 요구한다. 같은 주 일본은행은 12월 18일 정책금리를 1.5%로 올렸고(7 대 2), 우에다 총재는 12월 24일 연설에서 'AI를 둘러싼 동향'을 완화 조정의 타이밍·페이스를 검토하는 중요한 점검 포인트로 꼽았으며, 도쿄 12월 근원 CPI는 3.1%로 올랐다. 연준은 12월 21일 GSIB 할증을 2026년 수준으로 2027년 말까지 동결하고, 22일 eSLR 완화 1년 실증(딜러 국채 포지션 6,000억→7,000억 달러 초과, repo 제자리)과 24개 고정 달러 문턱의 명목 GDP·CPI-U 연동 제안을 내놨으며, SEC은 ICE Clear Credit 국채청산 심사 기한을 2027년 2월 17일로 늘렸다. 판정: 이번 주 미국은 기술의 국경은 좁히고 자본의 문턱은 넓혔으며, 도쿄는 AI를 금리 판단의 변수로 넣었다 — 도구는 숫자와 기한이었다.",
+   "key_metrics": [
+    {
+     "name": "S.6088 하원 표결",
+     "value": "331-0",
+     "unit": "표",
+     "as_of": "2026-12-21",
+     "note": "Roll Call 382, 불참 101. 12-26 기준 서명 미확인"
+    },
+    {
+     "name": "제한 IC 문턱",
+     "value": "TPP 21,000 · DRAM 6,500GB/s",
+     "unit": "—",
+     "as_of": "2026-12-22",
+     "note": "S.6088 성안본 §1758A"
+    },
+    {
+     "name": "MATCH 동맹 인증",
+     "value": "150일",
+     "unit": "일",
+     "as_of": "2026-12-22",
+     "note": "제정일부터 150일 안에 조화된 통제 인증"
+    },
+    {
+     "name": "BOJ 정책금리",
+     "value": "약 1.50%",
+     "unit": "%",
+     "as_of": "2026-12-18",
+     "note": "7 대 2 인상, 12-21 적용"
+    },
+    {
+     "name": "도쿄 12월 근원 CPI",
+     "value": "3.1%",
+     "unit": "%",
+     "as_of": "2026-12-25",
+     "note": "104.0, 전년동월비. 11월 2.8%"
+    },
+    {
+     "name": "GSIB 할증 동결",
+     "value": "2026년 수준",
+     "unit": "—",
+     "as_of": "2026-12-21",
+     "note": "2027-12-31까지. 최종규칙 2028-01-01 발효"
+    },
+    {
+     "name": "딜러 국채 포지션",
+     "value": "$6,000억→$7,000억",
+     "unit": "USD",
+     "as_of": "2026-04",
+     "note": "eSLR 완화 첫 해. repo는 제자리"
+    },
+    {
+     "name": "문턱 제안 대상",
+     "value": "24개",
+     "unit": "개",
+     "as_of": "2026-12-22",
+     "note": "91 FR 84974. 의견 마감 2027-02-22"
+    },
+    {
+     "name": "SEC 결정 기한",
+     "value": "2027-02-17",
+     "unit": "date",
+     "as_of": "2026-12-21",
+     "note": "ICE Clear Credit 국채청산 규칙 심사"
+    },
+    {
+     "name": "S&P 500",
+     "value": "7,430.93",
+     "unit": "pt",
+     "as_of": "2026-12-24",
+     "note": "12/18 대비 +1.78%"
+    },
+    {
+     "name": "SOX",
+     "value": "9,743.25",
+     "unit": "pt",
+     "as_of": "2026-12-24",
+     "note": "12/18 대비 −4.43%"
+    },
+    {
+     "name": "VIX",
+     "value": "14.82",
+     "unit": "pt",
+     "as_of": "2026-12-24",
+     "note": "12/18 17.39"
+    }
+   ],
+   "source_count": 26,
+   "domains": [
+    "자본",
+    "지정학",
+    "기술"
+   ],
+   "domain": "자본",
+   "domain_en": "Capital",
+   "verification": "ledger-verified",
+   "title_en": "The Chip Border Narrowed, the Capital Thresholds Widened — a 331–0 Law, 24 Thresholds, and AI in the Rate Judgment",
+   "url_en": "https://orcasignal.pages.dev/map-06-en",
+   "related_ids": [
+    "weekly-12",
+    "daily-09",
+    "daily-10"
+   ],
+   "primary_sources": [
+    {
+     "tier": "primary",
+     "source": "Congress.gov, S.6088 — Export Controls Modernization Act of 2026 (All Actions), 2026-12-26 조회",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions"
+    },
+    {
+     "tier": "primary",
+     "source": "GovInfo, S.6088 (ENR) — Export Controls Modernization Act of 2026, 2026-12-22",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Bureau of Industry and Security, \"Additions and Revisions to the Entity List,\" Final Rule, 91 FR 84485, 2026-12-22",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+    },
+    {
+     "tier": "secondary",
+     "source": "CBS News, \"Trump says he will sign export controls bill into law,\" 2026-12-24",
+     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+    },
+    {
+     "tier": "primary",
+     "source": "総務省統計局, 東京都区部 2026年12月分 消費者物価指数(中旬速報値), 2026-12-25",
+     "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "日本銀行, 金融市場調節方針の変更について, 2026-12-18",
+     "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "日本銀行, 植田和男, 「AIと日本経済」, 2026-12-24",
+     "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "日本銀行, 金融政策決定会合議事要旨(2026年10月29, 30日開催分), 2026-12-23",
+     "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, Press Release (GSIB additional capital requirement maintained at 2026 levels), 2026-12-21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, FEDS Notes, \"Dealers' Treasury Market Activity and eSLR Rule Modification,\" 2026-12-22",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html"
+    },
+    {
+     "tier": "primary",
+     "source": "Board of Governors, \"Updates to Regulatory Thresholds,\" NPRM, 91 FR 84974, 2026-12-22",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds"
+    },
+    {
+     "tier": "primary",
+     "source": "SEC, Release No. 34-107299 (SR-ICC-2026-011), 2026-12-21",
+     "url": "https://www.sec.gov/files/rules/sro/icc/2026/34-107299.pdf"
+    }
+   ]
+  },
   {
    "id": "daily-10",
    "series": "daily",

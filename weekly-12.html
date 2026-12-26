@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eSLR 완화 1년 — 딜러의 국채 재고는 늘었고, repo는 그대로였다 — The Signal</title>
+<meta name="description" content="12월 21일 연준은 GSIB 할증을 2026년 수준으로 2027년 말까지 동결했다. 22일 FEDS Notes는 eSLR 완화 첫 해에 딜러 국채 포지션이 6,000억→7,000억 달러로 늘고 repo는 제자리였음을 보여 준다. 같은 주 24개 고정 달러 문턱을 명목 GDP·CPI-U에 연동하는 제안과 SEC의 ICE Clear Credit 국채청산 심사 연장이 나왔다.">
+<style>
+  :root{
+    --paper:#ffffff; --ink:#16181A; --ink-soft:#4a5158; --muted:#7a828a;
+    --rule:#e3e6e9; --card:#f4f6f8; --cap:#124a3c; --accent:#1C6E5A;
+    --box:#f2f9f6; --boxline:#cde5dc;
+    --main:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; background:#f3f4f6; color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.92; -webkit-font-smoothing:antialiased;
+    word-break:keep-all; overflow-wrap:break-word;
+  }
+  .wrap{max-width:var(--main); margin:0 auto; padding:32px 24px 90px;}
+  article{background:#fff; border:1px solid var(--rule); border-radius:6px; padding:56px 52px 60px; box-shadow:0 1px 3px rgba(0,0,0,.04); max-width:800px; margin:0 auto;}
+  .masthead{font-family:"Roboto Slab",serif; font-size:.95rem; letter-spacing:.14em; color:var(--accent); font-weight:700; text-transform:uppercase; padding-bottom:20px; border-bottom:1px solid var(--rule); margin-bottom:30px;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .langsw{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);white-space:nowrap;}
+  .langsw a{color:var(--muted);text-decoration:none;font-weight:700;padding:2px 5px;border-radius:3px;}
+  .langsw a:hover{color:var(--accent);}
+  .langsw a.on{color:#fff;background:var(--accent);}
+  .langsw span{margin:0 4px;color:#c3c9cf;}
+  .dombadge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.1em;
+    line-height:1.4; color:#fff; background:var(--accent); padding:4px 12px;
+    border-radius:20px; margin:0 0 16px;}
+  .dombadge .en{opacity:.72; font-weight:700; letter-spacing:.04em; margin-left:5px;}
+  .meta{font-size:13px; color:var(--muted); margin:0 0 30px; line-height:2;}
+  .meta b{color:var(--ink-soft);}
+  h1{font-size:2.0rem; line-height:1.34; letter-spacing:-.02em; margin:0 0 12px; font-weight:800;}
+  h2.sub{font-size:1.12rem; line-height:1.62; color:var(--ink-soft); font-weight:500; margin:0 0 36px; letter-spacing:-.01em;}
+  h3{font-size:1.3rem; margin:48px 0 16px; letter-spacing:-.01em; font-weight:800; color:var(--cap); padding-top:18px; border-top:1px solid var(--rule);}
+  p{margin:0 0 19px; font-size:1.04rem;}
+  strong{font-weight:700;}
+  .lead{font-size:1.12rem; color:#000;}
+  blockquote{margin:28px 0; padding:18px 24px; background:var(--box); border-left:4px solid var(--accent); border-radius:4px; font-size:1.02rem; color:var(--cap); font-weight:600; line-height:1.8;}
+  blockquote p{margin:0; font-size:inherit;}
+  blockquote .src{display:block; margin-top:10px; font-size:.8rem; font-weight:500; color:var(--muted); letter-spacing:.01em;}
+  blockquote .en{display:block; font-weight:500; font-size:.95rem; color:var(--ink-soft); margin-top:8px; line-height:1.7;}
+  .box{margin:28px 0; padding:20px 24px; background:var(--card); border:1px solid var(--rule); border-radius:5px; font-size:.98rem; line-height:1.85;}
+  .box .h{font-weight:800; margin-bottom:12px; color:var(--cap);}
+  .box .l{margin-bottom:10px;} .box .l:last-child{margin-bottom:0;}
+  .box .l b{color:var(--ink);}
+  .glo{margin:26px 0; padding:6px 24px 16px; background:var(--box); border:1px solid var(--boxline); border-radius:5px; font-size:.96rem; line-height:1.8;}
+  .glo .h{font-weight:800; color:var(--cap); margin:18px 0 8px; font-size:1rem;}
+  .glo .t{margin:0 0 6px;}
+  .glo .t b{color:var(--ink);}
+  .weak{margin-top:40px; padding:18px 22px; background:var(--box); border:1px dashed var(--accent); border-radius:5px; font-size:.96rem; color:var(--ink-soft); line-height:1.8;}
+  .weak b{color:var(--cap);}
+  .sources{margin-top:46px; padding-top:22px; border-top:2px solid var(--cap); font-size:.9rem; color:var(--ink-soft); line-height:1.75;}
+  .sources .h{font-family:"Roboto Slab",serif; font-weight:700; color:var(--cap); font-size:1.0rem; margin-bottom:14px; letter-spacing:.02em;}
+  .sources ol{margin:0; padding-left:20px;}
+  .sources li{margin-bottom:9px;}
+  .sources a{color:var(--accent); text-decoration:underline; text-underline-offset:2px; word-break:break-all;}
+  .sources .tier{font-size:.78rem; color:var(--muted); border:1px solid var(--boxline); border-radius:3px; padding:0 5px; margin-right:6px;}
+  .sources .grp{font-weight:700;color:var(--cap);margin:16px 0 8px;font-size:.95rem}
+  .disc{margin-top:32px; padding:16px 20px; border:1px solid var(--boxline); border-radius:4px; background:#f0f1f3; font-size:.84rem; color:#555; line-height:1.7;}
+  .disc b{display:block; margin-bottom:5px; color:#333;}
+  .signoff{margin-top:44px; padding-top:30px; border-top:2px solid var(--cap); text-align:center;}
+  .signoff .nm{font-family:"Roboto Slab",serif; font-size:1.7rem; font-weight:700; color:var(--cap); text-transform:uppercase; letter-spacing:.05em; line-height:1;}
+  .signoff .sl{font-size:.98rem; color:var(--accent); font-weight:500; margin-top:10px; letter-spacing:.03em;}
+  table.dt{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.86rem;line-height:1.6;margin:22px 0 26px;}
+  table.dt thead th{background:var(--cap);color:#fff;font-weight:600;text-align:left;padding:9px 11px;font-size:.82rem;}
+  table.dt td{padding:9px 11px;border-bottom:1px solid #e6e9ee;vertical-align:top;text-align:left;overflow-wrap:break-word;}
+  table.dt tbody tr:nth-child(even) td{background:#f7f9fb;}
+  table.dt tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+  table.dt td.n{white-space:nowrap;text-align:right;}
+  .tcap{font-size:.82rem;color:var(--muted);margin:-8px 0 26px;line-height:1.6;}
+  .lens{margin:34px 0 0; padding:22px 24px; background:#fbf9f4; border:1px solid #e8dcc0; border-left:4px solid #c8a24a; border-radius:5px; font-size:.97rem; line-height:1.8;}
+  .lens .h{font-weight:800; color:#8a6a20; margin-bottom:6px; letter-spacing:.02em;}
+  .lens .sub{font-size:.84rem; color:var(--muted); margin-bottom:16px;}
+  .lens .item{margin-bottom:18px;}
+  .lens .item:last-child{margin-bottom:0;}
+  .lens .item .t{font-weight:800; color:var(--ink); margin-bottom:3px; font-size:.96rem;}
+  .lens .item .d{font-size:.85rem; color:var(--muted); margin:0 0 8px;}
+  .lens .item .m{color:var(--ink-soft);}
+  .lens .item .u{font-size:.82rem; color:var(--muted); margin-top:5px; word-break:break-all;}
+  .lens .item .u a{color:var(--accent); text-decoration:underline; text-underline-offset:2px;}
+  @media (max-width:560px){ article{padding:38px 24px;} h1{font-size:1.55rem;} h2.sub{font-size:1.04rem;}
+    .masthead{font-size:.8rem; letter-spacing:.09em;}
+    table.dt{font-size:.76rem;line-height:1.55;} table.dt thead th{font-size:.72rem;} table.dt td, table.dt thead th{padding:7px 7px;}
+    table.dt td.n{text-align:left; white-space:normal;}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="canonical" href="https://orcasignal.pages.dev/weekly-12">
+<link rel="alternate" hreflang="ko" href="https://orcasignal.pages.dev/weekly-12">
+<link rel="alternate" hreflang="en" href="https://orcasignal.pages.dev/weekly-12-en">
+<link rel="alternate" hreflang="x-default" href="https://orcasignal.pages.dev/weekly-12">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal — 세상의 변화를 먼저 읽는 리서치">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="eSLR 완화 1년 — 딜러의 국채 재고는 늘었고, repo는 그대로였다">
+<meta property="og:description" content="12월 21일 연준은 GSIB 할증을 2026년 수준으로 2027년 말까지 동결하고, 22일 eSLR 완화 첫 해의 실증(딜러 국채 6,000억→7,000억 달러, repo 제자리)과 24개 문턱의 명목 GDP·CPI-U 연동 제안을 냈다. SEC은 ICE Clear Credit 국채청산 심사 기한을 2027년 2월 17일로 늘렸다.">
+<meta property="og:url" content="https://orcasignal.pages.dev/weekly-12">
+</head>
+<body>
+<div class="wrap">
+<article>
+
+  <div class="masthead">The Signal · Weekly
+    <span class="langsw"><a class="on" href="/weekly-12">KO</a><span>|</span><a href="/weekly-12-en">EN</a></span>
+  </div>
+
+  <div class="dombadge">자본<span class="en">Capital</span></div>
+  <div class="meta">
+    <b>발행</b> · Weekly No.12 · 2026년 12월 26일<br>
+    <b>도메인</b> · 자본 × 은행규제 × 국채시장<br>
+    <b>신선도</b> · 2026년 12월 26일 10시(한국시간)까지. 12월 21일 연준 GSIB 할증 유지 발표·SEC 공고, 12월 22일 FEDS Notes·연방관보 제안, 12월 24일 미국 시장 종가(조기 폐장), 12월 25일 휴장
+  </div>
+
+  <h1>eSLR 완화 1년 — 딜러의 국채 재고는 늘었고, repo는 그대로였다</h1>
+  <h2 class="sub">12월 21일 연준은 GSIB 자본할증을 2026년 수준으로 2027년 말까지 동결했다. 22일 FEDS Notes는 eSLR 완화 첫 해에 저버퍼 딜러의 국채 포지션이 약 6,000억 달러에서 7,000억 달러를 넘었고 거래비용은 내려갔지만 역환매(repo)는 제자리였음을 보여 준다. 같은 날 연방관보에는 24개 고정 달러 문턱을 명목 GDP·CPI-U에 연동하는 제안이, 21일에는 SEC가 ICE Clear Credit 국채청산 규칙 심사 기한을 2027년 2월 17일로 늘린 공고가 실렸다</h2>
+
+  <p class="lead">12월 22일(워싱턴). 연준 이사회가 공표한 FEDS Notes는 2026년 초 미국 대형은행의 <b>강화된 보충 레버리지 비율(eSLR)</b>을 완화한 첫해의 결과를 숫자로 보여 줬다. GSIB(세계 시스템적 중요 은행) 딜러 자회사들의 국채 포지션은 완화 기간이 시작될 때 약 <b>6,000억 달러</b>에서 4월 말 <b>7,000억 달러</b>를 넘어섰다. 증가분은 완화 전 2년 동안 자본 여력이 가장 얇았던 딜러들에 몰렸다. 고객에 부과하는 거래비용은 내렸다. 그런데 repo(환매조건부매매) 쪽은 움직이지 않았다.</p>
+
+  <p>그 하루 전, 12월 21일 연준은 가장 크고 복잡한 은행에 대한 추가 자본요건 — 곧 <b>GSIB 할증</b> — 을 <b>2026년 수준으로 2027년 12월 31일까지</b> 유지한다고 발표했다. 첨부된 두 서한에 따르면 Bank of America는 2027년 할증이 <b>3.5%</b>로 오를 예정이었고 JPMorgan은 <b>5.0%</b>로 오를 예정이었으나, 각각 <b>3.0%</b>와 <b>4.5%</b>에 머문다. 새 방법이 효력을 내는 2028년 1월 1일 전까지의 1년을 묶은 조치다.</p>
+
+  <p>같은 주에 규칙의 문턱도 움직였다. 12월 22일 연방관보에 실린 제안규칙(91 FR 84974)은 8개 규정·1개 보고서식·1개 정책성명의 <b>24개 고정 달러 문턱</b>을 명목 GDP와 CPI-U(도시소비자물가지수)에 연동하자고 한다. 12월 21일 미 증권거래위원회(SEC)는 ICE Clear Credit의 국채 청산 규칙 변경 심사 기한을 <b>2027년 2월 17일</b>로 늘렸다. 결정이 아니라 시간을 더 주는 공고다.</p>
+
+  <p>이 글은 이 세 문서를 따라간다. eSLR 완화 첫 해에 무엇이 움직였고 무엇이 그대로였는지, 그리고 자본의 숫자가 무엇에 맞춰 다시 재어지고 있는지.</p>
+
+  <div class="box">
+    <div class="h">한눈에 — 세 줄</div>
+    <div class="l"><b>무엇이 늘었나</b> · 국채 재고. 저버퍼 GSIB 딜러의 국채 포지션이 완화 뒤 유의하게 늘었고(계수 0.274), 거래비용은 내렸다(−0.691). 표본 딜러의 국채 포지션은 약 6,000억 달러에서 7,000억 달러를 넘었다.</div>
+    <div class="l"><b>무엇이 그대로였나</b> · repo. 역환매는 유의하게 반응하지 않았고(−0.016), repo 스프레드에도 저버퍼 딜러의 차이는 없었다. 논문은 클라이언트의 repo 수요 부진을 이유로 든다.</div>
+    <div class="l"><b>무엇이 다시 재어지나</b> · 문턱. GSIB 할증은 2027년 말까지 2026년 수준으로 묶였고, 24개 달러 문턱을 명목 GDP·CPI-U에 연동하는 제안이 나왔다. 최종규칙은 2028년 1월 1일 발효다.</div>
+  </div>
+
+  <h3>1. 한 주의 문서 네 개 — 숫자와 날짜</h3>
+  <p>먼저 네 문서를 나란히 놓아 보자. 이번 주에는 연준의 자본 문서 세 개와 SEC의 공고 하나가 나왔다. 네 문서의 성격은 제각각이다 — 발표문, 연구 노트, 제안규칙, 심사 공고다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:19%">문서</th><th style="width:14%">공표 · 게재</th><th style="width:40%">핵심 숫자</th><th>시점 · 기한</th></tr></thead>
+    <tbody>
+      <tr><td><b>연준 발표문</b> + 서한 2</td><td>12/21</td><td>GSIB 할증 2026년 수준 유지 · Bank of America 3.0%(예정 3.5%) · JPMorgan 4.5%(예정 5.0%)</td><td>2027-12-31까지 · 최종규칙 2028-01-01 발효</td></tr>
+      <tr><td><b>FEDS Notes</b></td><td>12/22</td><td>딜러 국채 포지션 $6,000억→$7,000억↑ · 거래비용 −0.691 · 역환매 −0.016(비유의)</td><td>표본 2025-10-01~2026-04-26</td></tr>
+      <tr><td><b>연방관보 제안규칙</b> (91 FR 84974)</td><td>12/22</td><td>24개 문턱 · 명목 GDP·CPI-U 연동 · 6개는 30억 달러 정렬 · 예: 1억 5,000만→5억 500만 달러</td><td>의견 2027-02-22 · 첫 정기 조정 2031-12-31</td></tr>
+      <tr><td><b>SEC 공고</b> (34-107299)</td><td>12/21</td><td>ICE Clear Credit 국채청산 규칙 변경 SR-ICC-2026-011 · 접수 의견 0건</td><td>결정 기한 2027-02-17 (종전 45일째 2027-01-03)</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: 연준 2026-12-21 발표문·서한, FEDS Notes 2026-12-22, 91 FR 84974, SEC Release No. 34-107299. 네 문서 모두 이 원장에 원문 URL을 봉인했다.</p>
+
+  <p>표에서 눈에 걸리는 것은 마지막 칸이다. 네 문서의 시계가 모두 2027년과 2028년을 향한다. 2027년 2월 17일, 2027년 2월 22일, 2027년 12월 31일, 2028년 1월 1일. 이번 주에 정해진 것은 숫자이고, 그 숫자의 효력은 다음 해에 시작된다.</p>
+
+  <h3>2. GSIB 할증 — 2027년은 2026년과 같다</h3>
+  <p>12월 21일 연준 이사회는 "가장 크고 복잡한 은행에 대한 추가 자본요건을 최종 개정규칙이 효력을 내기 전까지 2026년 수준으로 2027년 12월 31일까지 유지한다"고 발표했다. "이번 달 앞서 확정된 변경은 2028년 1월 1일 발효"이며, 이 조치는 "불필요한 자본요건 변동을 막기 위한 것"이라고 적었다.</p>
+
+  <blockquote>
+    “연방준비제도 이사회는 월요일, 가장 크고 복잡한 은행에 대한 추가 자본요건이 이 요건을 개정하는 최종규칙이 효력을 낼 때까지 2026년 수준으로 2027년 12월 31일까지 유지될 것이라고 발표했다. 이 추가 자본요건의 변경은 이달 초 최종 확정되었지만 2028년 1월 1일 효력을 낸다. 이 조치는 불필요한 자본요건 변동을 막을 것이다.”
+    <span class="en">“The Federal Reserve Board on Monday announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect. While changes to this additional capital requirement were finalized earlier this month, they will become effective on January 1, 2028. This action will prevent unnecessary volatility in capital requirements.”</span>
+    <span class="src">연준 이사회, 2026-12-21 발표문</span>
+  </blockquote>
+
+  <p>발표문에는 PDF 첨부가 두 개 있고, 각각 Bank of America와 JPMorgan에 보낸 서한이다. 서한은 왜 2027년에 할증이 오르려 했는지를 숫자로 적는다. GSIB 할증은 두 방법(<b>method 1</b>과 <b>method 2</b>)으로 계산한 값 가운데 큰 값이다. 12월 10일 승인된 최종규칙은 method 2 계산을 바꾸며 2028년 1월 1일 발효된다. 그래서 2027년 할증은 아직 현행 계산으로 정해지는데, 그 계산에서 Bank of America의 method 2 할증이 오르면서 2027년 1월 1일 효력 할증이 3.5%가 될 예정이었다는 것이다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:26%">은행</th><th class="n">2026년 할증</th><th class="n">현행 계산상 2027년 예정</th><th class="n">확정된 2027년</th></tr></thead>
+    <tbody>
+      <tr><td><b>Bank of America</b></td><td class="n">3.0%</td><td class="n">3.5%</td><td class="n"><b>3.0%</b></td></tr>
+      <tr><td><b>JPMorgan Chase</b></td><td class="n">4.5%</td><td class="n">5.0%</td><td class="n"><b>4.5%</b></td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: 연준 2026-12-21 발표문 첨부 1(Bank of America)·첨부 2(JPMorgan). 두 서한은 효력 기간을 2027-01-01~2027-12-31로 적는다.</p>
+
+  <p>서한은 이 캡이 "임시"라며 연준이 수정 권한을 유보한다고 밝혔다. ① 실제·예상 경제 여건의 변화 ② 해당 은행의 재무상태나 위험 프로파일의 변화 ③ 은행의 안전성·건전성에 영향을 줄 수 있는 기타 요인 가운데 하나가 있으면 2027년 유효 할증을 바꿀 수 있다. 그리고 "이 임시 캡은 은행의 위험과 일관되고, 안전성·건전성과 일관되며, 자본구조·규모·복잡성·위험 프로파일·영업 범위에 비추어 적절하다"고 적었다.</p>
+
+  <p>왜 이런 1년짜리 장치가 필요했나. 최종규칙 본문은 "2027년에 효력이 있는 할증과 관련해서는, 이 규칙 밖에서(outside of this rulemaking) GSIB의 method 2 할증을 2026년 수준으로 캡하는 조치를 취할 의도"라고 밝히고 있다. 최종규칙의 method 2 개정이 2028년부터 적용되기 전까지 현행 계산으로 할증이 오르고, 2028년 새 방법이 들어오면 다시 크게 내려가는 계단이 생기기 때문이다. 그 계단을 없앤 것이 12월 21일 발표다.</p>
+
+  <p>최종규칙 자체(12 CFR Part 217, Docket No. R-1889, RIN 7100-AH22)는 12월 10일 승인돼 2028년 1월 1일 발효된다. ① method 2 계수를 금융시스템·경제 변화에 맞춰 수정하고 앞으로 매년 실질 경제성장·인플레이션에 맞춰 조정 ② 가중 단기 도매자금 항목의 측정·가중 변경 ③ 일부 지표를 연중 평균으로 측정 ④ 절벽효과 축소 ⑤ 일부 시스템 지표 측정 개선이 내용이다. 연례 조정은 명목 미국 GDP 성장률의 <b>3년 이동평균</b>을 쓰고, 그 값이 음수이면 계수를 조정하지 않는다.</p>
+
+  <p>연준의 추정은 이렇다. 최종규칙은 method 2 점수를 약 <b>29%</b> 낮추고 GSIB 할증을 평균 약 <b>40bp</b>(베이시스포인트, 0.01%p) 낮추며, 2024년 4분기 위험가중자산 기준으로 집계 달러 금액 약 <b>230억 달러</b>(10%)를 줄인다.</p>
+
+  <blockquote>
+    “최종규칙은 GSIB 할증을 평균 약 40bp, 집계로 약 10% 낮출 것으로 추정된다.”
+    <span class="en">“the final rule will reduce GSIB surcharges by an estimated 40 basis points, on average, and 10 percent, in aggregate.”</span>
+    <span class="src">GSIB 할증 최종규칙 경제분석(연준, 2026-12-10)</span>
+  </blockquote>
+
+  <div class="glo">
+    <div class="h">GSIB 할증 — 두 방법 가운데 큰 값</div>
+    <p class="t">미국 GSIB는 자기 자본에 대한 추가 요건(할증)을 <b>method 1</b>과 <b>method 2</b>로 각각 계산해 <b>큰 값</b>을 적용받는다. 두 방법 모두 규모·상호연계성·교차관할 활동·대체가능성·복잡성 같은 지표에 점수를 매긴다. method 2는 대체로 더 높은 할증을 낸다.</p>
+    <div class="h">eSLR — 위험을 보지 않는 레버리지 비율</div>
+    <p class="t"><b>eSLR</b>는 위험가중자산과 무관하게 총레버리지노출도 대비 기본자본(Tier 1)을 재는 비율이다. 국채는 위험이 낮지만 분모에는 똑같이 잡히기 때문에, 딜러가 국채 재고를 늘리는 데 불리하게 작용해 왔다. 2025년 11월 규칙은 GSIB의 추가 버퍼를 method 1 할증의 <b>절반</b>으로 바꿨고, 회사들은 2026년 1월 1일부터 이를 채택할 수 있었다.</p>
+    <div class="h">repo — 환매조건부매매</div>
+    <p class="t">채권을 담보로 현금을 빌리거나(정repo) 현금을 대주고 채권을 받는(역환매, reverse repo) 거래다. 딜러는 양쪽을 모두 중개하며, 이번 FEDS Notes는 <b>역환매</b> 쪽 반응을 봤다.</p>
+  </div>
+
+  <h3>3. FEDS Notes — eSLR 완화 첫 해가 바꾼 것과 바꾸지 못한 것</h3>
+  <p>논문 「Dealers' Treasury Market Activity and eSLR Rule Modification」은 2026-12-22 FEDS Notes로 나왔다(저자 Atman Mohanty·Lubomir Petrasek·Zack Saravay·Martin Waibel). 서론은 eSLR이 "딜러가 국채시장에서 중개할 수 있는 능력에 대한 주요 제약 가운데 하나로 지목돼 왔다"고 적었다. 2026년 초 규제기관이 eSLR을 완화한 목적 하나는 "미국 GSIB 계열 딜러가 미국 국채시장 중개처럼 저위험·저수익 활동에 참여하는 데 따르는 규제상 불이익을 줄이는 것"이었다.</p>
+
+  <p>종전 규칙은 모든 은행에 총레버리지노출도의 최소 3% 이상을 기본자본으로 보유하게 하고, GSIB에는 그 위에 2% 버퍼를 더 요구했다. 새 규칙은 GSIB의 추가 버퍼를 method 1 할증 프레임워크의 절반으로 정했다. 얼마나 여력이 생겼나. 논문 각주에 따르면 표본 6개 딜러의 모회사 은행지주회사들은 수정 규칙을 선택적으로 적용한 첫 분기인 2026년 1분기에 합계 약 <b>5조 달러</b>의 eSLR 여력(headroom)을 새로 얻었다. 2025년 4분기 기준으로 국채 보유는 은행지주회사 총레버리지노출도의 <b>10%</b>, repo 거래는 약 <b>13%</b>를 차지했고, 논문은 국채 보유와 역환매가 대부분 담보로 잡혀 있다고 적었다.</p>
+
+  <p>자료는 FR 2052a(복합기관 유동성 감시 보고서)의 딜러 국채 포지션·역환매, 규제 국채 TRACE의 거래량·거래비용이다. 차이의 차이(difference-in-differences) 표본은 브로커-딜러 자회사 수준에서 일관된 자료가 있는 미국 GSIB 6곳이고, 기간은 2025년 10월 1일부터 2026년 4월 26일까지다. 표본 딜러 한 곳은 평균 국채 1,000억 달러와 역환매 2,800억 달러를 들고 있다.</p>
+
+  <p>결과가 이렇다. eSLR 버퍼가 낮았던 딜러에서 완화 이후 국채 포지션이 뚜렷하게 늘었고, 거래비용은 내렸다. 거래량과 repo 쪽은 유의한 변화가 없었다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:40%">변수</th><th class="n">계수 (저버퍼 × 2026-01-01 이후)</th><th class="n">표준오차</th><th>유의성</th></tr></thead>
+    <tbody>
+      <tr><td><b>국채 포지션</b></td><td class="n"><b>0.274</b></td><td class="n">0.098</td><td>1%</td></tr>
+      <tr><td>매수 거래량</td><td class="n">−0.060</td><td class="n">0.063</td><td>—</td></tr>
+      <tr><td>매도 거래량</td><td class="n">−0.029</td><td class="n">0.077</td><td>—</td></tr>
+      <tr><td><b>거래비용</b></td><td class="n"><b>−0.691</b></td><td class="n">0.318</td><td>10%</td></tr>
+      <tr><td>역환매 총량</td><td class="n">−0.016</td><td class="n">0.109</td><td>—</td></tr>
+      <tr><td>청산 양자물 역환매</td><td class="n">0.219</td><td class="n">0.322</td><td>—</td></tr>
+      <tr><td>비청산 양자물 역환매</td><td class="n">−0.448</td><td class="n">0.333</td><td>—</td></tr>
+      <tr><td>CMTR(시장 간 repo 스프레드)</td><td class="n">−0.005</td><td class="n">0.011</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: FEDS Notes(2026-12-22) 표 1·표 2. 관측 180개, 딜러·주 고정효과 포함, 딜러 수준 군집 표준오차. 계수는 종속변수의 로그값 기준이다. CMTR은 딜러의 청산 양자물 repo 대출금리와 3자 repo 차입금리 차이다.</p>
+
+  <p>논문은 이 결과를 이렇게 요약한다. "완화가 저버퍼 딜러의 국채 포지션을 넓히는 동시에 국채 중개의 비용을 낮추게 했다." 그리고 총액이 있다. 표본 GSIB 딜러 자회사의 국채 포지션 총액은 완화 기간 시작 무렵 약 6,000억 달러에서 4월 말 7,000억 달러를 넘어섰다. 모든 주딜러(primary dealer)로 표본을 넓힌 부록에서도 미국 GSIB × 완화 후 계수는 국채 롱 포지션에서 0.149로 유의했고, 역환매에서는 유의하지 않았다.</p>
+
+  <p>repo가 왜 제자리였나. 논문은 두 가지 설명을 든다. 첫째, 중앙 청산 확대로 역환매와 repo를 상계(net)할 수 있게 되면서 국채 조달의 대차대조표 영향이 줄었을 수 있다. 다만 청산·비청산으로 나눠도 저버퍼 딜러의 차별적 반응은 없었다. 둘째, 더 중요한 설명은 수요 부진이다. 최근 몇 년간 국채 repo 수요의 주요 원천 가운데 하나인 현물-선물 기저 거래(cash-futures basis trading)가 2026년 1분기에 줄었고, repo 금리 스프레드(SOFR(담보부 익일물 금리)과 IORB(지급준비금 이자)의 차이 20일 이동평균)도 완화 전후 몇 달 동안 내렸다. 회귀분석은 이 스프레드 하락이 eSLR 완화가 직접 만든 것이 아니라고 본다.</p>
+
+  <blockquote>
+    “eSLR 완화가 repo 대출 규모와 스프레드에 유의한 효과를 내지 못한 것은, 완화 전과 후 모두 딜러의 공급 능력이 클라이언트의 repo 조달 수요를 웃돌았다는 해석과 일관된다. 앞으로 repo 자금 수요가 살아나면, eSLR 완화가 만든 여력은 딜러가 역환매 규모를 그에 맞춰 늘리게 할 수 있다.”
+    <span class="en">“The lack of a significant effect of the eSLR modification on repo lending volumes and spreads is consistent with dealer capacity exceeding client demand for repo funding both before and after the rule change. If demand for repo funding picks up in the future, the headroom created by the eSLR modification could allow dealers to increase their reverse repo volumes correspondingly.”</span>
+    <span class="src">FEDS Notes, 2026-12-22</span>
+  </blockquote>
+
+  <p>국채 밖으로는 번지지 않았다. 딜러의 주택저당증권(MBS)이나 회사채 롱 포지션은 eSLR 완화에 유의하게 반응하지 않았다. 논문은 "eSLR 완화가 저위험·고회전의 국채 중개 활동에는 영향을 줬지만 위험가중치가 더 높은 자산군에는 유의한 영향이 없었다"고 적었다.</p>
+
+  <p>앞으로 남는 제약도 논문이 직접 말한다. eSLR 같은 규모 기반 자본요건은 앞으로 몇 분기 동안 딜러의 국채 활동을 묶는 제약이 될 가능성이 낮다. 그러나 위험 기반 자본요건과 국채 마켓메이킹 데스크의 <b>내부 위험한도</b>는 남는다. 지금까지 국채 포지션 증가에 맞춰 국채 트레이딩 데스크의 <b>위험가치(VaR)</b> 같은 위험 민감 지표는 늘지 않았고, 국채 포지션 급증은 국채 숏 선물 포지션의 유의한 증가와 함께 나타났다(금리위험 헤지). 이 밖에 <b>LCR</b>(유동성 커버리지 비율)과 일중 유동성 요건도 딜러은행의 지급준비금 관리에 영향을 주어 국채 중개를 제한할 수 있다.</p>
+
+  <h3>4. 연방관보 제안 — 24개 문턱을 명목 GDP와 CPI-U로</h3>
+  <p>12월 22일 연방관보(Vol. 91, No. 244)에 실린 제안규칙 「Updates to Regulatory Thresholds」는 문서번호 2026-25986, 인용 <b>91 FR 84974~85014</b>(41쪽), Docket No. R-1912, RIN 7100-AH40이다. 의견 마감은 2027년 2월 22일. 연준은 "예금기관과 그 지주회사에 대한 규정의 비법정 고정 달러 문턱 일부"를 "과거의 인플레이션과 실질 경제성장을 반영하고 앞으로도 조정되도록" 갱신하자고 제안했다. 목적은 "인플레이션과 실질 경제성장 때문에 시간이 지나며 규제 부담이 불필요하게 확대되는 것을 막는 것"이다.</p>
+
+  <p>범위는 "8개 현행 규정, 1개 보고서식 요건, 1개 정책성명에 정의된 <b>24개 규제 문턱</b>"이다. 지표별로는 총자산 12개, 위험가중자산 4개, 지방채 발행액 1개, 부채 2개, 거래자산·부채 2개, 벌금액 1개, 의결권 주식 비용 1개, 감독평가료 1개다. 대상 규정은 Regulations H, W, Y, LL, MM, OO, XX, TT, YY와 Stress Testing Policy Statement다.</p>
+
+  <p>방법은 두 갈래다. 인플레이션과 실질 성장을 함께 반영하는 문턱은 <b>명목 GDP</b>(BEA(미 경제분석국)가 분기별 발표하는 계절조정 명목 GDP)로, 인플레이션만 반영하면 되는 문턱은 <b>CPI-U</b>(미 노동통계국(BLS)의 계절조정 CPI-U)로 갱신한다. 기준연도는 문턱을 만든 최종규칙이 연방관보에 실린 해(개정됐다면 가장 최근 개정 연도)이고, 초기 조정은 기준연도 4분기에서 2025년 4분기까지의 누적 변화로 계산한다. 예로 연준은 "$1.0 million in 1989 is equivalent to $2.58 million in 2025"라고 적었다.</p>
+
+  <p>예외가 하나 있다. <b>6개 문턱</b>은 물가 연동 대신 소형 금융지주회사 정책성명의 법정 문턱인 <b>30억 달러</b>로 올리고, 이 6개는 앞으로도 연동하지 않는다. 오래된 달러 값을 오늘의 경제 규모와 물가로 되돌리는 작업이다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:43%">문턱</th><th class="n">현행</th><th class="n">제안</th><th class="n">기준연도</th><th>지표</th></tr></thead>
+    <tbody>
+      <tr><td>주 회원은행 간소 보고 기준 총자산 (Reg H §208.36)</td><td class="n">$1.5억</td><td class="n">$5.05억</td><td class="n">1998</td><td>명목 GDP</td></tr>
+      <tr><td>지방채 발행 면제 한도 (Reg W §223.42(g)(1))</td><td class="n">$2,500만</td><td class="n">$7,000만</td><td class="n">2002</td><td>명목 GDP</td></tr>
+      <tr><td>은행 인수 신속 처리 기준 총자산 (Reg Y §225.14(a)(1)(vi))</td><td class="n">$3억</td><td class="n">$10억</td><td class="n">1997</td><td>명목 GDP</td></tr>
+      <tr><td>인수 규모 한도 위험가중자산 (Reg Y §225.14(c)(6)(i)(B))</td><td class="n">$75억</td><td class="n">$250억</td><td class="n">1997</td><td>명목 GDP</td></tr>
+      <tr><td>저축대출지주회사 독립 감사 기준 (Reg LL §238.5(b)(1))</td><td class="n">$5억</td><td class="n">$30억</td><td class="n">정렬</td><td>연동 없음</td></tr>
+      <tr><td>제19조 소액 위반 면제 벌금 (Reg LL §238.85(b)(2))</td><td class="n">$1,000</td><td class="n">$1,000/1,100/1,400</td><td class="n">2011</td><td>CPI-U</td></tr>
+      <tr><td>주주 장부 열람권 기준 의결권 주식 (Reg MM §239.30(b)(2)(i))</td><td class="n">$10만</td><td class="n">$14.5만</td><td class="n">2011</td><td>CPI-U</td></tr>
+      <tr><td>감독평가료 기준액 (Reg TT §246.4(b)(1),(d)(3))</td><td class="n">$5만</td><td class="n">$6만</td><td class="n">2020</td><td>CPI-U</td></tr>
+      <tr><td>집중한도 예외 부채 증가액 (Reg XX §251.4(a)(3))</td><td class="n">$20억</td><td class="n">$30억</td><td class="n">2014</td><td>명목 GDP</td></tr>
+      <tr><td>집중한도 일반 동의 기준 (Reg XX §251.4(c))</td><td class="n">$1억</td><td class="n">$1.75억</td><td class="n">2014</td><td>명목 GDP</td></tr>
+      <tr><td>스트레스테스트 시장충격 적용 기준 (Reg YY §252.54(b)(2)(i)(A) · 정책성명 §3.2(a))</td><td class="n">$500억</td><td class="n">$700억</td><td class="n">2020</td><td>명목 GDP</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: 91 FR 84974 표 1(발췌). 「정렬」은 소형 금융지주회사 정책성명의 법정 문턱 30억 달러에 맞춘 6개 문턱 가운데 하나이며, 연동 대상이 아니다. 기준연도는 초기 조정의 기준이 되는 해다.</p>
+
+  <p>앞으로의 조정도 정해져 있다. 연동 대상 문턱은 5년마다 갱신하며, 첫 조정은 2025년 4분기에서 2030년 4분기까지의 변화를 반영해 <b>2031년 12월 31일</b> 효력이 난다. 향후 조정은 유효숫자 두 자리로 반올림하고, 명목 GDP의 5년 누적 성장률이 음수이거나 CPI-U 구간이 디플레이션일 때는 조정하지 않는다. 초기 조정의 반올림은 천 달러 단위는 5,000달러, 백만 단위는 500만 달러, 십억 단위는 50억 달러 배수로 한다. 초기 갱신은 "관련 법에 따라 최종규칙 채택 뒤 첫 번째 역분기(calendar quarter)가 시작될 때" 효력이 난다.</p>
+
+  <p>연준은 제안의 경제적 효과를 "주로 정성적으로" 논한다. 2025년 말 기준으로 Regulation H는 주 회원은행 704곳, LL은 저축대출지주회사 264곳, MM은 상호지주회사 136곳, TT는 대형 은행기구 49곳, W는 4,395곳, Y는 은행지주회사 3,653곳, XX는 8,281곳, YY는 4,554곳에 적용된다. 정량화에는 영향을 받는 기관들의 대차대조표 성장 경로와 문턱과의 거리 같은 상세 정보가 필요하다고 적었다.</p>
+
+  <h3>5. SEC — ICE Clear Credit의 국채청산 규칙, 결정은 2월 17일로</h3>
+  <p>12월 21일 SEC는 공고(Release No. 34-107299, File No. SR-ICC-2026-011)로 ICE Clear Credit LLC(ICC)의 제안 규칙 변경에 대한 심사 기간을 늘렸다. ICC는 2026년 11월 3일 제안을 제출했고, SEC는 11월 16일 공고(Release No. 34-106908)로 연방관보에 실었다(91 FR 74619, 11월 19일 게재).</p>
+
+  <p>제안의 대상은 ICC의 「Treasury Rules」와 국채 청산 서비스 정책·절차 문서다 — 초기 증거금(initial margin) 접근법 모델 문서, 보증기금(guaranty fund)·스트레스테스트 접근법 모델 문서, 위험 파라미터 설정·검토 정책. ICC는 국채 <b>repo·역환매 계약의 청산을 촉진</b>하기 위해 위험 문서와 규칙을 바꾸려 한다. ① 변동지급금(variation payment) 계산 규칙 갱신 ② 적격 머니마켓펀드용 새 증거금·결제 모델 ③ 국채 실물결제를 3자 결제(triparty settlement)까지 확대 ④ repo 계약 조건 확대 ⑤ 그 밖의 정리다.</p>
+
+  <p>배경은 이렇다. ICC는 2025년 8월 1일 증권거래법 제17A조에 따라 미국 국채 중앙청산 서비스를 제공하는 청산기관 등록을 신청했고, SEC는 2026년 1월 30일 등록을 허가했다(Release No. 34-104762; 91 FR 5528, 2026년 2월 6일). 그러니 이 제안은 새로 등록한 국채 청산 서비스의 repo 쪽 규칙을 손보는 일이다.</p>
+
+  <p>SEC가 적은 사실은 짧다. "제안 규칙 변경에 관해 접수된 의견이 없다." 증권거래법 제19조(b)(2)항에 따른 45일째는 2027년 1월 3일이지만, 위원회는 심사할 시간을 충분히 주기 위해 기간을 늘려 <b>2027년 2월 17일</b>을 승인·불승인·불승인 절차 개시를 결정할 날짜로 지정했다. 승인도, 불승인도 아니다. 시계를 늘린 공고다.</p>
+
+  <h3>6. 이번 주 시장</h3>
+  <p>이번 주 미국 정규장은 12월 21~24일 나흘간 열렸다(24일 조기 폐장, 25일 휴장). 지수는 올랐고 반도체는 내렸다.</p>
+
+  <table class="dt">
+    <thead><tr><th style="width:24%">지표</th><th class="n">12월 24일</th><th class="n">12월 18일</th><th class="n">변화</th></tr></thead>
+    <tbody>
+      <tr><td><b>S&amp;P 500</b></td><td class="n">7,430.93</td><td class="n">7,301.33</td><td class="n">+1.78%</td></tr>
+      <tr><td>나스닥 종합</td><td class="n">25,187.15</td><td class="n">24,888.18</td><td class="n">+1.20%</td></tr>
+      <tr><td><b>필라델피아 반도체(SOX)</b></td><td class="n">9,743.25</td><td class="n">10,194.41</td><td class="n">−4.43%</td></tr>
+      <tr><td>미 10년물 국채</td><td class="n">5.028%</td><td class="n">4.979%</td><td class="n">+4.9bp</td></tr>
+      <tr><td>VIX(변동성지수)</td><td class="n">14.82</td><td class="n">17.39</td><td class="n">−2.57</td></tr>
+      <tr><td>달러지수(DXY)</td><td class="n">106.06</td><td class="n">106.29</td><td class="n">−0.22%</td></tr>
+      <tr><td>EUR/USD</td><td class="n">1.06746</td><td class="n">1.07307</td><td class="n">−0.52%</td></tr>
+      <tr><td>USD/JPY</td><td class="n">161.809</td><td class="n">161.496</td><td class="n">+0.19%</td></tr>
+      <tr><td>WTI(1월물)</td><td class="n">80.93달러</td><td class="n">81.25달러</td><td class="n">−0.39%</td></tr>
+    </tbody>
+  </table>
+  <p class="tcap">출처: Yahoo Finance chart API, 2026-12-24 종가(12월 18일 종가 대비). 달러지수의 12월 18일 값은 이번 조회에서 106.29로, 12월 19일에 같은 API를 조회한 Weekly No.11 원장의 106.441과 다르다. 이 글은 이번 조회 값만 쓴다.</p>
+
+  <h3>7. 판정 — 여유는 국채 재고로 갔고, 문턱은 경제 규모로 옮겨 갔다</h3>
+  <p>이 글의 판정은 네 문장이다.</p>
+
+  <p><b>첫째, eSLR 완화가 움직인 곳은 의도한 칸이었다.</b> 저버퍼 딜러의 국채 포지션이 늘었고(0.274), 거래비용이 내렸다(−0.691). 표본 딜러의 국채 포지션 총액은 6,000억 달러에서 7,000억 달러를 넘었다. 10%와 13%를 차지하던 국채·repo 노출 가운데 국채 재고 쪽이 반응한 것이다.</p>
+
+  <p><b>둘째, repo는 움직이지 않았고, 논문은 그 이유를 수요에서 찾는다.</b> 역환매 총량 계수는 −0.016으로 유의하지 않았다. 딜러의 공급 능력이 완화 전과 후 모두 클라이언트의 repo 조달 수요를 웃돌았다는 해석이다. 남은 제약은 위험가중자본·내부 위험한도·LCR·일중 유동성이다.</p>
+
+  <p><b>셋째, GSIB 할증 동결은 방향 전환이 아니라 전환기의 계단 제거다.</b> 최종규칙은 2028년부터 평균 40bp, 집계 10%(약 230억 달러)의 할증 인하를 추정한다. 2028년 전에 현행 계산으로 오를 2027년 할증을 2026년 수준에 묶은 것이다. Bank of America는 3.0%(오를 예정 3.5%), JPMorgan은 4.5%(오를 예정 5.0%)가 그 예시다.</p>
+
+  <p><b>넷째, 자본규제의 단위가 달러에서 경제 규모로 옮겨 가고 있다.</b> GSIB method 2 계수는 이미 명목 GDP 성장률에 연동되고, 문턱 제안은 24개 달러 문턱을 명목 GDP·CPI-U에 연동한다. 6개 문턱을 법정 기준 30억 달러에 맞춘 것은 예외이며, 그 6개는 물가에 연동하지 않는다.</p>
+
+  <div class="lens">
+    <div class="h">🏦 이번 주 월가 시선</div>
+    <div class="sub">Wall Street Lens · 12월 26일 적재된 Vigil 주간 리포트의 월가 리포트 3건 가운데 개별 종목 노트(SpaceX) 1건을 빼고 거시·산업 흐름에 해당하는 두 건. 개인 보유 종목·계좌와 무관하게, 요약 매체(UnHideA)와 원 보고서(HSBC PDF)의 문장만 정리했습니다.</div>
+
+    <div class="item">
+      <div class="t">① Nomura — 상원을 통과한 수출통제 법안, 일본 장비 업종의 다음 관문은 하원</div>
+      <div class="d">「Senate unanimously passes export-control bill; Japan's semiconductor equipment industry still faces House hurdle」 (원문 2026년 12월 21일 · UnHideA 12월 26일)</div>
+      <div class="m">노무라는 12월 20일 미 상원이 MATCH Act 조항을 담은 수출통제 법안을 만장일치로 통과시켰고(대상: AI용 첨단 반도체와 반도체 제조장비), 하원이 12월 21일 이를 다루며 <strong>통과에 3분의 2 이상</strong>이 필요하다고 정리했다. 판단은 <strong>현 의회에서 통과하면 부정적 영향에 대한 시장 컨센서스가 빠르게 형성</strong>되고, <strong>좌초되면 불확실성이 길어진다</strong>는 것이다. MATCH Act 논의가 시작된 뒤 반도체 생산장비 기업 주가는 약세를 보였고 <strong>전공정(front-end)</strong> 관련 기업이 특히 눈에 띄었다. 노무라는 장비 기업들이 10~12월 분기 실적을 발표하며 법안이 사업에 미칠 영향을 밝히면 시장이 <strong>"가장 나쁜 뉴스는 이미 나왔다"</strong>는 시각으로 숨을 돌릴 수 있다고 봤다.</div>
+      <div class="u">원문: <a href="https://unhidea.com/en/articles/nomura-senate-unanimously-passes-export-control-bill-japan-bf693694">unhidea.com … Nomura (2026-12-26)</a></div>
+    </div>
+
+    <div class="item">
+      <div class="t">② HSBC — Investment Monthly 12월호: AI 노출을 분산해 헤드라인 리스크를 넘으라</div>
+      <div class="d">「Diversifying AI exposure to navigate headline risks」 (Willem Sels·Lucia Ku, 2026년 12월호 · Wall Street Atlas 12월 21일)</div>
+      <div class="m">HSBC는 AI 투자와 수익의 지속성에 대한 우려가 시장 변동성을 키웠고 <strong>반도체가 가장 크게 맞았지만</strong>, 하이퍼스케일러는 규모·가격결정력·강한 수요·건강한 마진을 누리며 미국 IT 밸류에이션이 시장 전체보다 싸졌다고 봤다(미국 IT의 P/E는 <strong>2025년 고점의 거의 절반</strong>). 그래서 <strong>당분간 반도체보다 하이퍼스케일러를 우선</strong>하고, 기술 안팎에서 품질과 분산(금융·에너지·소재)을 강조했다. 완충 수단으로 <strong>투자등급 회사채(듀레이션 5~7년)</strong>, 품질 배당주, 인프라, 금, 대체자산을 제시했다. 미국 중간선거 뒤에는 정책·경제·재정보다 <strong>정치적 영향</strong>이 우세할 것으로 봤고, S&amp;P 500 기업이익은 <strong>올해 +33%, 내년 +16%</strong>로 예상하며 미국 주식 비중확대를 유지했다.</div>
+      <div class="u">원문: <a href="https://www.hsbc.com.my/content/dam/hsbc/en/docs/wealth-insights/asset-class-views/investment-monthly/investment-monthly-dec26.pdf">hsbc.com.my … Investment Monthly (2026-12)</a></div>
+    </div>
+
+    <div class="item" style="border-top:1px solid #e8dcc0;padding-top:14px;">
+      <div class="m" style="font-size:.9rem;color:#6b5a33;">두 리포트를 겹쳐 놓으면 이렇게 정리됩니다. ①은 수출통제 법안이 산업의 불확실성을 키운 변수였다고 보고, ②는 AI 투자 사이클 안에서 반도체보다 하이퍼스케일러를 본다 — 두 리포트 모두 AI 투자 사이클을 공통 변수로 듭니다.</div>
+    </div>
+  </div>
+
+  <div class="weak">
+    <b>약한 고리를 먼저 밝힙니다</b> — 이 글의 결론이 기대는 곳곳에 아직 굳지 않은 부분이 있습니다.
+    <div style="margin-top:10px">① <strong>연준의 세 문서가 서로 정책적으로 연결돼 있다는 문장은 어느 문서에도 없습니다.</strong> 이 글은 "같은 주, 같은 방향"으로만 씁니다.</div>
+    <div style="margin-top:10px">② <strong>이번에 확인한 GSIB 서한은 Bank of America와 JPMorgan 두 곳뿐입니다.</strong> 나머지 미국 GSIB의 2026·2027년 할증 수준은 확인하지 않았습니다.</div>
+    <div style="margin-top:10px">③ <strong>연준은 서한에 2027년 할증을 바꿀 수 있는 권한을 유보했습니다.</strong> 경제 여건·은행 재무상태·안전성 요인 가운데 하나가 생기면 동결이 깨질 수 있습니다.</div>
+    <div style="margin-top:10px">④ <strong>FEDS Notes의 자료는 2026년 4월 26일(표본)·4월 말(포지션)까지입니다.</strong> 그 뒤의 딜러 포지션과 repo 동향은 반영하지 못했습니다.</div>
+    <div style="margin-top:10px">⑤ <strong>repo 반응이 없었다는 결과는 그 기간의 수요 부진과 얽혀 있습니다.</strong> 수요가 살아날 때 여력이 역환매로 이어지는지는 아직 관측되지 않았습니다.</div>
+    <div style="margin-top:10px">⑥ <strong>문턱 제안의 정량 효과는 제안서에 없습니다.</strong> 연준도 정량화에 상세 정보가 필요하다고 적었고, 최종규칙 채택 시점도 정해지지 않았습니다.</div>
+    <div style="margin-top:10px">⑦ <strong>SEC의 공고는 결정이 아닙니다.</strong> 2027년 2월 17일까지 승인·불승인·절차 개시 가운데 무엇을 할지, 다시 기한을 늘릴지도 알 수 없습니다.</div>
+    <div style="margin-top:10px">⑧ <strong>월가 시선의 Nomura 리포트는 요약 매체(UnHideA)가 옮긴 것이고 IB 원문 PDF는 직접 대조하지 않았습니다.</strong> HSBC는 원문 PDF를 직접 열었습니다.</div>
+    <div style="margin-top:10px">⑨ <strong>시세는 12월 24일 종가 기준 Yahoo Finance 값입니다.</strong> 24일은 조기 폐장이었고 장중 고가·저가와 결제가는 반영하지 않았습니다. 12월 18일 달러지수는 같은 API의 조회 시점에 따라 Weekly No.11 원장(106.441)과 이 글(106.29)이 다릅니다.</div>
+  </div>
+
+  <h3>다음 관문</h3>
+  <p><b>① 2027년 2월 17일, SEC.</b> ICE Clear Credit의 국채청산 규칙 변경(SR-ICC-2026-011)을 승인·불승인·불승인 절차 개시 가운데 무엇으로 결정하는지. 접수된 의견은 0건이다.</p>
+  <p><b>② 2027년 2월 22일, 문턱 제안 의견 마감.</b> 24개 문턱의 명목 GDP·CPI-U 연동과 6개 문턱의 30억 달러 정렬에 어떤 의견이 붙는지. 최종규칙은 채택 뒤 첫 역분기부터 효력이 난다.</p>
+  <p><b>③ 2027년 12월 31일, GSIB 할증 동결 종료.</b> 연준이 유보한 권한을 행사하지 않으면 2027년 유효 할증은 2026년 수준이다.</p>
+  <p><b>④ 2028년 1월 1일, 최종규칙 발효.</b> method 2 계수의 명목 GDP 연동이 첫 적용되고, 연준이 추정한 평균 40bp·집계 10% 인하가 실제로 나타나는지.</p>
+  <p><b>⑤ 2031년 12월 31일, 문턱 첫 정기 조정.</b> 2025년 4분기에서 2030년 4분기까지의 명목 GDP·CPI-U 변화를 반영한다.</p>
+
+  <h3>한 줄 요약</h3>
+  <p>12월 21~22일 연준은 GSIB 할증을 2026년 수준으로 2027년 말까지 동결하고, eSLR 완화 첫 해의 실증을 내놨으며, 24개 고정 달러 문턱을 명목 GDP·CPI-U에 연동하는 제안을 냈다. eSLR 완화는 저버퍼 딜러의 국채 재고를 늘리고 거래비용을 낮췄지만 repo는 움직이지 못했다 — 남은 제약은 위험가중자본, 내부 위험한도, LCR, 일중 유동성이다. SEC은 ICE Clear Credit의 국채청산 규칙 심사 기한을 2027년 2월 17일로 늘렸다. 자본의 숫자는 고정된 달러에서 경제 규모와 물가로 다시 재어지고 있다.</p>
+
+  <div class="sources">
+    <div class="h">출처</div>
+    <div class="grp">1차 — 연준·연방관보</div>
+    <ol>
+      <li><span class="tier">1차</span>Board of Governors, 「Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027 …」, Press Release, 2026-12-21 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm">federalreserve.gov</a> (GSIB 할증 2026년 수준 유지, 2028-01-01 발효)</li>
+      <li><span class="tier">1차</span>Board of Governors, Letter to Brian T. Moynihan (Bank of America), Attachment 1, 2026-12-21 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261221a1.pdf">federalreserve.gov (PDF)</a> (2027년 3.5% 예정 → 3.0% 캡)</li>
+      <li><span class="tier">1차</span>Board of Governors, Letter to Jamie Dimon (JPMorgan Chase &amp; Co.), Attachment 2, 2026-12-21 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261221a2.pdf">federalreserve.gov (PDF)</a> (2027년 5.0% 예정 → 4.5% 캡)</li>
+      <li><span class="tier">1차</span>Board of Governors · FDIC · OCC, 「Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system」, 2026-12-10 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm">federalreserve.gov</a> (최종규칙 2028-01-01 발효)</li>
+      <li><span class="tier">1차</span>Board of Governors, 「Regulation Q; Regulatory Capital Rule: Risk-Based Capital Surcharges for Global Systemically Important Bank Holding Companies; Systemic Risk Report (FR Y-15)」, Final Rule, 2026-12-10 — <a href="https://www.federalreserve.gov/aboutthefed/boardmeetings/files/frn-gsib-20261210.pdf">federalreserve.gov (PDF)</a> (method 2 계수·명목 GDP 연동, 평균 40bp·집계 10% 추정, 2027년 캡 의도)</li>
+      <li><span class="tier">1차</span>Board of Governors, FEDS Notes, 「Dealers' Treasury Market Activity and eSLR Rule Modification」, 2026-12-22 — <a href="https://www.federalreserve.gov/econres/notes/feds-notes/dealers-treasury-market-activity-and-eslr-rule-modification-20261222.html">federalreserve.gov</a> ($6,000억→$7,000억, 계수 0.274·−0.691·−0.016, $5조 여력, FR 2052a)</li>
+      <li><span class="tier">1차</span>Board of Governors, 「Updates to Regulatory Thresholds」, Notice of proposed rulemaking, 91 FR 84974, 2026-12-22 — <a href="https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds">federalregister.gov</a> (24개 문턱, 명목 GDP·CPI-U, 의견 2027-02-22)</li>
+      <li><span class="tier">1차</span>Joint press release, 「Agencies issue final rule to modify certain regulatory capital standards」, 2025-11-25 — <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20251125b.htm">federalreserve.gov</a> (eSLR 수정 최종규칙 배경)</li>
+    </ol>
+    <div class="grp">1차 — SEC·ICE Clear Credit</div>
+    <ol>
+      <li><span class="tier">1차</span>SEC, 「Self-Regulatory Organizations; ICE Clear Credit LLC; Notice of Designation of Longer Period for Commission Action …」, Release No. 34-107299, 2026-12-21 — <a href="https://www.sec.gov/files/rules/sro/icc/2026/34-107299.pdf">sec.gov (PDF)</a> (45일째 2027-01-03 → 2027-02-17, 의견 0건)</li>
+      <li><span class="tier">1차</span>SEC, 「Self-Regulatory Organizations; ICE Clear Credit LLC; Notice of Filing of Proposed Rule Change …」, Release No. 34-106908, 2026-11-16 (91 FR 74619) — <a href="https://www.sec.gov/files/rules/sro/icc/2026/34-106908.pdf">sec.gov (PDF)</a> (국채 repo 청산 촉진, 2026-01-30 등록 허가)</li>
+    </ol>
+    <div class="grp">2차 — 보도·시세</div>
+    <ol>
+      <li><span class="tier">2차</span>UnHideA, 「Nomura: Senate unanimously passes export-control bill; Japan's semiconductor equipment industry still faces House hurdle」, 2026-12-26 (원문 Nomura 2026-12-21) — <a href="https://unhidea.com/en/articles/nomura-senate-unanimously-passes-export-control-bill-japan-bf693694">unhidea.com</a></li>
+      <li><span class="tier">2차</span>HSBC Private Bank and Premier Wealth, 「Investment Monthly — December 2026」 — <a href="https://www.hsbc.com.my/content/dam/hsbc/en/docs/wealth-insights/asset-class-views/investment-monthly/investment-monthly-dec26.pdf">hsbc.com.my (PDF)</a> · <a href="https://www.wallstreetatlas.com/monthly/">wallstreetatlas.com</a></li>
+      <li><span class="tier">2차</span>Yahoo Finance chart API, 2026-12-24 종가 — <a href="https://finance.yahoo.com/quote/%5EGSPC/">S&amp;P 500</a> · <a href="https://finance.yahoo.com/quote/%5EIXIC/">나스닥</a> · <a href="https://finance.yahoo.com/quote/%5ESOX/">SOX</a> · <a href="https://finance.yahoo.com/quote/%5ETNX/">미 10년물</a> · <a href="https://finance.yahoo.com/quote/%5EVIX/">VIX</a> · <a href="https://finance.yahoo.com/quote/DX-Y.NYB/">달러지수</a> · <a href="https://finance.yahoo.com/quote/EURUSD=X/">EUR/USD</a> · <a href="https://finance.yahoo.com/quote/USDJPY=X/">USD/JPY</a> · <a href="https://finance.yahoo.com/quote/CL=F/">WTI</a></li>
+    </ol>
+  </div>
+
+  <div class="disc">
+    <b>면책</b>
+    본 글은 공개된 1차 자료와 보도를 바탕으로 한 정보 제공 및 분석 목적의 글입니다. 특정 종목·자산의 매수·매도, 목표가, 매매 시점을 제안하지 않습니다. 수치는 2026년 12월 26일 10시(한국시간)까지 공개된 값입니다. 2027년 GSIB 할증, 문턱 제안의 최종규칙, SEC의 ICE Clear Credit 심사 결과, eSLR 완화 뒤의 repo 동향, 최종규칙의 추정 효과 실현 여부는 이 글을 쓰는 시점에 확정되지 않았습니다. 문서들 사이의 연결은 편집자의 해석이며 인과관계를 주장하지 않습니다. 월가 시선의 기관 리포트는 요약 매체를 통하거나 원문을 열어 확인한 내용입니다. 투자 판단의 최종 책임은 독자에게 있습니다.
+  </div>
+
+  <div class="signoff">
+    <div class="nm">The Signal</div>
+    <div class="sl">세상의 변화를 먼저 읽는 리서치</div>
+  </div>
+
+</article>
+</div>
+
+<div style="max-width:640px;margin:44px auto 0;padding:0 18px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
+  <div style="text-align:center;font-size:13px;color:#7a828a;">
+    <a href="./" style="color:var(--accent);font-weight:600;text-decoration:none;">&larr; The Signal 홈</a>
+    &nbsp;·&nbsp;
+    <a href="archive" style="color:var(--accent);font-weight:600;text-decoration:none;">지난 글 전체 보기</a>
+    &nbsp;·&nbsp;
+    <a href="/weekly-12-en" style="color:var(--accent);font-weight:600;text-decoration:none;">English edition &rarr;</a>
+  </div>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca5346b9ff6948baa3c91f6d0e9ed017"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
